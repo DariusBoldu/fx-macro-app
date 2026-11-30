@@ -2,9 +2,9 @@
   "meta": {
     "reportDate": "2026-11-30",
     "update": {
-      "at": "2026-11-30T13:40:33Z",
-      "title": "🇨🇦 CAD analysis updated",
-      "text": "September GDP minus 0.3% against minus 0.1% forecast, worst month since December 2022 - but Q3 beat and October is estimated plus 0.2%, so the loonie held and December 9 survives."
+      "at": "2026-11-30T13:54:14Z",
+      "title": "US30 NY update",
+      "text": "New York: Up (low conviction) - Europe is closing firmly higher on a third day of AI buying and yields are unchanged, though the Dow's own members still are not joining."
     },
     "reportLabel": "The AI rebound is now the board's driver: it sold the franc against six of seven, lifted gold, silver and copper off their lows, and left the yen strongest after Ueda.",
     "horizon": "4H swing",
@@ -1257,11 +1257,11 @@
   "geopolitics": "Oil is still the transmission channel, but this week it changed character: the event risk resolved and the supply case won again. OPEC+ met on Sunday and the outcome was a deferral. January quotas were rolled over with an agreement in principle to hold the first quarter of 2027 flat, no 2027 quotas were published at all, the baseline capacity decision - the row that has Iraq negotiating for a higher ceiling and the UAE already outside since May - went to June 6, 2027, and no decision was taken on whether to extend the group's coordinated cuts. Rystad's Jorge Leon summed it up: it did not solve the problem, it just bought time. For a trader that removes the gap risk I was waiting on and leaves the surplus in place. The International Energy Agency sees supply exceeding demand as early as this quarter, Persian Gulf supply has recovered to pre-war levels, and Russian crude exports have averaged 3.65 million barrels a day, the highest annual average since the full-scale invasion. The result is that WTI at 84.3127 and Brent at 92.0552 are both higher today yet both close November roughly 20% lower - the first monthly loss since June. The risk side has not gone quiet, it has simply stopped being paid. The Revolutionary Guard says a third tanker struck a naval mine near Ghanam Island today; CENTCOM says it destroyed an Iranian unmanned surface vessel attempting to lay mines and that primary transit routes remain clear of sea mines; Lloyd's List counted more than 50 attacks on shipping across October and November; and traffic through the strait is still below 2025 levels, with estimates that conflict badly enough that I will not pick one. TradingEconomics adds a de-escalation line I cannot corroborate on timing and therefore treat as context rather than a trade: that Trump has delayed major strikes on Iran following the midterm elections and that a Democratic sweep in Congress has reduced the likelihood of further military action. The FX reading follows from the price, not the headlines. The franc has lost the haven premium it was being paid - it fell against six of the other seven overnight - and with the SNB pinned at zero and Wednesday's CPI forecast at minus 0.3% month on month, there is nothing else to buy it for; that is why it drops to minus two and becomes the short leg across USD/CHF, GBP/CHF, CAD/CHF and AUD/CHF. The kiwi is the second casualty, because the Reserve Bank's own December-quarter inflation forecast of 4.4% named fuel as the driver and fuel keeps falling. The loonie has lost its terms-of-trade tailwind entirely, which is why GDP at 15:30 now carries the whole decision. The one energy line moving the other way is European gas at 85.8291 euros, up from 83.005 on Friday, with storage at 66% of capacity on November 27 against 76.4% a year earlier, below-normal temperatures forecast to about December 10, Norway's Visund field offline until January 1 after an electrical fire and the EU's ban on remaining long-term Russian LNG taking effect the same day - a headwind for GER40 that works directly against the crude tailwind. The thing that would reverse all of this in one session is a strike on Gulf energy infrastructure rather than on shipping, which is exactly what Iranian state media has been urging.",
   "us30": {
     "date": "2026-11-30",
-    "stage": "midday",
-    "updatedAt": "2026-11-30T12:03:31Z",
+    "stage": "ny",
+    "updatedAt": "2026-11-30T13:54:14Z",
     "bias": "RANGE",
     "conviction": "medium",
-    "headline": "The AI rebound is lifting the broad US market but not the Dow, which gave back its early gains and is flat on the day.",
+    "headline": "A third day of AI buying is lifting Europe and the broad US market, but the Dow keeps fading its rallies and is flat on the day.",
     "sessions": {
       "london": {
         "lean": "BULLISH",
@@ -1274,38 +1274,38 @@
         }
       },
       "ny": {
-        "lean": "RANGE",
+        "lean": "BULLISH",
         "conviction": "low",
-        "note": "Expect a choppy, two-way session: the broad market is up on AI names while the Dow lags, no US release of consequence is due, and month-end flows cut both ways."
+        "note": "Expect dips to be bought into the month-end close: Europe is closing firmly higher, yields are unchanged and the Fed hike is fully priced, though the Dow's own members still lag."
       }
     },
     "drivers": [
       {
-        "k": "AI rebound",
-        "v": "A third session of AI buying is lifting the broad US market, but the Dow is barely up",
-        "s": 1
-      },
-      {
-        "k": "Momentum",
-        "v": "The early break of yesterday's high failed and every rally since has been sold",
-        "s": -1
-      },
-      {
         "k": "Europe",
-        "v": "German and euro-area blue chips are up only a fraction of a percent, well off their highs",
-        "s": 0
+        "v": "Blue chips are closing firmly higher, the euro-area index up about 0.7% on an AI-led rally",
+        "s": 1
       },
       {
         "k": "Yields",
-        "v": "The 10-year has eased to 4.93%, a basis point lower, so rates are not the pressure today",
+        "v": "The 10-year is unchanged near 4.92% and the Fed hike is fully priced, so bonds are no drag",
         "s": 1
       },
       {
+        "k": "Dow laggard",
+        "v": "The AI bid lifts tech, not the price-weighted Dow, whose rallies keep getting sold",
+        "s": -1
+      },
+      {
         "k": "Month-end",
-        "v": "November closes today after a losing month, so rebalancing flows cut both ways",
+        "v": "November closes after a losing month, so rebalancing flows lean toward buying equities",
+        "s": 1
+      },
+      {
+        "k": "Data / risk",
+        "v": "Only Chicago PMI is due, forecast softer, and chip-export hearings hang over the AI trade",
         "s": 0
       }
     ]
   },
-  "updatedAt": "2026-11-30T13:40:40.700Z"
+  "updatedAt": "2026-11-30T13:54:14.429Z"
 }
