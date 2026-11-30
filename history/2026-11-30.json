@@ -2,14 +2,14 @@
   "meta": {
     "reportDate": "2026-11-30",
     "update": {
-      "at": "2026-11-30T12:03:31Z",
-      "title": "US30 midday update",
-      "text": "London is going against the call: the early high failed and the Dow is back below the open. New York: Range (low) - the broad market is up on AI names but the Dow lags."
+      "at": "2026-11-30T13:40:33Z",
+      "title": "🇨🇦 CAD analysis updated",
+      "text": "September GDP minus 0.3% against minus 0.1% forecast, worst month since December 2022 - but Q3 beat and October is estimated plus 0.2%, so the loonie held and December 9 survives."
     },
     "reportLabel": "The AI rebound is now the board's driver: it sold the franc against six of seven, lifted gold, silver and copper off their lows, and left the yen strongest after Ueda.",
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
-    "regime": "Risk is being bought for a third session and it is reordering the board rather than lifting everything. Asian equities ran again on the AI rebound, the franc's haven premium is being sold against almost everything, and gold, silver and copper have all come off multi-month lows - but the yen is the strongest currency this morning because Ueda committed to further hikes overnight, which is a different trade from simple risk-on. OPEC+ resolved its meeting by rolling January quotas over and deferring the 2027 baselines to June, so oil's event risk is spent while the surplus remains. Canada's GDP at 15:30 is today's only red folder, and the week ends with US and Canadian jobs together on Friday.",
+    "regime": "Risk is being bought for a third session and it is reordering the board rather than lifting everything. Asian equities ran again on the AI rebound, the franc's haven premium is being sold against almost everything, and gold, silver and copper have all come off multi-month lows - but the yen is the strongest currency this morning because Ueda committed to further hikes overnight, which is a different trade from simple risk-on. OPEC+ resolved its meeting by rolling January quotas over and deferring the 2027 baselines to June, so oil's event risk is spent while the surplus remains. Canada's GDP at 15:30 missed at minus 0.3% and the loonie held anyway, and the week ends with US and Canadian jobs together on Friday.",
     "nextEvent": {
       "event": "US November jobs report",
       "ccy": "USD",
@@ -53,6 +53,12 @@
   "dailyRead": "Three things changed overnight and two of them cost me a thesis, so take them in that order. First, the regime: risk is being bought for a third session and the AI trade is doing the work. Asian equities ran again - the Nikkei up between 1.1% and 1.8% depending on when you took the reading, Korea's Kospi back above 5,000 for the first time in four sessions, Taiwan up 3.9% and the MSCI Asia-Pacific gauge up 1.6% for a third straight gain - and European blue chips are indicated higher with the German index at 25,620.3 after a 0.69% gain and the euro-area index at 6,137.2 after 0.79%. US tech futures lead, Nasdaq 100 up about 1.07% and the S&P about 0.76%, while Dow futures manage only about 0.38% and have since flattened. That spread matters later. The FX consequence is specific and it is the day's cleanest read: the franc is the weakest currency on the board, losing to six of the other seven. USD/CHF is up 0.22% at 0.83795, GBP/CHF up 0.16% at 1.09679, CAD/CHF up 0.18% at 0.58793, AUD/CHF up 0.08% at 0.55632, EUR/CHF up 0.01% at 0.91451, and CHF/JPY down 0.19% at 190.462; only the kiwi did worse. That is the haven premium coming out, and it arrives two days before Swiss CPI on Wednesday at 09:30 is forecast at minus 0.3% month on month against plus 0.2%. A negative monthly print on a currency whose policy rate is zero, core inflation 0.5% and wage growth 0.4% pins the SNB on December 10 and leaves nothing to buy the franc for. So the franc goes from minus one to minus two and becomes the short leg I will actually size: USD/CHF, GBP/CHF and CAD/CHF all go up a notch, and AUD/CHF stays the cleanest expression on the board with a 5.63% gain over the month behind it. Second, and against the grain of that risk-on, the yen is the strongest currency this morning. Every yen cross is lower: NZD/JPY minus 0.24% at 87.00, AUD/JPY minus 0.21% at 105.846, CHF/JPY minus 0.19%, EUR/JPY minus 0.17% at 174.197, GBP/JPY minus 0.11% at 208.738, CAD/JPY minus 0.07% at 111.901 and USD/JPY barely changed at 159.522. A yen that firms while equities rally is not a haven bid, it is a policy bid, and it is Ueda's. Overnight at 03:05 he said the Bank will continue to raise the policy rate, that it will decide as appropriate at each meeting including the next, and that with underlying inflation at 2% attention must now go to both upside and downside risks - the first time this cycle he has dropped the downside-only framing. Swaps moved from about 70% to about 80% for December 18, 61 of 71 economists in the Reuters survey are at a quarter point to 1.50%, and the fastest wage growth of the eight at 4.6% sits underneath it. Add crude's roughly 20% fall in November feeding straight into the terms of trade of a large net energy importer and the yen's forward case is now the best improving story on the board. So the yen goes to plus one. I am keeping the verdict at mixed rather than strengthening, because on a one-month view it is still the funding currency - AUD/JPY is up 4.05%, GBP/JPY up 1.60% and USD/JPY up 0.75% over that window - and that is why JPYBASKET stays a range rather than a long. The way to own this is the crosses, and CHF/JPY short is now the single best-aligned trade here: the weakest currency against the one with the clearest hiking path. Third, the correction I owe on copper, and it is the one that stings. Yesterday I credited copper's move to a Chinese physical squeeze and carried it as a medium-conviction long. The physical facts were real - Shanghai stocks at a three-year low and a record Yangshan premium - but they are not what the price did. Copper fell to an eleven-month low on the LME on November 26, three-month metal at 11,682 dollars a tonne with an intraday print nearer 11,596, down 17% to 18% on the month, and the reasons given were a strong dollar, higher rate expectations and - the part I missed entirely - worries about LESS spending on AI data centres, where copper is the input. It has since bounced over 3%, and TradingEconomics now has it at 5.5454 dollars a pound recovering off those lows as tech stocks advance. So the leg that broke is the squeeze thesis: the tightness did not hold the price, and copper is currently trading as an AI capex proxy, not a Chinese inventory story. Analysts covering the bounce call it short covering. I keep copper long because the direction is right and the AI leg is running, but it drops to low-to-medium, and the Aussie's drivers line gets rewritten around carry and inflation rather than around metal. The Aussie still leads at plus two and the one-month numbers are still emphatic - AUD/USD up 3.28%, AUD/NZD up 6.56%, AUD/CHF up 5.63%, AUD/JPY up 4.05% - with October inflation of 4.9% the highest of the eight, a trimmed mean of 3.8% and a 4.85% cash rate. The hole is unchanged and it gets tested twice in 48 hours: the composite PMI is 46.1, unemployment a four-year high of 4.9% after employment fell 43,531, annual growth down to 2.1%, and the market prices no change at all on December 8. Bullock speaks Tuesday at 10:15 and Q3 GDP lands Wednesday at 02:30 with a 0.5% quarter-on-quarter forecast. Miss that and plus two is wrong. The dollar stays at plus one and the evidence is a touch firmer, not weaker. The ten-year is at 4.95% on TradingEconomics, up from about 4.94% at Friday's close after a nine basis point rise that day; DXY is 104.135, up 0.12% and still a 22-month high; October core PCE at 3.3% year on year is the highest since 2023; and the December quarter point runs between 94% and 99.9% depending on the screen, with a half point at 3% to 10% after Waller said one should be considered and Williams ruled it out. One new and unverified-elsewhere item worth flagging rather than trading: TradingEconomics' own gold and silver commentary states markets assign roughly a 68% probability to a 50 basis point increase in JANUARY, while the only January figure I could corroborate elsewhere is a near-60% chance of a hike of any size. Treat the January tail as live but unconfirmed. I still express the dollar against the franc rather than through DXY, because 57.6% of that index is a euro with a hiking cycle intact, and DXY stays a low-to-medium long for that reason. The euro itself is unchanged at zero and nothing has happened to move it: all 71 economists polled expect 2.75% on December 17, 25 of them expect another in early 2027, and TradingEconomics carries about two more fully priced by April 2027, against the highest headline inflation of the eight at 4.0% with core at 2.6%, growth 1.3% and unemployment 6.5%. The pace question gets answered twice today and tomorrow: German preliminary CPI at 09:29 forecast at minus 0.3% month on month, and euro-area flash inflation Tuesday at 12:00 where the headline is forecast down to 3.8% but core forecast UP to 2.6% from 2.5%. That core line is the trade; Lagarde speaks twice today, at 16:30 and 18:30, with three more appearances this week. The kiwi is where I am taking a score down, and not because of this morning's 0.27% fall to 0.54512 - that is noise. The non-noise case is that New Zealand has the worst labour market here at 5.7% unemployment with employment down 0.1% quarter on quarter, the lowest wage growth of the eight at 2.0%, and quarterly inflation that FELL to 3.7% from 4.1%. Against that, a December 9 hike is priced somewhere between 75% and 85% - and the Reserve Bank's own forecast of inflation rising to 4.4% in the December quarter named fuel as the driver. Oil has just put in its first monthly loss since June, down close to 20%. The argument that justifies the pricing is being deleted by the oil market, and this is a bank that held 4-3 in October against roughly 90% priced. So the kiwi goes to minus one, which makes NZD/USD a medium short, GBP/NZD a medium long, AUD/NZD a medium long and NZD/JPY a medium short. The loonie stays at zero and the reason is a clock: GDP at 15:30 today is forecast at minus 0.1% month on month against 0.0%, Macklem named this print and Friday's labour force survey as the deciders, and the December 9 hike is only 79% to 85% priced while Q3 growth already came in at 1.3% annualised against the Bank's upwardly revised 2.0% forecast. Stay flat the loonie into 15:30 and let the print pick the side - USD/CAD, GBP/CAD and EUR/CAD are all ranges for that reason, and the one loonie trade I will hold through it is CAD/CHF long, because the franc leg is doing the work. Sterling stays at zero with no UK data at all this week, not one folder of any colour, so it is purely a cross trade: long against the franc and the kiwi, nothing against the dollar. On oil, the event risk is spent. OPEC+ met Sunday and rolled January quotas over with an agreement in principle to hold the first quarter of 2027 flat, published no 2027 quotas, deferred the baseline capacity decision to June 6, 2027 and took no decision on extending its coordinated cuts - Rystad's Jorge Leon called it a deferral that bought time. WTI is 84.3127 and Brent 92.0552, both up on the day but both finishing November about 20% lower, the first monthly loss since June, with the IEA seeing a surplus as early as this quarter, Persian Gulf supply recovered to pre-war levels and Russian exports averaging 3.65 million barrels a day. Against that the campaign has not stopped: the Revolutionary Guard says a third tanker hit a naval mine near Ghanam Island today, CENTCOM says it destroyed an Iranian unmanned vessel laying mines and that primary transit routes remain clear, Lloyd's List counted more than 50 attacks on shipping across October and November, and traffic is still below 2025 levels. TradingEconomics also reports that Trump has delayed major strikes on Iran after the midterms and that a Democratic sweep in Congress has reduced the likelihood of further military action; I cannot corroborate the timing of that, so it is context, not a trade. The oil short stays at low-to-medium: the supply case is intact, the gap risk I was waiting on has passed, but the mine headlines are live every day. Gas is the one energy line moving the other way - EU gas is 85.8291 euros, up from 83.005 Friday, with storage at 66% of capacity on November 27 against 76.4% a year earlier, below-normal temperatures to about December 10, Norway's Visund field offline until January 1 and the EU's ban on remaining long-term Russian LNG starting the same day. On metals I am changing gold. Gold is 3,663.05 and silver 44.335, both extending a second day of gains, and the mechanism TradingEconomics gives is the one that matters: the equity rally has eased the forced liquidation that was driving metals down, gold having bottomed at 3,426.35 on Wednesday, a 15-month low. That was the second leg of my short - sell the bounce because metals are being liquidated to fund equity losses - and it has gone. The first leg, a 22-month-high dollar and a ten-year at 4.95% with a hiking Fed, is intact and still blocks a trend higher. So gold goes from a low-to-medium short to a range, which is an honest 'I no longer have an edge' rather than a turn. Silver keeps its extra industrial leg, which the AI rebound now helps rather than hurts, so it becomes a low-conviction long. On the indices, both European longs stay but on different legs. GER40's leg is energy costs: Brent roughly 20% lower on the month feeds German industry, offset by gas back above 85 euros and storage 10 points below last year. EU50's dominant leg is its banks, and that leg just improved on its own evidence: if about two more ECB hikes really sit in the curve to April 2027 then it is a steeper curve and wider margins doing the work, which is better quality than the periphery-relief bid it ran on Friday - and it outperformed Germany again this morning, 0.79% against 0.69%. French political risk through the 2027 election, with all three major agencies now on negative outlook, is the part the DAX does not carry. On the Dow, the day leans higher but only just, and the reason to keep conviction low is in the futures spread above: the AI bid that is lifting Asia and the Nasdaq helps a price-weighted industrial index far less, the ten-year is climbing back toward 4.95%, and today is month-end with November still negative for the index. The cleanest expressions into this week are short CHF/JPY, long AUD/CHF, long USD/CHF and short NZD/JPY; EUR/CHF comes off a franc-long to a range because a one-day haven unwind does not reverse a one-month downtrend; and the things to leave alone are the loonie before 15:30, USD/JPY into the 160 cap, and gold now that half my reason for being short it has gone. Not financial advice.",
   "today": [
     {
+      "ccy": "CAD",
+      "moved": true,
+      "headline": "September GDP fell 0.3% against minus 0.1% forecast, the worst month since December 2022, and the loonie did not lose ground on it.",
+      "read": "The reason is in the same release: Q3 rose 0.5% quarter on quarter, about 2.2% annualised, which is the Bank's own 2.0% forecast rather than the 1.3% the flash implied, and October is already estimated at plus 0.2%. September's fall is oil sands and refinery maintenance, which Macklem can look through. The dollar index gained about 0.2% in the same hour and USD/CAD did not move, so the loonie and the yen were the only currencies that held. Friday's labour force survey at 15:30 is the only decider left for December 9, and CAD/CHF long is still the cleanest way to hold the loonie."
+    },
+    {
       "ccy": "JPY",
       "moved": true,
       "headline": "The yen is the strongest currency this morning - every cross is lower - after Ueda committed overnight to further hikes and switched to two-sided price risks.",
@@ -63,12 +69,6 @@
       "moved": true,
       "headline": "The franc lost to six of the other seven as the AI rebound sold its haven premium, two days before a CPI print forecast outright negative.",
       "read": "USD/CHF is up 0.22% at 0.83795, CAD/CHF 0.18%, GBP/CHF 0.16% and AUD/CHF 0.08%, with CHF/JPY down 0.19%. Wednesday's CPI at 09:30 is forecast at minus 0.3% month on month against plus 0.2%, on a currency with a zero policy rate, 0.5% core inflation and 0.4% wage growth. The franc goes to minus two and becomes the short leg I size: USD/CHF, GBP/CHF and CAD/CHF all go up a notch. What invalidates it is a fresh Hormuz escalation that puts the haven bid back."
-    },
-    {
-      "ccy": "CAD",
-      "moved": true,
-      "headline": "GDP at 15:30 is today's only red folder and is forecast at minus 0.1% month on month against 0.0%, with the December hike only 79% to 85% priced.",
-      "read": "Q3 growth already came in at 1.3% annualised against the Bank's upwardly revised 2.0% forecast, and Macklem named this print and Friday's labour force survey as the deciders. The oil tailwind the loonie was bought for has gone. Stay flat into 15:30 and let the number pick the side: USD/CAD, GBP/CAD and EUR/CAD are ranges. The one loonie trade I hold through it is CAD/CHF long, where the franc leg does the work."
     },
     {
       "ccy": "NZD",
@@ -129,8 +129,8 @@
     },
     {
       "icon": "🇨🇦",
-      "t": "Canada's GDP at 15:30 is today's only red folder and it is forecast to contract",
-      "s": "The forecast is minus 0.1% month on month against 0.0%, Q3 already came in at 1.3% annualised against the Bank's revised 2.0%, and December 9 is only 79% to 85% priced. Macklem named this print and Friday's jobs as the deciders. Stay flat the loonie until 15:30."
+      "t": "Canada printed its worst monthly GDP in four years and the loonie still did not fall",
+      "s": "September came in at minus 0.3% against minus 0.1% forecast, the largest contraction since December 2022, but the same release put Q3 at plus 0.5% quarter on quarter and estimates October at plus 0.2%. The fall is oil sands and refinery maintenance, so December 9 survives and Friday's jobs decide it."
     },
     {
       "icon": "🇳🇿",
@@ -171,8 +171,8 @@
     },
     "CAD": {
       "next": "hike",
-      "when": "December 9 at 16:45, priced 79% to 85%, with today's GDP at 15:30 and Friday's jobs the deciders",
-      "note": "TradingEconomics carries the overnight rate at 2.50% after the October 28 rise from 2.25%. Today's GDP is forecast at minus 0.1% m/m against 0.0% and Q3 growth came in at 1.3% annualised against the Bank's upwardly revised 2.0% forecast. The oil terms-of-trade tailwind has reversed."
+      "when": "December 9 at 16:45, about 83% priced going into today's GDP, with Friday's labour force survey at 15:30 the last decider",
+      "note": "TradingEconomics carries the overnight rate at 2.50% after the October 28 rise from 2.25%. September GDP came in at minus 0.3% against minus 0.1% forecast, the largest monthly fall since December 2022, but Statistics Canada puts Q3 at plus 0.5% quarter on quarter and already estimates October at plus 0.2%, so the miss is backward-looking and concentrated in oil sands and refinery maintenance. The hike survives this print; the labour market is what could still take it away."
     },
     "CHF": {
       "next": "hold",
@@ -206,6 +206,14 @@
       "forward": "🦅 Hawkish into December 18. Ueda said the Bank will keep raising the policy rate, will decide at each meeting including the next, and must now watch risks on both sides; 61 of 71 economists are at 1.50%, and crude's near-20% November fall helps a large net energy importer. The verdict stays mixed because AUD/JPY is still up 4.05% and USD/JPY 0.75% over the month; a BoJ that blinks on December 18 invalidates it."
     },
     {
+      "ccy": "CAD",
+      "score": 0,
+      "verdict": "MIXED",
+      "tag": "Absorbed the worst monthly GDP print in four years without losing ground",
+      "drivers": "September GDP fell 0.3% against minus 0.1% forecast, the largest monthly contraction since December 2022, but Q3 rose 0.5% quarter on quarter and the October advance estimate is plus 0.2%; inflation is 3.1% with core at 2.0%, the overnight rate is 2.50% and unemployment is 6.7%.",
+      "forward": "⚖️ Still balanced into December 9. The headline missed but the composition is one-off: oil sands extraction fell 5.7% on upgrader maintenance in northern Alberta and a refinery turnaround took petroleum and coal products down 3.8%, while October is already estimated at plus 0.2%, so the Bank can look through it. Friday's labour force survey at 15:30 is the last decider, and the labour market - employment at minus 4.7K, unemployment at 6.7% - is the leg that could still stop the hike."
+    },
+    {
       "ccy": "EUR",
       "score": 0,
       "verdict": "MIXED",
@@ -220,14 +228,6 @@
       "tag": "No UK data at all this week, which leaves it a pure cross trade",
       "drivers": "Inflation is 3.6% with core at 2.8%, Bank Rate is 4.00% after the November 5 hike on an 8-1 vote, unemployment improved to 4.6% and wage growth eased to 3.6%.",
       "forward": "⚖️ Balanced into December 17, priced about 80%. The January energy cap rise of 26% is locked in, but the Bank's own condition - that energy must fall sharply or policy must respond - is being met by the oil market, so the case for more after December keeps thinning. Nothing on the calendar can move it this week; only Pill, Breeden and Mann speaking."
-    },
-    {
-      "ccy": "CAD",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Flat by design into a GDP print at 15:30 that is forecast to contract",
-      "drivers": "Inflation is 3.1% with core at 2.0%, the overnight rate is 2.50% after the October 28 hike, unemployment rose to 6.7% and Q3 growth came in at 1.3% annualised against the Bank's revised 2.0% forecast.",
-      "forward": "⚖️ Balanced into December 9, priced 79% to 85%. Today's GDP is forecast at minus 0.1% m/m and Macklem named it and Friday's labour force survey as the deciders; CIBC expects December to be the last hike for a while if energy keeps cooling. The oil terms-of-trade tailwind has reversed, so the print picks the side."
     },
     {
       "ccy": "NZD",
@@ -272,8 +272,8 @@
       "sym": "USD/CAD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 1.42576 and up 0.07%, GDP at 15:30 is forecast to contract and Macklem named it a decider for December 9 - flat by design until the print.",
-      "risk": "A GDP beat with Friday's jobs at plus 20.3K forecast flips the loonie and sends this lower fast."
+      "why": "At 1.42557 and unchanged on the day, the GDP miss at 15:30 moved nothing while the dollar index gained about 0.2% in the same hour, so the loonie quietly outperformed and the range holds.",
+      "risk": "Friday at 15:30 puts the Canadian and US labour reports in the same minute, so the next move out of this range is a double binary."
     },
     {
       "sym": "AUD/USD",
@@ -327,9 +327,9 @@
     {
       "sym": "EUR/CAD",
       "bias": "RANGE",
-      "conv": "LOW",
-      "why": "At 1.55682 and down 0.07%, Canadian GDP at 15:30 is forecast to contract while the euro waits on its own flash inflation - no edge either way until both land.",
-      "risk": "A double surprise, a Canadian contraction plus a firm euro-area core, would break it higher in a hurry."
+      "conv": "LOW-MED",
+      "why": "At 1.55272 and down about 0.3% since this morning, Canada's GDP miss did not hurt the loonie while the euro slipped against the dollar, so the fall is the euro leg rather than a Canadian bid.",
+      "risk": "Tuesday's euro-area flash inflation is the euro's own binary and would reverse this within a session if the core runs hot."
     },
     {
       "sym": "EUR/CHF",
@@ -363,8 +363,8 @@
       "sym": "GBP/CAD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "At 1.86546 and down 0.02%, both sit at zero and the loonie's direction is decided by a GDP print at 15:30 - no reason to pick a side before it.",
-      "risk": "A Canadian contraction plus Friday's jobs miss would make this a sterling long rather than a range."
+      "why": "At 1.85883 and down about 0.4% since this morning, the Canadian contraction I said would turn this into a sterling long did arrive and the loonie held anyway, so that leg broke the other way.",
+      "risk": "With no UK data of any colour this week, sterling moves only on the dollar, which keeps this a range rather than a trend."
     },
     {
       "sym": "GBP/CHF",
@@ -391,8 +391,8 @@
       "sym": "AUD/CAD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 0.94673 and down 0.05%, the Aussie out-carries the loonie by 235 basis points and Canada's GDP at 15:30 is forecast to contract.",
-      "risk": "A Canadian GDP beat at 15:30 and a strong labour force survey Friday would put December 9 back beyond doubt."
+      "why": "At 0.94117, the Canadian leg delivered with September GDP at minus 0.3% against minus 0.1%, and the Aussie still out-carries the loonie by 235 basis points; today's slide is broad dollar strength, not the thesis.",
+      "risk": "October is already estimated at plus 0.2% and Friday's labour force survey is forecast at plus 20.3K, which would put December 9 beyond doubt and squeeze this."
     },
     {
       "sym": "AUD/CHF",
@@ -411,9 +411,9 @@
     {
       "sym": "NZD/CAD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 0.77728 and down 0.19%, the kiwi drops to minus one while the loonie stays flat pending its own print - a one-notch edge, no more.",
-      "risk": "Canadian GDP at 15:30 is forecast to contract, which would take the loonie leg away and leave this a range."
+      "conv": "MEDIUM",
+      "why": "At 0.77359, the loonie leg I worried about held through its own contraction while the kiwi was the day's weakest again, so both legs of the short now work rather than one.",
+      "risk": "A soft Canadian labour force survey Friday at 15:30 would take the December hike off the table and level the two legs out."
     },
     {
       "sym": "NZD/CHF",
@@ -426,15 +426,15 @@
       "sym": "CAD/JPY",
       "bias": "SHORT",
       "conv": "LOW",
-      "why": "At 111.901 and down 0.07%, the yen leg is the mover after Ueda while the loonie waits on a GDP print forecast to contract.",
-      "risk": "A Canadian GDP beat at 15:30 flips the weaker leg of this trade within hours - size it small or wait for the number."
+      "why": "At 111.896 and unchanged, both legs held - the yen on Ueda's commitment to keep hiking and the loonie through a GDP miss - which leaves the yen's policy bid as the only edge here.",
+      "risk": "The loonie's resilience caps this: a Canadian jobs beat Friday makes the weaker leg the stronger one and the short has nothing left."
     },
     {
       "sym": "CAD/CHF",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "At 0.58793 and up 0.18% today and 2.27% over the month, the franc leg does the work: zero rates and a negative CPI forecast against a loonie at 2.50%.",
-      "risk": "Canadian GDP at 15:30 is forecast to contract, which weakens the long leg just as the short leg is already falling."
+      "conv": "HIGH",
+      "why": "At 0.58918 and up about 0.2% since this morning, the named risk to the long leg resolved harmlessly - Canada printed its worst month in four years and the loonie did not fall - while the franc stays the weakest currency on the board at zero rates.",
+      "risk": "Swiss CPI on Wednesday is forecast negative, but a firm print would put a haven premium back into the franc just as this trade is extended on the month."
     },
     {
       "sym": "CHF/JPY",
@@ -920,7 +920,7 @@
       "growth": {
         "value": "1.1%",
         "trend": "rising",
-        "note": "Q3 annual; GDP m/m today fc -0.1%",
+        "note": "Q3 annual 1.1%, +0.5% q/q; Sept m/m -0.3%, Oct flash +0.2%",
         "hist": [
           1.7,
           1.4,
@@ -1065,7 +1065,16 @@
       "impact": "high",
       "event": "Canada: GDP m/m",
       "when": "2026-11-30T13:30:00Z",
-      "note": "Forecast minus 0.1% against 0.0% - a contraction forecast. Macklem named this and Friday's labour force survey as the deciders for December 9, which is only 79% to 85% priced."
+      "note": "Minus 0.3% against minus 0.1% forecast, the largest monthly contraction since December 2022. The same release put Q3 at plus 0.5% quarter on quarter and already estimates October at plus 0.2%, and September's drop is oil sands and refinery maintenance.",
+      "result": [
+        {
+          "title": "GDP m/m",
+          "actual": "-0.3%",
+          "forecast": "-0.1%",
+          "previous": "0.0%",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-11-30",
@@ -1298,5 +1307,5 @@
       }
     ]
   },
-  "updatedAt": "2026-11-30T12:03:38.132Z"
+  "updatedAt": "2026-11-30T13:40:40.700Z"
 }
