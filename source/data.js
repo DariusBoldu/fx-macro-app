@@ -43,7 +43,12 @@ window.FX_DATA = {
     }
    ]
   },
-  "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot."
+  "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot.",
+  "update": {
+   "at": "2026-11-30T01:54:47Z",
+   "title": "🇯🇵 JPY analysis updated",
+   "text": "Ueda: rates keep rising, decisions \"at each MPM, including the next\", price risks now two-sided. Swaps 70% to 80% for Dec 18. JPY to zero; GBP/JPY and CHF/JPY to short."
+  }
  },
  "dailyRead": "Nothing traded this weekend, so the useful work today is to mark my own book and set the week up, and one of yesterday's calls does not survive contact with the rate market. Start there, because it was the biggest score change on Friday's board. Yesterday's file took the soft French and Spanish prints - French CPI 2.9% from 3.4% with HICP at 3.2% against a 3.6% forecast, Spanish CPI 4.1% from 4.9% against 4.7% - and the analyst commentary that followed them, and concluded that 2.75% on December 17 is now the last hike of the cycle. That reading was too clean. A Reuters poll of 71 economists has all 71 expecting the quarter point to 2.75% in December, and 25 of the 71 still expecting another one after that, most likely in the first quarter of 2027. TradingEconomics carries two further increases fully priced by April 2027, and a piece dated Friday has the ECB's Vujcic and Kocher both signalling the December move is on track while markets price up to three more by the end of 2027; Nagel has called the December case strong. So the follow-up hike was never taken out of the curve - what came out on Friday was conviction about the pace, not the destination, and I scored the destination. The euro therefore comes up from minus one to zero, and it is worth being blunt about what that costs: every euro short on this board gets weaker, including the one that has been paying. The euro still has the highest headline inflation of the eight at 4.0% with core at 2.6%, a central bank in a hiking cycle, growth revised up to 1.3% and unemployment at 6.5%. That is a mixed currency, not a weak one. What it is not is a strong one, because the pace question gets answered twice this week: German prelim CPI Monday at 09:29 with a forecast of minus 0.3% month on month, and euro-area flash inflation Tuesday at 12:00 where the headline is forecast to fall to 3.8% from 4.0% but core is forecast to RISE to 2.6% from 2.5%. That core line is the one to trade. A soft headline with a firm core keeps the 2027 hikes in the curve and the euro goes up; both soft and I was right the first time. Lagarde speaks four times this week - Monday at 16:30 and 18:30, Wednesday at 10:40 and Thursday at 11:00 - so there is no shortage of chances to move it. Second, oil and the two events that land before Europe opens. OPEC+ meets today, and Bloomberg had two delegates saying the group is considering rolling current quotas into January, which is broadly what the market expects and therefore broadly in the price; the harder part of the agenda is the 2027 baseline audit that Novak wants finished by year end, with Iraq publicly negotiating for a higher ceiling and the UAE already gone since May. Against that, the attacks got worse over the weekend, not better. Maritime risk firm Marisks says projectiles hit three tankers leaving the strait on Friday and Saturday, the IRGC says it is mining non-compliant vessels near Khasab and claims two tankers exploded Friday morning and two more early Saturday, and the US disabled a Chinese-owned tanker for allegedly running the blockade. Traffic estimates conflict and I will not pretend otherwise: CNN put flows for the week to November 25 at 55% of pre-war levels, UKMTO data cited this week puts traffic about 65% below pre-conflict levels, and Shipmag has transits falling from 308 to 263 in the week of November 12 to 18. The point for a trader is that twice last week the market chose the IEA's 1.7 million barrel a day Q4 surplus over the attacks, and WTI closed 83.08 and Brent 94.00 with a fourth consecutive weekly decline in prospect. So the short stays, but with the gap risk named: a surprise at OPEC+ or one more tanker over the weekend opens crude higher tonight, and I would rather see the Monday open than carry it blind. Third, the dollar, where the news is hawkish and specific. The ten-year closed Friday at about 4.93%, up eight basis points on the day and two on the week, with the two-year near 4.70% and the thirty-year about 5.32% - and the reason given was positioning for Friday's payrolls. October core PCE at 3.3% year on year, up from 3.1%, is the highest since 2023, December is 98.9% to 99.8% priced, and the new fact is that Waller has said a half point should be considered on December 9 while Williams has ruled one out; the market puts a 50 somewhere between 3% and 10%. That is a cheap hawkish tail and it is why the dollar stays at plus one with DXY near 104.01 and a 22-month high. But I keep the caveat from yesterday because it governs how you express it: 57.6% of DXY is the euro, the euro has just come off its lows in my own book, and so DXY itself comes down from a medium-conviction long to low-to-medium. The dollar is a good short leg against the franc and the yen and a poor one against the Aussie. The Aussie stays the strongest at plus two and the four-week numbers are still emphatic - AUD/USD plus 5.75%, AUD/CHF plus 4.84%, AUD/JPY plus 4.72%, EUR/AUD minus 4.03%, GBP/AUD minus 4.27% - but the copper story underneath it needs restating, because yesterday I credited the rally to US tariffs turning out less disruptive than feared and that is only half of it. The real driver is physical tightness in China: Shanghai stocks are at a three-year low of 27,642 tonnes, down 94% since March, the Yangshan import premium hit a record 500 dollars a tonne on November 19, and LME stocks have climbed to roughly 338,000 tonnes with about 73% of them sitting in the US and now shipping back out because the US premium over London has flipped to a discount. TradingEconomics has copper at 5.518 dollars a pound, which is below the LME three-month price above 12,600 dollars a tonne - exactly what that discount looks like. Two honest caveats: the Yangshan premium has already come off to 320 dollars from that record, and a sentiment-led rebound needs LME stocks under 300,000 tonnes to confirm. So copper stays a medium-conviction long on Chinese tightness, not on tariffs. And the hole in the Aussie is unchanged: the November composite PMI is 46.1, unemployment is a four-year high of 4.9% after employment fell 43,531, annual growth has slipped to 2.1%, and the market prices no change at all on December 8. Bullock speaks Tuesday at 10:15 and Q3 GDP lands Wednesday at 02:30 with a forecast of 0.5% quarter on quarter. That is why it is a two and not a three. The yen is the most interesting asymmetry on the board tonight. Ueda speaks Monday at 03:05 - a red folder, before Europe is awake - and the pricing gap I flagged yesterday has widened rather than closed: a Reuters survey has 61 of 71 economists at a quarter point to 1.50% on December 18, Kalshi has 86% and Polymarket 89%, while the swap curve has been running materially below that. His most recent remarks said the bank will keep raising rates, that financial conditions remain accommodative, that he wants inflation anchored near 2%, and that consumer spending will recover from its soft patch - all of which keeps December live. Add nationwide CPI at 2.3% with core at 2.2%, wage growth of 4.6% that is the fastest of the eight, and crude down about 19% in a month going straight into the terms of trade of the largest oil importer here, and the yen's forward case is improving even though its backward verdict is still weak. USD/JPY sits at 159.55, under a 160 line that has not closed above since September 1 nor traded above 160.50 since the July 31 intervention. So the yen stays at minus one, but I am not short it against anything except as a cross expression, and long the yen against the euro remains the cleanest version. The franc is where a new dated fact arrived and it supports the existing call: Swiss CPI lands Wednesday at 09:30 with a forecast of minus 0.3% month on month against plus 0.2% last time. A negative monthly print on a currency whose policy rate is zero, core inflation 0.5% and wage growth down to 0.4% locks the SNB at zero on December 10 and leaves the franc with nothing to be bought for now that the haven premium has gone. The franc stays at minus one and is the cleanest short leg on the board: USD/CHF long at medium, AUD/CHF long at medium, and the euro cross is the one franc long I keep, now helped by that CPI forecast rather than by a France headline. Sterling and the loonie both sit at zero for different reasons. Sterling has no data at all this week - not one folder of any colour - so it is a pure cross trade, and the forward half of its own case is still broken: the Bank's condition was that energy must fall sharply or policy must respond, and energy is falling, with Brent down 15.80% on the month, WTI 19.17% and EU gas now 83.005 euros on TradingEconomics, down from 84.47 at Friday's reading. The January Ofgem cap rise of 26% to 2,166 pounds is locked in whatever crude does, which is why Bank Rate at 4.00% still has December about 80% priced, but the argument for more after that is thinner than it was. The loonie's problem is dated and specific: Monday's GDP at 15:30 is forecast at minus 0.1% month on month against 0.0% last time. That is a contraction forecast landing on a currency whose December 9 hike is only 79% to 85% priced, and Macklem named this print and Friday's labour force survey as the deciders. The oil tailwind the loonie was being bought for has gone. So stay flat the loonie into 15:30 Monday and let the print pick the direction; USD/CAD, GBP/CAD, EUR/CAD and NZD/CAD are all ranges for that reason. The kiwi also stays at zero and the reason is worth repeating because it cuts against the pricing. Pricing sits somewhere between 75% and 85% depending on the screen for a quarter point to 3.00% on December 9, and October was a 4-3 hold against roughly 90% priced - this bank surprises. More to the point, the Reserve Bank's own forecast has annual inflation rising to 4.4% in the December quarter, and the driver it named was fuel. Fuel is now in its fourth weekly decline. The argument that supports the hike is being removed by the oil market while the labour market stays the weakest here at 5.7% unemployment and 2.0% private wage growth. Hold and see. On the indices and metals, both European markets keep their modest longs but the dominant leg on EU50 has just changed. Friday it outperformed on falling sovereign yields after the soft national prints lifting banks, with Santander and UniCredit up more than 4%; if the rate market is right that two more ECB hikes sit in the curve to April 2027, the leg that helps its heaviest sector becomes the usual one - a steeper curve and wider margins - rather than periphery relief. That is a better-quality tailwind, and French political risk through the 2027 election is the part the DAX does not carry, with all three major agencies now on a negative outlook after S&P affirmed A+ and moved to negative. GER40's own leg is energy: Brent down 15.80% and gas down about 16% on the month feed straight into German industrial costs, though storage under 68% full against an 86% five-year average and below-normal temperatures to about December 10 is the offset. Gold at 3,644.05 and silver at 43.74 bounced off 15-month lows - gold's low was 3,426.35 on Wednesday, the weakest since August 2025 - but a 22-month-high dollar, a ten-year at 4.93%, a thirty-year above 5.30% and a Fed with a live 50 basis point tail cap the rebound, and TradingEconomics' own forward track for gold declines from here. That is a bounce to sell rather than a turn, so gold stays a low-to-medium short and silver, which has copper's industrial leg pulling the other way, stays a range. The cleanest expressions into this week are long AUD/CHF, short EUR/JPY, long USD/CHF and long copper; EUR/AUD stays a short but comes down to medium because the euro leg weakened; and the things to leave alone are the loonie before 15:30 Monday, USD/JPY into the 160 cap, and oil until the Monday open prices OPEC+ and the weekend's tankers. Not financial advice.",
  "snapshot": [
@@ -59,8 +64,8 @@ window.FX_DATA = {
   },
   {
    "icon": "🇯🇵",
-   "t": "Ueda speaks at 03:05 Monday with the December hike priced far higher by forecasters than by swaps",
-   "s": "61 of 71 economists see a quarter point to 1.50% on December 18 and prediction markets are at 86% to 89%, while the swap curve runs well below. USD/JPY at 159.55 sits under a 160 line that has not closed above since September 1. An underpriced hike is a different trade from a priced one."
+   "t": "Ueda gave the clearest December hint of the cycle and switched to two-sided price risks",
+   "s": "In Nagoya he said the Bank \"will continue to raise the policy interest rate\" and will decide \"as appropriate at each MPM, including the next meeting\", and that with underlying inflation at 2% \"it is necessary to pay attention to both upside and downside risks\". Swaps went from about 70% to about 80% for December 18, the ten-year JGB to 2.682%, yet USD/JPY only slipped to 159.47 - the words moved further than the price."
   },
   {
    "icon": "💵",
@@ -101,8 +106,8 @@ window.FX_DATA = {
   },
   "JPY": {
    "next": "hike",
-   "when": "December 18 at 05:00 to 1.50%, with Ueda speaking Monday at 03:05",
-   "note": "TradingEconomics carries the policy rate at 1.25% after the October 30 hold on an 8-1 vote. 61 of 71 economists expect the quarter point and prediction markets are 86% to 89%, but the swap curve runs materially below that - the gap is the trade."
+   "when": "December 18 at 05:00 to 1.50%, now about 80% priced in swaps after Ueda's Nagoya speech",
+   "note": "TradingEconomics carries the policy rate at 1.25%, which Ueda confirmed verbatim this morning. He said the Bank \"will continue to raise the policy interest rate and adjust the degree of monetary accommodation\" and will decide \"as appropriate at each MPM, including the next meeting\". Swaps were about 70% on Thursday and are reported near 80% now; 61 of 71 economists and prediction markets at 86% to 89% still sit above that, so the gap has narrowed rather than closed."
   },
   "AUD": {
    "next": "hold",
@@ -127,16 +132,16 @@ window.FX_DATA = {
  },
  "today": [
   {
+   "ccy": "JPY",
+   "moved": true,
+   "headline": "Ueda delivered the hawkish side of the trade at 03:05: rates keep rising, decisions come \"at each MPM, including the next meeting\", and the risks to prices are now two-sided.",
+   "read": "The language change is the trade, not the headline. Last month's board judged underlying inflation \"generally consistent with\" 2%, and Ueda built on that to say attention must now go to upside risks too - the first time this cycle he has dropped the downside-risk framing. He also warned that the yen's slide passes into prices and expectations more than it used to, which is as close to an FX complaint as this governor gets. Swaps have moved from about 70% to about 80% for December 18 and the ten-year JGB is up about six basis points, but spot has barely moved - that asymmetry is the opportunity. Long the yen on the crosses rather than against the dollar, which still has payrolls and a 99% priced Fed behind it."
+  },
+  {
    "ccy": "EUR",
    "moved": true,
    "headline": "The follow-up hike was never priced out: 25 of 71 economists still see one in early 2027 and TradingEconomics has two more fully priced by April 2027.",
    "read": "Yesterday's conclusion that 2.75% is the last of the cycle was analyst commentary, not the curve, so the euro comes up from minus one to zero and every euro short on this board gets weaker. German prelim CPI Monday at 09:29 and euro-area flash Tuesday at 12:00 settle the pace question - core is forecast to rise to 2.6%, and that is the line to trade."
-  },
-  {
-   "ccy": "JPY",
-   "moved": true,
-   "headline": "Ueda speaks at 03:05 Monday - a red folder before Europe opens - with forecasters at 86% for December and the swap curve well below.",
-   "read": "His latest remarks kept December live: rates keep rising, conditions are still accommodative, he wants inflation anchored near 2%. With CPI at 2.3%, wages running 4.6% and crude down about 19% on the month helping the largest oil importer here, the yen's forward case is improving while its backward verdict stays weak. Long the yen against the euro, not short it outright."
   },
   {
    "ccy": "USD",
@@ -193,6 +198,14 @@ window.FX_DATA = {
    "forward": "🦅 Hawkish into December 9. Waller has said a half point should be considered and the market puts one at 3% to 10%, which is a cheap tail that keeps the dollar bid; Friday's payrolls at 92K forecast decide whether it survives. A sub-50K print is what invalidates it, and note the index is 57.6% euro."
   },
   {
+   "ccy": "JPY",
+   "score": 0,
+   "verdict": "MIXED",
+   "tag": "Marked up from minus one: Ueda gave the clearest December hint of this cycle and called the price risks two-sided",
+   "drivers": "The policy rate is 1.25% and Ueda confirmed it, nationwide CPI is 2.3% with core 2.2% and the board's median forecast 2.5% for this fiscal year, wage growth at 4.6% is the fastest of the eight and unemployment 2.4% the lowest; the ten-year JGB is at 2.682% against 2.625% late last week.",
+   "forward": "🦅 Hawkish into December 18, and this is now evidence rather than inference. The single most tradeable line was the switch from downside-risk language to \"it is necessary to pay attention to both upside and downside risks\", with firms' behaviour \"shifting more toward raising wages and prices\". A soft Tokyo CPI or an AI-led risk unwind that pushes the Bank to wait for the spring wage round is what invalidates it."
+  },
+  {
    "ccy": "GBP",
    "score": 0,
    "verdict": "MIXED",
@@ -225,14 +238,6 @@ window.FX_DATA = {
    "forward": "⚖️ Range into the December 9 Monetary Policy Statement. The bank's own forecast has inflation rising to 4.4% in the December quarter on fuel, and fuel is in its fourth weekly decline; Gourley, Conway and Silk already voted for 3.00%, so one vote decides it. A hawkish MPS track is what invalidates the range."
   },
   {
-   "ccy": "JPY",
-   "score": -1,
-   "verdict": "WEAKENING",
-   "tag": "Still weak on the day count, but Ueda speaks tonight into a hike forecasters price far higher than swaps do",
-   "drivers": "The policy rate is 1.25% after an 8-1 hold, nationwide CPI ticked up to 2.3% with core 2.2%, wage growth at 4.6% is the fastest of the eight and unemployment 2.4% the lowest; USD/JPY sits at 159.55.",
-   "forward": "🦅 Turning hawkish into December 18. 61 of 71 economists and prediction markets at 86% to 89% against a materially lower swap curve is an underpriced hike, and crude down about 19% on the month is a direct terms-of-trade gain. A dovish Ueda at 03:05 Monday is what invalidates it."
-  },
-  {
    "ccy": "CHF",
    "score": -1,
    "verdict": "WEAKENING",
@@ -259,9 +264,9 @@ window.FX_DATA = {
   {
    "sym": "USD/JPY",
    "bias": "RANGE",
-   "conv": "LOW",
-   "why": "159.55 sits under a 160 line with no close above it since September 1 and no trade above 160.50 since the July 31 intervention; the yen's December hike is priced far higher by forecasters than by swaps, so the upside is capped.",
-   "risk": "Ueda at 03:05 Monday cuts both ways: dovish and the cap gets tested, hawkish and the swap curve catches up fast."
+   "conv": "LOW-MED",
+   "why": "Both legs are hawkish now: the Fed is 99% priced for December 9 and the BoJ has moved to about 80% in swaps after Ueda, so the 160 line that has not seen a close above it since September 1 still caps the upside while payrolls support the downside.",
+   "risk": "Payrolls Friday at 15:30 is the only thing that can force a break; above 150K the half-point tail reprices and the cap gets tested."
   },
   {
    "sym": "USD/CAD",
@@ -295,8 +300,8 @@ window.FX_DATA = {
    "sym": "EUR/JPY",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "Still the best yen long: 174.4985 with the yen's forward case improving on an underpriced December hike and crude down about 19% on the month, while the euro leg is only mixed rather than strong.",
-   "risk": "A dovish Ueda at 03:05 Monday alongside a firm euro-area flash core on Tuesday is the combination that squeezes this."
+   "why": "Still the cleanest yen long and the Ueda risk has now resolved in its favour - he confirmed rates keep rising and framed the price risks as two-sided - while the euro leg is only mixed and its December hike is fully in the price.",
+   "risk": "Euro-area flash core on Tuesday at 12:00, forecast up to 2.6% from 2.5%: a firm print is the squeeze, and spot barely moved on the speech."
   },
   {
    "sym": "EUR/AUD",
@@ -335,10 +340,10 @@ window.FX_DATA = {
   },
   {
    "sym": "GBP/JPY",
-   "bias": "RANGE",
-   "conv": "LOW",
-   "why": "208.967 with sterling data-free and the yen's December hike underpriced - the carry still favours the long but the asymmetry has moved against it.",
-   "risk": "Ueda at 03:05 Monday is the only scheduled risk, and a hawkish tone hits this harder than most crosses."
+   "bias": "SHORT",
+   "conv": "LOW-MED",
+   "why": "Flipped from range: sterling has not one folder of any colour this week while the yen has just been handed a December hint and a two-sided-risk framing, so the carry is paid for with a policy gap that is finally closing.",
+   "risk": "A pure carry market with thin news can grind higher regardless; the January energy cap keeps the Bank's own December hike about 80% priced."
   },
   {
    "sym": "GBP/AUD",
@@ -371,9 +376,9 @@ window.FX_DATA = {
   {
    "sym": "AUD/JPY",
    "bias": "LONG",
-   "conv": "MEDIUM",
-   "why": "106.077 and plus 4.72% over four weeks - the strongest currency against the weakest day-count - but the yen's forward case is improving and that caps it.",
-   "risk": "Ueda at 03:05 Monday is the live risk, and Australian Q3 GDP Wednesday at 02:30 is the second; a hawkish Ueda alone can take a week's gain."
+   "conv": "LOW-MED",
+   "why": "Still the strongest currency against a weak day count, but conviction comes down: the Ueda risk this cross was carrying resolved hawkish, and the yen's December hike has moved to about 80% in swaps.",
+   "risk": "Australian Q3 GDP Wednesday at 02:30, forecast 0.5% - the Aussie's hole is activity, and a miss alongside a firmer yen takes a week's gain."
   },
   {
    "sym": "AUD/NZD",
@@ -400,8 +405,8 @@ window.FX_DATA = {
    "sym": "NZD/JPY",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "87.212 with two currencies whose central banks both meet in December and whose pricing is both uncertain and in opposite directions - no clean lean.",
-   "risk": "Ueda Monday at 03:05 and the Monetary Policy Statement on December 9 are both capable of moving this on their own."
+   "why": "One leg has resolved and the other has not: Ueda has put the yen's December hike near 80% in swaps, while the Reserve Bank's own December 9 Monetary Policy Statement follows a 4-3 hold against roughly 90% priced.",
+   "risk": "A hawkish track in the Monetary Policy Statement argues long and a repeat surprise argues hard the other way; no reason to pick before December 9."
   },
   {
    "sym": "NZD/CAD",
@@ -421,8 +426,8 @@ window.FX_DATA = {
    "sym": "CAD/JPY",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "111.983 with the loonie facing a contraction forecast Monday and the yen facing Ueda tonight - two events in opposite directions inside 15 hours.",
-   "risk": "Both legs are event-driven before London opens Monday; there is no reason to hold this through either."
+   "why": "The yen leg is now the clearer of the two after Ueda, but the loonie faces a GDP print at 15:30 today forecast to show a contraction into a hike only 79% to 85% priced - two opposite events inside a session.",
+   "risk": "Let 15:30 pick the side; a soft GDP plus a firmer yen is the only combination that makes this trend rather than range."
   },
   {
    "sym": "CAD/CHF",
@@ -433,10 +438,10 @@ window.FX_DATA = {
   },
   {
    "sym": "CHF/JPY",
-   "bias": "RANGE",
-   "conv": "LOW",
-   "why": "190.829 - the two weakest currencies on the board against each other, with the franc pinned at zero by Wednesday's negative CPI forecast and the yen's hike underpriced.",
-   "risk": "A hawkish Ueda at 03:05 Monday argues short; any genuine escalation that restores the haven bid argues long."
+   "bias": "SHORT",
+   "conv": "LOW-MED",
+   "why": "The condition I set for this flip has been met: a hawkish Ueda. The franc is pinned at zero with Wednesday's CPI forecast at minus 0.3% m/m, while the yen now has a December hike at about 80% in swaps and a governor talking about upside price risks.",
+   "risk": "Any genuine Hormuz escalation restores the haven bid and the franc is the first thing bought; this is the cross that reverses fastest on headlines."
   },
   {
    "sym": "DXY",
@@ -447,10 +452,10 @@ window.FX_DATA = {
   },
   {
    "sym": "JPYBASKET",
-   "bias": "SHORT",
+   "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "The opposite ticket to the yen crosses, and it stays short while the yen's day count is minus one - but only modestly, because the December hike is underpriced in swaps.",
-   "risk": "Ueda at 03:05 Monday is the single risk that matters: a hawkish tone sends this higher before Europe opens."
+   "why": "Follows the yen's verdict up from weakening to mixed: Ueda's hint has taken the basket's downtrend away, but spot has barely moved, so the upside needs the December 18 decision rather than the words.",
+   "risk": "A soft Tokyo CPI or a risk-off unwind that has the Bank wait for the spring wage round puts this straight back on the back foot."
   },
   {
    "sym": "GER40",
@@ -500,7 +505,7 @@ window.FX_DATA = {
    "date": "2026-11-30",
    "event": "Japan: BoJ Governor Ueda speaks",
    "impact": "high",
-   "note": "03:05 Bucharest, before Europe opens. 61 of 71 economists and prediction markets at 86% to 89% see a quarter point to 1.50% on December 18, while the swap curve runs materially below - this is where that gap closes or widens.",
+   "note": "Done, 03:05 Bucharest. Ueda in Nagoya said underlying inflation is now generally consistent with 2%, financial conditions remain accommodative, so the Bank \"will continue to raise the policy interest rate\" and will decide \"as appropriate at each MPM, including the next meeting\" - and for the first time framed the risks as two-sided rather than skewed down. Swaps moved from about 70% to about 80% for December 18.",
    "when": "2026-11-30T01:05:00Z"
   },
   {
@@ -939,7 +944,7 @@ window.FX_DATA = {
    "inflation": {
     "value": "2.3%",
     "trend": "rising",
-    "note": "Oct y/y; core 2.2%, core-core 2.5%",
+    "note": "Oct y/y; core 2.2%, BoJ board median 2.5% FY26",
     "hist": [
      1.5,
      1.6,
@@ -991,7 +996,7 @@ window.FX_DATA = {
    "rates": {
     "value": "1.25%",
     "trend": "rising",
-    "note": "Oct 30 hold 8-1; Dec 18 fc 1.50%, Ueda Mon 03:05",
+    "note": "Oct 30 hold 8-1; Dec 18 fc 1.50% after hawkish Ueda",
     "hist": [
      0.5,
      0.75,
