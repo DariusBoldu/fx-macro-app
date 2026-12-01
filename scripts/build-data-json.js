@@ -145,7 +145,7 @@ function buildPayload(prevData) {
     const priced = [];
     const prose = (where, v) => { if (v != null && PRICE.test(String(v))) priced.push(where); };
     if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ix.date || ''))) p.push('date must be YYYY-MM-DD');
-    if (!['london', 'london-update', 'midday', 'ny'].includes(ix.stage)) p.push("stage must be 'london', 'london-update', 'midday' or 'ny'");
+    if (!['london', 'london-update', 'midday', 'ny', 'ny-midday'].includes(ix.stage)) p.push("stage must be 'london', 'london-update', 'midday', 'ny' or 'ny-midday'");
     if (!ISO.test(String(ix.updatedAt || ''))) p.push('updatedAt must be ISO 8601 UTC');
     if (!LEAN.includes(ix.bias)) p.push('bias must be BULLISH|BEARISH|RANGE');
     if (!CONV.includes(ix.conviction)) p.push('conviction must be high|medium|low');

@@ -556,7 +556,7 @@ async function indexRerun(url, env) {
   if (url.searchParams.get('key') !== env.ADMIN_KEY) return json({ error: 'forbidden' }, 403);
   if (!env.ROUTINE_ID || !env.ROUTINE_FIRE_TOKEN) return json({ error: 'ROUTINE_ID or ROUTINE_FIRE_TOKEN is not set' }, 400);
   const kind = (url.searchParams.get('kind') || '').toUpperCase();
-  if (!['LONDON', 'MIDDAY', 'NY'].includes(kind)) return json({ error: 'kind must be LONDON, MIDDAY or NY' }, 400);
+  if (!['LONDON', 'MIDDAY', 'NY', 'NY-MIDDAY'].includes(kind)) return json({ error: 'kind must be LONDON, MIDDAY, NY or NY-MIDDAY' }, 400);
   const note = (url.searchParams.get('note') || '').slice(0, 300);
   const now = Date.now(), td = tradeDate(now), t = sessionTimes(td);
   const text = await indexPayload(env, kind, td, t, note);

@@ -837,9 +837,10 @@
   function u3Fires(date) {
     var t = u3Times(date), ny = t.ny - 40 * 60000, mid = zonedMs(date, 14 * 60, BUC_TZ);
     if (ny - mid < 90 * 60000) mid = ny - 90 * 60000;
-    return [{ k: 'london-update', at: t.lon - 40 * 60000 }, { k: 'midday', at: mid }, { k: 'ny', at: ny }];
+    return [{ k: 'london-update', at: t.lon - 40 * 60000 }, { k: 'midday', at: mid }, { k: 'ny', at: ny },
+      { k: 'ny-midday', at: zonedMs(date, 12 * 60, 'America/New_York') }];   // NY check, 12:00 New York (v43)
   }
-  var U3_STAGE = { london: 'Morning call', 'london-update': 'London update', midday: 'Midday update', ny: 'NY update' };
+  var U3_STAGE = { london: 'Morning call', 'london-update': 'London update', midday: 'Midday update', ny: 'NY update', 'ny-midday': 'NY check' };
   // SIMPLE tab (v42, Darius 2026-11-24: "keep it very simple and clear ... leave the
   // levels, prices and other complicated stuff"): the expected direction for the
   // session that matters now, for the day, and why. No levels, no prices.
@@ -1944,7 +1945,7 @@
   /* ============================ Version badge ============================ */
   // Bump this together with CACHE in sw.js on every release. Shown in the header
   // so you can confirm the running version; tap it to force-fetch the latest.
-  var APP_VERSION = 'v42';
+  var APP_VERSION = 'v43';
   function initVersion() {
     var el = $('appver'); if (!el) return;
     el.textContent = APP_VERSION + ' ⟳';
