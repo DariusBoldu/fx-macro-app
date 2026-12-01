@@ -1,15 +1,10 @@
 {
   "meta": {
-    "reportDate": "2026-11-30",
-    "update": {
-      "at": "2026-11-30T13:54:14Z",
-      "title": "US30 NY update",
-      "text": "New York: Up (low conviction) - Europe is closing firmly higher on a third day of AI buying and yields are unchanged, though the Dow's own members still are not joining."
-    },
-    "reportLabel": "The AI rebound is now the board's driver: it sold the franc against six of seven, lifted gold, silver and copper off their lows, and left the yen strongest after Ueda.",
+    "reportDate": "2026-12-01",
+    "reportLabel": "The yen gave back yesterday's Ueda bid in a single session and the Aussie leads every cross again, while a corrected 9-0 Bank of England vote lifts sterling to plus one.",
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
-    "regime": "Risk is being bought for a third session and it is reordering the board rather than lifting everything. Asian equities ran again on the AI rebound, the franc's haven premium is being sold against almost everything, and gold, silver and copper have all come off multi-month lows - but the yen is the strongest currency this morning because Ueda committed to further hikes overnight, which is a different trade from simple risk-on. OPEC+ resolved its meeting by rolling January quotas over and deferring the 2027 baselines to June, so oil's event risk is spent while the surplus remains. Canada's GDP at 15:30 missed at minus 0.3% and the loonie held anyway, and the week ends with US and Canadian jobs together on Friday.",
+    "regime": "Six of the eight central banks here have a hike as their next move, which is why the dollar has lost 2.60% over four weeks even with a December Fed rise all but certain - the rate gaps are not widening in anyone's favour. The Aussie leads on the highest inflation and the highest policy rate of the eight, the yen's one-day policy bid has already faded, and the euro's whole pace question resolves at 12:00 today.",
     "nextEvent": {
       "event": "US November jobs report",
       "ccy": "USD",
@@ -17,7 +12,7 @@
       "figures": [
         {
           "label": "Non-Farm Employment Change",
-          "forecast": "92K",
+          "forecast": "94K",
           "previous": "165K"
         },
         {
@@ -31,153 +26,153 @@
           "previous": "0.4%"
         }
       ],
-      "why": "The last labour reading before the Fed decides on December 9 with a new dot plot. The quarter point is effectively locked, so payrolls decide whether a bigger move stays on the table and where the 2027 dots land.",
-      "priced": "December quarter point 94% to 99.9% across screens, a half point 3% to 10%",
+      "why": "The last labour reading before the Fed decides on December 9 with a new dot plot. The hike itself is all but locked, so payrolls decide whether the January follow-up stays priced and where the 2027 dots land.",
+      "priced": "December hike near certain on CME FedWatch, a January follow-up about 66%",
       "scenarios": [
         {
           "if": "Payrolls above 150K",
-          "then": "The larger-hike tail reprices: EUR/USD back through 1.0900 and USD/JPY presses the 160 cap"
+          "then": "January gets fully priced: the dollar firms, EUR/USD loses 1.0900 and USD/JPY presses 160"
         },
         {
-          "if": "Near the 92K forecast",
-          "then": "December stays priced, the dollar drifts and the Aussie keeps leading the board"
+          "if": "Near the 94K forecast",
+          "then": "December stays priced and little changes; the Aussie keeps leading and the Dow stays rangebound"
         },
         {
           "if": "Payrolls below 50K",
-          "then": "The 2027 dots flatten, gold and silver extend this bounce and DXY gives back the week"
+          "then": "The January hike comes out, gold and silver extend the bounce and the dollar gives back the week"
         }
       ]
     },
     "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot."
   },
-  "dailyRead": "Three things changed overnight and two of them cost me a thesis, so take them in that order. First, the regime: risk is being bought for a third session and the AI trade is doing the work. Asian equities ran again - the Nikkei up between 1.1% and 1.8% depending on when you took the reading, Korea's Kospi back above 5,000 for the first time in four sessions, Taiwan up 3.9% and the MSCI Asia-Pacific gauge up 1.6% for a third straight gain - and European blue chips are indicated higher with the German index at 25,620.3 after a 0.69% gain and the euro-area index at 6,137.2 after 0.79%. US tech futures lead, Nasdaq 100 up about 1.07% and the S&P about 0.76%, while Dow futures manage only about 0.38% and have since flattened. That spread matters later. The FX consequence is specific and it is the day's cleanest read: the franc is the weakest currency on the board, losing to six of the other seven. USD/CHF is up 0.22% at 0.83795, GBP/CHF up 0.16% at 1.09679, CAD/CHF up 0.18% at 0.58793, AUD/CHF up 0.08% at 0.55632, EUR/CHF up 0.01% at 0.91451, and CHF/JPY down 0.19% at 190.462; only the kiwi did worse. That is the haven premium coming out, and it arrives two days before Swiss CPI on Wednesday at 09:30 is forecast at minus 0.3% month on month against plus 0.2%. A negative monthly print on a currency whose policy rate is zero, core inflation 0.5% and wage growth 0.4% pins the SNB on December 10 and leaves nothing to buy the franc for. So the franc goes from minus one to minus two and becomes the short leg I will actually size: USD/CHF, GBP/CHF and CAD/CHF all go up a notch, and AUD/CHF stays the cleanest expression on the board with a 5.63% gain over the month behind it. Second, and against the grain of that risk-on, the yen is the strongest currency this morning. Every yen cross is lower: NZD/JPY minus 0.24% at 87.00, AUD/JPY minus 0.21% at 105.846, CHF/JPY minus 0.19%, EUR/JPY minus 0.17% at 174.197, GBP/JPY minus 0.11% at 208.738, CAD/JPY minus 0.07% at 111.901 and USD/JPY barely changed at 159.522. A yen that firms while equities rally is not a haven bid, it is a policy bid, and it is Ueda's. Overnight at 03:05 he said the Bank will continue to raise the policy rate, that it will decide as appropriate at each meeting including the next, and that with underlying inflation at 2% attention must now go to both upside and downside risks - the first time this cycle he has dropped the downside-only framing. Swaps moved from about 70% to about 80% for December 18, 61 of 71 economists in the Reuters survey are at a quarter point to 1.50%, and the fastest wage growth of the eight at 4.6% sits underneath it. Add crude's roughly 20% fall in November feeding straight into the terms of trade of a large net energy importer and the yen's forward case is now the best improving story on the board. So the yen goes to plus one. I am keeping the verdict at mixed rather than strengthening, because on a one-month view it is still the funding currency - AUD/JPY is up 4.05%, GBP/JPY up 1.60% and USD/JPY up 0.75% over that window - and that is why JPYBASKET stays a range rather than a long. The way to own this is the crosses, and CHF/JPY short is now the single best-aligned trade here: the weakest currency against the one with the clearest hiking path. Third, the correction I owe on copper, and it is the one that stings. Yesterday I credited copper's move to a Chinese physical squeeze and carried it as a medium-conviction long. The physical facts were real - Shanghai stocks at a three-year low and a record Yangshan premium - but they are not what the price did. Copper fell to an eleven-month low on the LME on November 26, three-month metal at 11,682 dollars a tonne with an intraday print nearer 11,596, down 17% to 18% on the month, and the reasons given were a strong dollar, higher rate expectations and - the part I missed entirely - worries about LESS spending on AI data centres, where copper is the input. It has since bounced over 3%, and TradingEconomics now has it at 5.5454 dollars a pound recovering off those lows as tech stocks advance. So the leg that broke is the squeeze thesis: the tightness did not hold the price, and copper is currently trading as an AI capex proxy, not a Chinese inventory story. Analysts covering the bounce call it short covering. I keep copper long because the direction is right and the AI leg is running, but it drops to low-to-medium, and the Aussie's drivers line gets rewritten around carry and inflation rather than around metal. The Aussie still leads at plus two and the one-month numbers are still emphatic - AUD/USD up 3.28%, AUD/NZD up 6.56%, AUD/CHF up 5.63%, AUD/JPY up 4.05% - with October inflation of 4.9% the highest of the eight, a trimmed mean of 3.8% and a 4.85% cash rate. The hole is unchanged and it gets tested twice in 48 hours: the composite PMI is 46.1, unemployment a four-year high of 4.9% after employment fell 43,531, annual growth down to 2.1%, and the market prices no change at all on December 8. Bullock speaks Tuesday at 10:15 and Q3 GDP lands Wednesday at 02:30 with a 0.5% quarter-on-quarter forecast. Miss that and plus two is wrong. The dollar stays at plus one and the evidence is a touch firmer, not weaker. The ten-year is at 4.95% on TradingEconomics, up from about 4.94% at Friday's close after a nine basis point rise that day; DXY is 104.135, up 0.12% and still a 22-month high; October core PCE at 3.3% year on year is the highest since 2023; and the December quarter point runs between 94% and 99.9% depending on the screen, with a half point at 3% to 10% after Waller said one should be considered and Williams ruled it out. One new and unverified-elsewhere item worth flagging rather than trading: TradingEconomics' own gold and silver commentary states markets assign roughly a 68% probability to a 50 basis point increase in JANUARY, while the only January figure I could corroborate elsewhere is a near-60% chance of a hike of any size. Treat the January tail as live but unconfirmed. I still express the dollar against the franc rather than through DXY, because 57.6% of that index is a euro with a hiking cycle intact, and DXY stays a low-to-medium long for that reason. The euro itself is unchanged at zero and nothing has happened to move it: all 71 economists polled expect 2.75% on December 17, 25 of them expect another in early 2027, and TradingEconomics carries about two more fully priced by April 2027, against the highest headline inflation of the eight at 4.0% with core at 2.6%, growth 1.3% and unemployment 6.5%. The pace question gets answered twice today and tomorrow: German preliminary CPI at 09:29 forecast at minus 0.3% month on month, and euro-area flash inflation Tuesday at 12:00 where the headline is forecast down to 3.8% but core forecast UP to 2.6% from 2.5%. That core line is the trade; Lagarde speaks twice today, at 16:30 and 18:30, with three more appearances this week. The kiwi is where I am taking a score down, and not because of this morning's 0.27% fall to 0.54512 - that is noise. The non-noise case is that New Zealand has the worst labour market here at 5.7% unemployment with employment down 0.1% quarter on quarter, the lowest wage growth of the eight at 2.0%, and quarterly inflation that FELL to 3.7% from 4.1%. Against that, a December 9 hike is priced somewhere between 75% and 85% - and the Reserve Bank's own forecast of inflation rising to 4.4% in the December quarter named fuel as the driver. Oil has just put in its first monthly loss since June, down close to 20%. The argument that justifies the pricing is being deleted by the oil market, and this is a bank that held 4-3 in October against roughly 90% priced. So the kiwi goes to minus one, which makes NZD/USD a medium short, GBP/NZD a medium long, AUD/NZD a medium long and NZD/JPY a medium short. The loonie stays at zero and the reason is a clock: GDP at 15:30 today is forecast at minus 0.1% month on month against 0.0%, Macklem named this print and Friday's labour force survey as the deciders, and the December 9 hike is only 79% to 85% priced while Q3 growth already came in at 1.3% annualised against the Bank's upwardly revised 2.0% forecast. Stay flat the loonie into 15:30 and let the print pick the side - USD/CAD, GBP/CAD and EUR/CAD are all ranges for that reason, and the one loonie trade I will hold through it is CAD/CHF long, because the franc leg is doing the work. Sterling stays at zero with no UK data at all this week, not one folder of any colour, so it is purely a cross trade: long against the franc and the kiwi, nothing against the dollar. On oil, the event risk is spent. OPEC+ met Sunday and rolled January quotas over with an agreement in principle to hold the first quarter of 2027 flat, published no 2027 quotas, deferred the baseline capacity decision to June 6, 2027 and took no decision on extending its coordinated cuts - Rystad's Jorge Leon called it a deferral that bought time. WTI is 84.3127 and Brent 92.0552, both up on the day but both finishing November about 20% lower, the first monthly loss since June, with the IEA seeing a surplus as early as this quarter, Persian Gulf supply recovered to pre-war levels and Russian exports averaging 3.65 million barrels a day. Against that the campaign has not stopped: the Revolutionary Guard says a third tanker hit a naval mine near Ghanam Island today, CENTCOM says it destroyed an Iranian unmanned vessel laying mines and that primary transit routes remain clear, Lloyd's List counted more than 50 attacks on shipping across October and November, and traffic is still below 2025 levels. TradingEconomics also reports that Trump has delayed major strikes on Iran after the midterms and that a Democratic sweep in Congress has reduced the likelihood of further military action; I cannot corroborate the timing of that, so it is context, not a trade. The oil short stays at low-to-medium: the supply case is intact, the gap risk I was waiting on has passed, but the mine headlines are live every day. Gas is the one energy line moving the other way - EU gas is 85.8291 euros, up from 83.005 Friday, with storage at 66% of capacity on November 27 against 76.4% a year earlier, below-normal temperatures to about December 10, Norway's Visund field offline until January 1 and the EU's ban on remaining long-term Russian LNG starting the same day. On metals I am changing gold. Gold is 3,663.05 and silver 44.335, both extending a second day of gains, and the mechanism TradingEconomics gives is the one that matters: the equity rally has eased the forced liquidation that was driving metals down, gold having bottomed at 3,426.35 on Wednesday, a 15-month low. That was the second leg of my short - sell the bounce because metals are being liquidated to fund equity losses - and it has gone. The first leg, a 22-month-high dollar and a ten-year at 4.95% with a hiking Fed, is intact and still blocks a trend higher. So gold goes from a low-to-medium short to a range, which is an honest 'I no longer have an edge' rather than a turn. Silver keeps its extra industrial leg, which the AI rebound now helps rather than hurts, so it becomes a low-conviction long. On the indices, both European longs stay but on different legs. GER40's leg is energy costs: Brent roughly 20% lower on the month feeds German industry, offset by gas back above 85 euros and storage 10 points below last year. EU50's dominant leg is its banks, and that leg just improved on its own evidence: if about two more ECB hikes really sit in the curve to April 2027 then it is a steeper curve and wider margins doing the work, which is better quality than the periphery-relief bid it ran on Friday - and it outperformed Germany again this morning, 0.79% against 0.69%. French political risk through the 2027 election, with all three major agencies now on negative outlook, is the part the DAX does not carry. On the Dow, the day leans higher but only just, and the reason to keep conviction low is in the futures spread above: the AI bid that is lifting Asia and the Nasdaq helps a price-weighted industrial index far less, the ten-year is climbing back toward 4.95%, and today is month-end with November still negative for the index. The cleanest expressions into this week are short CHF/JPY, long AUD/CHF, long USD/CHF and short NZD/JPY; EUR/CHF comes off a franc-long to a range because a one-day haven unwind does not reverse a one-month downtrend; and the things to leave alone are the loonie before 15:30, USD/JPY into the 160 cap, and gold now that half my reason for being short it has gone. Not financial advice.",
+  "dailyRead": "The board this morning is a carry board, and the single most useful thing to hold on to is that six of these eight central banks have a hike as their next move, so the dollar is not being paid for the Fed's hawkishness. TradingEconomics carries the Fed funds upper bound at 4.00%, the ECB deposit rate at 2.50%, Bank Rate at 4.00%, the BoJ at 1.25%, the RBA cash rate at 4.85%, the RBNZ at 2.75%, the Bank of Canada at 2.50% and the SNB at 0.00%, and against that the Dollar Index sits at 104.389, down 0.03% today and down 2.60% over four weeks even though CME pricing makes next week's quarter point near certain and puts a January follow-up at about 66%. That is the correction to make to yesterday's file, which carried the dollar as holding a 22-month high: the index is up 5.06% over twelve months but it has lost ground for a month, because a hawkish Fed is no longer a relative story when the ECB, the Bank of England, the BoJ, the Bank of Canada and the Reserve Bank of New Zealand are all expected to move the same way. Express the dollar in crosses, not in the index. The clearest trade on the board is the Aussie, and it is clearest against the kiwi. Australian October inflation printed 4.9% against a 4.7% forecast with the trimmed mean at 0.5% month on month against 0.3% expected, which is the highest headline of the eight, and the cash rate at 4.85% is the highest policy rate here; the Aussie is up against all seven this morning, AUD/JPY 0.51% at 106.030, AUD/USD 0.38% at 0.66354, AUD/CHF 0.34% at 0.55784, AUD/CAD 0.22% and AUD/NZD 0.21%, with EUR/AUD down 0.32% and GBP/AUD down 0.35%. Over four weeks AUD/USD is up 5.20%, AUD/JPY 4.08% and AUD/CAD 3.38%. New Zealand is the mirror image: unemployment is the worst of the eight at 5.7%, wage growth the lowest at 2.0%, employment fell 0.1% in the quarter and quarterly inflation came down to 3.7% from 4.1%, and the Reserve Bank's own December-quarter forecast of 4.4% named fuel as the driver while crude has just lost 13% in a month. AUD/NZD at 1.22085 is the high-conviction expression, and the two decisions land a day apart, the RBA on December 8 and the RBNZ with a full Monetary Policy Statement on December 9. The honest qualifier is that the Aussie's own hike is already gone: markets have priced out almost all of a December rise, all four major banks expect a hold, the November 3 move to 4.85% came on a split 6-3 vote with three members preferring 4.60%, unemployment is a four-year high of 4.9% after employment fell 43,531, and annual growth has slipped to 2.1%. So the Aussie is a carry and inflation trade, not a tightening trade, and Bullock's fireside chat at 10:15 and Q3 GDP on Wednesday at 02:30, forecast 0.5% quarter on quarter, are what can take it away. The yen is the day's lesson in not carrying a call forward. Yesterday it was the strongest currency on the board and scored plus one because Ueda committed overnight to further hikes and to two-sided price risks; this morning it is the weakest and every single cross is higher - AUD/JPY 0.51%, CAD/JPY 0.25%, EUR/JPY 0.19% at 174.028, NZD/JPY 0.19%, GBP/JPY 0.16%, CHF/JPY 0.15% and USD/JPY 0.11% at 159.812. Nothing in the policy case broke: CPI is 2.3% with core 2.2%, wage growth at 4.6% is the fastest of the eight, the policy rate is 1.25% and swaps still sit near 80% for December 18. What happened is that a 1.25% rate cannot compete with 4.85% while risk is being bought, and over four weeks USD/JPY is still up 1.18% and AUD/JPY 4.08%. The yen drops from plus one to zero and the lesson is to own the hawkish BoJ against the low-yielders rather than against the carry leg; CHF/JPY short, which yesterday's file called the best-aligned trade on the board, is up 0.15% today and 1.48% over the month and has simply not worked, so it comes down to low-to-medium. Sterling is the upgrade, and it comes from a figure that was wrong in yesterday's file rather than from anything new in the market. The Bank of England's November 5 move to 4.00% was unanimous, a 9-0-0 vote against a 7-0-2 forecast that had two members holding, not the 8-1 carried yesterday - a unanimous hike where the market expected dissent is a materially more hawkish signal. Put that next to inflation at 3.6% with core 2.8%, annual growth accelerating to 1.9% from 1.4%, unemployment improving to 4.6% and employment up 156,000, and sterling goes to plus one. There is no UK data at all this week, so it is a pure cross trade: GBP/JPY long and GBP/NZD long are the cleanest, and EUR/GBP short at 0.83451 has the new argument even though the cross has gone absolutely nowhere for a month, up 0.01%. The euro is the one currency whose day is already written. Headline inflation is 4.0%, the highest of the eight, core is 2.6%, the deposit rate is 2.50% and the December 17 hike is effectively unanimous among economists, with the November flash PMI showing price signals firm enough to support it; but the flash estimate at 12:00 is forecast to bring the headline down to 3.8% while core ticks up to 2.6% from 2.5%. France has already reported 3.2% provisionally and Spain 4.1%, and I could not verify Germany's November figure from yesterday's release, so that is not yet confirmable from here. Both legs soft is what turns the euro into a sell; a firm core is what makes EUR/AUD short the wrong way round. Lagarde then speaks on Wednesday at 10:40 and Thursday at 11:00. Canada stays balanced at zero after absorbing a 0.3% monthly GDP fall against a 0.1% forecast, the worst month since December 2022, without losing ground, because the same release put Q3 at 0.5% quarter on quarter and estimates October at plus 0.2%, and TradingEconomics now carries the annual rate at 1.6%, revised up from 1.4%. Inflation is 3.1% with the median core at 2.0% and the trimmed measure at 1.8%, the overnight rate is 2.50% and the December 9 hike is still around 83% priced, so Friday's labour force survey at 15:30, forecast plus 19.2K with unemployment steady at 6.7%, is the last decider. Crude being up a second day helps the terms of trade, and CAD/CHF long remains the cleanest way to hold the loonie. The franc keeps the weakest profile at minus two but today the honest observation is that it is quiet, not falling: the policy rate is 0.00%, core inflation is only 0.5%, wage growth has collapsed to 0.4% and Wednesday's CPI at 09:30 is forecast at minus 0.2% month on month, yet today it is within 0.07% against everything except the Aussie, and over four weeks USD/CHF has actually fallen 2.70%, meaning the franc gained on the dollar. So the case for shorting it is the yield and Wednesday's print, not this morning's tape, and the way to express it is against the high-yielders - AUD/CHF, up 0.34% today and 2.66% on the month, is the one that is actually moving, while EUR/CHF and GBP/CHF have been pinned flat for a month by the SNB's shadow and stay low-to-medium. Commodities are splitting in a way worth trading. Gold at 3,630.68 is up only 0.10% and still down 8.01% on the month, held down by a 10-year near 4.95% and a Fed that is hiking, but the forced liquidation that drove it to a 15-month low last week has stopped, so it stays a range rather than a short. Silver at 43.58 is up 1.41%, fourteen times gold's move, because the AI rebound has revived its industrial leg - that decoupling is the trade, and it is why silver gets a cautious long and gold does not. Copper at 5.51 a pound is up 0.83% but still down 15.84% on the month after an eleven-month low, and the bounce is being called short covering, which keeps it low-to-medium even though a firm Aussie is consistent with it. WTI at 83.71 and Brent at 91.93 are both up over 1.5% on fresh reports of intensified Iranian strikes on tankers in Hormuz, against a surplus that has not gone away and an OPEC+ meeting that deferred everything to June, so oil is two-sided and ranges. Finally the Dow. Monday closed with the Nasdaq up 1.45% and the S&P up 0.65% but the Dow up only 0.10%, and then the New York session gave back more than 300 points from its high into the close - the AI bid is lifting tech, not the price-weighted index, and that has now been true for a week. Asia has been dead flat, covering under a fifth of the average daily range and leaving the index pinned to its volume-weighted average and to yesterday's close. Europe is modestly green, the 10-year is near 4.95%, ISM manufacturing at 17:00 is forecast to soften and payrolls land Friday, so the day is a range in which rallies keep getting sold. Not financial advice.",
   "today": [
     {
-      "ccy": "CAD",
+      "ccy": "AUD",
       "moved": true,
-      "headline": "September GDP fell 0.3% against minus 0.1% forecast, the worst month since December 2022, and the loonie did not lose ground on it.",
-      "read": "The reason is in the same release: Q3 rose 0.5% quarter on quarter, about 2.2% annualised, which is the Bank's own 2.0% forecast rather than the 1.3% the flash implied, and October is already estimated at plus 0.2%. September's fall is oil sands and refinery maintenance, which Macklem can look through. The dollar index gained about 0.2% in the same hour and USD/CAD did not move, so the loonie and the yen were the only currencies that held. Friday's labour force survey at 15:30 is the only decider left for December 9, and CAD/CHF long is still the cleanest way to hold the loonie."
+      "headline": "The Aussie is up against all seven this morning - AUD/JPY 0.51%, AUD/USD 0.38%, AUD/CHF 0.34% - and leads the board for a second week.",
+      "read": "This is a carry and inflation trade rather than a tightening trade, and keeping that distinction straight is what stops it being oversized. October inflation at 4.9% against a 4.7% forecast with the trimmed mean at 0.5% month on month, and a 4.85% cash rate, are both the highest of the eight; but markets have priced out almost all of a December 8 rise, all four major banks expect a hold and the November move came on a split 6-3 vote. Over four weeks AUD/USD is up 5.20%, AUD/JPY 4.08% and AUD/CAD 3.38%. Bullock's fireside chat at 10:15 and Q3 GDP Wednesday at 02:30, forecast 0.5% quarter on quarter, are the two things that can end it, and AUD/NZD remains the cleanest way to hold it."
     },
     {
       "ccy": "JPY",
       "moved": true,
-      "headline": "The yen is the strongest currency this morning - every cross is lower - after Ueda committed overnight to further hikes and switched to two-sided price risks.",
-      "read": "A yen that firms while equities rally is a policy bid, not a haven bid, and that is the distinction to trade. NZD/JPY is down 0.24% at 87.00, AUD/JPY 0.21% at 105.846, CHF/JPY 0.19%, EUR/JPY 0.17% at 174.197 and USD/JPY barely moved at 159.522. Swaps are near 80% for December 18 against 61 of 71 economists, wage growth is the fastest of the eight at 4.6%, and November's near-20% fall in crude helps the terms of trade. The yen goes to plus one; own it on the crosses, and CHF/JPY short is the best-aligned trade on this board."
-    },
-    {
-      "ccy": "CHF",
-      "moved": true,
-      "headline": "The franc lost to six of the other seven as the AI rebound sold its haven premium, two days before a CPI print forecast outright negative.",
-      "read": "USD/CHF is up 0.22% at 0.83795, CAD/CHF 0.18%, GBP/CHF 0.16% and AUD/CHF 0.08%, with CHF/JPY down 0.19%. Wednesday's CPI at 09:30 is forecast at minus 0.3% month on month against plus 0.2%, on a currency with a zero policy rate, 0.5% core inflation and 0.4% wage growth. The franc goes to minus two and becomes the short leg I size: USD/CHF, GBP/CHF and CAD/CHF all go up a notch. What invalidates it is a fresh Hormuz escalation that puts the haven bid back."
-    },
-    {
-      "ccy": "NZD",
-      "moved": true,
-      "headline": "The kiwi goes to minus one: oil's first monthly loss since June deletes the fuel-driven inflation path the Reserve Bank's own forecast rests on.",
-      "read": "The Bank sees inflation rising to 4.4% in the December quarter and named fuel; crude is down close to 20% on the month. Underneath that, unemployment is the worst of the eight at 5.7%, employment fell 0.1% quarter on quarter, wage growth is the lowest at 2.0% and quarterly inflation fell to 3.7% from 4.1% - against a hike priced 75% to 85% by a bank that held 4-3 in October versus roughly 90% priced. NZD/USD and NZD/JPY become medium shorts."
-    },
-    {
-      "ccy": "USD",
-      "moved": true,
-      "headline": "The ten-year is 4.95% and DXY 104.135 at a 22-month high, with December priced between 94% and 99.9% depending on the screen.",
-      "read": "A half point in December is 3% to 10% after Waller said one should be considered and Williams ruled it out; TradingEconomics separately reports about 68% odds of a 50 in January, which I could not corroborate, so treat the January tail as live but unconfirmed. October core PCE at 3.3% is the highest since 2023. Express the dollar against the franc, not through DXY, because 57.6% of the index is a euro with a hiking cycle intact."
-    },
-    {
-      "ccy": "AUD",
-      "moved": true,
-      "headline": "Still the strongest on the board, but I have the copper leg wrong: metal hit an eleven-month low on November 26, so carry and inflation are now doing all the work.",
-      "read": "Three-month LME copper fell to 11,682 dollars a tonne, down 17% to 18% on the month on a strong dollar, rate expectations and fears of LESS AI data-centre spending - not the Chinese squeeze I credited yesterday. It has bounced over 3% to 5.5454 a pound, which analysts call short covering, so copper drops to low-to-medium. The one-month FX numbers are still emphatic - AUD/USD up 3.28%, AUD/NZD 6.56%, AUD/CHF 5.63% - on 4.9% inflation and a 4.85% cash rate. Bullock Tuesday at 10:15 and Q3 GDP Wednesday at 02:30 test the hole; a GDP miss makes plus two wrong."
-    },
-    {
-      "ccy": "EUR",
-      "moved": false,
-      "headline": "Nothing moved the euro overnight; the pace question gets answered at 09:29 today and again Tuesday at 12:00.",
-      "read": "All 71 economists polled expect 2.75% on December 17, 25 expect another in early 2027, and TradingEconomics carries about two more fully priced by April 2027 against the highest headline inflation of the eight at 4.0%. German prelim CPI is forecast at minus 0.3% month on month and euro-area flash has the headline down to 3.8% but core UP to 2.6% from 2.5%. That core line is the trade. Lagarde speaks at 16:30 and 18:30."
+      "headline": "The yen is the weakest currency on the board and every cross is higher, exactly one session after Ueda made it the strongest.",
+      "read": "Nothing in the policy case broke, which is the point: CPI is 2.3% with core 2.2%, wage growth at 4.6% is the fastest of the eight, the rate is 1.25% and swaps are still near 80% for December 18. What beat it is arithmetic - 1.25% against 4.85% while risk is being bought - and over four weeks USD/JPY is still up 1.18% at 159.812 and AUD/JPY 4.08% at 106.030. The yen comes back from plus one to zero. Own the hawkish BoJ against the low-yielders, not against the carry leg: GBP/JPY long works, and CHF/JPY short, which yesterday's file called the best-aligned trade here, is up 0.15% today and 1.48% on the month and is cut to low-to-medium."
     },
     {
       "ccy": "GBP",
       "moved": false,
-      "headline": "No UK data at all this week - not one folder of any colour - so sterling is purely a cross trade.",
-      "read": "Bank Rate at 4.00% keeps December about 80% priced and the January energy cap rise of 26% is locked in, but the case that energy forces more after that keeps thinning as crude falls. Trade it against the two weak legs: GBP/CHF long goes up a notch to medium and GBP/NZD long goes to medium. Nothing against the dollar."
+      "headline": "Sterling is quiet in price but upgraded on evidence: the November hike was a unanimous 9-0, not the 8-1 carried yesterday.",
+      "read": "The record shows 9-0-0 against a 7-0-2 forecast, so the Bank raised to 4.00% where the market expected two members to hold - a materially more hawkish signal than a lone dissent. Alongside it, annual growth has accelerated to 1.9% from 1.4%, the fastest of the Europeans, unemployment improved to 4.6%, employment rose 156,000 and inflation is 3.6% with core 2.8%. Sterling goes to plus one and December 17 is priced about 80%. With no UK data at all this week it is a pure cross trade: GBP/JPY and GBP/NZD long are the cleanest, and EUR/GBP short at 0.83451 now has an argument even though the cross has moved 0.01% in a month."
+    },
+    {
+      "ccy": "EUR",
+      "moved": false,
+      "headline": "The euro is unchanged against the dollar at 1.08873 with its entire pace question landing at 12:00 in the November flash CPI.",
+      "read": "Headline is forecast down to 3.8% from 4.0% - still the highest of the eight - while core ticks up to 2.6% from 2.5%. France has already printed 3.2% provisionally and Spain 4.1%; Germany's November figure from yesterday I could not verify from here, so treat it as unconfirmed. The deposit rate is 2.50%, December 17 is effectively unanimous among economists and the November PMI showed firm price signals, so direction is not in doubt and only pace is. Both legs soft turns the euro into a sell and makes EUR/AUD short right; a firm core is what makes that position the wrong way round. Lagarde then speaks Wednesday at 10:40 and Thursday at 11:00."
+    },
+    {
+      "ccy": "USD",
+      "moved": false,
+      "headline": "The dollar index is flat at 104.389 and down 2.60% over four weeks, which is the fact that matters more than next week's hike.",
+      "read": "A near-certain December quarter point and a January follow-up at about 66% have not been enough, because the ECB, the Bank of England, the BoJ, the Bank of Canada and the Reserve Bank of New Zealand all have hikes as their next move, so the rate gaps are not widening in the dollar's favour. The data is genuinely the strongest here - payrolls 165K against 65K forecast, unemployment 4.1%, GDP 4.3% annualised against 3.5%, core CPI 0.3% month on month against 0.2% and the ten-year near 4.95%. Yesterday's file carried the index at a 22-month high, which the four-week move contradicts; it is up 5.06% over twelve months but lower over the month. Express the dollar in crosses and let Friday's payrolls settle it."
+    },
+    {
+      "ccy": "CAD",
+      "moved": false,
+      "headline": "The loonie is steady with USD/CAD at 1.42664, and TradingEconomics has revised Canadian annual growth up to 1.6% from 1.4%.",
+      "read": "That revision matters because it supports the read that Monday's 0.3% monthly GDP fall, the worst since December 2022, was backward-looking: the same release put Q3 at 0.5% quarter on quarter and estimates October at plus 0.2%, and the drop was oil sands and refinery maintenance. Inflation is 3.1% with median core at 2.0% and trimmed at 1.8%, the overnight rate is 2.50% and December 9 is still around 83% priced. Crude up a second day helps the terms of trade. Friday's labour force survey at 15:30, forecast plus 19.2K with unemployment steady at 6.7%, is the only decider left, and CAD/CHF long stays the cleanest way to hold it."
+    },
+    {
+      "ccy": "NZD",
+      "moved": false,
+      "headline": "The kiwi is barely changed at 0.54338 and stays at minus one, with the oil market still deleting the Bank's own inflation argument.",
+      "read": "The Reserve Bank forecast inflation rising to 4.4% in the December quarter and named fuel as the driver; crude has lost about 13% over the month. Against that, unemployment is the worst of the eight at 5.7%, wage growth the lowest at 2.0%, employment fell 0.1% in the quarter and quarterly inflation has already come down to 3.7% from 4.1%. December 9 brings a full Monetary Policy Statement priced roughly 75% to 85%, and this bank surprises - October was a 4-3 hold against about 90% priced. The honest caveat is that annual growth has jumped to 2.6% from 1.7%, which is the leg that could invalidate the short, and that NZD/USD is up 3.23% over four weeks."
+    },
+    {
+      "ccy": "CHF",
+      "moved": false,
+      "headline": "The franc keeps the weakest profile at minus two but today it is quiet, not falling - within 0.07% of everything except the Aussie.",
+      "read": "That is worth stating plainly because yesterday's file had it losing to six of seven. The fundamental case is unchanged and it is the weakest here: a 0.00% policy rate, core inflation of only 0.5%, wage growth collapsed to 0.4% and Wednesday's CPI at 09:30 forecast at minus 0.2% month on month against plus 0.2%. But over four weeks USD/CHF has fallen 2.70%, meaning the franc actually gained on the dollar, so the short is a yield and Wednesday-print trade rather than a momentum one. Express it against the high-yielders: AUD/CHF, up 0.34% today and 2.66% on the month, is the leg that is moving, while EUR/CHF and GBP/CHF have been pinned flat for a month by the SNB's shadow."
     }
   ],
   "snapshot": [
     {
-      "icon": "🇨🇭",
-      "t": "The franc is the weakest currency on the board as the AI rebound sells its haven premium",
-      "s": "It lost to six of the other seven overnight: USD/CHF up 0.22% at 0.83795, CAD/CHF up 0.18%, GBP/CHF up 0.16%, CHF/JPY down 0.19%. Wednesday's CPI at 09:30 is forecast at minus 0.3% month on month with the policy rate at zero, so the franc drops to minus two and becomes the short leg to size."
+      "icon": "🇦🇺",
+      "t": "The Aussie is leading every cross on the board again, now purely on carry and inflation rather than on tightening",
+      "s": "It is up against all seven: AUD/JPY 0.51% at 106.030, AUD/USD 0.38% at 0.66354, AUD/CHF 0.34%, AUD/CAD 0.22% and AUD/NZD 0.21%, with EUR/AUD down 0.32% and GBP/AUD down 0.35%. October inflation at 4.9% and the cash rate at 4.85% are both the highest of the eight, but a December rise is priced out, so this is carry, not policy."
     },
     {
       "icon": "🇯🇵",
-      "t": "The yen firmed against everything while equities rallied, which makes it a policy bid rather than a haven bid",
-      "s": "Ueda said at 03:05 the Bank will keep raising rates, will decide at each meeting including the next, and must now watch risks on both sides. Swaps went from about 70% to about 80% for December 18 and every cross fell - NZD/JPY 0.24%, AUD/JPY 0.21%, EUR/JPY 0.17%. The yen goes to plus one."
+      "t": "The yen's Ueda bid lasted exactly one session and every single cross is back up this morning",
+      "s": "Yesterday it was the strongest currency here on his commitment to keep hiking; today it is the weakest, with CAD/JPY up 0.25%, EUR/JPY 0.19% at 174.028, GBP/JPY 0.16% and USD/JPY 0.11% at 159.812. Nothing in the policy case broke - swaps are still near 80% for December 18 and wage growth of 4.6% is the fastest here - but 1.25% cannot compete with 4.85% while risk is bid. The yen drops to zero."
     },
     {
-      "icon": "🟧",
-      "t": "Copper hit an eleven-month low last week, so yesterday's Chinese-squeeze thesis was the wrong reason",
-      "s": "Three-month LME metal fell to 11,682 dollars a tonne on November 26, down 17% to 18% on the month, on a strong dollar, rate expectations and fears of LESS AI data-centre spending. It has bounced over 3% to 5.5454 a pound on the tech rally, which analysts call short covering. Copper drops to low-to-medium."
+      "icon": "🇬🇧",
+      "t": "The Bank of England's November hike was unanimous 9-0, not the 8-1 carried yesterday, which upgrades sterling",
+      "s": "The ForexFactory record shows the vote at 9-0-0 against a 7-0-2 forecast that had two members holding, so a unanimous rise came where the market expected dissent. With inflation at 3.6%, annual growth accelerating to 1.9% from 1.4%, unemployment down to 4.6% and Bank Rate at 4.00%, sterling goes to plus one and December 17 sits around 80%."
+    },
+    {
+      "icon": "💵",
+      "t": "The dollar has lost 2.60% over four weeks despite a near-certain December hike, because everyone else is hiking too",
+      "s": "DXY is 104.389 and down 0.03%, up 5.06% over twelve months but lower over the month. CME pricing makes next week's quarter point near certain and a January follow-up about 66%, and the data is the strongest here - payrolls 165K against 65K forecast, GDP 4.3% annualised, core CPI 0.3% month on month. Yesterday's file called this a 22-month high; it is not. Trade it in crosses."
     },
     {
       "icon": "🛢️",
-      "t": "OPEC+ rolled January quotas over and pushed the 2027 baselines all the way to June, so oil's event risk is spent",
-      "s": "No 2027 quotas were published and no decision was taken on extending the coordinated cuts; Rystad called it a deferral that bought time. WTI is 84.3127 and Brent 92.0552, up on the day but closing November about 20% lower - the first monthly loss since June."
+      "t": "Crude is up a second day on fresh reports of intensified Iranian strikes on tankers, with the surplus still intact",
+      "s": "WTI is 83.71 and up 1.59%, Brent 91.93 and up 1.65%, yet both are down about 13% over the month after OPEC+ rolled January quotas over and pushed the 2027 baselines to June. The risk premium is being paid again without the supply story changing, which keeps USOIL two-sided and helps the loonie at the margin."
     },
     {
-      "icon": "🥇",
-      "t": "Gold and silver are extending a second day of gains because the forced metal selling has stopped",
-      "s": "Gold is 3,663.05 after bottoming at 3,426.35 on Wednesday, a 15-month low, and silver is 44.335. The equity rally removed the liquidation that was the second leg of my short, so gold goes from a short to a range; the dollar at a 22-month high and a 4.95% ten-year still cap it."
+      "icon": "🥈",
+      "t": "Silver is outrunning gold fourteen to one as the AI rebound revives its industrial leg",
+      "s": "Silver is 43.58 and up 1.41% while gold is 3,630.68 and up only 0.10%; over the month silver is down 13.96% and gold 8.01%. Gold stays capped by a 10-year near 4.95% and a hiking Fed, but the forced selling that took it to a 15-month low last week has stopped. That decoupling is why silver gets a cautious long and gold stays a range."
     },
     {
-      "icon": "🇨🇦",
-      "t": "Canada printed its worst monthly GDP in four years and the loonie still did not fall",
-      "s": "September came in at minus 0.3% against minus 0.1% forecast, the largest contraction since December 2022, but the same release put Q3 at plus 0.5% quarter on quarter and estimates October at plus 0.2%. The fall is oil sands and refinery maintenance, so December 9 survives and Friday's jobs decide it."
-    },
-    {
-      "icon": "🇳🇿",
-      "t": "The kiwi goes to minus one because the oil market is deleting the RBNZ's own inflation argument",
-      "s": "The Bank forecast inflation rising to 4.4% in the December quarter and named fuel; crude has just posted its first monthly loss since June, close to 20%. Add 5.7% unemployment, 2.0% wage growth and quarterly inflation down to 3.7% from 4.1%, against a hike priced 75% to 85%."
+      "icon": "🇪🇺",
+      "t": "The euro's entire pace question resolves at 12:00 with the November flash CPI",
+      "s": "Headline is forecast down to 3.8% from 4.0%, the highest of the eight, while core ticks up to 2.6% from 2.5%. France has already printed 3.2% provisionally and Spain 4.1%; Germany's November figure I could not verify from here. The deposit rate is 2.50% and December 17 is effectively unanimous among economists, so this decides pace, not direction."
     }
   ],
   "ratePaths": {
     "USD": {
       "next": "hike",
-      "when": "December 9 at 21:00 with a new dot plot, priced 94% to 99.9% across screens",
-      "note": "TradingEconomics carries the Fed funds rate at 4.00% as the upper bound of the 3.75% to 4.00% range. October core PCE at 3.3% y/y is the highest since 2023 and the ten-year is 4.95%. A half point in December is 3% to 10%; TradingEconomics separately reports markets assigning about 68% to a 50 in January, which I could not corroborate elsewhere."
+      "when": "December 9 at 21:00 with a new dot plot, near certain on CME FedWatch",
+      "note": "TradingEconomics carries the Fed funds rate at 4.00% as the upper bound of the 3.75% to 4.00% range. October core PCE is 3.3% y/y, core CPI came in at 0.3% m/m against 0.2% forecast and the ten-year is near 4.95%. The January follow-up is about 66% - which is what yesterday's unverified 68% figure was actually describing, a January quarter point rather than a December half point."
     },
     "EUR": {
       "next": "hike",
-      "when": "December 17 at 15:15 to 2.75%, with about two more fully priced by April 2027",
-      "note": "TradingEconomics carries the deposit facility rate at 2.50% and the main refinancing rate at 2.65%. All 71 economists in the Reuters poll expect December and 25 expect another in the first quarter of 2027. German prelim CPI at 09:29 and euro-area flash Tuesday at 12:00, where core is forecast UP to 2.6%, settle the pace."
+      "when": "December 17 to 2.75%, effectively unanimous among economists",
+      "note": "TradingEconomics carries the deposit facility rate at 2.50% and the main refinancing rate at 2.65%. Headline inflation is 4.0%, the highest of the eight, with core at 2.6%. The November flash at 12:00 today is forecast to take the headline to 3.8% while core rises to 2.5% to 2.6%, and the November PMI showed price signals firm enough to support the move. Lagarde speaks Wednesday at 10:40 and Thursday at 11:00."
     },
     "GBP": {
       "next": "hike",
-      "when": "December 17 at 14:00, priced about 80%, with no UK data at all this week",
-      "note": "TradingEconomics carries Bank Rate at 4.00% after the November 5 quarter-point rise from 3.75% on an 8-1 vote. The January energy cap rise of 26% is locked in, but the forward argument that energy keeps forcing the Bank's hand keeps losing evidence as crude falls."
+      "when": "December 17, priced about 80%, with no UK data at all this week",
+      "note": "TradingEconomics carries Bank Rate at 4.00% after the November 5 rise from 3.75%. The vote was unanimous at 9-0-0 against a 7-0-2 forecast - a correction to yesterday's file, which had it 8-1 - so the Bank hiked where the market expected two members to hold. Inflation is 3.6% with core 2.8%, growth has accelerated to 1.9% annual and the January energy cap rise of 26% is locked in."
     },
     "JPY": {
       "next": "hike",
-      "when": "December 18 at 05:00 to 1.50%, about 80% priced in swaps after Ueda's overnight remarks",
-      "note": "TradingEconomics carries the policy rate at 1.25%. Ueda said the Bank will continue to raise the policy rate, will decide as appropriate at each meeting including the next, and that with underlying inflation at 2% attention must go to both upside and downside risks. 61 of 71 economists are at a quarter point; wage growth of 4.6% is the fastest of the eight."
+      "when": "December 18 to 1.50%, about 80% priced in swaps",
+      "note": "TradingEconomics carries the policy rate at 1.25%. Ueda said on Monday the Bank will continue raising rates, will decide at each meeting including the next, and that price risks are now two-sided; 61 of 71 economists are at a quarter point and wage growth of 4.6% is the fastest of the eight. The constraint is arithmetic, not policy: 1.25% cannot hold against 4.85% while risk is being bought."
     },
     "AUD": {
       "next": "hold",
-      "when": "December 8 at 05:30, where TradingEconomics carries 4.85% and the market prices no change at all",
-      "note": "TradingEconomics carries the cash rate at 4.85% after the November 3 rise from 4.60%. October inflation at 4.9% is the highest of the eight with a 3.8% trimmed mean, but the composite PMI is 46.1 and unemployment a four-year high. Bullock speaks Tuesday at 10:15 and Q3 GDP lands Wednesday at 02:30."
+      "when": "December 8, where TradingEconomics carries 4.85% and a rise has been priced out",
+      "note": "TradingEconomics carries the cash rate at 4.85% after the November 3 rise from 4.60%, which came on a split 6-3 vote with three members preferring to hold. October inflation at 4.9% is the highest of the eight with a 3.8% trimmed mean, but all four major banks expect a hold, unemployment is a four-year high of 4.9% after employment fell 43,531 and annual growth is down to 2.1%. Bullock speaks at 10:15 and Q3 GDP lands Wednesday at 02:30."
     },
     "NZD": {
       "next": "hike",
-      "when": "December 9 at 03:00 with a Monetary Policy Statement, priced somewhere between 75% and 85%",
-      "note": "TradingEconomics carries the Official Cash Rate at 2.75% after the October 28 hold, a 4-3 split against roughly 90% priced. The Bank's own forecast has inflation rising to 4.4% in the December quarter driven by fuel - and crude has just posted its first monthly loss since June."
+      "when": "December 9 at 03:00 with a Monetary Policy Statement, priced roughly 75% to 85%",
+      "note": "TradingEconomics carries the Official Cash Rate at 2.75% after the October 28 hold, which came on a 4-3 split against roughly 90% priced, so this bank surprises. The Bank's own forecast has inflation rising to 4.4% in the December quarter and named fuel - and crude has just lost about 13% in a month. Quarterly inflation has already fallen to 3.7% from 4.1%."
     },
     "CAD": {
       "next": "hike",
-      "when": "December 9 at 16:45, about 83% priced going into today's GDP, with Friday's labour force survey at 15:30 the last decider",
-      "note": "TradingEconomics carries the overnight rate at 2.50% after the October 28 rise from 2.25%. September GDP came in at minus 0.3% against minus 0.1% forecast, the largest monthly fall since December 2022, but Statistics Canada puts Q3 at plus 0.5% quarter on quarter and already estimates October at plus 0.2%, so the miss is backward-looking and concentrated in oil sands and refinery maintenance. The hike survives this print; the labour market is what could still take it away."
+      "when": "December 9 at 16:45, about 83% priced, with Friday's labour force survey the last decider",
+      "note": "TradingEconomics carries the overnight rate at 2.50% after the October 28 rise from 2.25%, and now puts annual growth at 1.6%, revised up from 1.4%. September GDP fell 0.3% against a 0.1% forecast, the worst month since December 2022, but Q3 rose 0.5% quarter on quarter, October is estimated at plus 0.2% and the fall was oil sands and refinery maintenance. Inflation is 3.1% with median core at 2.0%."
     },
     "CHF": {
       "next": "hold",
-      "when": "December 10 at 10:30, with TradingEconomics carrying 0.00% and Wednesday's CPI forecast outright negative",
-      "note": "TradingEconomics carries the SNB policy rate at 0.00%, held on September 24. Headline inflation is 1.5% but core is only 0.5% and wage growth has fallen to 0.4%; CPI m/m Wednesday at 09:30 is forecast at minus 0.3% against plus 0.2%, and the haven premium is now being sold."
+      "when": "December 10 at 10:30, with TradingEconomics carrying 0.00% and Wednesday's CPI forecast negative",
+      "note": "TradingEconomics carries the SNB policy rate at 0.00%, held on September 24. Headline inflation has risen to 1.5% but core is only 0.5% and wage growth has collapsed to 0.4%; CPI m/m Wednesday at 09:30 is forecast at minus 0.2% against plus 0.2%. Note that over four weeks USD/CHF has fallen 2.70%, so the franc has gained on the dollar - the short case is the yield and Wednesday's print, not recent price action."
     }
   },
   "strength": [
@@ -185,319 +180,319 @@
       "ccy": "AUD",
       "score": 2,
       "verdict": "STRENGTHENING",
-      "tag": "Still the strongest on the board, now on carry and inflation rather than on metal",
-      "drivers": "October inflation at 4.9% is the highest of the eight with the trimmed mean at 3.8% and the cash rate at 4.85%; over the month AUD/USD is up 3.28%, AUD/NZD 6.56% and AUD/CHF 5.63%.",
-      "forward": "⚖️ Balanced into December 8, where the market prices no change at all. The price data justifies the carry but the composite PMI is 46.1, unemployment a four-year high of 4.9% after employment fell 43,531, and annual growth is down to 2.1%. Bullock Tuesday at 10:15 and Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, decide whether this stays a two; a GDP miss invalidates it."
+      "tag": "Still the strongest here and leading all seven today, on carry and inflation rather than on tightening",
+      "drivers": "October inflation at 4.9% beat a 4.7% forecast with the trimmed mean at 0.5% m/m against 0.3%, and the 4.85% cash rate is the highest of the eight; today AUD/JPY is up 0.51%, AUD/USD 0.38% at 0.66354 and AUD/CHF 0.34%, and over four weeks AUD/USD is up 5.20%.",
+      "forward": "⚖️ Balanced into December 8, where a rise has been priced out and all four major banks expect a hold. The November move to 4.85% came on a split 6-3 vote, unemployment is a four-year high of 4.9% after employment fell 43,531 and annual growth is down to 2.1%, so the price data justifies the carry but not more tightening. Bullock at 10:15 and Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, decide whether this stays a two; a GDP miss invalidates it."
     },
     {
       "ccy": "USD",
       "score": 1,
-      "verdict": "STRENGTHENING",
-      "tag": "Holding a 22-month high with a ten-year at 4.95% and December effectively locked",
-      "drivers": "October core PCE at 3.3% y/y is the highest since 2023, the ten-year is 4.95% after a nine basis point rise Friday, DXY is 104.135 and up 0.12%, and the December quarter point runs 94% to 99.9% across screens.",
-      "forward": "🦅 Hawkish into December 9 with a new dot plot. A half point is 3% to 10% after Waller said one should be considered and Williams ruled it out, and TradingEconomics reports about 68% odds of a 50 in January that I could not corroborate. Friday's payrolls at 92K forecast decide it; a sub-50K print invalidates it. Note the index is 57.6% euro, so express it in crosses."
+      "verdict": "MIXED",
+      "tag": "The strongest data of the eight and a locked December hike, yet the index has lost 2.60% in four weeks",
+      "drivers": "Payrolls came in at 165K against 65K forecast with unemployment at 4.1%, GDP at 4.3% annualised against 3.5%, core CPI at 0.3% m/m against 0.2%, core PCE at 3.3% y/y and the ten-year near 4.95%; DXY is 104.389, down 0.03% today, down 2.60% over the month and up 5.06% over the year.",
+      "forward": "🦅 Hawkish into December 9 with a new dot plot, near certain on CME FedWatch, with the January follow-up about 66%. The verdict moves from strengthening to mixed because the four-week move contradicts the 22-month-high framing carried yesterday: a hawkish Fed stops being a relative story when six of these eight banks have a hike as their next move. Friday's payrolls at 94K forecast decide it; a sub-50K print invalidates it. The index is 57.6% euro, so express it in crosses."
     },
     {
-      "ccy": "JPY",
+      "ccy": "GBP",
       "score": 1,
-      "verdict": "MIXED",
-      "tag": "The strongest currency this morning and the biggest policy shift on the board, though still the funding leg over a month",
-      "drivers": "Every cross fell overnight - NZD/JPY 0.24%, AUD/JPY 0.21%, CHF/JPY 0.19%, EUR/JPY 0.17% - on CPI at 2.3% with core 2.2%, the fastest wage growth of the eight at 4.6%, and swaps near 80% for December 18.",
-      "forward": "🦅 Hawkish into December 18. Ueda said the Bank will keep raising the policy rate, will decide at each meeting including the next, and must now watch risks on both sides; 61 of 71 economists are at 1.50%, and crude's near-20% November fall helps a large net energy importer. The verdict stays mixed because AUD/JPY is still up 4.05% and USD/JPY 0.75% over the month; a BoJ that blinks on December 18 invalidates it."
-    },
-    {
-      "ccy": "CAD",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Absorbed the worst monthly GDP print in four years without losing ground",
-      "drivers": "September GDP fell 0.3% against minus 0.1% forecast, the largest monthly contraction since December 2022, but Q3 rose 0.5% quarter on quarter and the October advance estimate is plus 0.2%; inflation is 3.1% with core at 2.0%, the overnight rate is 2.50% and unemployment is 6.7%.",
-      "forward": "⚖️ Still balanced into December 9. The headline missed but the composition is one-off: oil sands extraction fell 5.7% on upgrader maintenance in northern Alberta and a refinery turnaround took petroleum and coal products down 3.8%, while October is already estimated at plus 0.2%, so the Bank can look through it. Friday's labour force survey at 15:30 is the last decider, and the labour market - employment at minus 4.7K, unemployment at 6.7% - is the leg that could still stop the hike."
+      "verdict": "STRENGTHENING",
+      "tag": "Upgraded on a corrected vote - the November hike was unanimous 9-0, not 8-1",
+      "drivers": "The November 5 rise to 4.00% was a 9-0-0 vote against a 7-0-2 forecast that had two members holding; inflation is 3.6% with core 2.8%, annual growth has accelerated to 1.9% from 1.4%, unemployment improved to 4.6% and employment rose 156,000.",
+      "forward": "🦅 Hawkish into December 17, priced about 80%. A unanimous hike where the market expected dissent is a materially stronger signal than the lone dissent carried yesterday, and it sits with the fastest growth of the Europeans and the January energy cap rise of 26%. With no UK data at all this week it is a pure cross trade. What invalidates it is the oil market: the Bank's own condition was that energy must fall sharply, and crude is down about 13% on the month."
     },
     {
       "ccy": "EUR",
       "score": 0,
       "verdict": "MIXED",
-      "tag": "Highest headline inflation of the eight with a hiking cycle intact, but nothing new overnight",
-      "drivers": "Headline inflation is 4.0% with core at 2.6%, the deposit rate is 2.50% with December 17 unanimous among 71 economists, growth is 1.3% and unemployment 6.5%.",
-      "forward": "🦅 Hawkish but pace-dependent into December 17. TradingEconomics carries about two more increases fully priced by April 2027 and 25 of 71 economists see one in the first quarter. German prelim CPI at 09:29 is forecast at minus 0.3% m/m and euro-area flash Tuesday at 12:00 has the headline down to 3.8% but core UP to 2.6%; both soft is what invalidates it. Lagarde speaks at 16:30 and 18:30."
+      "tag": "Highest headline inflation of the eight with the hiking cycle intact, but the pace question lands at 12:00",
+      "drivers": "Headline inflation is 4.0% with core at 2.6%, the deposit facility rate is 2.50% with the main refinancing rate at 2.65%, growth is 1.3% annual and unemployment 6.5%; EUR/USD is 1.08873, up 0.05% today and 2.68% over four weeks.",
+      "forward": "🦅 Hawkish but pace-dependent into December 17, which is effectively unanimous among economists. The flash at 12:00 is forecast to take the headline down to 3.8% while core rises to 2.6% from 2.5%, with France already at 3.2% provisionally and Spain at 4.1%; Germany's November print is not verifiable from here. Both legs soft is what invalidates it and turns the euro into a sell. Lagarde speaks Wednesday at 10:40 and Thursday at 11:00."
     },
     {
-      "ccy": "GBP",
+      "ccy": "CAD",
       "score": 0,
       "verdict": "MIXED",
-      "tag": "No UK data at all this week, which leaves it a pure cross trade",
-      "drivers": "Inflation is 3.6% with core at 2.8%, Bank Rate is 4.00% after the November 5 hike on an 8-1 vote, unemployment improved to 4.6% and wage growth eased to 3.6%.",
-      "forward": "⚖️ Balanced into December 17, priced about 80%. The January energy cap rise of 26% is locked in, but the Bank's own condition - that energy must fall sharply or policy must respond - is being met by the oil market, so the case for more after December keeps thinning. Nothing on the calendar can move it this week; only Pill, Breeden and Mann speaking."
+      "tag": "Absorbed the worst monthly GDP print in four years and has now had annual growth revised up",
+      "drivers": "TradingEconomics now carries annual growth at 1.6%, up from 1.4%, with Q3 at 0.5% q/q, after September GDP fell 0.3% against a 0.1% forecast; inflation is 3.1% with median core at 2.0% and trimmed at 1.8%, the overnight rate is 2.50% and unemployment is 6.7%.",
+      "forward": "⚖️ Still balanced into December 9, about 83% priced. The headline missed but the composition was one-off - oil sands extraction and a refinery turnaround - October is already estimated at plus 0.2% and the annual revision supports looking through it. Crude up a second day helps the terms of trade. Friday's labour force survey at 15:30, forecast plus 19.2K with unemployment steady at 6.7%, is the last decider, and the labour market remains the leg that could stop the hike."
+    },
+    {
+      "ccy": "JPY",
+      "score": 0,
+      "verdict": "MIXED",
+      "tag": "Comes back from plus one after the Ueda bid lasted a single session and every cross reversed",
+      "drivers": "Every cross is higher this morning - AUD/JPY 0.51%, CAD/JPY 0.25%, EUR/JPY 0.19%, GBP/JPY 0.16%, USD/JPY 0.11% at 159.812 - against CPI of 2.3% with core 2.2%, the fastest wage growth of the eight at 4.6%, a 1.25% policy rate and swaps near 80% for December 18.",
+      "forward": "🦅 Hawkish into December 18 and unchanged in substance: Ueda committed to further rises, to deciding at each meeting including the next, and to two-sided price risks, with 61 of 71 economists at 1.50%. The score falls to zero because the policy case keeps losing to arithmetic - 1.25% against 4.85% while risk is bid - and USD/JPY is still up 1.18% over four weeks with AUD/JPY up 4.08%. Own it against the low-yielders, not the carry leg; a BoJ that blinks on December 18 invalidates it."
     },
     {
       "ccy": "NZD",
       "score": -1,
       "verdict": "WEAKENING",
-      "tag": "The weakest macro profile here, with the oil market deleting the inflation path the Bank's forecast rests on",
-      "drivers": "Unemployment is the worst of the eight at 5.7% with employment down 0.1% q/q, wage growth the lowest at 2.0%, and quarterly inflation fell to 3.7% from 4.1% with core at 3.2%.",
-      "forward": "⚖️ Balanced into December 9, priced 75% to 85% with a Monetary Policy Statement. The Bank forecast inflation rising to 4.4% in the December quarter and named fuel, and crude has just posted its first monthly loss since June at close to 20%; October was a 4-3 hold against roughly 90% priced, so this bank surprises. A hawkish statement that looks through oil invalidates the short."
+      "tag": "The weakest macro profile here, with the oil market still deleting the Bank's own inflation forecast",
+      "drivers": "Unemployment is the worst of the eight at 5.7% with employment down 0.1% q/q, wage growth the lowest at 2.0%, and quarterly inflation fell to 3.7% from 4.1% with core at 3.2% against an Official Cash Rate of 2.75%.",
+      "forward": "⚖️ Balanced into December 9, priced roughly 75% to 85% with a full Monetary Policy Statement. The Bank forecast inflation rising to 4.4% in the December quarter and named fuel; crude has lost about 13% in a month. October was a 4-3 hold against roughly 90% priced, so this bank surprises. Two things argue against the short and are the invalidators: annual growth has jumped to 2.6% from 1.7%, and NZD/USD is up 3.23% over four weeks."
     },
     {
       "ccy": "CHF",
       "score": -2,
       "verdict": "WEAKENING",
-      "tag": "Weakest on the board, losing to six of seven as the AI rebound sells the haven premium",
-      "drivers": "The policy rate is 0.00% with core inflation at 0.5% and wage growth down to 0.4%; USD/CHF rose 0.22% to 0.83795, CAD/CHF 0.18% and GBP/CHF 0.16% overnight while CHF/JPY fell 0.19%.",
-      "forward": "🔻 Easing bias in effect into December 10, where TradingEconomics carries 0.00%. CPI m/m Wednesday at 09:30 is forecast at minus 0.3% against plus 0.2%, which pins the SNB and leaves nothing to buy the franc for. What invalidates it is a fresh Hormuz escalation or an equity reversal that puts the haven bid straight back."
+      "tag": "Weakest profile and the funding leg by yield, though today it is quiet rather than falling",
+      "drivers": "The policy rate is 0.00% with core inflation at 0.5% and wage growth down to 0.4%, and Wednesday's CPI is forecast at minus 0.2% m/m; today it is within 0.07% of everything except the Aussie, and over four weeks USD/CHF has fallen 2.70%, so the franc gained on the dollar.",
+      "forward": "🔻 Easing bias in effect into December 10, where TradingEconomics carries 0.00%. The yield gap does the work - 0.00% against 4.85% - and Wednesday's negative CPI print pins the SNB with nothing left to buy the franc for. Correcting yesterday's file, it is not losing to six of seven today, so express the short against the high-yielders where it is actually moving: AUD/CHF. A fresh Hormuz escalation or an equity reversal puts the haven bid straight back."
     }
   ],
   "symbols": [
     {
       "sym": "EUR/USD",
-      "bias": "SHORT",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 1.09167 and down 0.18%, a 4.95% US ten-year and a 22-month-high dollar outweigh a euro that has two more ECB hikes priced to April 2027.",
-      "risk": "Euro-area flash core Tuesday at 12:00 is forecast UP to 2.6%; a firm core plus a soft US payroll on Friday takes this back through 1.0900."
+      "why": "At 1.08873 and up 0.05%, both central banks hike next and neither gap is widening: the pair is up 2.68% over four weeks while the dollar index lost 2.60%, so the short that looked obvious has been wrong.",
+      "risk": "The 12:00 flash decides it - headline down to 3.8% with core up to 2.6% keeps the range, both legs soft breaks it lower."
     },
     {
       "sym": "GBP/USD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 1.30876 and down 0.07%, with no UK data of any colour this week there is nothing to trade sterling against the dollar on.",
-      "risk": "Friday's payrolls are the only catalyst either side; a sub-50K print breaks the range higher."
+      "why": "At 1.30487 and up 0.06%, a unanimous 9-0 Bank of England hike meets a near-certain Fed rise, so two hawks cancel; the pair is up 2.67% over four weeks on dollar softness rather than sterling strength.",
+      "risk": "Friday's US payrolls at 94K forecast is the only scheduled mover - there is no UK data at all this week."
     },
     {
       "sym": "USD/JPY",
-      "bias": "RANGE",
-      "conv": "LOW-MED",
-      "why": "At 159.522 and barely changed, both legs are now hiking: December is 94% to 99.9% priced for the Fed and about 80% for the BoJ on December 18.",
-      "risk": "The 160 cap has not closed above since September 1 and nothing has traded above 160.50 since the July 31 intervention; a 50 basis point Fed tail is what tests it."
+      "bias": "LONG",
+      "conv": "MEDIUM",
+      "why": "At 159.812 and up 0.11%, the Ueda bid faded in one session and the 4.00% against 1.25% carry reasserted itself; the pair is up 1.18% over four weeks despite swaps near 80% for a December 18 hike.",
+      "risk": "The 160 area is where intervention talk starts, and a hawkish BoJ on December 18 against a soft payroll print on Friday squeezes it."
     },
     {
       "sym": "USD/CAD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 1.42557 and unchanged on the day, the GDP miss at 15:30 moved nothing while the dollar index gained about 0.2% in the same hour, so the loonie quietly outperformed and the range holds.",
-      "risk": "Friday at 15:30 puts the Canadian and US labour reports in the same minute, so the next move out of this range is a double binary."
+      "why": "At 1.42664 and down 0.08%, both banks hike within days of each other, Canadian annual growth has just been revised up to 1.6% and crude is up a second day, so the pair has fallen 2.00% over four weeks.",
+      "risk": "Friday at 15:30 brings both labour reports at once - US payrolls and the Canadian survey - which is the only thing that resolves it."
     },
     {
       "sym": "AUD/USD",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "At 0.66365 and down 0.18% today but up 3.28% over the month, the highest inflation of the eight at 4.9% and a 4.85% cash rate still out-carry the dollar.",
-      "risk": "Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, against a 46.1 composite PMI; a miss and the carry case stops being enough."
+      "conv": "MEDIUM",
+      "why": "At 0.66354 and up 0.38%, the Aussie carries the highest inflation at 4.9% and the highest policy rate at 4.85% of the eight, and the pair is up 5.20% over four weeks as the dollar index lost 2.60%.",
+      "risk": "Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, is the weak leg, with unemployment already a four-year high and a December 8 hold priced."
     },
     {
       "sym": "NZD/USD",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 0.54512 and the day's weakest at minus 0.27%, the kiwi has the worst labour market here at 5.7%, the lowest wage growth at 2.0% and inflation that fell to 3.7%.",
-      "risk": "A December 9 hike is still 75% to 85% priced and this bank held 4-3 against 90% in October - it surprises both ways."
+      "conv": "LOW-MED",
+      "why": "At 0.54338 and up 0.07%, the kiwi has the worst unemployment at 5.7% and the lowest wage growth at 2.0% here, and falling crude keeps undercutting the Bank's own 4.4% December-quarter forecast.",
+      "risk": "The pair is up 3.23% over four weeks against the short, and a hawkish Monetary Policy Statement on December 9 that looks through oil breaks it."
     },
     {
       "sym": "USD/CHF",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "At 0.83795 and up 0.22%, a hiking Fed against an SNB pinned at zero with CPI forecast at minus 0.3% Wednesday is the cleanest rate-differential trade here.",
-      "risk": "A fresh Hormuz escalation restores the franc's haven bid; Friday's payrolls are the dollar-side risk."
+      "conv": "LOW-MED",
+      "why": "At 0.84091 and down 0.02%, the 4.00% against 0.00% yield gap and Wednesday's negative Swiss CPI are the case, but the pair has fallen 2.70% over four weeks, so the franc has been gaining on the dollar.",
+      "risk": "This is the wrong leg for a franc short while the dollar index is down on the month - AUD/CHF is the one that is moving."
     },
     {
       "sym": "EUR/JPY",
-      "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 174.197 and down 0.17%, Ueda's commitment to keep hiking lands against a euro whose pace is in question at 09:29 and again Tuesday at 12:00.",
-      "risk": "A firm euro-area core on Tuesday with a soft German print today gives the euro leg back; the cross is still up on the month."
+      "bias": "RANGE",
+      "conv": "LOW-MED",
+      "why": "At 174.028 and up 0.19%, two hawkish banks face each other: the euro has the highest headline inflation at 4.0% and the yen the fastest wage growth at 4.6%, and the cross is up 1.51% over four weeks.",
+      "risk": "The 12:00 euro flash and the December 18 BoJ pull in opposite directions; a soft euro core with a hawkish BoJ turns this into a short."
     },
     {
       "sym": "EUR/AUD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "At 1.64338 and down 0.10%, the Aussie keeps the higher inflation at 4.9% and the higher policy rate at 4.85%, and the cross has fallen about 4% over the month.",
-      "risk": "Australian Q3 GDP Wednesday at 02:30 is the weak leg; a euro-area core beat on Tuesday adds to the squeeze."
+      "why": "At 1.64078 and down 0.32%, the Aussie keeps the higher inflation at 4.9% against 4.0% and the higher policy rate at 4.85% against 2.50%, and the cross has fallen 2.64% over four weeks with the trend intact.",
+      "risk": "Australian Q3 GDP Wednesday at 02:30 is the weak leg, and a firm euro core at 12:00 today squeezes the position."
     },
     {
       "sym": "EUR/NZD",
       "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "At 2.00200 and up 0.03%, the kiwi drops to minus one as oil's first monthly loss since June removes the fuel-driven inflation path the RBNZ's own forecast rests on.",
-      "risk": "A hawkish Monetary Policy Statement on December 9 that looks through oil, against a euro facing a soft German CPI print today."
+      "why": "At 2.00342 and down 0.03%, the euro has a near-unanimous December 17 hike against a kiwi whose own inflation forecast rests on fuel that keeps falling, with 5.7% unemployment and 2.0% wage growth behind it.",
+      "risk": "The cross is down 0.58% over four weeks against the long, and a hawkish December 9 statement with a soft euro flash reverses it."
     },
     {
       "sym": "EUR/GBP",
-      "bias": "RANGE",
+      "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "At 0.83451 and down 0.06%, both sit at zero: sterling has no data at all this week and the euro's question is pace, not direction.",
-      "risk": "Euro-area flash core Tuesday at 12:00 is the only thing that can break it before the two December 17 decisions."
+      "why": "At 0.83451 and up 0.01%, the corrected unanimous 9-0 Bank of England vote plus UK growth accelerating to 1.9% now outrank the euro's pace question, though the cross has moved 0.01% in a whole month.",
+      "risk": "A firm euro core at 12:00 kills the only new argument, and both banks decide on the same day, December 17."
     },
     {
       "sym": "EUR/CAD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 1.55272 and down about 0.3% since this morning, Canada's GDP miss did not hurt the loonie while the euro slipped against the dollar, so the fall is the euro leg rather than a Canadian bid.",
-      "risk": "Tuesday's euro-area flash inflation is the euro's own binary and would reverse this within a session if the core runs hot."
+      "why": "At 1.55276 and down 0.05%, both hike next and both have soft spots: the euro's pace lands at 12:00 while Canadian annual growth was just revised up to 1.6% with crude up a second day.",
+      "risk": "The euro flash today and the Canadian labour survey Friday at 15:30 are the two legs; neither is resolved before then."
     },
     {
       "sym": "EUR/CHF",
-      "bias": "RANGE",
+      "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "At 0.91451 and up 0.01%, I am dropping the franc long here: the haven bid is unwinding, but one risk-on session does not reverse a cross that is down 2.05% over the month.",
-      "risk": "Swiss CPI Wednesday at 09:30 forecast at minus 0.3% argues higher, a soft euro-area core on Tuesday argues lower - wait for both."
+      "why": "At 0.91589 and up 0.05%, the 2.50% against 0.00% yield gap and Wednesday's negative Swiss CPI favour the euro, but the cross has gained 0.02% in four weeks - effectively pinned.",
+      "risk": "The SNB's readiness to intervene caps it in both directions, which is exactly why this is the weak way to short the franc."
     },
     {
       "sym": "GBP/JPY",
-      "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 208.738 and down 0.11%, the yen has the clearer hiking path and sterling has no catalyst this week at all.",
-      "risk": "The cross is still up 1.60% over the month; a BoJ that blinks on December 18 unwinds this quickly."
+      "bias": "LONG",
+      "conv": "MEDIUM",
+      "why": "At 208.501 and up 0.16%, a unanimous 9-0 hike and 4.00% Bank Rate meet a yen whose hawkish case keeps losing to a 1.25% rate, and the cross is up 1.53% over four weeks.",
+      "risk": "A December 18 BoJ hike with hawkish guidance is the clean reversal, and sterling has no data this week to defend the long."
     },
     {
       "sym": "GBP/AUD",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 1.96955 and down 0.02%, the Aussie carries 4.85% against 4.00% with higher inflation, and the cross is down about 4% over the month.",
-      "risk": "Australian Q3 GDP Wednesday at 02:30 is the single leg that can turn it; sterling has nothing to offer either way."
+      "conv": "LOW-MED",
+      "why": "At 1.96598 and down 0.35%, the Aussie still carries higher inflation at 4.9% and a higher rate at 4.85%, and the cross has fallen 2.64% over four weeks - but both banks are now hawkish after the 9-0 vote.",
+      "risk": "The corrected unanimous Bank of England vote narrows the gap, so an Australian GDP miss Wednesday at 02:30 flips this quickly."
     },
     {
       "sym": "GBP/NZD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 2.39972 and up 0.15%, sterling at 4.00% with 3.6% inflation against a kiwi that just dropped to minus one on a falling inflation path is a clean pairing of a zero against a minus one.",
-      "risk": "The RBNZ delivers on December 9 and talks hawkishly about the 4.4% Q4 forecast; sterling has no support of its own."
+      "why": "At 2.40090 and down 0.03%, this is the widest fundamental spread on the board: a unanimous 9-0 hike with 1.9% growth and 4.6% unemployment against 5.7% unemployment, 2.0% wage growth and falling inflation.",
+      "risk": "The cross is down 0.67% over four weeks against the long, and a hawkish December 9 Monetary Policy Statement is the one event that resets it."
     },
     {
       "sym": "GBP/CAD",
-      "bias": "RANGE",
-      "conv": "LOW",
-      "why": "At 1.85883 and down about 0.4% since this morning, the Canadian contraction I said would turn this into a sterling long did arrive and the loonie held anyway, so that leg broke the other way.",
-      "risk": "With no UK data of any colour this week, sterling moves only on the dollar, which keeps this a range rather than a trend."
+      "bias": "LONG",
+      "conv": "LOW-MED",
+      "why": "At 1.86177 and unchanged, the 9-0 vote and accelerating 1.9% UK growth sit against a loonie that still needs Friday's jobs to confirm December 9, though crude up a second day supports it.",
+      "risk": "The cross is down 0.71% over four weeks, and a firm Canadian labour survey Friday at 15:30 with oil holding gains reverses it."
     },
     {
       "sym": "GBP/CHF",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "At 1.09679 and up 0.16% today and 3.14% over the month, sterling at 4.00% against a franc pinned at zero with CPI forecast negative Wednesday is a clean rate trade with the trend.",
-      "risk": "A Hormuz escalation or an equity reversal puts the haven bid back into the franc; sterling has no data to defend itself with."
+      "conv": "LOW-MED",
+      "why": "At 1.09772 and up 0.07%, 4.00% against 0.00% is the second-widest yield gap here and Wednesday's Swiss CPI is forecast negative, but the cross has gained 0.004% in four weeks.",
+      "risk": "The SNB's intervention shadow has pinned this all month, so AUD/CHF is the better expression of the same view."
     },
     {
       "sym": "AUD/JPY",
       "bias": "LONG",
-      "conv": "LOW",
-      "why": "At 105.846 and down 0.21% today though up 4.05% over the month, the carry still favours the Aussie but the yen leg has genuinely improved after Ueda.",
-      "risk": "Two hiking central banks now face each other; Australian GDP Wednesday and a BoJ hike on December 18 would both push the same way, against the position."
+      "conv": "MEDIUM",
+      "why": "At 106.030 and up 0.51%, this is the day's biggest mover and the widest carry on the board at 4.85% against 1.25%; it is up 4.08% over four weeks and the Ueda bid against it lasted one session.",
+      "risk": "A December 18 BoJ hike is about 80% priced and Australian Q3 GDP lands Wednesday at 02:30 - two dated events against a crowded carry trade."
     },
     {
       "sym": "AUD/NZD",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "At 1.21786 and up 0.08% today and about 6.5% over the month, this is the widest macro gap on the board: 4.9% inflation and 4.85% against falling inflation, 5.7% unemployment and 2.0% wage growth.",
-      "risk": "The two banks meet a day apart; a dovish RBA on December 8 followed by a hawkish RBNZ on December 9 is the one sequence that hurts."
+      "conv": "HIGH",
+      "why": "At 1.22085 and up 0.21%, this is the cleanest macro divergence here: 4.9% inflation against 3.7%, a 4.85% rate against 2.75%, and rising Australian prices against the worst unemployment and lowest wages of the eight.",
+      "risk": "The two decisions land a day apart - the RBA on December 8 with a hold priced, the RBNZ on December 9 with a hike priced - which is the one window that can compress it."
     },
     {
       "sym": "AUD/CAD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 0.94117, the Canadian leg delivered with September GDP at minus 0.3% against minus 0.1%, and the Aussie still out-carries the loonie by 235 basis points; today's slide is broad dollar strength, not the thesis.",
-      "risk": "October is already estimated at plus 0.2% and Friday's labour force survey is forecast at plus 20.3K, which would put December 9 beyond doubt and squeeze this."
+      "why": "At 0.94590 and up 0.22%, Australian inflation at 4.9% and a 4.85% rate outrank Canadian inflation at 3.1% with core at 2.0% and a 2.50% rate; the cross is up 3.38% over four weeks.",
+      "risk": "Crude up a second day on Hormuz headlines supports the loonie, and Friday's Canadian labour survey at 15:30 confirms or kills December 9."
     },
     {
       "sym": "AUD/CHF",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "At 0.55632 and up 0.08% today and 5.63% over the month, the strongest currency against the weakest: 4.85% and 4.9% inflation against zero and a negative CPI forecast.",
-      "risk": "Bullock Tuesday at 10:15 and Australian GDP Wednesday are the live legs; a haven shock would hit both sides at once."
+      "conv": "HIGH",
+      "why": "At 0.55784 and up 0.34%, this is the widest yield gap on the board at 4.85% against 0.00% and the franc leg that is actually moving; the cross is up 2.66% over four weeks and Swiss CPI is forecast negative Wednesday.",
+      "risk": "An equity reversal or a fresh Hormuz escalation puts the haven bid straight back into the franc, and Australian GDP lands Wednesday at 02:30."
     },
     {
       "sym": "NZD/JPY",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 87.00 and the day's biggest yen-cross faller at minus 0.24%, down 2.49% over the month: the weakest macro profile here against the clearest hiking path.",
-      "risk": "A hawkish RBNZ statement on December 9 against a BoJ that disappoints on December 18 is the double that unwinds it."
+      "conv": "LOW-MED",
+      "why": "At 86.840 and up 0.19%, the kiwi has the weakest labour market here at 5.7% unemployment against a yen with the fastest wage growth at 4.6% and a December 18 hike near 80% priced.",
+      "risk": "The cross is up 2.08% over four weeks against the short because carry keeps beating policy, so size it small until the BoJ actually moves."
     },
     {
       "sym": "NZD/CAD",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 0.77359, the loonie leg I worried about held through its own contraction while the kiwi was the day's weakest again, so both legs of the short now work rather than one.",
-      "risk": "A soft Canadian labour force survey Friday at 15:30 would take the December hike off the table and level the two legs out."
+      "conv": "LOW-MED",
+      "why": "At 0.77475 and down 0.07%, Canadian annual growth was just revised up to 1.6% with crude up a second day, against a kiwi whose fuel-driven inflation forecast keeps being undercut; the cross is down 1.35% over four weeks.",
+      "risk": "Both banks decide on December 9, and a hawkish Monetary Policy Statement against a soft Canadian jobs print on Friday reverses it."
     },
     {
       "sym": "NZD/CHF",
       "bias": "LONG",
       "conv": "LOW",
-      "why": "At about 0.45703, the only pair where the franc held its ground overnight, because the kiwi was the one currency weaker than it.",
-      "risk": "Two weak currencies against each other with a zero policy rate on one side; Swiss CPI Wednesday is the only clear edge and it is small."
+      "why": "At 0.45688 and up 0.03%, this is a weak currency against a weaker one: the 2.75% against 0.00% yield gap is the only argument, and the cross has gained 0.63% over four weeks.",
+      "risk": "Two minus-scored currencies make this low conviction by construction; Swiss CPI Wednesday and the RBNZ on December 9 can move it either way."
     },
     {
       "sym": "CAD/JPY",
-      "bias": "SHORT",
-      "conv": "LOW",
-      "why": "At 111.896 and unchanged, both legs held - the yen on Ueda's commitment to keep hiking and the loonie through a GDP miss - which leaves the yen's policy bid as the only edge here.",
-      "risk": "The loonie's resilience caps this: a Canadian jobs beat Friday makes the weaker leg the stronger one and the short has nothing left."
+      "bias": "RANGE",
+      "conv": "LOW-MED",
+      "why": "At 112.085 and up 0.25%, both banks have hikes priced within days - Canada on December 9 at about 83%, Japan on December 18 near 80% - and the cross is up only 0.74% over four weeks.",
+      "risk": "Friday's Canadian labour survey and the December 18 BoJ are the two legs, and crude is the tiebreaker while Hormuz headlines persist."
     },
     {
       "sym": "CAD/CHF",
       "bias": "LONG",
-      "conv": "HIGH",
-      "why": "At 0.58918 and up about 0.2% since this morning, the named risk to the long leg resolved harmlessly - Canada printed its worst month in four years and the loonie did not fall - while the franc stays the weakest currency on the board at zero rates.",
-      "risk": "Swiss CPI on Wednesday is forecast negative, but a firm print would put a haven premium back into the franc just as this trade is extended on the month."
+      "conv": "MEDIUM",
+      "why": "At 0.58951 and up 0.06%, this stays the cleanest way to hold the loonie: a 2.50% rate with a hike about 83% priced and annual growth revised up to 1.6%, against a 0.00% rate and negative CPI forecast Wednesday.",
+      "risk": "Friday's Canadian labour survey at 15:30 is the whole thesis, and an equity reversal restores the franc's haven bid."
     },
     {
       "sym": "CHF/JPY",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 190.462 and down 0.19%, this is the best-aligned trade on the board: the weakest currency here against the one with the clearest hiking path.",
-      "risk": "Both legs are haven-sensitive, so a sharp equity reversal or a Hormuz escalation squeezes it from both ends at once."
+      "conv": "LOW-MED",
+      "why": "At 190.047 and up 0.15%, the 0.00% against 1.25% gap and the BoJ's hawkish turn argue for it, but this was yesterday's best-aligned trade and it is up 1.48% over four weeks - it has simply not worked, so it is cut.",
+      "risk": "Both are low-yielders, so carry flows dominate the policy story; only a December 18 BoJ hike with hawkish guidance makes it pay."
     },
     {
       "sym": "DXY",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 104.135 and up 0.12%, still a 22-month high on a 4.95% ten-year, but 57.6% of the index is a euro with two more ECB hikes priced to April 2027.",
-      "risk": "The index is the wrong wrapper for this dollar view; a firm euro-area core Tuesday caps it even if the dollar keeps winning elsewhere."
+      "why": "At 104.389 and down 0.03%, a near-certain December hike has not stopped the index losing 2.60% over four weeks, because its 57.6% euro weight faces an ECB hiking on December 17 and its 13.6% yen weight a BoJ hiking on December 18.",
+      "risk": "Friday's payrolls at 94K forecast is the only scheduled mover; a print above 150K prices the January follow-up and breaks the range up."
     },
     {
       "sym": "JPYBASKET",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "The yen is the strongest currency this morning but the verdict stays mixed, because it is still up 4.05% against the Aussie over the month - so the basket is a range, not yet a long.",
-      "risk": "This is the opposite ticket to the XXX/JPY shorts; a December 18 hike confirmed turns it long, a BoJ that blinks turns it short."
+      "why": "The yen is mixed at zero after the Ueda bid reversed in a single session, so the basket ranges; it rises when the yen strengthens, and today every cross went the other way.",
+      "risk": "A December 18 BoJ hike turns this long and every XXX/JPY short, while a risk-on extension keeps the carry trade grinding it lower."
     },
     {
       "sym": "GER40",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 25,620.3 and up 0.69%, the dominant leg is energy costs: Brent about 20% lower on the month feeds straight into German industry, and the AI rebound is lifting the tape.",
-      "risk": "The offsetting leg is gas, now 85.8291 euros with storage at 66% against 76.4% a year ago and cold to about December 10; a hawkish ECB on December 17 is the other headwind."
+      "why": "At 25,488 and up 0.45%, the dominating leg is the ECB: Brent falling 12.25% over the month should have been a tailwind, yet the index is down 1.90% because a December 17 hike and gas up 204% over the year outweigh it.",
+      "risk": "A soft euro flash at 12:00 that questions the hike is the clean upside; colder weather with storage at 68% against a five-year average of 86% is the downside."
     },
     {
       "sym": "EU50",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 6,137.2 and up 0.79%, outperforming Germany again - and the dominant leg has improved on its own evidence: about two more ECB hikes priced to April 2027 means a steeper curve and wider margins for its heaviest sector, the banks.",
-      "risk": "French political risk through the 2027 election, with all three major agencies on negative outlook, is the leg the DAX does not carry; a soft euro-area core Tuesday takes the curve leg away."
+      "why": "At 6,120 and up 0.29%, banks are its heaviest sector and the dominating leg, which is why it is down only 0.91% over the month against the DAX's 1.90% - a rising curve and a December 17 hike help that weight while hurting the rest.",
+      "risk": "It should keep outperforming GER40 while the ECB stays hawkish, but French and Italian political risk is a drag the DAX does not carry."
     },
     {
       "sym": "XAU/USD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 3,663.05 and extending a second day of gains, the second leg of my short has gone: the equity rally has stopped the forced metal selling that drove gold to a 15-month low of 3,426.35 on Wednesday.",
-      "risk": "The first leg is intact - a 22-month-high dollar, a 4.95% ten-year and a hiking Fed - so this is a loss of edge, not a turn; Friday's payrolls decide which leg wins."
+      "why": "At 3,630.68 and up only 0.10%, a Fed hiking next week with a January follow-up at 66% and a ten-year near 4.95% cap it, but the forced selling that drove it to a 15-month low last week has stopped; it is still down 8.01% on the month.",
+      "risk": "A sub-50K payroll print on Friday takes the January hike out and breaks it higher; a firm print with real rates rising returns it to a short."
     },
     {
       "sym": "XAG/USD",
       "bias": "LONG",
-      "conv": "LOW",
-      "why": "At 44.335 and extending gains with gold, silver keeps the industrial leg that the AI rebound now helps rather than hurts, which is what separates it from gold here.",
-      "risk": "A 4.95% ten-year and a 22-month-high dollar cap both metals, and silver falls faster than gold if the AI bid reverses."
+      "conv": "LOW-MED",
+      "why": "At 43.58 and up 1.41%, silver is outrunning gold fourteen to one because the AI rebound has revived its industrial leg - that decoupling is the trade, even with silver down 13.96% over the month.",
+      "risk": "The industrial leg is the whole case, so a renewed AI selloff collapses it; rising real rates into Friday's payrolls hit it alongside gold."
     },
     {
       "sym": "XCU/USD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 5.5454 a pound, bouncing over 3% off an eleven-month low of 11,682 dollars a tonne set on November 26 - the driver is the AI capex rebound, not the Chinese squeeze I credited yesterday.",
-      "risk": "Analysts covering the bounce call it short covering, and copper fell 17% to 18% in November on a strong dollar and rate expectations that have not changed; tie the position to the AUD leg, not the inventory story."
+      "why": "At 5.51 a pound and up 0.83%, the dominating fact is still a 15.84% monthly fall to an eleven-month low, and the bounce off it is being called short covering rather than fresh demand; a firm Aussie is consistent with it.",
+      "risk": "Chinese PMIs and AI data-centre capex headlines are the swing factor, and the tie to AUD breaks if Australian GDP misses Wednesday at 02:30."
     },
     {
       "sym": "USOIL",
-      "bias": "SHORT",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 84.3127 and up on the day but closing November about 20% lower, OPEC+ rolled January quotas over, published no 2027 quotas and took no decision on extending cuts, while the IEA sees a surplus as early as this quarter.",
-      "risk": "The mine campaign is live - a third tanker was hit near Ghanam Island today and Lloyd's List counts over 50 attacks across October and November - so headline risk is daily and two-sided."
+      "why": "At 83.71 and up 1.59%, fresh reports of intensified Iranian strikes on tankers are being paid again, but the surplus is unchanged and OPEC+ deferred the 2027 baselines to June, leaving it down 13.21% over the month.",
+      "risk": "A strike on Gulf energy infrastructure rather than shipping gaps it higher; otherwise the surplus caps it, and a soft CAD read would break the alignment."
     }
   ],
   "macro": {
@@ -518,7 +513,7 @@
       "growth": {
         "value": "4.3%",
         "trend": "rising",
-        "note": "Q3 q/q annualised; annual rate 2.3%",
+        "note": "Q3 q/q annualised, beat 3.5%; annual 2.3%",
         "hist": [
           2.7,
           2.1,
@@ -531,7 +526,7 @@
       "unemployment": {
         "value": "4.1%",
         "trend": "falling",
-        "note": "Oct rate, down from 4.2%",
+        "note": "Oct rate, beat 4.2% forecast",
         "hist": [
           4.3,
           4.2,
@@ -544,7 +539,7 @@
       "jobs": {
         "value": "+165k",
         "trend": "rising",
-        "note": "Oct NFP; Nov fc +92k, due Dec 4",
+        "note": "Oct NFP vs 65k fc; Nov fc +94k, due Dec 4",
         "hist": [
           129,
           20,
@@ -557,7 +552,7 @@
       "rates": {
         "value": "4.00%",
         "trend": "stable",
-        "note": "Upper bound of 3.75-4.00%; Dec 9 94-99.9%",
+        "note": "Upper bound of 3.75-4.00%; Dec 9 near certain",
         "hist": [
           3.5,
           3.75,
@@ -572,7 +567,7 @@
       "inflation": {
         "value": "4.0%",
         "trend": "rising",
-        "note": "Oct y/y; core 2.6%, Nov flash fc 3.8% Tuesday",
+        "note": "Oct y/y, highest here; Nov flash fc 3.8% at 12:00",
         "hist": [
           2.8,
           2.9,
@@ -585,7 +580,7 @@
       "growth": {
         "value": "1.3%",
         "trend": "rising",
-        "note": "Q3 annual, revised up from 1.2%",
+        "note": "Q3 annual; 0.4% q/q",
         "hist": [
           1,
           0.9,
@@ -624,7 +619,7 @@
       "rates": {
         "value": "2.50%",
         "trend": "rising",
-        "note": "Deposit facility; Dec 17 to 2.75%, all 71 polled agree",
+        "note": "Deposit facility; refi 2.65%, Dec 17 to 2.75%",
         "hist": [
           2,
           2,
@@ -652,7 +647,7 @@
       "growth": {
         "value": "1.9%",
         "trend": "rising",
-        "note": "Q3 annual, up from 1.4%",
+        "note": "Q3 annual, up from 1.4%; 0.7% q/q",
         "hist": [
           0.8,
           1.1,
@@ -691,7 +686,7 @@
       "rates": {
         "value": "4.00%",
         "trend": "rising",
-        "note": "Nov 5 hike, 8-1 vote; Dec 17 about 80%",
+        "note": "Nov 5 hike, unanimous 9-0; Dec 17 about 80%",
         "hist": [
           3.75,
           3.75,
@@ -758,7 +753,7 @@
       "rates": {
         "value": "1.25%",
         "trend": "rising",
-        "note": "Dec 18 fc 1.50%, about 80% in swaps after Ueda",
+        "note": "Dec 18 fc 1.50%, about 80% in swaps",
         "hist": [
           0.5,
           0.75,
@@ -773,7 +768,7 @@
       "inflation": {
         "value": "4.9%",
         "trend": "rising",
-        "note": "Oct y/y, highest of the eight; trimmed mean 3.8%",
+        "note": "Oct y/y vs 4.7% fc, highest here; trimmed 3.8%",
         "hist": [
           4,
           3.8,
@@ -786,7 +781,7 @@
       "growth": {
         "value": "2.1%",
         "trend": "falling",
-        "note": "Q2 annual; Q3 GDP Wed fc 0.5% q/q, PMI 46.1",
+        "note": "Annual; Q3 GDP Wed fc 0.5% q/q, PMI 46.1",
         "hist": [
           2.1,
           2.2,
@@ -825,7 +820,7 @@
       "rates": {
         "value": "4.85%",
         "trend": "rising",
-        "note": "Nov 3 hike; Dec 8 fc 4.85%, no change priced",
+        "note": "Nov 3 hike on a 6-3 vote; Dec 8 hold priced",
         "hist": [
           4.35,
           4.35,
@@ -853,7 +848,7 @@
       "growth": {
         "value": "2.6%",
         "trend": "rising",
-        "note": "Q2 annual, up from 1.7%",
+        "note": "Annual, up from 1.7%; 0.2% q/q",
         "hist": [
           0.3,
           1.3,
@@ -907,7 +902,7 @@
       "inflation": {
         "value": "3.1%",
         "trend": "stable",
-        "note": "Oct y/y; core 2.0%, trimmed 1.8%",
+        "note": "Oct y/y; median core 2.0%, trimmed 1.8%",
         "hist": [
           3.2,
           2.8,
@@ -918,16 +913,16 @@
         ]
       },
       "growth": {
-        "value": "1.1%",
+        "value": "1.6%",
         "trend": "rising",
-        "note": "Q3 annual 1.1%, +0.5% q/q; Sept m/m -0.3%, Oct flash +0.2%",
+        "note": "Annual, revised up from 1.4%; Q3 +0.5% q/q",
         "hist": [
-          1.7,
           1.4,
           0.9,
           0.6,
           0.1,
-          1.1
+          1.1,
+          1.6
         ]
       },
       "unemployment": {
@@ -946,7 +941,7 @@
       "jobs": {
         "value": "-4.7k",
         "trend": "falling",
-        "note": "Oct employment; Nov LFS Friday, fc +20.3k",
+        "note": "Oct employment; Nov LFS Friday, fc +19.2k",
         "hist": [
           -17.7,
           18,
@@ -959,7 +954,7 @@
       "rates": {
         "value": "2.50%",
         "trend": "rising",
-        "note": "Oct 28 hike; Dec 9 priced 79-85%",
+        "note": "Oct 28 hike; Dec 9 about 83% priced",
         "hist": [
           2.25,
           2.25,
@@ -974,7 +969,7 @@
       "inflation": {
         "value": "1.5%",
         "trend": "rising",
-        "note": "Oct y/y; core only 0.5%, CPI m/m Wed fc -0.3%",
+        "note": "Oct y/y; core only 0.5%, CPI m/m Wed fc -0.2%",
         "hist": [
           0.6,
           0.5,
@@ -985,16 +980,16 @@
         ]
       },
       "growth": {
-        "value": "2.3%",
+        "value": "2.5%",
         "trend": "rising",
-        "note": "Q2 annual; Q3 GDP today fc 0.2% q/q",
+        "note": "Annual, up from 2.0%; Q3 0.2% q/q",
         "hist": [
-          1.6,
           1.4,
           1.2,
           0.8,
           0.4,
-          2.3
+          2.3,
+          2.5
         ]
       },
       "unemployment": {
@@ -1013,7 +1008,7 @@
       "jobs": {
         "value": "+0.5%",
         "trend": "rising",
-        "note": "Q2 employment q/q; wage growth down to 0.4%",
+        "note": "Employment q/q; wage growth down to 0.4%",
         "hist": [
           0.2,
           0.2,
@@ -1044,268 +1039,188 @@
       "impact": "high",
       "event": "Japan: BoJ Governor Ueda speaks",
       "when": "2026-11-30T01:05:00Z",
-      "note": "Delivered at 03:05: the Bank will continue to raise the policy rate, decisions come at each meeting including the next, and price risks are now two-sided. Swaps moved to about 80% for December 18."
-    },
-    {
-      "date": "2026-11-30",
-      "impact": "med",
-      "event": "Germany: preliminary CPI m/m",
-      "when": "2026-11-30T07:29:00Z",
-      "note": "Forecast minus 0.3% against minus 0.2%. The first half of the euro's pace question before Tuesday's flash."
-    },
-    {
-      "date": "2026-11-30",
-      "impact": "med",
-      "event": "Switzerland: Q3 GDP q/q and the KOF barometer",
-      "when": "2026-11-30T08:00:00Z",
-      "note": "GDP forecast 0.2% q/q and KOF 107.9 against 107.6. Secondary to Wednesday's CPI for the franc."
+      "note": "Delivered at 03:05: the Bank will continue raising the policy rate, decisions come at each meeting including the next, and price risks are now two-sided. Swaps moved to about 80% for December 18, though the yen has already given the move back."
     },
     {
       "date": "2026-11-30",
       "impact": "high",
       "event": "Canada: GDP m/m",
       "when": "2026-11-30T13:30:00Z",
-      "note": "Minus 0.3% against minus 0.1% forecast, the largest monthly contraction since December 2022. The same release put Q3 at plus 0.5% quarter on quarter and already estimates October at plus 0.2%, and September's drop is oil sands and refinery maintenance.",
-      "result": [
-        {
-          "title": "GDP m/m",
-          "actual": "-0.3%",
-          "forecast": "-0.1%",
-          "previous": "0.0%",
-          "cmp": "▼ below"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "impact": "med",
-      "event": "Euro area: Lagarde speaks (twice)",
-      "when": "2026-11-30T14:30:00Z",
-      "note": "At 16:30 and again at 18:30, with three more appearances this week. The pace of hikes after December 17 is the live question."
-    },
-    {
-      "date": "2026-11-30",
-      "impact": "low",
-      "event": "United States: Chicago PMI",
-      "when": "2026-11-30T14:45:00Z",
-      "note": "Forecast 54.2 against 55.3. The only US release today, and month-end."
+      "note": "Minus 0.3% against a minus 0.1% forecast, the worst month since December 2022, but the same release put Q3 at plus 0.5% q/q and estimated October at plus 0.2%. TradingEconomics has since revised annual growth up to 1.6%."
     },
     {
       "date": "2026-12-01",
       "impact": "high",
       "event": "Australia: RBA Governor Bullock speaks",
       "when": "2026-12-01T08:15:00Z",
-      "note": "A week before a December 8 meeting where the market prices no change at all, against the highest inflation of the eight and a 46.1 composite PMI."
+      "note": "A fireside chat at the Australian Business Economists dinner at 10:15, a week before the December 8 decision where a hold is priced. She has said inflation risks remain tilted to the upside, naming oil, AI-driven investment demand and expectations becoming embedded."
     },
     {
       "date": "2026-12-01",
       "impact": "med",
-      "event": "Euro area: flash CPI and core",
+      "event": "Euro area: November flash CPI estimate",
       "when": "2026-12-01T10:00:00Z",
-      "note": "Headline forecast down to 3.8% from 4.0% but core forecast UP to 2.6% from 2.5%. The core line is the trade."
+      "note": "Headline forecast down to 3.8% from 4.0% with core up to 2.6% from 2.5%, at 12:00. France has printed 3.2% provisionally and Spain 4.1%. This settles the pace of the December 17 hike, not its direction."
     },
     {
       "date": "2026-12-01",
       "impact": "med",
-      "event": "United States: ISM manufacturing and JOLTS",
+      "event": "US: ISM manufacturing PMI and JOLTS openings",
       "when": "2026-12-01T15:00:00Z",
-      "note": "ISM forecast 55.2 against 55.5 and openings 7.49M against 7.52M, with Bowman speaking at the same time."
+      "note": "At 17:00, the PMI forecast at 55.0 against 55.5 and openings at 7.44M against 7.52M - both softer, and the first read on whether the strong Q3 is carrying into December ahead of Friday's payrolls."
     },
     {
       "date": "2026-12-02",
       "impact": "high",
-      "event": "Australia: GDP q/q",
+      "event": "Australia: Q3 GDP q/q",
       "when": "2026-12-02T00:30:00Z",
-      "note": "Forecast 0.5% against 0.4%. The activity hole in the Aussie's case - a miss is what makes plus two wrong."
+      "note": "Forecast 0.5% against 0.4%, at 02:30. The weak leg of the Aussie thesis: annual growth has already slipped to 2.1% and the composite PMI is 46.1, so a miss is what takes the strongest currency on the board down from plus two."
     },
     {
       "date": "2026-12-02",
       "impact": "high",
       "event": "Switzerland: CPI m/m",
       "when": "2026-12-02T07:30:00Z",
-      "note": "Forecast minus 0.3% against plus 0.2% - outright negative on a currency with a zero policy rate, 0.5% core and 0.4% wage growth."
+      "note": "Forecast minus 0.2% against plus 0.2%, at 09:30. An outright negative print with core at 0.5% and wage growth at 0.4% pins the SNB at zero on December 10 and leaves nothing to buy the franc for."
     },
     {
       "date": "2026-12-02",
       "impact": "med",
-      "event": "Euro area: Lagarde speaks",
+      "event": "Euro area: ECB President Lagarde speaks",
       "when": "2026-12-02T08:40:00Z",
-      "note": "Her third appearance of the week, two days after euro-area flash inflation."
-    },
-    {
-      "date": "2026-12-02",
-      "impact": "med",
-      "event": "United States: ADP employment change",
-      "when": "2026-12-02T13:15:00Z",
-      "note": "Forecast 80K against 86K, the first read into Friday's payrolls."
-    },
-    {
-      "date": "2026-12-02",
-      "impact": "med",
-      "event": "United States: Salesforce reports after the close",
-      "when": "2026-12-02T22:00:00Z",
-      "note": "The only Dow member reporting this week. Revenue consensus about 11.5 billion dollars, up 11.7% year on year, with Agentforce monetisation the focus."
+      "note": "At 10:40, the morning after the flash CPI - the first chance to hear how the Governing Council reads a headline falling to 3.8% with core still rising."
     },
     {
       "date": "2026-12-03",
       "impact": "med",
-      "event": "Euro area: Lagarde speaks",
+      "event": "Euro area: ECB President Lagarde speaks",
       "when": "2026-12-03T09:00:00Z",
-      "note": "Fourth appearance of the week."
+      "note": "At 11:00, two weeks before the December 17 decision that economists treat as effectively settled."
     },
     {
       "date": "2026-12-03",
       "impact": "med",
-      "event": "United States: ISM services",
+      "event": "US: ISM services PMI",
       "when": "2026-12-03T15:00:00Z",
-      "note": "Forecast 54.6 against 54.5, with unemployment claims at 15:30."
+      "note": "Forecast 54.6 against 54.5, at 17:00. The services read matters more for the inflation side of the Fed's December 9 argument than the manufacturing print does."
     },
     {
       "date": "2026-12-04",
       "impact": "high",
-      "event": "United States: November jobs report",
+      "event": "US: November jobs report",
       "when": "2026-12-04T13:30:00Z",
-      "note": "Payrolls forecast 92K against 165K, unemployment 4.1% and earnings 0.3% m/m. The last labour reading before the Fed decides on December 9 with a new dot plot."
+      "note": "At 15:30: payrolls forecast 94K against 165K, unemployment steady at 4.1% and earnings 0.3% against 0.4%. The last labour reading before the Fed decides on December 9 with a new dot plot, and the decider for the January follow-up now priced near 66%."
     },
     {
       "date": "2026-12-04",
       "impact": "high",
       "event": "Canada: labour force survey",
       "when": "2026-12-04T13:30:00Z",
-      "note": "Employment forecast plus 20.3K against minus 4.7K and unemployment 6.7%. The second of Macklem's two named deciders, landing at the same minute as the US report."
+      "note": "At 15:30, the same minute as US payrolls: employment forecast plus 19.2K against minus 4.7K and unemployment steady at 6.7%. The last decider for the December 9 hike that is about 83% priced."
     },
     {
       "date": "2026-12-04",
       "impact": "med",
-      "event": "United States: preliminary UoM sentiment and inflation expectations",
+      "event": "US: preliminary UoM sentiment and inflation expectations",
       "when": "2026-12-04T15:00:00Z",
-      "note": "Sentiment forecast 53.1 against 51.0, with inflation expectations last at 4.3%. Nagel speaks at 17:30."
+      "note": "At 17:00, sentiment forecast 53.4 against 51.0 with inflation expectations previously 4.3% - the expectations line is what Fed speakers have been citing."
     },
     {
       "date": "2026-12-08",
       "impact": "med",
-      "event": "Australia: RBA decision",
-      "note": "At 05:30. No change priced at all, with the cash rate at 4.85%."
-    },
-    {
-      "date": "2026-12-09",
-      "impact": "med",
-      "event": "United States: Fed decision and new dot plot",
-      "note": "At 21:00. The quarter point runs 94% to 99.9% across screens, with a half point at 3% to 10%."
+      "event": "Australia: RBA cash rate decision",
+      "note": "Tuesday December 8. TradingEconomics carries 4.85% and markets have priced out almost all of a rise, with all four major banks expecting a hold after the split 6-3 vote in November."
     },
     {
       "date": "2026-12-09",
       "impact": "med",
       "event": "New Zealand: RBNZ decision and Monetary Policy Statement",
-      "note": "At 03:00. Priced 75% to 85% after a 4-3 hold in October against roughly 90% priced."
+      "note": "Wednesday December 9, priced roughly 75% to 85% from 2.75%. This bank surprises - October was a 4-3 hold against about 90% priced - and the statement has to address a fuel-driven inflation forecast that crude keeps undercutting."
     },
     {
       "date": "2026-12-09",
       "impact": "med",
       "event": "Canada: Bank of Canada decision",
-      "note": "At 16:45. Priced 79% to 85%, decided by today's GDP and Friday's jobs."
+      "note": "Wednesday December 9, about 83% priced from 2.50%, immediately after Friday's labour force survey."
+    },
+    {
+      "date": "2026-12-09",
+      "impact": "med",
+      "event": "US: FOMC decision and new dot plot",
+      "note": "Wednesday December 9. A quarter point from 4.00% is near certain on CME FedWatch; the dot plot and the 2027 median are the tradeable part, with a January follow-up priced near 66%."
     },
     {
       "date": "2026-12-10",
       "impact": "med",
       "event": "Switzerland: SNB decision",
-      "note": "At 10:30. Expected to hold at 0.00%, which Wednesday's CPI should confirm."
-    },
-    {
-      "date": "2026-12-10",
-      "impact": "med",
-      "event": "United States: November CPI",
-      "note": "The day after the Fed, with headline at 3.7% and core at 2.6% going in."
+      "note": "Thursday December 10, with TradingEconomics carrying 0.00% and Wednesday's CPI forecast outright negative."
     },
     {
       "date": "2026-12-17",
       "impact": "med",
-      "event": "Euro area: ECB decision and new staff projections",
-      "note": "At 15:15. A quarter point to 2.75% is unanimous among 71 economists; the projections decide the 2027 path."
+      "event": "Euro area: ECB decision",
+      "note": "Thursday December 17, a rise to 2.75% from a 2.50% deposit rate that economists treat as effectively unanimous."
     },
     {
       "date": "2026-12-17",
       "impact": "med",
-      "event": "United Kingdom: Bank of England decision",
-      "note": "At 14:00. About 80% priced, with no UK data at all between now and then this week."
+      "event": "UK: Bank of England decision",
+      "note": "Thursday December 17, priced about 80% from 4.00% after the unanimous 9-0 rise on November 5."
     },
     {
       "date": "2026-12-18",
       "impact": "med",
       "event": "Japan: BoJ decision",
-      "note": "At 05:00. About 80% priced in swaps for 1.50% after Ueda's remarks, with 61 of 71 economists agreeing."
-    },
-    {
-      "date": "rolling",
-      "impact": "low",
-      "event": "Strait of Hormuz: mine campaign and the US naval blockade",
-      "note": "A third tanker was reported hit near Ghanam Island today; CENTCOM says it destroyed an Iranian mine-laying vessel and that primary routes remain clear. Lloyd's List counts over 50 attacks across October and November."
-    },
-    {
-      "date": "rolling",
-      "impact": "low",
-      "event": "OPEC+: 2027 quota baselines deferred to June 6, 2027",
-      "note": "No 2027 quotas were published and no decision was taken on extending the coordinated cuts, so supply policy beyond the first quarter is unresolved."
-    },
-    {
-      "date": "rolling",
-      "impact": "low",
-      "event": "France: three negative sovereign outlooks into the 2027 election",
-      "note": "The EU50 risk the DAX does not carry, after S&P affirmed A+ and moved to a negative outlook."
+      "note": "Friday December 18, about 80% priced in swaps for 1.50% from 1.25%, with 61 of 71 economists at a quarter point."
     }
   ],
-  "geopolitics": "Oil is still the transmission channel, but this week it changed character: the event risk resolved and the supply case won again. OPEC+ met on Sunday and the outcome was a deferral. January quotas were rolled over with an agreement in principle to hold the first quarter of 2027 flat, no 2027 quotas were published at all, the baseline capacity decision - the row that has Iraq negotiating for a higher ceiling and the UAE already outside since May - went to June 6, 2027, and no decision was taken on whether to extend the group's coordinated cuts. Rystad's Jorge Leon summed it up: it did not solve the problem, it just bought time. For a trader that removes the gap risk I was waiting on and leaves the surplus in place. The International Energy Agency sees supply exceeding demand as early as this quarter, Persian Gulf supply has recovered to pre-war levels, and Russian crude exports have averaged 3.65 million barrels a day, the highest annual average since the full-scale invasion. The result is that WTI at 84.3127 and Brent at 92.0552 are both higher today yet both close November roughly 20% lower - the first monthly loss since June. The risk side has not gone quiet, it has simply stopped being paid. The Revolutionary Guard says a third tanker struck a naval mine near Ghanam Island today; CENTCOM says it destroyed an Iranian unmanned surface vessel attempting to lay mines and that primary transit routes remain clear of sea mines; Lloyd's List counted more than 50 attacks on shipping across October and November; and traffic through the strait is still below 2025 levels, with estimates that conflict badly enough that I will not pick one. TradingEconomics adds a de-escalation line I cannot corroborate on timing and therefore treat as context rather than a trade: that Trump has delayed major strikes on Iran following the midterm elections and that a Democratic sweep in Congress has reduced the likelihood of further military action. The FX reading follows from the price, not the headlines. The franc has lost the haven premium it was being paid - it fell against six of the other seven overnight - and with the SNB pinned at zero and Wednesday's CPI forecast at minus 0.3% month on month, there is nothing else to buy it for; that is why it drops to minus two and becomes the short leg across USD/CHF, GBP/CHF, CAD/CHF and AUD/CHF. The kiwi is the second casualty, because the Reserve Bank's own December-quarter inflation forecast of 4.4% named fuel as the driver and fuel keeps falling. The loonie has lost its terms-of-trade tailwind entirely, which is why GDP at 15:30 now carries the whole decision. The one energy line moving the other way is European gas at 85.8291 euros, up from 83.005 on Friday, with storage at 66% of capacity on November 27 against 76.4% a year earlier, below-normal temperatures forecast to about December 10, Norway's Visund field offline until January 1 after an electrical fire and the EU's ban on remaining long-term Russian LNG taking effect the same day - a headwind for GER40 that works directly against the crude tailwind. The thing that would reverse all of this in one session is a strike on Gulf energy infrastructure rather than on shipping, which is exactly what Iranian state media has been urging.",
+  "geopolitics": "Oil is still the transmission channel and this morning it is being paid again without the underlying story having changed. WTI at 83.71 is up 1.59% and Brent at 91.93 is up 1.65%, both for a second day, on reports of an intensification of Iranian strikes on tankers transiting the Strait of Hormuz; and yet both are down about 13% over the month, WTI 13.21% and Brent 12.25%, after October highs above 110 dollars. That gap between the headline and the trend is the whole trade. On the supply side nothing has improved for bulls: OPEC+ met on Sunday a week ago and the outcome was a deferral - January quotas rolled over, no 2027 quotas published at all, the baseline capacity row that has Iraq negotiating for a higher ceiling and the UAE already outside since May pushed to June 2027, and no decision on extending the coordinated cuts. The International Energy Agency sees supply exceeding demand as early as this quarter, Persian Gulf supply has recovered to pre-war levels and Russian crude exports have averaged 3.65 million barrels a day. So the risk premium is real but it is being paid into a surplus, which is why USOIL ranges rather than trends and why I will not turn a Hormuz headline into a directional call. The gas leg is the one that works differently and it is worth separating. EU gas at 85.36 euros is down 0.54% today and 10.01% over the month, but it is still 204% higher than a year ago, and the reason is physical: storage was 68% full against a five-year seasonal average of 86%, and QatarEnergy has declared long-term force majeure on contracts with buyers in China, South Korea, Italy and Belgium, with Ras Laffan running at reduced capacity since it was damaged in March and annual lost revenue estimated near 20 billion dollars. The nuance to hold is that Qatar's own LNG exports reached their highest level since the war began in the week to November 27, using at least 34 tankers to push volume through the strait - so the disruption is being routed around rather than resolved. For the board that keeps a headwind on GER40 that works directly against the crude tailwind, and it is a large part of why the DAX is down 1.90% over a month in which Brent fell 12%. The FX reading follows from price rather than from headlines, and two of yesterday's conclusions need correcting. The franc has not continued falling: today it is within 0.07% of everything except the Aussie, and over four weeks USD/CHF has fallen 2.70%, meaning the franc gained on the dollar. Its weakness is a yield and policy story - 0.00%, core inflation of 0.5%, wage growth of 0.4% and a negative CPI print forecast for Wednesday - not a haven-premium-being-sold story, and the way to trade it is against the high-yielders, where AUD/CHF is up 0.34% today and 2.66% on the month. The kiwi remains the cleanest casualty of cheap fuel, because the Reserve Bank's own December-quarter forecast of 4.4% named fuel as the driver and crude keeps falling into a December 9 Monetary Policy Statement. The loonie, by contrast, is getting a small terms-of-trade tailwind back from two days of firmer crude, which is why CAD/CHF long survives a GDP print that missed badly. The thing that would reverse all of this in a single session is unchanged: a strike on Gulf energy infrastructure rather than on shipping, which is what Iranian state media has been urging, and which would put the haven bid straight back into the franc and the yen and take the whole carry board apart.",
   "us30": {
-    "date": "2026-11-30",
-    "stage": "ny",
-    "updatedAt": "2026-11-30T13:54:14Z",
+    "date": "2026-12-01",
+    "stage": "london",
+    "updatedAt": "2026-12-01T06:20:06Z",
     "bias": "RANGE",
     "conviction": "medium",
-    "headline": "A third day of AI buying is lifting Europe and the broad US market, but the Dow keeps fading its rallies and is flat on the day.",
+    "headline": "The AI rebound keeps lifting tech while the Dow's own members lag, and with a Fed hike locked next week few will chase it either way.",
     "sessions": {
       "london": {
-        "lean": "BULLISH",
+        "lean": "RANGE",
         "conviction": "medium",
-        "note": "Expect dips to be bought through the morning: Asia closed sharply higher for a third session, Korea up 3.6%, and European blue chips opened up over half a percent.",
-        "check": {
-          "at": "2026-11-30T12:03:31Z",
-          "status": "against",
-          "note": "The Dow has slipped back below the London open, against the call: the early break of yesterday's high failed and rallies are being sold."
-        }
+        "note": "Europe has opened higher and Asia was almost motionless, so expect a tight band with rallies fading, because the AI bid is reaching tech rather than the Dow's members."
       },
       "ny": {
-        "lean": "BULLISH",
+        "lean": "BEARISH",
         "conviction": "low",
-        "note": "Expect dips to be bought into the month-end close: Europe is closing firmly higher, yields are unchanged and the Fed hike is fully priced, though the Dow's own members still lag."
+        "note": "Rallies are likely to be sold into the close: the 10-year is near 4.95%, a Fed hike next week is all but certain, and few want Dow risk before Friday's payrolls."
       }
     },
     "drivers": [
       {
         "k": "Europe",
-        "v": "Blue chips are closing firmly higher, the euro-area index up about 0.7% on an AI-led rally",
+        "v": "German and euro-area blue chips are trading higher, a mild tailwind into the London session",
         "s": 1
       },
       {
         "k": "Yields",
-        "v": "The 10-year is unchanged near 4.92% and the Fed hike is fully priced, so bonds are no drag",
-        "s": 1
-      },
-      {
-        "k": "Dow laggard",
-        "v": "The AI bid lifts tech, not the price-weighted Dow, whose rallies keep getting sold",
+        "v": "The 10-year is near 4.95% after rising again and a Fed hike next week is all but certain",
         "s": -1
       },
       {
-        "k": "Month-end",
-        "v": "November closes after a losing month, so rebalancing flows lean toward buying equities",
-        "s": 1
+        "k": "Dow laggard",
+        "v": "Monday's AI rally lifted tech sharply while the Dow barely moved, and its rallies keep being sold",
+        "s": -1
       },
       {
-        "k": "Data / risk",
-        "v": "Only Chicago PMI is due, forecast softer, and chip-export hearings hang over the AI trade",
+        "k": "Oil / Iran",
+        "v": "Crude is up a second day on fresh Hormuz attack reports, which helps energy but feeds inflation",
         "s": 0
+      },
+      {
+        "k": "Data",
+        "v": "ISM manufacturing at 17:00 is forecast softer and payrolls land Friday, so few will add risk",
+        "s": -1
       }
     ]
   },
-  "updatedAt": "2026-11-30T13:54:14.429Z"
+  "updatedAt": "2026-12-01T06:20:09.206Z"
 }
