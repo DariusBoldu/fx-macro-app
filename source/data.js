@@ -45,17 +45,17 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot.",
   "update": {
-   "at": "2026-12-01T07:24:12Z",
-   "title": "US30 London update",
-   "text": "London: Range (medium) - Europe is higher but the Dow sits unchanged at yesterday's close with no US data until 17:00. New York first look stays Down on rising yields."
+   "at": "2026-12-01T09:04:24Z",
+   "title": "🇦🇺 AUD analysis updated",
+   "text": "Bullock called policy restrictive but named cemented inflation expectations her big concern; the Aussie extended against all seven and a December 8 hold stays priced."
   }
  },
  "dailyRead": "The board this morning is a carry board, and the single most useful thing to hold on to is that six of these eight central banks have a hike as their next move, so the dollar is not being paid for the Fed's hawkishness. TradingEconomics carries the Fed funds upper bound at 4.00%, the ECB deposit rate at 2.50%, Bank Rate at 4.00%, the BoJ at 1.25%, the RBA cash rate at 4.85%, the RBNZ at 2.75%, the Bank of Canada at 2.50% and the SNB at 0.00%, and against that the Dollar Index sits at 104.389, down 0.03% today and down 2.60% over four weeks even though CME pricing makes next week's quarter point near certain and puts a January follow-up at about 66%. That is the correction to make to yesterday's file, which carried the dollar as holding a 22-month high: the index is up 5.06% over twelve months but it has lost ground for a month, because a hawkish Fed is no longer a relative story when the ECB, the Bank of England, the BoJ, the Bank of Canada and the Reserve Bank of New Zealand are all expected to move the same way. Express the dollar in crosses, not in the index. The clearest trade on the board is the Aussie, and it is clearest against the kiwi. Australian October inflation printed 4.9% against a 4.7% forecast with the trimmed mean at 0.5% month on month against 0.3% expected, which is the highest headline of the eight, and the cash rate at 4.85% is the highest policy rate here; the Aussie is up against all seven this morning, AUD/JPY 0.51% at 106.030, AUD/USD 0.38% at 0.66354, AUD/CHF 0.34% at 0.55784, AUD/CAD 0.22% and AUD/NZD 0.21%, with EUR/AUD down 0.32% and GBP/AUD down 0.35%. Over four weeks AUD/USD is up 5.20%, AUD/JPY 4.08% and AUD/CAD 3.38%. New Zealand is the mirror image: unemployment is the worst of the eight at 5.7%, wage growth the lowest at 2.0%, employment fell 0.1% in the quarter and quarterly inflation came down to 3.7% from 4.1%, and the Reserve Bank's own December-quarter forecast of 4.4% named fuel as the driver while crude has just lost 13% in a month. AUD/NZD at 1.22085 is the high-conviction expression, and the two decisions land a day apart, the RBA on December 8 and the RBNZ with a full Monetary Policy Statement on December 9. The honest qualifier is that the Aussie's own hike is already gone: markets have priced out almost all of a December rise, all four major banks expect a hold, the November 3 move to 4.85% came on a split 6-3 vote with three members preferring 4.60%, unemployment is a four-year high of 4.9% after employment fell 43,531, and annual growth has slipped to 2.1%. So the Aussie is a carry and inflation trade, not a tightening trade, and Bullock's fireside chat at 10:15 and Q3 GDP on Wednesday at 02:30, forecast 0.5% quarter on quarter, are what can take it away. The yen is the day's lesson in not carrying a call forward. Yesterday it was the strongest currency on the board and scored plus one because Ueda committed overnight to further hikes and to two-sided price risks; this morning it is the weakest and every single cross is higher - AUD/JPY 0.51%, CAD/JPY 0.25%, EUR/JPY 0.19% at 174.028, NZD/JPY 0.19%, GBP/JPY 0.16%, CHF/JPY 0.15% and USD/JPY 0.11% at 159.812. Nothing in the policy case broke: CPI is 2.3% with core 2.2%, wage growth at 4.6% is the fastest of the eight, the policy rate is 1.25% and swaps still sit near 80% for December 18. What happened is that a 1.25% rate cannot compete with 4.85% while risk is being bought, and over four weeks USD/JPY is still up 1.18% and AUD/JPY 4.08%. The yen drops from plus one to zero and the lesson is to own the hawkish BoJ against the low-yielders rather than against the carry leg; CHF/JPY short, which yesterday's file called the best-aligned trade on the board, is up 0.15% today and 1.48% over the month and has simply not worked, so it comes down to low-to-medium. Sterling is the upgrade, and it comes from a figure that was wrong in yesterday's file rather than from anything new in the market. The Bank of England's November 5 move to 4.00% was unanimous, a 9-0-0 vote against a 7-0-2 forecast that had two members holding, not the 8-1 carried yesterday - a unanimous hike where the market expected dissent is a materially more hawkish signal. Put that next to inflation at 3.6% with core 2.8%, annual growth accelerating to 1.9% from 1.4%, unemployment improving to 4.6% and employment up 156,000, and sterling goes to plus one. There is no UK data at all this week, so it is a pure cross trade: GBP/JPY long and GBP/NZD long are the cleanest, and EUR/GBP short at 0.83451 has the new argument even though the cross has gone absolutely nowhere for a month, up 0.01%. The euro is the one currency whose day is already written. Headline inflation is 4.0%, the highest of the eight, core is 2.6%, the deposit rate is 2.50% and the December 17 hike is effectively unanimous among economists, with the November flash PMI showing price signals firm enough to support it; but the flash estimate at 12:00 is forecast to bring the headline down to 3.8% while core ticks up to 2.6% from 2.5%. France has already reported 3.2% provisionally and Spain 4.1%, and I could not verify Germany's November figure from yesterday's release, so that is not yet confirmable from here. Both legs soft is what turns the euro into a sell; a firm core is what makes EUR/AUD short the wrong way round. Lagarde then speaks on Wednesday at 10:40 and Thursday at 11:00. Canada stays balanced at zero after absorbing a 0.3% monthly GDP fall against a 0.1% forecast, the worst month since December 2022, without losing ground, because the same release put Q3 at 0.5% quarter on quarter and estimates October at plus 0.2%, and TradingEconomics now carries the annual rate at 1.6%, revised up from 1.4%. Inflation is 3.1% with the median core at 2.0% and the trimmed measure at 1.8%, the overnight rate is 2.50% and the December 9 hike is still around 83% priced, so Friday's labour force survey at 15:30, forecast plus 19.2K with unemployment steady at 6.7%, is the last decider. Crude being up a second day helps the terms of trade, and CAD/CHF long remains the cleanest way to hold the loonie. The franc keeps the weakest profile at minus two but today the honest observation is that it is quiet, not falling: the policy rate is 0.00%, core inflation is only 0.5%, wage growth has collapsed to 0.4% and Wednesday's CPI at 09:30 is forecast at minus 0.2% month on month, yet today it is within 0.07% against everything except the Aussie, and over four weeks USD/CHF has actually fallen 2.70%, meaning the franc gained on the dollar. So the case for shorting it is the yield and Wednesday's print, not this morning's tape, and the way to express it is against the high-yielders - AUD/CHF, up 0.34% today and 2.66% on the month, is the one that is actually moving, while EUR/CHF and GBP/CHF have been pinned flat for a month by the SNB's shadow and stay low-to-medium. Commodities are splitting in a way worth trading. Gold at 3,630.68 is up only 0.10% and still down 8.01% on the month, held down by a 10-year near 4.95% and a Fed that is hiking, but the forced liquidation that drove it to a 15-month low last week has stopped, so it stays a range rather than a short. Silver at 43.58 is up 1.41%, fourteen times gold's move, because the AI rebound has revived its industrial leg - that decoupling is the trade, and it is why silver gets a cautious long and gold does not. Copper at 5.51 a pound is up 0.83% but still down 15.84% on the month after an eleven-month low, and the bounce is being called short covering, which keeps it low-to-medium even though a firm Aussie is consistent with it. WTI at 83.71 and Brent at 91.93 are both up over 1.5% on fresh reports of intensified Iranian strikes on tankers in Hormuz, against a surplus that has not gone away and an OPEC+ meeting that deferred everything to June, so oil is two-sided and ranges. Finally the Dow. Monday closed with the Nasdaq up 1.45% and the S&P up 0.65% but the Dow up only 0.10%, and then the New York session gave back more than 300 points from its high into the close - the AI bid is lifting tech, not the price-weighted index, and that has now been true for a week. Asia has been dead flat, covering under a fifth of the average daily range and leaving the index pinned to its volume-weighted average and to yesterday's close. Europe is modestly green, the 10-year is near 4.95%, ISM manufacturing at 17:00 is forecast to soften and payrolls land Friday, so the day is a range in which rallies keep getting sold. Not financial advice.",
  "snapshot": [
   {
    "icon": "🇦🇺",
-   "t": "The Aussie is leading every cross on the board again, now purely on carry and inflation rather than on tightening",
-   "s": "It is up against all seven: AUD/JPY 0.51% at 106.030, AUD/USD 0.38% at 0.66354, AUD/CHF 0.34%, AUD/CAD 0.22% and AUD/NZD 0.21%, with EUR/AUD down 0.32% and GBP/AUD down 0.35%. October inflation at 4.9% and the cash rate at 4.85% are both the highest of the eight, but a December rise is priced out, so this is carry, not policy."
+   "t": "Bullock worried aloud that inflation expectations might get cemented and the Aussie extended against all seven",
+   "s": "At the Australian Business Economists dinner at 10:15 she called policy already restrictive, but said inflation is still too high and October was uncomfortably high. The market took the inflation half: AUD/USD is up 0.68% at 0.66553, AUD/JPY 0.67%, AUD/CHF 0.44%, AUD/CAD 0.41% and AUD/NZD 0.41%, with EUR/AUD down 0.33% and GBP/AUD down 0.32%. A December 8 hold is still priced near 98%, so this stays carry and inflation rather than tightening."
   },
   {
    "icon": "🇯🇵",
@@ -111,8 +111,8 @@ window.FX_DATA = {
   },
   "AUD": {
    "next": "hold",
-   "when": "December 8, where TradingEconomics carries 4.85% and a rise has been priced out",
-   "note": "TradingEconomics carries the cash rate at 4.85% after the November 3 rise from 4.60%, which came on a split 6-3 vote with three members preferring to hold. October inflation at 4.9% is the highest of the eight with a 3.8% trimmed mean, but all four major banks expect a hold, unemployment is a four-year high of 4.9% after employment fell 43,531 and annual growth is down to 2.1%. Bullock speaks at 10:15 and Q3 GDP lands Wednesday at 02:30."
+   "when": "December 8, where TradingEconomics carries 4.85% and a hold is priced near 98%",
+   "note": "TradingEconomics carries the cash rate at 4.85% after the November 3 rise from 4.60%, which came on a split 6-3 vote. Bullock's fireside chat at 10:15 cut both ways and did not move the December 8 hold: she said policy is already restrictive, which caps further tightening, but called inflation still too high with October uncomfortably high and named cemented inflation expectations as her big concern. That leaves the path after December two-sided and tilted to re-tightening rather than to easing, against October inflation of 4.9%, the highest of the eight, unemployment at a four-year high of 4.9% and annual growth down to 2.1%. Q3 GDP lands Wednesday at 02:30."
   },
   "NZD": {
    "next": "hike",
@@ -134,8 +134,8 @@ window.FX_DATA = {
   {
    "ccy": "AUD",
    "moved": true,
-   "headline": "The Aussie is up against all seven this morning - AUD/JPY 0.51%, AUD/USD 0.38%, AUD/CHF 0.34% - and leads the board for a second week.",
-   "read": "This is a carry and inflation trade rather than a tightening trade, and keeping that distinction straight is what stops it being oversized. October inflation at 4.9% against a 4.7% forecast with the trimmed mean at 0.5% month on month, and a 4.85% cash rate, are both the highest of the eight; but markets have priced out almost all of a December 8 rise, all four major banks expect a hold and the November move came on a split 6-3 vote. Over four weeks AUD/USD is up 5.20%, AUD/JPY 4.08% and AUD/CAD 3.38%. Bullock's fireside chat at 10:15 and Q3 GDP Wednesday at 02:30, forecast 0.5% quarter on quarter, are the two things that can end it, and AUD/NZD remains the cleanest way to hold it."
+   "headline": "Bullock called policy restrictive but named cemented inflation expectations as her big concern, and the Aussie extended to up 0.68% on the dollar.",
+   "read": "The market took the inflation half rather than the restrictive half, and for a carry trade that is the right read: nothing she said threatens the 4.85% rate, and a governor worried about expectations becoming embedded is not a bank preparing to cut. A December 8 hold stays priced near 98%, so this remains a carry and inflation trade rather than a tightening one, with AUD/USD up 4.91% over four weeks and AUD/JPY 3.92%. Her line that recession is not the central case but growth will slow by a lot is the one to carry into Q3 GDP Wednesday at 02:30, forecast 0.5% quarter on quarter - that print, not her words, is what can end this, and AUD/NZD stays the cleanest way to hold it."
   },
   {
    "ccy": "JPY",
@@ -185,9 +185,9 @@ window.FX_DATA = {
    "ccy": "AUD",
    "score": 2,
    "verdict": "STRENGTHENING",
-   "tag": "Still the strongest here and leading all seven today, on carry and inflation rather than on tightening",
-   "drivers": "October inflation at 4.9% beat a 4.7% forecast with the trimmed mean at 0.5% m/m against 0.3%, and the 4.85% cash rate is the highest of the eight; today AUD/JPY is up 0.51%, AUD/USD 0.38% at 0.66354 and AUD/CHF 0.34%, and over four weeks AUD/USD is up 5.20%.",
-   "forward": "⚖️ Balanced into December 8, where a rise has been priced out and all four major banks expect a hold. The November move to 4.85% came on a split 6-3 vote, unemployment is a four-year high of 4.9% after employment fell 43,531 and annual growth is down to 2.1%, so the price data justifies the carry but not more tightening. Bullock at 10:15 and Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, decide whether this stays a two; a GDP miss invalidates it."
+   "tag": "Still the strongest here, and the market bought her inflation-expectations warning rather than her restrictive line",
+   "drivers": "October inflation at 4.9% beat a 4.7% forecast with the trimmed mean at 3.8%, and the 4.85% cash rate is the highest of the eight; after Bullock spoke the Aussie extended against all seven - AUD/USD up 0.68% at 0.66553, AUD/JPY 0.67%, AUD/CHF 0.44%, AUD/CAD 0.41% and AUD/NZD 0.41%, with EUR/AUD down 0.33% and GBP/AUD down 0.32% - and over four weeks TradingEconomics puts AUD/USD up 4.91%.",
+   "forward": "⚖️ Still balanced into December 8, where a hold is priced near 98%, but the balance inside that has shifted. Bullock said she thinks policy is already restrictive, which caps near-term tightening, while naming as her big concern that inflation expectations might get cemented and calling October uncomfortably high - so the path beyond December is two-sided and tilted to re-tightening rather than to the cuts that would end the carry. She also said recession is not the central case but growth will slow by a lot, which puts the weight back on Q3 GDP Wednesday at 02:30, forecast 0.5% q/q; a miss there still takes this down from a two."
   },
   {
    "ccy": "USD",
@@ -279,8 +279,8 @@ window.FX_DATA = {
    "sym": "AUD/USD",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "At 0.66354 and up 0.38%, the Aussie carries the highest inflation at 4.9% and the highest policy rate at 4.85% of the eight, and the pair is up 5.20% over four weeks as the dollar index lost 2.60%.",
-   "risk": "Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, is the weak leg, with unemployment already a four-year high and a December 8 hold priced."
+   "why": "At 0.66553 and up 0.68% after Bullock warned that inflation expectations might get cemented, the Aussie carries the highest inflation at 4.9% and the highest policy rate at 4.85% of the eight, and the pair is up 4.91% over four weeks.",
+   "risk": "She also called policy already restrictive and said growth will slow by a lot, so Q3 GDP Wednesday at 02:30, forecast 0.5% q/q, is still the weak leg with a December 8 hold priced near 98%."
   },
   {
    "sym": "NZD/USD",
@@ -307,8 +307,8 @@ window.FX_DATA = {
    "sym": "EUR/AUD",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "At 1.64078 and down 0.32%, the Aussie keeps the higher inflation at 4.9% against 4.0% and the higher policy rate at 4.85% against 2.50%, and the cross has fallen 2.64% over four weeks with the trend intact.",
-   "risk": "Australian Q3 GDP Wednesday at 02:30 is the weak leg, and a firm euro core at 12:00 today squeezes the position."
+   "why": "At 1.64040 and down 0.33% after Bullock's inflation-expectations warning, the Aussie keeps the higher inflation at 4.9% against 4.0% and the higher policy rate at 4.85% against 2.50%, and the cross has fallen 2.62% over four weeks.",
+   "risk": "Australian Q3 GDP Wednesday at 02:30 is the weak leg, and a firm euro core in the 12:00 flash today squeezes the position."
   },
   {
    "sym": "EUR/NZD",
@@ -349,7 +349,7 @@ window.FX_DATA = {
    "sym": "GBP/AUD",
    "bias": "SHORT",
    "conv": "LOW-MED",
-   "why": "At 1.96598 and down 0.35%, the Aussie still carries higher inflation at 4.9% and a higher rate at 4.85%, and the cross has fallen 2.64% over four weeks - but both banks are now hawkish after the 9-0 vote.",
+   "why": "At 1.96654 and down 0.32% after Bullock's inflation-expectations warning, the Aussie still carries higher inflation at 4.9% and a higher rate at 4.85%, and the cross has fallen 2.67% over four weeks - but both banks are now hawkish after the 9-0 vote.",
    "risk": "The corrected unanimous Bank of England vote narrows the gap, so an Australian GDP miss Wednesday at 02:30 flips this quickly."
   },
   {
@@ -377,28 +377,28 @@ window.FX_DATA = {
    "sym": "AUD/JPY",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "At 106.030 and up 0.51%, this is the day's biggest mover and the widest carry on the board at 4.85% against 1.25%; it is up 4.08% over four weeks and the Ueda bid against it lasted one session.",
+   "why": "At 106.209 and up 0.67% after Bullock named cemented inflation expectations as her big concern, this is the widest carry on the board at 4.85% against 1.25% and up 3.92% over four weeks; the Ueda bid against it lasted one session.",
    "risk": "A December 18 BoJ hike is about 80% priced and Australian Q3 GDP lands Wednesday at 02:30 - two dated events against a crowded carry trade."
   },
   {
    "sym": "AUD/NZD",
    "bias": "LONG",
    "conv": "HIGH",
-   "why": "At 1.22085 and up 0.21%, this is the cleanest macro divergence here: 4.9% inflation against 3.7%, a 4.85% rate against 2.75%, and rising Australian prices against the worst unemployment and lowest wages of the eight.",
-   "risk": "The two decisions land a day apart - the RBA on December 8 with a hold priced, the RBNZ on December 9 with a hike priced - which is the one window that can compress it."
+   "why": "At 1.22333 and up 0.41% after Bullock's inflation-expectations warning, this is the cleanest macro divergence here: 4.9% inflation against 3.7%, a 4.85% rate against 2.75%, and an RBA worried about embedded expectations against the worst unemployment and lowest wages of the eight.",
+   "risk": "The two decisions land a day apart - the RBA on December 8 with a hold priced near 98%, the RBNZ on December 9 with a hike priced - which is the one window that can compress it."
   },
   {
    "sym": "AUD/CAD",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "At 0.94590 and up 0.22%, Australian inflation at 4.9% and a 4.85% rate outrank Canadian inflation at 3.1% with core at 2.0% and a 2.50% rate; the cross is up 3.38% over four weeks.",
+   "why": "At 0.94770 and up 0.41% after Bullock spoke, Australian inflation at 4.9% and a 4.85% rate outrank Canadian inflation at 3.1% with core at 2.0% and a 2.50% rate; the cross is up 3.19% over four weeks.",
    "risk": "Crude up a second day on Hormuz headlines supports the loonie, and Friday's Canadian labour survey at 15:30 confirms or kills December 9."
   },
   {
    "sym": "AUD/CHF",
    "bias": "LONG",
    "conv": "HIGH",
-   "why": "At 0.55784 and up 0.34%, this is the widest yield gap on the board at 4.85% against 0.00% and the franc leg that is actually moving; the cross is up 2.66% over four weeks and Swiss CPI is forecast negative Wednesday.",
+   "why": "At 0.55840 and up 0.44% after Bullock's inflation-expectations warning, this is the widest yield gap on the board at 4.85% against 0.00% and the franc leg that is actually moving; the cross is up 2.56% over four weeks and Swiss CPI is forecast negative Wednesday.",
    "risk": "An equity reversal or a fresh Hormuz escalation puts the haven bid straight back into the franc, and Australian GDP lands Wednesday at 02:30."
   },
   {
@@ -520,7 +520,7 @@ window.FX_DATA = {
    "impact": "high",
    "event": "Australia: RBA Governor Bullock speaks",
    "when": "2026-12-01T08:15:00Z",
-   "note": "A fireside chat at the Australian Business Economists dinner at 10:15, a week before the December 8 decision where a hold is priced. She has said inflation risks remain tilted to the upside, naming oil, AI-driven investment demand and expectations becoming embedded."
+   "note": "A fireside chat at the Australian Business Economists dinner at 10:15, a week before the December 8 decision. She said she thinks policy is already restrictive, but that inflation is still too high and October was uncomfortably high, and named her main worry directly: 'The big concern is that inflation expectations might, in fact, get cemented.' She added that recession is not the central case but growth is going to slow by a lot, and that the Middle East conflict added a substantial supply shock. The RBA has not posted a transcript, so this is from wire coverage of the chat."
   },
   {
    "date": "2026-12-01",
