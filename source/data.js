@@ -43,7 +43,12 @@ window.FX_DATA = {
     }
    ]
   },
-  "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot."
+  "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot.",
+  "update": {
+   "at": "2026-12-02T07:23:56Z",
+   "title": "US30 London update",
+   "text": "London: Range (medium) - Europe opens flat, the 10-year has eased back slightly and there is no US data until the afternoon, so both edges of a narrow band should fade."
+  }
  },
  "dailyRead": "Two things happened overnight and the useful part is that they contradict each other. The first is a genuine escalation in the Gulf: Iran's Revolutionary Guards claimed three oil tankers struck naval mines while leaving the Strait of Hormuz, the Houthis added claims on Saudi gas facilities after the drone attack on the Khamis Mushait plant on Monday and the Jazan refinery hit on November 26, and crude has taken about 5% in two sessions - TradingEconomics has WTI at 87.06, up 0.76% today, and Brent at 95.44, up 0.69%, after Tuesday's settlements of plus 4.01 and plus 4.35 dollars. The second is that the US ten-year is back above 5%, at 5.07% on TradingEconomics after a roughly 12 basis point rise, because JOLTS openings came in at 7.739 million against a 7.44 million forecast - the highest since May 2024 - and ISM manufacturing beat; the December 9 quarter point is priced at 92% to 95% and a half point now carries about 11%. Put those together and the signal is what did NOT happen. Gold fell through 3,600 to 3,602.69, down 0.14% today and 8.37% over the month; silver is at 43.13, down 0.11% and 13.38% on the month; the franc did not bid, with EUR/CHF at 0.91952 and USD/CHF at 0.84667, both within 0.04% of yesterday. A war headline and an oil shock landed together and no haven moved, which means real rates are beating the haven channel and you should not buy gold, silver or the franc on a Hormuz headline in this regime. The dollar is the second correction to make, and it is the same one as yesterday rather than a reversal: the ten-year broke 5%, a half-point Fed move appeared on the board, and the Dollar Index is 104.700, down 0.03% today and up only 5.91% over a year - it did not move. Six of these eight banks are expected to hike next, so the Fed's hawkishness buys nothing relative; the one place the dollar IS paid is against the yen, where USD/JPY printed 160.89 overnight, the highest since late July, with the BoJ's December 18 quarter point already about 90% priced and Finance Minister Katayama repeating that the ministry will take bold action if needed. That is a trend you can be long of and a level you cannot lean on, so size it for intervention, not for carry. The third change is the euro, and it is the one that moves a score. The November flash took headline inflation to 3.7% from 4.0%, below the 3.8% to 3.9% consensus, and core fell to 2.4% from 2.6% with services easing to 3.1%; energy at 18.1% did most of the work, which is why Validus called it limited respite and why money markets still price December 17 at roughly 96%. But the euro has lost its badge: 3.7% headline no longer leads this board and 2.4% core is now the second lowest of the eight, below sterling's 2.8%. The hike survives, the premium does not, and that is why EUR/AUD is 1.63773 and EUR/NZD 1.99984, both down again. The fourth change is the kiwi, and it is an upgrade because a specific leg of yesterday's thesis broke. Yesterday the kiwi was short because the Reserve Bank's own 4.4% December-quarter inflation forecast named fuel and crude kept falling into the December 9 Monetary Policy Statement. Crude has now risen about 5% in two days, so that argument is gone; at the same time Governor Breman said the chance of a December hike is high and all committee members agreed further increases are likely, and the pricing moved from roughly 75% to 85% up to 85% or fully priced depending on the desk. NZD/USD at 0.54299 is up 0.20%, the best major on the day, off a seventeen-year low, and NZD/CHF, NZD/JPY and NZD/CAD are all up 0.14% to 0.16%. The kiwi comes off minus one to zero: the macro profile is still the worst here - 5.7% unemployment, the highest of the eight, and 2.0% wage growth, the lowest - but the policy leg has flipped and AUD/NZD long now needs a smaller target. Elsewhere the board is quiet and the Aussie still leads it structurally: 4.9% headline inflation and a 3.8% trimmed mean are the highest here, the 4.85% cash rate is the highest policy rate, and the December 8 hold is near 98% priced, but the carry is being paid out of 4.9% unemployment, a four-year high, minus 43.5 thousand jobs and annual growth down to 1.9%, so AUD/CHF and AUD/JPY are the tickets rather than AUD/USD. Sterling is the day's quiet loser - flat against the dollar and down 0.10% to 0.15% against the Aussie, the kiwi and the loonie - not because anything broke, but because the unanimous 9-0 November hike and roughly 80% for December 17 are now fully in the price and there is no UK data at all this week; Mann speaks at 12:05 and is the one member who could add something. Canada keeps its small terms-of-trade tailwind from firmer crude into a December 9 decision priced near 83%, with Friday's labour force survey the decider, and the franc stays last on yield alone - but note that TradingEconomics now has Swiss headline inflation at 1.5%, a near three-year high, Chairman Schlegel has said the bank will not hesitate if price stability is at risk, and December hike bets are quietly building, so the funding leg is less safe than it was. The Swiss CPI month-on-month print at 09:30 is the day's only red folder and its minus 0.2% forecast is what that whole argument rests on.",
  "snapshot": [
@@ -687,48 +692,48 @@ window.FX_DATA = {
  "geopolitics": "The oil channel delivered the escalation yesterday's file named as the thing that would reverse the whole board, and the board did not reverse - which is the most useful fact in this report. The escalation is real on the headline: Iran's Revolutionary Guards claimed three oil tankers struck naval mines while attempting to leave the Strait of Hormuz, the Houthis claimed strikes on Jeddah port and two Aramco gas plants in the Eastern Province on November 29 and then the Khamis Mushait gas plant on Monday, and a projectile hit Aramco's Jazan refinery on November 26, killing a worker and temporarily halting some operations. Crude paid it: WTI settled 4.01 dollars higher on Tuesday and sits at 87.06, up 0.76% today, with Brent settled 4.35 higher and now 95.44, up 0.69%, and UAE exports at a three-month low. But two qualifications matter more than the headline. The first is verification: the mine claims have not been independently confirmed, the Saudi-led coalition said the Khamis Mushait fire was limited and plant operations unaffected, and Aramco has neither confirmed nor denied the Eastern Province claims - so this is still a claims-driven premium and the Jazan hit is the only verified production interruption. The second is the surplus underneath it. Both benchmarks are down about 9% and 8% over the month, the International Energy Agency sees supply exceeding demand as early as this quarter, OPEC+ deferred January quotas with no 2027 numbers published at all, and analysts put Brent in an 87 to 97 dollar band. A risk premium paid into a surplus ranges; it does not trend, which is why USOIL stays RANGE and why a Hormuz headline is not a directional call. The haven read is where this report changes. Yesterday's invalidation condition was a strike on Gulf energy infrastructure rather than on shipping, on the grounds that it would put the bid back into the franc and the yen. Infrastructure claims arrived, crude took 5% in two days - and no haven moved. Gold fell through 3,600 to 3,602.69, down 0.14% today and 8.37% on the month; silver is 43.13, down 0.11% and 13.38% on the month; EUR/CHF is 0.91952 and USD/CHF 0.84667, both within 0.04%; and the yen made a four-month low. The explanation is the ten-year at 5.07% and about 11% odds on a half-point Fed move: when real rates are repricing upward, the inflation channel of an oil shock beats its haven channel, and oil at 87 dollars is itself a hawkish input. So the correct trade from a Gulf headline in this regime is not long gold or long franc, it is through the currencies the oil price actually pays. Those are the loonie, where firmer crude is a direct terms-of-trade tailwind into a December 9 decision priced near 83%, and the kiwi, where the move has removed the cheap-fuel argument against the Reserve Bank's own 4.4% December-quarter forecast and helped push December 9 pricing to 85% or better. The franc now has a second channel too, and it runs the other way from the old haven story: with Swiss headline inflation at a near three-year high of 1.5% and Chairman Schlegel saying the bank will not hesitate if price stability is at risk, commentators treat the oil price as a direct input to Swiss rate expectations, which is why December 10 hike bets are building even though a hold remains the base case. The gas leg still works on its own physics: EU gas at 83.60 euros is down 0.17% today and 8.74% on the month but 196% higher than a year ago, with storage at 68% against an 86% five-year seasonal average and QatarEnergy's long-term force majeure on contracts to China, South Korea, Italy and Belgium still running while Ras Laffan operates at reduced capacity. That keeps a cost headwind on GER40 that now works against a crude headwind rather than offsetting a crude tailwind, which is why the DAX is flat and down 1.16% on the month. The condition that would finally break the no-haven regime is narrower than yesterday's: not a claim but a verified, sustained loss of Gulf production or a closure of the strait itself - enough to make the supply story beat the surplus - at which point gold, the franc and the yen all re-rate together and the carry board comes apart in a session.",
  "us30": {
   "date": "2026-12-02",
-  "stage": "london",
-  "updatedAt": "2026-12-02T06:19:16Z",
+  "stage": "london-update",
+  "updatedAt": "2026-12-02T07:23:56Z",
   "bias": "RANGE",
   "conviction": "medium",
-  "headline": "Yields pushed back above 5% without lifting the dollar, and with the Fed in blackout the Dow has no catalyst until the ADP figure.",
+  "headline": "With the Fed in blackout, yields easing back slightly and Europe flat, the Dow has no catalyst before the afternoon.",
   "sessions": {
    "london": {
     "lean": "RANGE",
     "conviction": "medium",
-    "note": "Europe opens close to flat and there is no US data until the afternoon, so expect a narrow two-way band where both edges fade rather than a trend."
+    "note": "Europe is opening close to flat and there is no US data until the afternoon, so a narrow two-way band is likely, with both edges fading rather than trending."
    },
    "ny": {
     "lean": "RANGE",
     "conviction": "medium",
-    "note": "The ADP jobs figure at 15:15 is the one catalyst: a soft number helps stocks by easing next week's Fed risk, a strong one pushes yields higher and caps the rally."
+    "note": "The small ADP jobs figure at 15:15 is the only release, so two-way trade should continue: a soft number eases next week's Fed risk, a strong one caps any rally."
    }
   },
   "drivers": [
    {
     "k": "Yields",
-    "v": "The 10-year pushed back above 5% on strong job openings and ISM, and is holding there",
-    "s": -1
+    "v": "The 10-year eased a little overnight but is still above 5%, so the pressure is paused",
+    "s": 0
    },
    {
     "k": "Fed",
-    "v": "Next week's hike is near certain and a half-point move now carries about 11% odds",
+    "v": "Next week's hike is near certain and the Fed is in blackout, so no new guidance today",
     "s": -1
    },
    {
-    "k": "Momentum",
-    "v": "The Dow has risen six sessions in a row and dip buying has kept working",
-    "s": 1
-   },
-   {
-    "k": "Oil / Iran",
-    "v": "Crude is up about 5% in two days on tanker mine claims in the Strait of Hormuz",
-    "s": -1
+    "k": "Europe",
+    "v": "Asia closed higher but German and euro-area stocks open a shade lower, giving no lead",
+    "s": 0
    },
    {
     "k": "Data",
-    "v": "ADP at 15:15 is the only release, forecast a shade below last month",
+    "v": "Only the small ADP jobs figure and crude inventories, nothing that can set a trend",
     "s": 0
+   },
+   {
+    "k": "Momentum",
+    "v": "The Dow has held a tight band inside yesterday's range and dips keep getting bought",
+    "s": 1
    }
   ]
  },
