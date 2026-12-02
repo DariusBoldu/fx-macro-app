@@ -45,13 +45,19 @@
     },
     "nextBigEvent": "US November jobs report Friday at 15:30 - the last labour reading before the Fed decides on December 9 with a new dot plot.",
     "update": {
-      "at": "2026-12-02T07:23:56Z",
-      "title": "US30 London update",
-      "text": "London: Range (medium) - Europe opens flat, the 10-year has eased back slightly and there is no US data until the afternoon, so both edges of a narrow band should fade."
+      "at": "2026-12-02T07:52:00Z",
+      "title": "🇨🇭 CHF analysis updated",
+      "text": "Swiss November CPI fell 0.3% on the month against minus 0.2% forecast and the annual rate turned down to 1.4%. The December 10 hike risk is gone; the franc stays the funding leg."
     }
   },
   "dailyRead": "Two things happened overnight and the useful part is that they contradict each other. The first is a genuine escalation in the Gulf: Iran's Revolutionary Guards claimed three oil tankers struck naval mines while leaving the Strait of Hormuz, the Houthis added claims on Saudi gas facilities after the drone attack on the Khamis Mushait plant on Monday and the Jazan refinery hit on November 26, and crude has taken about 5% in two sessions - TradingEconomics has WTI at 87.06, up 0.76% today, and Brent at 95.44, up 0.69%, after Tuesday's settlements of plus 4.01 and plus 4.35 dollars. The second is that the US ten-year is back above 5%, at 5.07% on TradingEconomics after a roughly 12 basis point rise, because JOLTS openings came in at 7.739 million against a 7.44 million forecast - the highest since May 2024 - and ISM manufacturing beat; the December 9 quarter point is priced at 92% to 95% and a half point now carries about 11%. Put those together and the signal is what did NOT happen. Gold fell through 3,600 to 3,602.69, down 0.14% today and 8.37% over the month; silver is at 43.13, down 0.11% and 13.38% on the month; the franc did not bid, with EUR/CHF at 0.91952 and USD/CHF at 0.84667, both within 0.04% of yesterday. A war headline and an oil shock landed together and no haven moved, which means real rates are beating the haven channel and you should not buy gold, silver or the franc on a Hormuz headline in this regime. The dollar is the second correction to make, and it is the same one as yesterday rather than a reversal: the ten-year broke 5%, a half-point Fed move appeared on the board, and the Dollar Index is 104.700, down 0.03% today and up only 5.91% over a year - it did not move. Six of these eight banks are expected to hike next, so the Fed's hawkishness buys nothing relative; the one place the dollar IS paid is against the yen, where USD/JPY printed 160.89 overnight, the highest since late July, with the BoJ's December 18 quarter point already about 90% priced and Finance Minister Katayama repeating that the ministry will take bold action if needed. That is a trend you can be long of and a level you cannot lean on, so size it for intervention, not for carry. The third change is the euro, and it is the one that moves a score. The November flash took headline inflation to 3.7% from 4.0%, below the 3.8% to 3.9% consensus, and core fell to 2.4% from 2.6% with services easing to 3.1%; energy at 18.1% did most of the work, which is why Validus called it limited respite and why money markets still price December 17 at roughly 96%. But the euro has lost its badge: 3.7% headline no longer leads this board and 2.4% core is now the second lowest of the eight, below sterling's 2.8%. The hike survives, the premium does not, and that is why EUR/AUD is 1.63773 and EUR/NZD 1.99984, both down again. The fourth change is the kiwi, and it is an upgrade because a specific leg of yesterday's thesis broke. Yesterday the kiwi was short because the Reserve Bank's own 4.4% December-quarter inflation forecast named fuel and crude kept falling into the December 9 Monetary Policy Statement. Crude has now risen about 5% in two days, so that argument is gone; at the same time Governor Breman said the chance of a December hike is high and all committee members agreed further increases are likely, and the pricing moved from roughly 75% to 85% up to 85% or fully priced depending on the desk. NZD/USD at 0.54299 is up 0.20%, the best major on the day, off a seventeen-year low, and NZD/CHF, NZD/JPY and NZD/CAD are all up 0.14% to 0.16%. The kiwi comes off minus one to zero: the macro profile is still the worst here - 5.7% unemployment, the highest of the eight, and 2.0% wage growth, the lowest - but the policy leg has flipped and AUD/NZD long now needs a smaller target. Elsewhere the board is quiet and the Aussie still leads it structurally: 4.9% headline inflation and a 3.8% trimmed mean are the highest here, the 4.85% cash rate is the highest policy rate, and the December 8 hold is near 98% priced, but the carry is being paid out of 4.9% unemployment, a four-year high, minus 43.5 thousand jobs and annual growth down to 1.9%, so AUD/CHF and AUD/JPY are the tickets rather than AUD/USD. Sterling is the day's quiet loser - flat against the dollar and down 0.10% to 0.15% against the Aussie, the kiwi and the loonie - not because anything broke, but because the unanimous 9-0 November hike and roughly 80% for December 17 are now fully in the price and there is no UK data at all this week; Mann speaks at 12:05 and is the one member who could add something. Canada keeps its small terms-of-trade tailwind from firmer crude into a December 9 decision priced near 83%, with Friday's labour force survey the decider, and the franc stays last on yield alone - but note that TradingEconomics now has Swiss headline inflation at 1.5%, a near three-year high, Chairman Schlegel has said the bank will not hesitate if price stability is at risk, and December hike bets are quietly building, so the funding leg is less safe than it was. The Swiss CPI month-on-month print at 09:30 is the day's only red folder and its minus 0.2% forecast is what that whole argument rests on.",
   "today": [
+    {
+      "ccy": "CHF",
+      "moved": true,
+      "headline": "November CPI fell 0.3% on the month against a minus 0.2% forecast and the annual rate turned down to 1.4% from 1.5%.",
+      "read": "This kills the December 10 hike bets that had been building on a near three-year-high headline, so the franc stays the board's cheapest funding leg at 0.00% with core at 0.6% and wage growth at 0.4%. The reaction was muted rather than bearish - the annual rate still beat the 1.3% consensus and USD/CHF actually fell on dollar weakness - so the franc crosses are a carry trade into the SNB rather than a breakout. The next real risk is a verified strike on Gulf production, which is the one thing that would pay the franc a haven bid."
+    },
     {
       "ccy": "NZD",
       "moved": true,
@@ -87,12 +93,6 @@
       "moved": false,
       "headline": "Quiet at 1.42612 against the dollar, down 0.09%, with firmer crude doing the work into a December 9 decision priced near 83%.",
       "read": "Two days of stronger oil is a direct terms-of-trade tailwind and it is the main reason the loonie absorbed the worst monthly GDP print in four years without giving ground. The brake is the mandate: median core at 2.0% and trimmed at 1.8% are at or below target while unemployment has climbed to 6.7%, so Friday's labour force survey at 15:30, forecast at plus 19.2 thousand, is what decides the hike rather than the oil price."
-    },
-    {
-      "ccy": "CHF",
-      "moved": false,
-      "headline": "Flat everywhere - EUR/CHF 0.91952 and USD/CHF 0.84667, both within 0.04% - with CPI at 09:30 the day's only red folder.",
-      "read": "The important thing is what the franc did not do: a Hormuz escalation and a 5% move in crude produced no haven bid at all, which says its behaviour is being set by yield rather than by risk. It stays last on 0.00%, 0.5% core and 0.4% wage growth, but the hold is less safe than it was, with headline at a near three-year high of 1.5%, Schlegel saying the bank will not hesitate and oil now an input to Swiss rate expectations. A month-on-month print above the minus 0.2% forecast would start pricing December 10."
     },
     {
       "ccy": "GBP",
@@ -134,8 +134,8 @@
     },
     {
       "icon": "🇨🇭",
-      "t": "Swiss CPI at 09:30 is the day's only red folder, and December SNB hike bets are quietly building",
-      "s": "The month-on-month print is forecast at minus 0.2% against plus 0.2%. TradingEconomics now carries Swiss headline inflation at 1.5%, a near three-year high that surprised the bank, and Chairman Schlegel has said it will not hesitate to adjust policy if price stability is at risk - with crude at 87 feeding straight into Swiss import prices. Core at 0.5% and 0.4% wage growth still keep the franc last."
+      "t": "Swiss November CPI came in below forecast and the annual rate turned down - the December SNB hike bets are dead",
+      "s": "The month-on-month print was minus 0.3% against a minus 0.2% forecast and plus 0.2% previously, with the annual rate easing to 1.4% from a near three-year high of 1.5%, a touch above the 1.3% consensus. TradingEconomics puts the fall down to hotels, petrol, package holidays, heating oil and diesel, and has core unchanged at 0.6% with wage growth at 0.4%. The franc firmed only marginally - USD/CHF 0.84478, down 0.27% on dollar weakness - so it keeps its 0.00% funding role into the December 10 hold."
     }
   ],
   "ratePaths": {
@@ -176,8 +176,8 @@
     },
     "CHF": {
       "next": "hold",
-      "when": "December 10 at 10:30, with TradingEconomics carrying 0.00% and hike bets quietly building",
-      "note": "TradingEconomics carries the SNB policy rate at 0.00%, held on September 24. A hold is still the base case but it is less safe than it was: headline inflation at 1.5% is a near three-year high that surprised the bank, Chairman Schlegel has said it will not hesitate to adjust policy if price stability is at risk, and crude at 87 dollars now feeds directly into Swiss import prices, so commentators have the oil price as an input to Swiss rate expectations. Against that, core is only 0.5% and wage growth has collapsed to 0.4%. The CPI month-on-month print at 09:30 today, forecast at minus 0.2% against plus 0.2%, is the test."
+      "when": "December 10 at 10:30, with the hike risk taken off the table by the November CPI print",
+      "note": "TradingEconomics carries the SNB policy rate at 0.00%, held on September 24, and a hold on December 10 is now the clear base case rather than a nervous one. November CPI came in at minus 0.3% on the month against a minus 0.2% forecast, the annual rate turned down to 1.4% from a near three-year high of 1.5%, core is unchanged at 0.6% and wage growth is 0.4%. The hike bets that had been building on Schlegel's warning and crude at 87 dollars now have no domestic data behind them, so expect the statement to lean on readiness to intervene in FX rather than on the policy rate."
     }
   },
   "strength": [
@@ -239,11 +239,11 @@
     },
     {
       "ccy": "CHF",
-      "score": -2,
+      "score": -3,
       "verdict": "WEAKENING",
-      "tag": "Still last on yield alone, but the December hold is less safe than it was and today's CPI is the test",
-      "drivers": "TradingEconomics carries the SNB policy rate at 0.00%, the lowest of the eight, with core inflation at 0.5% and wage growth collapsed to 0.4%. Headline is 1.5%, a near three-year high. The franc did not bid on the Hormuz escalation at all: EUR/CHF 0.91952, down 0.02%, and USD/CHF 0.84667, down 0.04%, while AUD/CHF rose 0.05% and NZD/CHF 0.16%. Annual growth of 2.5% is the second best here and unemployment is 3.0%. The CPI month-on-month print at 09:30 is forecast at minus 0.2% against plus 0.2%.",
-      "forward": "🔻 The franc stays the funding leg for the next four to six weeks, but the reason to hold the view has narrowed to yield and the risk to it has grown. What confirms the short is today's behaviour: a war headline and a 5% move in crude produced no haven bid whatsoever, which means the franc is trading as a zero-yielder rather than as a safe asset, and that is exactly how you want it when six other banks are hiking. What threatens it is Swiss inflation. Headline at 1.5% is a near three-year high that caught the bank out, Chairman Schlegel has said it will not hesitate to adjust policy if price stability is at risk, and with crude back at 87 dollars commentators now treat the oil price as a direct input to Swiss rate expectations - December 10 hike bets are building even though a hold remains the base case. The CPI month-on-month print at 09:30 is the whole argument in one number: at or below the minus 0.2% forecast the funding trade is safe into December 10, while anything positive starts pricing a hike from zero and the long AUD/CHF, GBP/CHF and NZD/CHF tickets lose their cleanest leg. The other invalidation is a verified strike on Gulf production rather than shipping, which would finally pay the haven bid."
+      "tag": "Last on yield and now with the December hike risk removed - November CPI fell on the month and the annual rate turned down",
+      "drivers": "TradingEconomics has November CPI at minus 0.3% on the month against a minus 0.2% forecast and plus 0.2% previously, with the annual rate down to 1.4% from 1.5%, core unchanged at 0.6% and wage growth at 0.4%, against an SNB policy rate of 0.00% - the lowest of the eight. The near three-year-high headline that had been building December hike bets has rolled over. The franc still did not bid on the Hormuz escalation, and on the print it firmed only marginally: USD/CHF 0.84478, down 0.27% on dollar weakness, EUR/CHF 0.91917 down 0.06%, AUD/CHF flat, CHF/JPY 190.151 up 0.15%. Annual growth of 2.5% is the second best here and unemployment is 3.0%.",
+      "forward": "🔻 The one thing that could have broken the short-franc funding trade into December 10 has just been removed. Yesterday's view named the CPI month-on-month print as the whole argument, and it came in below forecast at minus 0.3% with the annual rate turning down from its near three-year high to 1.4% - core at 0.6% and wage growth at 0.4% leave no domestic case for lifting rates off zero, however much crude feeds into import prices. Expect the SNB to hold on December 10 and Schlegel to keep the intervention language rather than the rate language, which keeps the franc as the cheapest funding leg while six other banks still have a hike as their next move. The honest caveat is that the franc has not paid for the print: the annual rate still beat the 1.3% consensus, the monthly fall came from volatile items - hotels, petrol, package holidays, heating oil - and the crosses did not sell off, so this is a carry trade rather than a momentum one. What would invalidate it now is a verified strike on Gulf production rather than shipping, which would finally pay the haven bid, or a December CPI that puts the monthly fall down to one-off travel pricing."
     }
   ],
   "symbols": [
@@ -293,8 +293,8 @@
       "sym": "USD/CHF",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "The widest policy gap on the board - 4.00% going to 4.25% against 0.00% - and the franc proved today that it is trading as a zero-yielder rather than a haven, failing to bid at all on the Hormuz escalation while crude rose 5%.",
-      "risk": "At 0.84667 and down 0.04% the pair has fallen about 2.7% over four weeks, and a Swiss CPI print above the minus 0.2% forecast at 09:30 would start pricing a December 10 hike from zero."
+      "why": "The widest policy gap on the board - 4.00% going to 4.25% against 0.00% - and the franc's own hike risk has now gone: November CPI fell 0.3% on the month and the annual rate turned down to 1.4%, with core at 0.6%.",
+      "risk": "The pair did not reward the print, trading 0.84478 and down 0.27% as the dollar softened, and it has now fallen about 2.7% over four weeks, so this is a carry position into the December 9 Fed rather than momentum."
     },
     {
       "sym": "EUR/JPY",
@@ -334,9 +334,9 @@
     {
       "sym": "EUR/CHF",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "A hiking European Central Bank against a 0.00% policy rate is still the structural trade, and the franc did not bid on the Hormuz escalation, but the spread is narrowing from both ends and the pair is 0.91952, down 0.02%.",
-      "risk": "Both legs moved against this in two days: euro core fell to 2.4% while Swiss headline sits at a near three-year high of 1.5% with December hike bets building, so a CPI beat at 09:30 hurts this most of the franc crosses."
+      "conv": "MEDIUM",
+      "why": "The risk that had been the biggest threat to this cross is gone: Swiss November CPI fell 0.3% on the month with the annual rate down to 1.4% and core at 0.6%, so a hiking European Central Bank against 0.00% is the structural trade again.",
+      "risk": "The euro leg is now the weak one after core fell to 2.4%, and the cross still did not move on the Swiss print - 0.91917, down 0.06% - so it needs the December 17 ECB to do the work."
     },
     {
       "sym": "GBP/JPY",
@@ -370,8 +370,8 @@
       "sym": "GBP/CHF",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "The cleanest yield gap on the board after the Aussie crosses - 4.00% going to 4.25% against 0.00% - with sterling core at 2.8% against Swiss core at 0.5% and wage growth of 3.6% against 0.4%.",
-      "risk": "At 1.10238 and down 0.02% the cross is going nowhere, and a Swiss CPI print above the minus 0.2% forecast at 09:30 would put a December 10 hike from zero on the board."
+      "why": "The cleanest yield gap on the board after the Aussie crosses - 4.00% going to 4.25% against 0.00% - with sterling core at 2.8% against Swiss core at 0.6% and wage growth of 3.6% against 0.4% after a soft Swiss CPI.",
+      "risk": "At 1.10169 and down 0.07% the cross still refuses to move even with the Swiss hike risk removed, which says the carry is being paid in the Aussie and kiwi crosses instead."
     },
     {
       "sym": "AUD/JPY",
@@ -398,8 +398,8 @@
       "sym": "AUD/CHF",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "The highest policy rate on the board against the lowest - 4.85% against 0.00% - and 4.9% headline inflation against 0.5% core; the franc's failure to bid on a Hormuz escalation confirms it is trading as a funding currency.",
-      "risk": "At 0.56136 and up 0.05% the cross is up 6.36% over a year and crowded, and a Swiss CPI print above the minus 0.2% forecast at 09:30 would start pricing a December 10 hike from zero."
+      "why": "The highest policy rate on the board against the lowest - 4.85% against 0.00% - and Swiss November CPI at minus 0.3% on the month with core at 0.6% confirms the franc has no route off zero on December 10.",
+      "risk": "At 0.56109 the cross is flat on the day and up 6.31% over a year, so it is crowded, and an Australian wage or jobs disappointment now matters more to it than anything Swiss."
     },
     {
       "sym": "NZD/JPY",
@@ -419,8 +419,8 @@
       "sym": "NZD/CHF",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "2.75% going to 3.00% against 0.00%, and the kiwi's upgrade today met a franc that refused to bid on a war headline - the cross is 0.45977, up 0.16% and among the day's best movers.",
-      "risk": "Both of these are low-yielders in absolute terms, so the gap can close from either end: a Swiss CPI beat at 09:30 or an October-style Reserve Bank hold on December 9."
+      "why": "2.75% going to 3.00% against 0.00%, and the Swiss leg of the risk has gone: November CPI fell 0.3% on the month and the annual rate turned down to 1.4%, leaving the franc on zero into the December 10 hold.",
+      "risk": "The remaining risk is all on the kiwi side - an October-style Reserve Bank hold on December 9 - and both of these are low-yielders in absolute terms, so the gap can still close from either end."
     },
     {
       "sym": "CAD/JPY",
@@ -433,15 +433,15 @@
       "sym": "CAD/CHF",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "A 250 basis point gap with the Bank of Canada hiking on December 9 and the Swiss National Bank holding at zero, and the oil leg now works for this cross rather than against it; the pair is 0.59366, up 0.04%.",
-      "risk": "This is the one franc cross where both legs move on the same input - crude - so an independent denial of the Hormuz mine claims would hit the loonie and help the franc at the same time."
+      "why": "A 250 basis point gap with the Bank of Canada hiking on December 9 and the Swiss National Bank now clearly holding at zero after November CPI fell 0.3% on the month; the oil leg works for this cross rather than against it.",
+      "risk": "The pair is 0.59366 and barely moved on the Swiss print, and it is the one franc cross where both legs move on the same input - an independent denial of the Hormuz mine claims would hit the loonie and help the franc at once."
     },
     {
       "sym": "CHF/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "The two funding currencies against each other at 189.879, exactly unchanged on the day: the franc has the lower yield at 0.00% against 1.25%, but the yen is the one that just made a four-month low.",
-      "risk": "The least tradeable pair on the board - it has two event risks this week in the Swiss CPI print at 09:30 and intervention watch above 160, and neither has a predictable sign for this cross."
+      "why": "The two funding currencies against each other at 190.151, up 0.15%: the franc has the lower yield at 0.00% and has now lost its hike story to a soft November CPI, but the yen is the one that just made a four-month low.",
+      "risk": "Still the least tradeable pair on the board - with the Swiss print out of the way the only event risk left is intervention watch above 160, and that has no predictable sign for this cross."
     },
     {
       "sym": "DXY",
@@ -972,16 +972,16 @@
     },
     "CHF": {
       "inflation": {
-        "value": "1.5%",
-        "trend": "rising",
-        "note": "Oct y/y, near 3-yr high; core 0.5%, m/m fc -0.2%",
+        "value": "1.4%",
+        "trend": "falling",
+        "note": "Nov y/y, down from 1.5%; m/m -0.3%, core 0.6%",
         "hist": [
-          0.6,
           0.5,
           0.4,
           0.8,
           1,
-          1.5
+          1.5,
+          1.4
         ]
       },
       "growth": {
@@ -1026,7 +1026,7 @@
       "rates": {
         "value": "0.00%",
         "trend": "stable",
-        "note": "SNB policy rate; Dec 10 hold, hike bets building",
+        "note": "SNB policy rate; Dec 10 hold, hike bets dead after CPI",
         "hist": [
           0,
           0,
@@ -1120,7 +1120,16 @@
       "impact": "high",
       "event": "Switzerland: CPI m/m",
       "when": "2026-12-02T07:30:00Z",
-      "note": "At 09:30, forecast minus 0.2% against plus 0.2%, and the day's only red folder. It is the test of the December 10 SNB hold: headline at 1.5% is a near three-year high that surprised the bank, Schlegel has said it will not hesitate if price stability is at risk, and crude back at 87 dollars feeds Swiss import prices. Anything positive starts pricing a hike from zero."
+      "note": "Released at 09:30 at minus 0.3% against a minus 0.2% forecast and plus 0.2% previously, with the annual rate easing to 1.4% from 1.5%, a touch above the 1.3% consensus. TradingEconomics attributes the monthly fall to hotels, petrol, international package holidays, heating oil and diesel, and has core unchanged at 0.6%. That takes the December 10 hike risk off the table and leaves the franc on 0.00% as the funding leg.",
+      "result": [
+        {
+          "title": "CPI m/m",
+          "actual": "-0.3%",
+          "forecast": "-0.2%",
+          "previous": "0.2%",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-12-02",
@@ -1206,7 +1215,7 @@
       "date": "2026-12-10",
       "impact": "med",
       "event": "Switzerland: SNB decision",
-      "note": "At 10:30. A hold at 0.00% is still the base case but hike bets are building on a near three-year-high headline of 1.5%, Schlegel's warning and crude at 87 dollars."
+      "note": "At 10:30. A hold at 0.00% is now the clear base case: November CPI fell 0.3% on the month and the annual rate turned down to 1.4% from a near three-year high of 1.5%, with core at 0.6% and wage growth 0.4%, so the hike bets that had been building on oil and Schlegel's warning have no data behind them."
     },
     {
       "date": "2026-12-17",
@@ -1275,5 +1284,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-02T07:24:08.320Z"
+  "updatedAt": "2026-12-02T07:45:52.196Z"
 }
