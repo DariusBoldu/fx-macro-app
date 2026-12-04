@@ -45,9 +45,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US November jobs report today at 15:30 with Canada's jobs in the same minute - the last labour reading before the Fed's December 9 decision and dot plot.",
   "update": {
-   "at": "2026-12-04T12:03:35Z",
-   "title": "US30 midday update",
-   "text": "London is going against the range call - the Dow has risen all morning as money leaves AI shares and Europe turned higher. New York: Up (medium), but payrolls at 15:30 is the fork."
+   "at": "2026-12-04T13:38:58Z",
+   "title": "🇨🇦 CAD analysis updated",
+   "text": "Jobs +23.9k vs +19.2k forecast and unemployment 6.4% vs 6.7%, all of it full-time. CAD to plus one, December 9 hardens, USD/CAD and three crosses flip short."
   }
  },
  "dailyRead": "The single most important thing that happened overnight is that a crypto shock turned into a hard-asset liquidation, and the haven bid it produced went exactly where this file said it would not go. US security agencies issued a warning urging upgrades to encryption systems; bitcoin fell about 14% to a two-year low, cyber-security and quantum names rallied, and the selling spread straight into the metals. TradingEconomics has silver at 43.28, down 5.02% on the day and 16.42% on the month, copper at 5.44 dollars a pound, down 3.09% and 12.88% on the month, and gold at 3,645.29, down 2.38% and 10.82% on the month. Yesterday this file wrote that the metals bounce was positioning rather than a haven bid, because the thing a haven bid would also do - bid the franc - had not happened, and that gold therefore stayed short at reduced conviction while silver went to range. Half of that was right and the wrong half is the expensive one. The metals half held: gold's bounce is entirely gone and silver gave back its whole two-day move in a single session, so gold goes back up to medium conviction and silver flips from range to short. The franc half broke. The franc is the strongest currency of the eight today and it is higher against all seven others - USD/CHF 0.85111 and down 0.15%, EUR/CHF 0.91992 down 0.23%, GBP/CHF 1.10222 down 0.31%, AUD/CHF 0.56236 down 0.41%, NZD/CHF 0.45811 down 0.38%, CAD/CHF 0.59641 down 0.17%, and CHF/JPY up 0.03% - which means the haven channel this file has called dead for days, capped by the Swiss National Bank's willingness to intervene, worked on the first genuine liquidation day it was handed. The policy case for last place has not moved: 0.00% against a board where six others are hiking, November CPI at minus 0.3% on the month, core at 0.6%, third-quarter employment down 0.3% and wage growth of 0.4%. So the franc stays last, but it goes from minus three to minus two, USD/CHF comes off high conviction to medium even though its four-point score gap is still the widest here, and every long franc cross drops a notch. The second change is the Aussie, and it is the cleanest trade on the board. Copper down 3.09% is not a side note for this currency, it is the terms of trade, and the Aussie finished worst of the eight and lower against all seven: AUD/USD 0.65950 down 0.46%, EUR/AUD 1.64231 up 0.59% - the biggest cross move anywhere today - GBP/AUD 1.96655 up 0.44%, AUD/NZD 1.22265 down 0.45%, AUD/CAD 0.94078 down 0.47%, AUD/CHF down 0.41% and AUD/JPY 106.2750 down 0.29%. The yield case is unchanged: October inflation at 4.9% with a 3.8% trimmed mean is still the highest of the eight and 4.85% is still the highest policy rate here. What changed is that this file was holding the Aussie at plus one on that yield alone while treating the commodity leg as neutral, and today the commodity leg worked against it. Put the November minutes next to it - six of nine supported the hike, three opposed and warned that rising unemployment and falling house prices could tip the economy into a sharper downturn - along with 4.9% unemployment at a four-year high, employment down 43.5 thousand, annual growth down to 1.9% and a December 8 hold that is already settled, and plus one is not supportable. AUD goes to zero. That costs the long side of AUD/NZD and AUD/CAD, which both become ranges, cuts AUD/CHF and sends AUD/JPY to a range, and it hands EUR/AUD the other way: from range to a medium long, because the euro holds the only live terminal-rate upgrade left on this board and the Aussie has just lost its commodity leg. The dollar did not extend, and that is worth naming. The Dollar Index is 105.100, up only 0.05%, which reporting today describes as a twenty-one month high - so the level is real but the move has stalled, and the dollar lost to both havens. The data case is still the best of the eight: third-quarter GDP at 4.3% annualised, annual growth 2.3%, unemployment 4.1%, payrolls plus 165 thousand, inflation 3.7% with core at 2.6%, and a 4.00% policy rate going to 4.25% on December 9, priced at 95% on Kalshi and about 91% in futures with a larger move carrying roughly 5%. USD stays at plus two, but the trade has narrowed from long dollars against everything into long dollars against the commodity and European bloc, which is why AUD/USD and GBP/USD go up to medium while USD/JPY stays low-to-medium. Everything today runs into 15:30, when US November payrolls and Canada's labour force survey print in the same minute. Payrolls are forecast at 92 thousand from 165 thousand on the ForexFactory consensus and 86 thousand in the Dow Jones survey, with unemployment held at 4.1% and average hourly earnings at 0.3% from 0.4%; Canada's employment is forecast at plus 19.2 thousand from minus 4.7 thousand with its rate held at 6.7%. The detail worth having is inside yesterday's ISM services report: the headline rose to 55.8 from 54.5 with new orders at 61.9 and business activity at 59.4, but the employment component fell below fifty to 48.9. That is the only leading read available on today's number and it argues for a miss rather than a beat. The Fed is in its pre-meeting blackout before December 9, so there is no official voice to lean on either way, and the ten-year is still above 5% at roughly 5.05% to 5.09%. USD/CAD therefore stays a range rather than joining the dollar trade - you do not take a 4H direction into two labour reports landing in the same minute. The euro keeps plus one and earned it the slow way, by being the leg that did not break: EUR/USD fell only 0.07% to 1.08095, EUR/GBP rose 0.05% to 0.83438, EUR/NZD held two at 2.00462, and EUR/AUD did the heavy lifting. The reason is still March, priced at roughly 54%, the only live terminal-rate upgrade anywhere now that the market reads the RBA as peaked, the RBNZ hike on December 9 as the last and the Bank of England as fully priced; December 17 to 2.75% is about 93% priced and unanimous among the 71 economists Reuters polled. The limits are real: November inflation 3.7% with core at 2.4%, the second lowest of the eight, wage growth down to 3.0%, annual growth 1.3% and unemployment up to 6.6%. Sterling is the downgrade. Its data is still the second firmest here - inflation 3.6% with core at 2.8%, annual growth revised up to 1.9%, unemployment 4.6%, employment plus 156 thousand, and a November 5 hike carried 8-1 with Catherine Mann dissenting for 50 basis points, which independent reports confirm against a ForexFactory vote line reading 9-0-0 because that line counts everyone who voted for a rise rather than the split. But sterling has now lost three sessions running with no domestic release at all to reprice any of it, and the score has to answer to that. GBP goes from plus one to zero, which turns GBP/CAD into a range, cuts GBP/NZD and GBP/CHF, and makes EUR/GBP a small long between two banks hiking on the same day where only one of them has anything left to price. Canada stays at zero and held up better than the commodity bloc, which is the mild surprise: USD/CAD is 1.42740 and barely moved at plus 0.04% while the Aussie fell half a percent. Crude kept draining, and the reason is now official rather than a claim - Treasury Secretary Bessent told CNBC the United States is allowing Iranian tankers through the Strait of Hormuz and said Iran has not loaded oil onto ships for a hundred days. WTI is 83.84, down 0.62% today and 7.38% on the month; Brent is 92.39, down 0.59% and 6.00% on the month. That is the first official de-escalation voice in this episode, and it is what finally turns USOIL from a range into a short at low-to-medium, with a verified loss of Gulf production the thing that invalidates it. It also leaves the Bank of Canada hiking on December 9 against median core inflation of 2.0% and trimmed at 1.8% - hiking against an oil price that is going away - which is the case for a zero rather than a plus. New Zealand stays at minus one on that same logic plus its own: 5.7% unemployment is the highest of the eight, 2.0% wage growth the lowest, employment fell 0.1% in the quarter TradingEconomics carries, and cheaper fuel undermines the Reserve Bank's own 4.4% December-quarter inflation forecast. The kiwi's only good news today is relative, beating the Aussie by 0.45%, and the December 9 Monetary Policy Statement is still what invalidates a short. The yen is the one to watch rather than to trade. It was second best of the eight and every cross fell again for a second consecutive session, but the reason changed underneath: December BoJ pricing has come off rather than on, from the 86.4% Bloomberg measured on November 30 to roughly 75% in the most recent swap reads, so today's yen strength is haven flow and not policy repricing. That is a more fragile reason to be long yen than yesterday's, and with 1.25% going to 1.50% against 4.00% going to 4.25% the gap is still about 275 basis points, so JPY stays at minus one and the long crosses stay low conviction. CHF/JPY is the honest casualty of the day: it was short on a two-point score gap, that gap is now one point, and the franc beat the yen anyway, so it goes to a range - both legs are the same haven trade. At 160.858 the Ministry of Finance is still on the board. In equities the split is the tell. Tokyo closed up about 0.7% at a one-month high and the broader Asia-Pacific index outside Japan rose about 1.1%, because an encryption warning rotates money into cyber-security and quantum names. Europe went the other way - TradingEconomics has the DAX at 25,751, down 0.24%, and the Euro Stoxx 50 at 6,183, down 0.64% - and the euro-area index underperformed the German one, which is the leg that matters for EU50: banks are its heaviest sector and a liquidation day hits them first, so EU50 goes from a small long to a range while GER40 keeps a small long on energy alone, with EU gas at 81.28 euros, down 10.36% on the month, and Brent down 6.00%. For the Dow the same split is a headwind, because it owns almost none of what is rallying and plenty of what is not: it is price-weighted, and Caterpillar, one of its heavier members, takes the copper hit directly. US30 is down about half a percent overnight, near its session low and below both yesterday's close and the overnight volume-weighted average, with only about 40% of its fourteen-day average range used. So the day leans bearish into London at low conviction - the direction has Europe's weaker open and the liquidation behind it, but nobody takes size with payrolls hours away - and New York is a range for now, with one asymmetry worth stating: the bar at 92 thousand is low, a soft print would most likely be bought because it takes the January follow-up off the board, and a hot one sold.",
@@ -73,9 +73,9 @@ window.FX_DATA = {
    "s": "The index is 105.100, up only 0.05%, with EUR/USD 1.08095 off 0.07%, GBP/USD 1.29568 off 0.11%, NZD/USD 0.53855 off 0.18% and USD/CAD 1.42740 up 0.04%, while the franc and the yen both gained on it. The December 9 quarter point is 95% on Kalshi and about 91% in futures with a larger move near 5%. USD keeps plus two, but the trade is now long dollars against the commodity and European bloc rather than against everything."
   },
   {
-   "icon": "📊",
-   "t": "Payrolls and Canada's jobs print in the same minute at 15:30, with the Fed in blackout",
-   "s": "Payrolls are forecast at 92 thousand from 165 thousand on ForexFactory and 86 thousand in the Dow Jones survey, unemployment held at 4.1%, earnings 0.3% from 0.4%; Canada's employment is forecast at plus 19.2 thousand from minus 4.7 thousand. Yesterday's ISM services headline rose to 55.8 but its employment component fell below fifty to 48.9, the one leading read available and it argues for a miss. USD/CAD stays a range."
+   "icon": "🇨🇦",
+   "t": "Canada's jobs beat on both lines while US payrolls missed badly, and the loonie rose against all seven",
+   "s": "TradingEconomics confirms Canadian employment up 23.9 thousand against a 19.2 thousand forecast with the unemployment rate down to 6.4% from 6.7%, and the composition is the strong part - full-time up 47.2 thousand while part-time fell 23.2 thousand. US payrolls were reported at minus 6 thousand against a 92 thousand forecast. The clean read on the Canadian side is CAD/JPY up 0.45% and CAD/CHF up 0.39% against the two havens: CAD goes to plus one and December 9 hardens into a formality."
   },
   {
    "icon": "🛢️",
@@ -121,8 +121,8 @@ window.FX_DATA = {
   },
   "CAD": {
    "next": "hike",
-   "when": "December 9 at 16:45, with today's labour force survey the decider",
-   "note": "TradingEconomics carries the policy rate at 2.50% after the October rise from 2.25%, the first increase in three years. The Bank said the move was meant to reduce the risk that continuing high energy prices spread into other goods and services, noted there could be a need to raise further although caution is necessary, and said inflation is higher and more persistent than in its July Report, with CPI expected to average 3% in 2027 before returning to 2% in mid-2028. The problem is that the energy premium is being drained by Washington itself: Bessent says the United States is now allowing Iranian tankers through Hormuz, and WTI is down 7.38% on the month. Median core is 2.0% and trimmed 1.8%, both at or below target, and unemployment has risen to 6.7%. Today at 15:30 employment is forecast at plus 19.2 thousand from minus 4.7 thousand."
+   "when": "December 9 at 16:45, now a formality after the November jobs beat",
+   "note": "TradingEconomics carries the policy rate at 2.50% after the October rise from 2.25%, the first increase in three years. November employment rose 23.9 thousand against a 19.2 thousand forecast with the unemployment rate down to 6.4% from 6.7%, and full-time employment up 47.2 thousand against a 23.2 thousand fall in part-time - which removes the soft-labour-market argument against a second hike. The Bank framed October as insurance against high energy prices spreading into other goods and services and said there could be a need to raise further although caution is necessary, with CPI expected to average 3% in 2027 before returning to 2% in mid-2028. What still argues the other way is the mandate and the oil price: median core is 2.0% and trimmed 1.8%, both at or below target, and the energy premium the Bank was insuring against is being drained by Washington itself, with WTI down 7.38% on the month. So December 9 is a hike, and the live question has moved to whether the statement keeps the tightening bias into 2027."
   },
   "CHF": {
    "next": "hold",
@@ -131,6 +131,12 @@ window.FX_DATA = {
   }
  },
  "today": [
+  {
+   "ccy": "CAD",
+   "moved": true,
+   "headline": "November employment rose 23.9 thousand against a 19.2 thousand forecast and unemployment fell to 6.4% from 6.7%, with the whole net gain full-time.",
+   "read": "The clean read is in the crosses rather than USD/CAD: CAD/JPY rose 0.45% and CAD/CHF 0.39% against the two havens while AUD/CAD fell 0.47%, so this is genuine loonie strength and not just the dollar giving way on its own payroll miss. CAD goes from zero to plus one and the December 9 hike hardens into a formality, which flips USD/CAD, EUR/CAD, GBP/CAD and AUD/CAD short and CAD/JPY long. The oil leg still caps it, so the next test is whether the December 9 statement keeps the raise-further line."
+  },
   {
    "ccy": "AUD",
    "moved": true,
@@ -154,12 +160,6 @@ window.FX_DATA = {
    "moved": true,
    "headline": "The index held 105.100 at a twenty-one month high but added only 0.05% and lost to both havens.",
    "read": "The dollar still beat the five non-haven currencies, so plus two stands on a data set nothing else matches - GDP 4.3% annualised, unemployment 4.1%, inflation 3.7% with core 2.6%, and 4.00% going to 4.25% at 95% on Kalshi. But the trade has narrowed to long dollars against the commodity and European bloc. Payrolls at 15:30 is the whole risk: a print under 50 thousand takes the January follow-up off the board."
-  },
-  {
-   "ccy": "CAD",
-   "moved": true,
-   "headline": "USD/CAD 1.42740 and almost unchanged at plus 0.04%, holding up far better than the commodity bloc.",
-   "read": "The loonie behaved like a defensive currency rather than an oil currency today, gaining 0.47% on the Aussie while crude kept falling. That is the right read into a December 9 hike delivered against median core at 2.0% and trimmed at 1.8% - the Bank is hiking against an energy price that Washington is now actively deflating. Today's labour force survey at 15:30, in the same minute as US payrolls, is why USD/CAD stays a range."
   },
   {
    "ccy": "GBP",
@@ -190,20 +190,20 @@ window.FX_DATA = {
    "forward": "🦅 The next four to six weeks run through two events, and the first is today. Payrolls at 15:30 are forecast at 92 thousand from 165 thousand with earnings at 0.3%, and the only leading read available points to a miss: yesterday's ISM services employment component fell below fifty to 48.9 even as the headline rose to 55.8. Then December 9 brings the quarter point at 95% on Kalshi and a new dot plot, which is what the dollar is actually being bought for - the October minutes had almost all officials judging further increases likely appropriate and a couple floating more than 25 basis points if inflation data disappointed. If the 2027 median moves up, the dollar has a second leg nothing else on this board can answer. What invalidates plus two is a payroll print under 50 thousand: it takes the January follow-up off the board, drops the ten-year back under 5%, and unwinds a move built on positioning rather than a release."
   },
   {
+   "ccy": "CAD",
+   "score": 1,
+   "verdict": "STRENGTHENING",
+   "tag": "November jobs beat on both lines with every net gain full-time, and the loonie rose against all seven",
+   "drivers": "November employment rose 23.9 thousand against a 19.2 thousand forecast and minus 4.7 thousand before it, and the unemployment rate fell to 6.4% from the 6.7% it was forecast to hold. The composition is the strong part: full-time employment rose 47.2 thousand while part-time fell 23.2 thousand, with participation only a tenth lower at 64.7%. The loonie rose against all seven - USD/CAD 1.42128 down 0.43%, AUD/CAD 0.93633 down 0.47%, NZD/CAD 0.76559 down 0.32%, EUR/CAD 1.53997 and GBP/CAD 1.84508 both down 0.16%, CAD/JPY 113.131 up 0.45% and CAD/CHF 0.59874 up 0.39%. The policy rate is 2.50% going to 2.75% on December 9, while median core inflation is still 2.0% and trimmed 1.8%.",
+   "forward": "🦅 The November labour force survey removed the one argument that made December 9 a question. This file wrote this morning that a second negative employment print would turn the hike into a genuine debate; instead employment rose 23.9 thousand against a 19.2 thousand forecast, the unemployment rate fell three tenths to 6.4%, and the whole net gain was full-time. A central bank that framed its October hike as insurance against high energy prices spreading into other goods and services, and said there could be a need to raise further, now has a labour market that is not arguing back - so the second hike to 2.75% hardens from base case into formality and the raise-further language stays live into the new year. The cap is unchanged and still real: median core inflation is 2.0% and trimmed 1.8%, both at or below target, and the energy premium the Bank is insuring against is being drained by Washington itself, with WTI down 7.38% on the month and Treasury Secretary Bessent saying the United States is letting Iranian tankers through Hormuz. That is why this is plus one rather than more. What invalidates it is the January labour report giving this gain back, or oil continuing lower into a December 9 statement that drops the tightening bias."
+  },
+  {
    "ccy": "EUR",
    "score": 1,
    "verdict": "MIXED",
    "tag": "Holds the only live terminal-rate upgrade left on this board and was the leg that did not break",
    "drivers": "EUR/USD fell only 0.07% to 1.08095 while EUR/AUD rose 0.59% to 1.64231, EUR/GBP 0.05% to 0.83438 and EUR/NZD held two at 2.00462; EUR/CHF lost 0.23% to 0.91992 and EUR/JPY 0.08% to 173.901. The deposit rate is 2.50% going to 2.75% on December 17. The limits are real: November inflation 3.7% with core at 2.4%, the second lowest of the eight, wage growth down to 3.0% from 3.4%, annual growth 1.3% and unemployment now 6.6%.",
    "forward": "🦅 The December 17 quarter point is about 93% priced and unanimous among the 71 economists Reuters polled on November 10-12, so it is not the trade. The trade is March at roughly 54%, and it matters because of what has happened around it: the RBA minutes have the market reading Australia as peaked and today's copper collapse took away its commodity leg, the RBNZ hike on December 9 is widely treated as the last, the Bank of England is fully in the price, and the Bank of Canada is hiking against core at target into a falling oil price. That leaves the euro holding the only terminal-rate upside anyone can still reprice, which is why it won the crosses again on a liquidation day. The accounts show a large number of members already arguing that broader and more persistent energy pressure justified more tightening, against the counter-case that second-round effects have not appeared. What invalidates plus one is March falling back under 40% on a dovish turn or a soft December flash, and Lagarde's departure early in February 2027 is the slow risk."
-  },
-  {
-   "ccy": "CAD",
-   "score": 0,
-   "verdict": "MIXED",
-   "tag": "Behaved like a defensive currency rather than an oil currency, with jobs and payrolls in the same minute",
-   "drivers": "USD/CAD is 1.42740, up only 0.04%, while AUD/CAD fell 0.47% to 0.94078, NZD/CAD 0.23% to 0.76805 and GBP/CAD 0.14% to 1.84800; CAD/CHF lost 0.17% and CAD/JPY 0.11% to 112.6270. The policy rate is 2.50% going to 2.75% on December 9. The mandate argues the other way: median core inflation is 2.0% and trimmed 1.8%, both at or below target, headline 3.1%, and unemployment has risen to 6.7% with employment down 4.7 thousand.",
-   "forward": "⚖️ Two things decide the next four to six weeks and they point in opposite directions. The December 9 hike to 2.75% is the base case and the Bank has said it may need to raise further, having framed October as insurance against high energy prices spreading into other goods and services. But the energy premium is now being drained by Washington itself: Treasury Secretary Bessent says the United States is allowing Iranian tankers through Hormuz and that Iran has not loaded oil for a hundred days, and WTI is down 7.38% on the month. A bank hiking against the oil price when the oil price is falling and core is at target has a short runway. Today at 15:30 employment is forecast at plus 19.2 thousand from minus 4.7 thousand with the rate held at 6.7%, printing in the same minute as US payrolls - which is exactly why USD/CAD is a range and not a direction. A second negative employment print would make December 9 a genuine question rather than a formality."
   },
   {
    "ccy": "GBP",
@@ -270,10 +270,10 @@ window.FX_DATA = {
   },
   {
    "sym": "USD/CAD",
-   "bias": "RANGE",
+   "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "A two-point score gap says long, but US payrolls and Canada's labour force survey print in the same minute at 15:30, and 1.42740 with plus 0.04% says the market has already decided to wait.",
-   "risk": "Both legs resolve at once: a hot US print with weak Canadian jobs breaks this higher, the reverse breaks it lower, and there is no 4H edge in guessing which."
+   "why": "Flipped from range now that both labour reports are out and both pointed the same way: Canadian employment rose 23.9 thousand against a 19.2 thousand forecast with unemployment down to 6.4%, while US payrolls were reported well below forecast. 1.42128 and down 0.43%.",
+   "risk": "The Fed still hikes on December 9 on roughly 95% pricing and a soft US print mainly removes the January follow-up, so the dollar leg can firm back up; CAD/JPY and CAD/CHF are the cleaner expressions of the Canadian beat."
   },
   {
    "sym": "AUD/USD",
@@ -326,10 +326,10 @@ window.FX_DATA = {
   },
   {
    "sym": "EUR/CAD",
-   "bias": "RANGE",
-   "conv": "MEDIUM",
-   "why": "1.54242 and down 0.06%. A one-point score gap between two banks hiking in December, with the euro holding March and the loonie holding up better than the commodity bloc - not enough either way for a 4H direction.",
-   "risk": "Canada's labour force survey at 15:30 is the live input: a second negative employment print makes December 9 a question and breaks this higher."
+   "bias": "SHORT",
+   "conv": "LOW-MED",
+   "why": "Flipped from range: 1.53997 and down 0.16%. The risk this file named this morning - a second negative Canadian employment print - resolved the other way, so the Bank of Canada's December 9 hike is now backed by its labour market while the euro's December 17 move is about 93% priced and its upgrade is a March story.",
+   "risk": "Scores are level at plus one, so this is a timing trade rather than a gap trade; a hawkish ECB signal on December 17, or oil continuing lower, takes the Canadian leg back."
   },
   {
    "sym": "EUR/CHF",
@@ -361,10 +361,10 @@ window.FX_DATA = {
   },
   {
    "sym": "GBP/CAD",
-   "bias": "RANGE",
+   "bias": "SHORT",
    "conv": "LOW-MED",
-   "why": "Flipped from long as sterling went to zero: 1.84800 and down 0.14%. Both currencies now score zero, both banks hike in December, and the loonie was the better behaved of the two today.",
-   "risk": "Canada's jobs at 15:30 is the only scheduled mover for either leg this week - trade the reaction, not the level."
+   "why": "Flipped from range: 1.84508 and down 0.16%. Canada's jobs beat took CAD to plus one while sterling stays at zero with no domestic release to reprice a fourth losing session, and both banks hike in December with only one of them newly confirmed by its own data.",
+   "risk": "Sterling's data is still the second firmest of the eight, so a single UK release can close this, and the Canadian leg rests on an oil price that is still falling."
   },
   {
    "sym": "GBP/CHF",
@@ -389,10 +389,10 @@ window.FX_DATA = {
   },
   {
    "sym": "AUD/CAD",
-   "bias": "RANGE",
+   "bias": "SHORT",
    "conv": "LOW-MED",
-   "why": "Flipped from long: down 0.47% to 0.94078. Both score zero now, and the two commodity legs moved apart - copper fell 3.09% while the loonie traded defensively and barely moved against the dollar.",
-   "risk": "Canada's jobs at 15:30 is a live input on one leg only, and the 235 basis point carry advantage means an Aussie recovery turns this back into a long."
+   "why": "Flipped from range and the biggest CAD cross move on the release at 0.93633, down 0.47%. The two commodity legs have now fully separated: copper down 3.09% took the Aussie to zero while Canada's labour market firmed, with full-time employment up 47.2 thousand.",
+   "risk": "The Aussie still holds a 235 basis point carry advantage, which caps how far this travels, and a copper bounce turns it straight back."
   },
   {
    "sym": "AUD/CHF",
@@ -411,9 +411,9 @@ window.FX_DATA = {
   {
    "sym": "NZD/CAD",
    "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "0.76805 and down 0.23%. The kiwi has the weakest fundamentals of the eight while the loonie traded defensively today, and both banks decide on December 9 - the Bank of Canada with more left to deliver.",
-   "risk": "Canada's labour force survey at 15:30 is the bigger risk to this than anything from New Zealand; a second negative print flips the better leg."
+   "conv": "MEDIUM",
+   "why": "Upgraded from low-to-medium. The risk this file named - a second negative Canadian employment print flipping the better leg - resolved the other way: employment rose 23.9 thousand with unemployment down to 6.4%, against the weakest fundamentals of the eight in New Zealand. 0.76559 and down 0.32%.",
+   "risk": "Both banks decide on December 9 and the Reserve Bank's Monetary Policy Statement is the one event that can reprice the kiwi leg quickly."
   },
   {
    "sym": "NZD/CHF",
@@ -424,17 +424,17 @@ window.FX_DATA = {
   },
   {
    "sym": "CAD/JPY",
-   "bias": "RANGE",
+   "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "112.6270 and down 0.11%. A one-point score gap and a 125 basis point carry advantage, with both banks hiking in December and both labour markets soft - the loonie's defensive behaviour today is the only edge and it is not enough.",
-   "risk": "Canada's jobs at 15:30 and the BoJ on December 18 are the two movers; haven flow into the yen is what keeps capping rallies in the meantime."
+   "why": "Flipped from range: 113.131 and up 0.45%, one of the two clean reads on the Canadian beat because it does not involve the dollar. The score gap widened to two points and the 125 basis point carry advantage now sits behind a December 9 hike that jobs have just confirmed.",
+   "risk": "The yen is a live haven in a liquidation regime, the BoJ meets December 18 and the Ministry of Finance is on the board - which is why this stays low-to-medium instead of following the score gap."
   },
   {
    "sym": "CAD/CHF",
    "bias": "LONG",
-   "conv": "LOW-MED",
-   "why": "Downgraded from medium. 0.59641 and down 0.17% - a two-point score gap and a Bank of Canada hiking on December 9 against an SNB holding at zero on December 10, but the franc beat everything today.",
-   "risk": "Canada's labour force survey at 15:30 plus a live haven bid in the franc means both legs can move against this inside one session."
+   "conv": "MEDIUM",
+   "why": "Upgraded from low-to-medium: 0.59874 and up 0.39%, the other clean read on the jobs beat. A three-point score gap now, with the Bank of Canada hiking on December 9 behind a labour market that has just firmed and the SNB holding at zero on December 10.",
+   "risk": "The franc won every cross on the day before this release, so another liquidation session can overwhelm the carry case inside one session."
   },
   {
    "sym": "CHF/JPY",
@@ -603,7 +603,23 @@ window.FX_DATA = {
    "event": "Canada: labour force survey",
    "impact": "high",
    "when": "2026-12-04T13:30:00Z",
-   "note": "Employment forecast at plus 19.2 thousand from minus 4.7 thousand with the rate held at 6.7%, in the same minute as US payrolls - which is why USD/CAD is a range."
+   "note": "At 15:30 Bucharest. Employment rose 23.9 thousand against a 19.2 thousand forecast and the unemployment rate fell to 6.4% from 6.7%, where it was forecast to hold; full-time employment rose 47.2 thousand while part-time fell 23.2 thousand and participation eased a tenth to 64.7%. The beat removes the soft-labour argument against a December 9 hike, and the loonie rose against all seven.",
+   "result": [
+    {
+     "title": "Employment Change",
+     "actual": "23.9K",
+     "forecast": "19.2K",
+     "previous": "-4.7K",
+     "cmp": "▲ above"
+    },
+    {
+     "title": "Unemployment Rate",
+     "actual": "6.4%",
+     "forecast": "6.7%",
+     "previous": "6.7%",
+     "cmp": "▼ below"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -1145,29 +1161,29 @@ window.FX_DATA = {
     ]
    },
    "unemployment": {
-    "value": "6.7%",
-    "trend": "rising",
-    "note": "Oct rate, up from 6.5%; today fc 6.7%",
+    "value": "6.4%",
+    "trend": "falling",
+    "note": "Nov rate, down from 6.7%; forecast was 6.7%",
     "hist": [
-     6.6,
      6.5,
      6.4,
      6.4,
      6.5,
-     6.7
+     6.7,
+     6.4
     ]
    },
    "jobs": {
-    "value": "-4.7k",
-    "trend": "falling",
-    "note": "Oct employment; Nov LFS at 15:30 today, fc +19.2k",
+    "value": "+23.9k",
+    "trend": "rising",
+    "note": "Nov employment, fc +19.2k; full-time +47.2k",
     "hist": [
-     -17.7,
      18,
      75.1,
      -41.7,
      -68.3,
-     -4.7
+     -4.7,
+     23.9
     ]
    },
    "rates": {
