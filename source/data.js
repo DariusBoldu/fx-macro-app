@@ -6,48 +6,38 @@ window.FX_DATA = {
   "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
   "regime": "A US warning urging upgrades to encryption systems knocked bitcoin about 14% to a two-year low and the selling spread straight into hard assets: silver down 5.02%, copper 3.09% and gold 2.38%, with the Hormuz premium draining as Washington says it is now letting Iranian tankers through. The haven bid that followed went into the franc and the yen rather than gold, which breaks this file's argument that the franc has no haven channel, and it left the Aussie worst of the eight hours before payrolls at 15:30.",
   "nextEvent": {
-   "event": "US November jobs report",
+   "event": "US FOMC decision and dot plot",
    "ccy": "USD",
-   "when": "2026-12-04T13:30:00Z",
+   "when": "2026-12-09T19:00:00Z",
    "figures": [
     {
-     "label": "Non-Farm Employment Change",
-     "forecast": "92K",
-     "previous": "165K"
-    },
-    {
-     "label": "Unemployment Rate",
-     "forecast": "4.1%",
-     "previous": "4.1%"
-    },
-    {
-     "label": "Average Hourly Earnings m/m",
-     "forecast": "0.3%",
-     "previous": "0.4%"
+     "label": "Fed Funds Rate",
+     "forecast": "4.25%",
+     "previous": "4.00%"
     }
    ],
-   "why": "The last labour reading before the Fed decides on December 9 with a new dot plot, and Canada's labour force survey lands in the same minute. The quarter point is near certain, so payrolls decide the January follow-up and the 2027 dots.",
-   "priced": "December quarter point 95% on Kalshi, about 91% in futures; a larger move about 5%",
+   "why": "Payrolls contracting does not stop the quarter point five days out, so the new dot plot is the release. The 2027 median decides whether the dollar's move since October gets a second leg or unwinds.",
+   "priced": "Quarter point was 91% in futures and 95% on Kalshi before the payroll miss",
    "scenarios": [
     {
-     "if": "Payrolls above 150K",
-     "then": "The larger-move tail gets priced: the dollar extends, gold falls further and equities sell"
+     "if": "2027 median moves up",
+     "then": "The dollar gets its second leg; USD/CHF and DXY extend and the metals give back today's bounce"
     },
     {
-     "if": "Near the 92K forecast",
-     "then": "December stays priced and the dollar keeps its bid; AUD/USD and USD/CHF stay the cleanest"
+     "if": "Median unchanged, softer tone",
+     "then": "The January follow-up comes off: DXY unwinds, GBP/USD and AUD/USD squeeze, gold breaks higher"
     },
     {
-     "if": "Payrolls below 50K",
-     "then": "The January follow-up comes off, the ten-year drops under 5%, and gold and equities both bounce"
+     "if": "A dissent for no change",
+     "then": "The sharpest dollar-negative outcome; the ten-year loses 5% and the yen crosses unwind first"
     }
    ]
   },
-  "nextBigEvent": "US November jobs report today at 15:30 with Canada's jobs in the same minute - the last labour reading before the Fed's December 9 decision and dot plot.",
+  "nextBigEvent": "US FOMC decision and dot plot Wednesday December 9 at 21:00 - the quarter point is near certain, so the 2027 dots are the trade.",
   "update": {
-   "at": "2026-12-04T13:38:58Z",
-   "title": "🇨🇦 CAD analysis updated",
-   "text": "Jobs +23.9k vs +19.2k forecast and unemployment 6.4% vs 6.7%, all of it full-time. CAD to plus one, December 9 hardens, USD/CAD and three crosses flip short."
+   "at": "2026-12-04T13:52:00Z",
+   "title": "🇺🇸 USD analysis updated",
+   "text": "Payrolls -6K vs 92K forecast, earnings 0.2%, unemployment 4.0%. USD cut to plus one; gold, silver and copper shorts go to range and USOIL firms to medium."
   }
  },
  "dailyRead": "The single most important thing that happened overnight is that a crypto shock turned into a hard-asset liquidation, and the haven bid it produced went exactly where this file said it would not go. US security agencies issued a warning urging upgrades to encryption systems; bitcoin fell about 14% to a two-year low, cyber-security and quantum names rallied, and the selling spread straight into the metals. TradingEconomics has silver at 43.28, down 5.02% on the day and 16.42% on the month, copper at 5.44 dollars a pound, down 3.09% and 12.88% on the month, and gold at 3,645.29, down 2.38% and 10.82% on the month. Yesterday this file wrote that the metals bounce was positioning rather than a haven bid, because the thing a haven bid would also do - bid the franc - had not happened, and that gold therefore stayed short at reduced conviction while silver went to range. Half of that was right and the wrong half is the expensive one. The metals half held: gold's bounce is entirely gone and silver gave back its whole two-day move in a single session, so gold goes back up to medium conviction and silver flips from range to short. The franc half broke. The franc is the strongest currency of the eight today and it is higher against all seven others - USD/CHF 0.85111 and down 0.15%, EUR/CHF 0.91992 down 0.23%, GBP/CHF 1.10222 down 0.31%, AUD/CHF 0.56236 down 0.41%, NZD/CHF 0.45811 down 0.38%, CAD/CHF 0.59641 down 0.17%, and CHF/JPY up 0.03% - which means the haven channel this file has called dead for days, capped by the Swiss National Bank's willingness to intervene, worked on the first genuine liquidation day it was handed. The policy case for last place has not moved: 0.00% against a board where six others are hiking, November CPI at minus 0.3% on the month, core at 0.6%, third-quarter employment down 0.3% and wage growth of 0.4%. So the franc stays last, but it goes from minus three to minus two, USD/CHF comes off high conviction to medium even though its four-point score gap is still the widest here, and every long franc cross drops a notch. The second change is the Aussie, and it is the cleanest trade on the board. Copper down 3.09% is not a side note for this currency, it is the terms of trade, and the Aussie finished worst of the eight and lower against all seven: AUD/USD 0.65950 down 0.46%, EUR/AUD 1.64231 up 0.59% - the biggest cross move anywhere today - GBP/AUD 1.96655 up 0.44%, AUD/NZD 1.22265 down 0.45%, AUD/CAD 0.94078 down 0.47%, AUD/CHF down 0.41% and AUD/JPY 106.2750 down 0.29%. The yield case is unchanged: October inflation at 4.9% with a 3.8% trimmed mean is still the highest of the eight and 4.85% is still the highest policy rate here. What changed is that this file was holding the Aussie at plus one on that yield alone while treating the commodity leg as neutral, and today the commodity leg worked against it. Put the November minutes next to it - six of nine supported the hike, three opposed and warned that rising unemployment and falling house prices could tip the economy into a sharper downturn - along with 4.9% unemployment at a four-year high, employment down 43.5 thousand, annual growth down to 1.9% and a December 8 hold that is already settled, and plus one is not supportable. AUD goes to zero. That costs the long side of AUD/NZD and AUD/CAD, which both become ranges, cuts AUD/CHF and sends AUD/JPY to a range, and it hands EUR/AUD the other way: from range to a medium long, because the euro holds the only live terminal-rate upgrade left on this board and the Aussie has just lost its commodity leg. The dollar did not extend, and that is worth naming. The Dollar Index is 105.100, up only 0.05%, which reporting today describes as a twenty-one month high - so the level is real but the move has stalled, and the dollar lost to both havens. The data case is still the best of the eight: third-quarter GDP at 4.3% annualised, annual growth 2.3%, unemployment 4.1%, payrolls plus 165 thousand, inflation 3.7% with core at 2.6%, and a 4.00% policy rate going to 4.25% on December 9, priced at 95% on Kalshi and about 91% in futures with a larger move carrying roughly 5%. USD stays at plus two, but the trade has narrowed from long dollars against everything into long dollars against the commodity and European bloc, which is why AUD/USD and GBP/USD go up to medium while USD/JPY stays low-to-medium. Everything today runs into 15:30, when US November payrolls and Canada's labour force survey print in the same minute. Payrolls are forecast at 92 thousand from 165 thousand on the ForexFactory consensus and 86 thousand in the Dow Jones survey, with unemployment held at 4.1% and average hourly earnings at 0.3% from 0.4%; Canada's employment is forecast at plus 19.2 thousand from minus 4.7 thousand with its rate held at 6.7%. The detail worth having is inside yesterday's ISM services report: the headline rose to 55.8 from 54.5 with new orders at 61.9 and business activity at 59.4, but the employment component fell below fifty to 48.9. That is the only leading read available on today's number and it argues for a miss rather than a beat. The Fed is in its pre-meeting blackout before December 9, so there is no official voice to lean on either way, and the ten-year is still above 5% at roughly 5.05% to 5.09%. USD/CAD therefore stays a range rather than joining the dollar trade - you do not take a 4H direction into two labour reports landing in the same minute. The euro keeps plus one and earned it the slow way, by being the leg that did not break: EUR/USD fell only 0.07% to 1.08095, EUR/GBP rose 0.05% to 0.83438, EUR/NZD held two at 2.00462, and EUR/AUD did the heavy lifting. The reason is still March, priced at roughly 54%, the only live terminal-rate upgrade anywhere now that the market reads the RBA as peaked, the RBNZ hike on December 9 as the last and the Bank of England as fully priced; December 17 to 2.75% is about 93% priced and unanimous among the 71 economists Reuters polled. The limits are real: November inflation 3.7% with core at 2.4%, the second lowest of the eight, wage growth down to 3.0%, annual growth 1.3% and unemployment up to 6.6%. Sterling is the downgrade. Its data is still the second firmest here - inflation 3.6% with core at 2.8%, annual growth revised up to 1.9%, unemployment 4.6%, employment plus 156 thousand, and a November 5 hike carried 8-1 with Catherine Mann dissenting for 50 basis points, which independent reports confirm against a ForexFactory vote line reading 9-0-0 because that line counts everyone who voted for a rise rather than the split. But sterling has now lost three sessions running with no domestic release at all to reprice any of it, and the score has to answer to that. GBP goes from plus one to zero, which turns GBP/CAD into a range, cuts GBP/NZD and GBP/CHF, and makes EUR/GBP a small long between two banks hiking on the same day where only one of them has anything left to price. Canada stays at zero and held up better than the commodity bloc, which is the mild surprise: USD/CAD is 1.42740 and barely moved at plus 0.04% while the Aussie fell half a percent. Crude kept draining, and the reason is now official rather than a claim - Treasury Secretary Bessent told CNBC the United States is allowing Iranian tankers through the Strait of Hormuz and said Iran has not loaded oil onto ships for a hundred days. WTI is 83.84, down 0.62% today and 7.38% on the month; Brent is 92.39, down 0.59% and 6.00% on the month. That is the first official de-escalation voice in this episode, and it is what finally turns USOIL from a range into a short at low-to-medium, with a verified loss of Gulf production the thing that invalidates it. It also leaves the Bank of Canada hiking on December 9 against median core inflation of 2.0% and trimmed at 1.8% - hiking against an oil price that is going away - which is the case for a zero rather than a plus. New Zealand stays at minus one on that same logic plus its own: 5.7% unemployment is the highest of the eight, 2.0% wage growth the lowest, employment fell 0.1% in the quarter TradingEconomics carries, and cheaper fuel undermines the Reserve Bank's own 4.4% December-quarter inflation forecast. The kiwi's only good news today is relative, beating the Aussie by 0.45%, and the December 9 Monetary Policy Statement is still what invalidates a short. The yen is the one to watch rather than to trade. It was second best of the eight and every cross fell again for a second consecutive session, but the reason changed underneath: December BoJ pricing has come off rather than on, from the 86.4% Bloomberg measured on November 30 to roughly 75% in the most recent swap reads, so today's yen strength is haven flow and not policy repricing. That is a more fragile reason to be long yen than yesterday's, and with 1.25% going to 1.50% against 4.00% going to 4.25% the gap is still about 275 basis points, so JPY stays at minus one and the long crosses stay low conviction. CHF/JPY is the honest casualty of the day: it was short on a two-point score gap, that gap is now one point, and the franc beat the yen anyway, so it goes to a range - both legs are the same haven trade. At 160.858 the Ministry of Finance is still on the board. In equities the split is the tell. Tokyo closed up about 0.7% at a one-month high and the broader Asia-Pacific index outside Japan rose about 1.1%, because an encryption warning rotates money into cyber-security and quantum names. Europe went the other way - TradingEconomics has the DAX at 25,751, down 0.24%, and the Euro Stoxx 50 at 6,183, down 0.64% - and the euro-area index underperformed the German one, which is the leg that matters for EU50: banks are its heaviest sector and a liquidation day hits them first, so EU50 goes from a small long to a range while GER40 keeps a small long on energy alone, with EU gas at 81.28 euros, down 10.36% on the month, and Brent down 6.00%. For the Dow the same split is a headwind, because it owns almost none of what is rallying and plenty of what is not: it is price-weighted, and Caterpillar, one of its heavier members, takes the copper hit directly. US30 is down about half a percent overnight, near its session low and below both yesterday's close and the overnight volume-weighted average, with only about 40% of its fourteen-day average range used. So the day leans bearish into London at low conviction - the direction has Europe's weaker open and the liquidation behind it, but nobody takes size with payrolls hours away - and New York is a range for now, with one asymmetry worth stating: the bar at 92 thousand is low, a soft print would most likely be bought because it takes the January follow-up off the board, and a hot one sold.",
@@ -55,7 +45,7 @@ window.FX_DATA = {
   {
    "icon": "🪙",
    "t": "A crypto crash on a US encryption warning spread straight into the metals complex",
-   "s": "Bitcoin fell about 14% to a two-year low after US security agencies urged upgrades to encryption systems, and cyber-security and quantum names rallied while hard assets were sold. TradingEconomics has silver at 43.28, down 5.02% on the day and 16.42% on the month, copper at 5.44 dollars a pound, down 3.09% and 12.88% on the month, and gold at 3,645.29, down 2.38% and 10.82% on the month. Gold goes back to medium conviction short and silver flips from range to short."
+   "s": "Bitcoin fell about 14% to a two-year low after US security agencies urged upgrades to encryption systems, and hard assets were sold with it. The payroll miss has now reversed most of that: TradingEconomics has silver back at 45.02 from 43.28, copper at 5.5285 dollars a pound from 5.44 and gold at 3,693.27 from 3,645.29. This morning's gold short upgrade and the silver short both go to a range - the liquidation was a funding event, not a real-rates one, and real rates have now fallen."
   },
   {
    "icon": "🇨🇭",
@@ -69,8 +59,8 @@ window.FX_DATA = {
   },
   {
    "icon": "💵",
-   "t": "The Dollar Index held a twenty-one month high but stopped extending and lost to both havens",
-   "s": "The index is 105.100, up only 0.05%, with EUR/USD 1.08095 off 0.07%, GBP/USD 1.29568 off 0.11%, NZD/USD 0.53855 off 0.18% and USD/CAD 1.42740 up 0.04%, while the franc and the yen both gained on it. The December 9 quarter point is 95% on Kalshi and about 91% in futures with a larger move near 5%. USD keeps plus two, but the trade is now long dollars against the commodity and European bloc rather than against everything."
+   "t": "The dollar gave back its twenty-one month high after November payrolls contracted",
+   "s": "Payrolls fell 6 thousand against a 92 thousand forecast with earnings at 0.2% and unemployment down to 4.0%, a hiring contraction with a lower jobless rate. The index is 104.768 from 105.196 before the release and the ten-year fell to 5.02% from about 5.07%, with the dollar lower against sterling, the Aussie, the kiwi, the loonie and the yen but unchanged against the euro. USD comes off plus two to plus one: December 9 is still a hike, but the January follow-up the plus two rested on is gone."
   },
   {
    "icon": "🇨🇦",
@@ -91,8 +81,8 @@ window.FX_DATA = {
  "ratePaths": {
   "USD": {
    "next": "hike",
-   "when": "December 9 at 21:00 with a new dot plot, 95% on Kalshi and about 91% in futures",
-   "note": "TradingEconomics carries the Fed funds rate at 4.00% as the upper bound of the 3.75% to 4.00% range. The October minutes remain the hawkish document: almost all officials judged that further increases would likely be appropriate, a couple said a move of more than 25 basis points could warrant consideration if inflation data were unfavourable, and some read market pricing of December and 2027 tightening as broadly aligned with their own path. Kalshi has the quarter point at 95% with a larger move about 5%; futures are nearer 91%. The Fed is in its pre-meeting blackout, so today's payrolls at 15:30 - forecast 92 thousand from 165 thousand - is the only voice, and the dot plot is what the dollar is being bought for."
+   "when": "December 9 at 21:00 with a new dot plot; 91% in futures and 95% on Kalshi before the payroll miss",
+   "note": "TradingEconomics carries the Fed funds rate at 4.00% as the upper bound of the 3.75% to 4.00% range. November payrolls contracting by 6 thousand against a 92 thousand forecast does not move December: the Fed is tightening against 3.7% headline inflation with core at 2.6%, all 93 economists Reuters polled on December 2 expected the quarter point, and the committee is in its pre-meeting blackout. It moves what comes after. The October minutes had almost all officials judging further increases likely appropriate and a couple floating more than 25 basis points, but a negative payroll print with earnings at 0.2% is the first hard argument against extending into January, and the ten-year has already fallen to 5.02% from about 5.07%. Where December pricing sits after the release is not yet verifiable from here. The 2027 median in the dot plot on December 9 at 21:00 is now the number that matters."
   },
   "EUR": {
    "next": "hike",
@@ -132,6 +122,12 @@ window.FX_DATA = {
  },
  "today": [
   {
+   "ccy": "USD",
+   "moved": true,
+   "headline": "November payrolls contracted by 6 thousand against a 92 thousand forecast, with earnings at 0.2% and unemployment down to 4.0%.",
+   "read": "The dollar gave back its twenty-one month high - the index is 104.768 from 105.196 - and the ten-year fell to 5.02%, so the metals it had been crushing all week turned: silver up about 4%, gold 1.3%, copper 1.6%. December 9 is still a hike and the data set is still the best of the eight, so this is plus one rather than zero, but the January follow-up the plus two rested on is gone and the dot plot now carries the trade. The euro was the only one of the seven that did not take the miss."
+  },
+  {
    "ccy": "CAD",
    "moved": true,
    "headline": "November employment rose 23.9 thousand against a 19.2 thousand forecast and unemployment fell to 6.4% from 6.7%, with the whole net gain full-time.",
@@ -156,12 +152,6 @@ window.FX_DATA = {
    "read": "The driver changed underneath the move: December BoJ pricing has slipped from the 86.4% Bloomberg measured on November 30 to roughly 75% in the latest swap reads, so this is haven flow and not the policy repricing that was named yesterday. That is a weaker reason to hold yen, and with the gap still about 275 basis points JPY stays at minus one with the long crosses on low conviction. At 160.9 the Ministry of Finance remains the live risk."
   },
   {
-   "ccy": "USD",
-   "moved": true,
-   "headline": "The index held 105.100 at a twenty-one month high but added only 0.05% and lost to both havens.",
-   "read": "The dollar still beat the five non-haven currencies, so plus two stands on a data set nothing else matches - GDP 4.3% annualised, unemployment 4.1%, inflation 3.7% with core 2.6%, and 4.00% going to 4.25% at 95% on Kalshi. But the trade has narrowed to long dollars against the commodity and European bloc. Payrolls at 15:30 is the whole risk: a print under 50 thousand takes the January follow-up off the board."
-  },
-  {
    "ccy": "GBP",
    "moved": true,
    "headline": "A third losing session with nothing domestic to reprice it: GBP/USD 1.29568, down 0.11%.",
@@ -183,11 +173,11 @@ window.FX_DATA = {
  "strength": [
   {
    "ccy": "USD",
-   "score": 2,
-   "verdict": "STRENGTHENING",
-   "tag": "At a twenty-one month high and still the best data here, but it stopped extending and lost to both havens",
-   "drivers": "TradingEconomics has the Dollar Index at 105.100, up 0.05%, with EUR/USD 1.08095 off 0.07%, GBP/USD 1.29568 off 0.11%, AUD/USD 0.65950 off 0.46% and NZD/USD 0.53855 off 0.18%, while USD/CHF fell 0.15% and USD/JPY 0.01%. The data is the strongest of the eight: third-quarter GDP 4.3% annualised, annual growth 2.3%, unemployment 4.1%, payrolls plus 165 thousand, inflation 3.7% with core at 2.6%, and a 4.00% policy rate.",
-   "forward": "🦅 The next four to six weeks run through two events, and the first is today. Payrolls at 15:30 are forecast at 92 thousand from 165 thousand with earnings at 0.3%, and the only leading read available points to a miss: yesterday's ISM services employment component fell below fifty to 48.9 even as the headline rose to 55.8. Then December 9 brings the quarter point at 95% on Kalshi and a new dot plot, which is what the dollar is actually being bought for - the October minutes had almost all officials judging further increases likely appropriate and a couple floating more than 25 basis points if inflation data disappointed. If the 2027 median moves up, the dollar has a second leg nothing else on this board can answer. What invalidates plus two is a payroll print under 50 thousand: it takes the January follow-up off the board, drops the ten-year back under 5%, and unwinds a move built on positioning rather than a release."
+   "score": 1,
+   "verdict": "MIXED",
+   "tag": "Still the best data set of the eight and December is still a hike, but November payrolls contracted and the January leg is gone",
+   "drivers": "November payrolls fell 6 thousand against a 92 thousand forecast with October revised down to 144 thousand, average hourly earnings 0.2% on the month against 0.3%, and unemployment down to 4.0% from 4.1% - a hiring contraction alongside a lower jobless rate, which points to participation rather than demand. TradingEconomics has the Dollar Index back at 104.768 from 105.196 before the release and the ten-year at 5.02% from about 5.07%, with the dollar lower against sterling, the Aussie, the kiwi, the loonie and the yen - but unchanged against the euro. Third-quarter GDP 4.3% annualised, inflation 3.7% with core at 2.6% and a 4.00% policy rate still lead the board.",
+   "forward": "🦺 December 9 is five days away and this print does not stop it: the Fed is tightening against 3.7% headline inflation rather than for a labour market, all 93 economists Reuters polled on December 2 expected the quarter point, and the committee is in blackout with no voice available to reprice it. What the print takes is the leg after it. The bar named before the release for doubting a January follow-up was payrolls under 50 thousand or unemployment at 4.3% or above: the payroll leg has broken by a wide margin and the unemployment leg has not, which is why this is a downgrade to plus one rather than to zero. That makes the dot plot the whole trade - if the 2027 median still moves up the dollar has a second leg nothing else here can answer, and if a contracting payroll number softens it the move built since October unwinds. What invalidates plus one is unemployment turning up at the next print, or the ten-year losing 5%."
   },
   {
    "ccy": "CAD",
@@ -250,23 +240,23 @@ window.FX_DATA = {
   {
    "sym": "EUR/USD",
    "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "The euro is the strongest leg inside a dollar index that is 57.6% euro, and EUR/USD lost only 0.07% to 1.08095 - so this is the slowest way to be short dollars and still the structurally correct one at a two-point score gap.",
-   "risk": "Payrolls under 50 thousand at 15:30 reverses the dollar side faster than the euro side can be sold, and March ECB pricing above 60% does the same from the other end."
+   "conv": "LOW-MED",
+   "why": "The dollar lost ground against six of the seven after payrolls contracted 6 thousand against 92 thousand, but not against the euro: TradingEconomics has EUR/USD at 1.08059 against 1.08060 before the release, the only major that did not take the miss. Failing to gain on a dollar-negative print of this size is the euro's own weakness - 3.7% inflation with core at 2.4%, wage growth 3.0%, annual growth 1.3% - so the short stays, but the dollar leg behind it is a point weaker and conviction comes off medium.",
+   "risk": "December 17 at 2.75% is about 93% priced and March roughly 54%, so the euro holds the only live terminal-rate upgrade on this board; if the dot plot softens on December 9, that upgrade is what the market buys."
   },
   {
    "sym": "GBP/USD",
    "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "Upgraded from low-to-medium as GBP went to zero: 1.29568 and down 0.11% for a third consecutive losing session, with December 17 fully priced and no UK release left to reprice the second firmest data on this board.",
-   "risk": "The hawkish case is real but unowned - any sign the Bank will go beyond December, or a soft payroll print, squeezes this quickly from a crowded short."
+   "conv": "LOW-MED",
+   "why": "Sterling took the dollar's miss where the euro did not, 1.29900 against 1.29477 before the release, and that is now a third session of being bought with no domestic release to price. The short rests on a one-point score gap after sterling went to zero this morning and the dollar to plus one, which is not enough for medium.",
+   "risk": "No UK release until the Bank of England on December 17, which is fully priced, so this is a pure dollar trade into the December 9 dot plot and the asymmetry is against the short."
   },
   {
    "sym": "USD/JPY",
-   "bias": "LONG",
+   "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "The 275 basis point gap still favours long and 160.858 is holding a four-month high, but the yen was second best of the eight for a second session and December BoJ pricing has slipped to roughly 75% from 86.4%.",
-   "risk": "The Ministry of Finance is live at 160.9 - a trend to hold, not a level to lean on, so size for intervention rather than for carry."
+   "why": "The long was already low conviction on haven flow rather than policy, and the payroll miss took its other leg: TradingEconomics has 160.503 against 161.077 before the release as the ten-year fell to 5.02%. The 275 basis point gap between 1.25% going to 1.50% and 4.00% going to 4.25% is still the carry, but with December BoJ pricing near 75% and the Ministry of Finance on the board above 160, a long here now stands in front of two risks at once.",
+   "risk": "A firm 2027 median on December 9 restores the yield leg and the carry resumes; a soft dot plot followed by a BoJ hike on December 18 is the combination that unwinds this fastest."
   },
   {
    "sym": "USD/CAD",
@@ -277,24 +267,24 @@ window.FX_DATA = {
   },
   {
    "sym": "AUD/USD",
-   "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "Upgraded from low-to-medium and now one of the cleanest trades here: 0.65950 and down 0.46%, worst of the eight, with copper down 3.09% removing the commodity leg while the dollar holds a twenty-one month high.",
-   "risk": "The 4.85% cash rate is still the highest of the eight, so a copper rebound or a soft payroll print takes the dollar side away and leaves this on carry it can win."
+   "bias": "RANGE",
+   "conv": "LOW-MED",
+   "why": "This morning's short was built on copper falling 3.09% and taking the Aussie's terms of trade with it, and that leg reversed within hours: TradingEconomics has copper back at 5.5285 dollars a pound from 5.44 and AUD/USD at 0.65966 from 0.65682 before the release. With the Aussie at zero and the dollar cut to plus one the gap is a single point, and the commodity reason for the short has gone with it.",
+   "risk": "October inflation at 4.9% with a 3.8% trimmed mean and a 4.85% policy rate are still the highest of the eight, so a firm dot plot plus another leg lower in copper would put the short back on; the December 8 hold is settled and is not a catalyst."
   },
   {
    "sym": "NZD/USD",
    "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "0.53855 and down 0.18% against the weakest fundamentals on the board - 5.7% unemployment, 2.0% wage growth - with cheaper crude undermining the Reserve Bank's own 4.4% December-quarter forecast.",
-   "risk": "The December 9 Monetary Policy Statement at 03:00 is the dated invalidator: a hike with a raised rate track forces this back up through 0.55."
+   "conv": "LOW-MED",
+   "why": "The kiwi is still the weakest of the eight on its own data - 5.7% unemployment the highest here, 2.0% wage growth the lowest, employment down 0.1% in the quarter - and the two-point gap to a plus one dollar survives the payroll miss. But it gained on the print, 0.53952 against 0.53855 this morning, and the dollar leg is a point weaker, so conviction comes off medium.",
+   "risk": "The December 9 Monetary Policy Statement lands two hours before the Fed and is the invalidation: if the Reserve Bank signals this hike is not the last, the cleanest short on the board closes in one session."
   },
   {
    "sym": "USD/CHF",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "Downgraded from high. The four-point score gap is still the widest here and a Fed hiking on December 9 faces an SNB holding at zero on December 10, but 0.85111 and down 0.15% is the franc winning on a liquidation day - the haven channel is not dead.",
-   "risk": "A second liquidation session of this kind, or a payroll miss that drops the ten-year back under 5%, hits both legs of this trade at once."
+   "why": "Still the widest gap on the board at three points after the dollar went to plus one, and the franc did not keep this morning's haven win: TradingEconomics has 0.85356 against 0.85111 at the report, so the pair rose through the session and only eased on the print. The policy case is untouched by US payrolls - 0.00% against 4.00% going to 4.25%, November CPI minus 0.3% on the month, third-quarter employment down 0.3%.",
+   "risk": "Gold up 1.3% and silver about 4% after the miss say the real-rates trade is loosening, and that is the same channel that bid the franc yesterday; the SNB on December 10 and its intervention language is the other side of it."
   },
   {
    "sym": "EUR/JPY",
@@ -446,9 +436,9 @@ window.FX_DATA = {
   {
    "sym": "DXY",
    "bias": "LONG",
-   "conv": "MEDIUM",
-   "why": "105.100 and up 0.05% at what reporting calls a twenty-one month high. The euro and sterling legs are 69.5% of the basket and both fell, which carries it even though the 13.6% yen leg is now working against it.",
-   "risk": "Payrolls at 15:30 is the whole trade: a print under 50 thousand takes the January follow-up off the board and unwinds a move built on positioning rather than a release."
+   "conv": "LOW-MED",
+   "why": "The index gave back its extension on the print, 104.768 from 105.196, so the twenty-one month high is a level now rather than a move. What keeps it long at all is the weighting: the euro is 57.6% of it and EUR/USD did not budge on the miss, so the index is cushioned by the one leg that refused to go against the dollar.",
+   "risk": "The yen is 13.6% and sterling 11.9% and both took the miss; if the December 9 dot plot softens on a contracting payroll number, this is the cleanest single expression of the unwind."
   },
   {
    "sym": "JPYBASKET",
@@ -473,31 +463,31 @@ window.FX_DATA = {
   },
   {
    "sym": "XAU/USD",
-   "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "Upgraded from low-to-medium: 3,645.29 and down 2.38%, so yesterday's bounce is entirely gone. The thesis held and only the timing was wrong - the Fed hikes in five days with a new dot plot, the ten-year is above 5%, and gold is down 10.82% on the month.",
-   "risk": "A payroll print under 50 thousand drops real rates and buys gold back in one candle, and a verified loss of Gulf production re-rates it on the haven leg instead."
+   "bias": "RANGE",
+   "conv": "LOW-MED",
+   "why": "This morning's upgrade to a medium short reversed within hours and the fact that did it is specific: payrolls contracted 6 thousand with earnings at 0.2%, the ten-year fell to 5.02% from about 5.07%, and TradingEconomics has gold at 3,693.27 from 3,645.29. The short was a real-rates trade and real rates have just moved the other way, so it goes to a range rather than straight to a long - December 9 is still a hike and inflation is still 3.7%.",
+   "risk": "The dot plot decides it: a firm 2027 median puts the short back on, while a soft one on a negative payroll print is what takes gold through the level it failed at twice this week."
   },
   {
    "sym": "XAG/USD",
-   "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "Flipped from range: 43.28 and down 5.02%, giving back the whole two-day bounce in a single session, with a 16.42% fall on the month and 25.74% on the year. The industrial leg is now pointing the same way as the monetary one - copper fell 3.09% alongside it.",
-   "risk": "The Silver Institute's persistent supply deficit is the real counterweight, and after a 16% monthly fall this is a crowded short that squeezes on any soft payroll print."
+   "bias": "RANGE",
+   "conv": "LOW",
+   "why": "The flip to short this morning lasted a single session. Silver had given back its whole two-day move in the crypto liquidation and TradingEconomics now has it at 45.02 from 43.28, about 4% higher on the payroll miss, so the liquidation low is already repaired. With the real-rates leg loosening and the industrial leg helped by copper turning, there is nothing left of the short case today.",
+   "risk": "Silver is the most violent instrument here - down 5.02% yesterday, up about 4% today - so size rather than direction is the risk, and a firm dot plot on December 9 would hit it harder than gold."
   },
   {
    "sym": "XCU/USD",
-   "bias": "SHORT",
+   "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "Flipped from range: 5.44 dollars a pound and down 3.09%, with a 12.88% fall on the month. The physical read is deteriorating alongside the financial one, and the currency it drives - the Aussie - was worst of the eight and lower against all seven.",
-   "risk": "This is late after a 12.88% monthly fall, so an LME stock draw, a mine disruption or a firm China PMI reverses it quickly - and copper is still 0.93% higher than a year ago."
+   "why": "Copper is back at 5.5285 dollars a pound from 5.44, about 1.6% higher, so the 3.09% liquidation drop that drove this morning's short is half repaired and the reason for the short went with it. A contracting US payroll number cuts both ways here: it lowers real rates, which helps the whole complex, but a labour market that shed jobs in November is not a demand signal.",
+   "risk": "Copper is still down 12.88% on the month and that trend is intact, so this is a range inside a downtrend; keep it tied to the Aussie, which is a range now for the same reason."
   },
   {
    "sym": "USOIL",
    "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "Flipped from range: 83.84 and down 0.62%, now 7.38% lower on the month. The new fact is official rather than a claim - Treasury Secretary Bessent says the United States is allowing Iranian tankers through Hormuz and that Iran has not loaded oil for a hundred days, which drains the premium from above.",
-   "risk": "The strait is still shut, so a verified, sustained loss of Gulf production re-rates this in a single session - that is what invalidates a short, not another unverified mine claim."
+   "conv": "MEDIUM",
+   "why": "The short is working and the payroll miss added a demand leg to the supply one: TradingEconomics has WTI at 82.25 from 83.84 at the report, about 1.9% lower, with Brent following. Treasury Secretary Bessent saying the United States is allowing Iranian tankers through the Strait of Hormuz is still the first official de-escalation voice in this episode, and a month down more than 7% against a forecast surplus is a trend rather than a range, so this goes up to medium.",
+   "risk": "A verified, sustained loss of Gulf production or physical closure enforced against transiting traffic is the only thing that reverses it, and another unverified claim is not that; the Bank of Canada hiking on December 9 to stop energy costs spreading is the policy this price makes look late."
   }
  ],
  "catalysts": [
@@ -596,7 +586,30 @@ window.FX_DATA = {
    "event": "US: November jobs report",
    "impact": "high",
    "when": "2026-12-04T13:30:00Z",
-   "note": "At 15:30 Bucharest. Payrolls forecast at 92 thousand from 165 thousand on ForexFactory and 86 thousand in the Dow Jones survey, unemployment held at 4.1%, average hourly earnings 0.3% from 0.4%. The last labour reading before the December 9 decision and dot plot."
+   "note": "At 15:30 Bucharest. Payrolls contracted by 6 thousand against a 92 thousand forecast, with October revised down to 144 thousand on TradingEconomics, earnings at 0.2% on the month and unemployment down to 4.0%. Yesterday's ISM services employment component at 48.9 was the one leading read available and it called the miss.",
+   "result": [
+    {
+     "title": "Non-Farm Employment Change",
+     "actual": "-6K",
+     "forecast": "92K",
+     "previous": "165K",
+     "cmp": "▼ below"
+    },
+    {
+     "title": "Unemployment Rate",
+     "actual": "4.0%",
+     "forecast": "4.1%",
+     "previous": "4.1%",
+     "cmp": "▼ below"
+    },
+    {
+     "title": "Average Hourly Earnings m/m",
+     "actual": "0.2%",
+     "forecast": "0.3%",
+     "previous": "0.4%",
+     "cmp": "▼ below"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -650,7 +663,8 @@ window.FX_DATA = {
    "date": "2026-12-09",
    "event": "US: FOMC decision and new dot plot",
    "impact": "med",
-   "note": "The quarter point is 95% on Kalshi and about 91% in futures; the 2027 dots are what the dollar is being bought for."
+   "note": "At 21:00 Bucharest. The quarter point was 95% on Kalshi and about 91% in futures before the payroll miss; with payrolls contracting, the 2027 dots rather than the hike itself are what the dollar is now being bought for.",
+   "when": "2026-12-09T19:00:00Z"
   },
   {
    "date": "2026-12-10",
@@ -759,35 +773,35 @@ window.FX_DATA = {
     ]
    },
    "unemployment": {
-    "value": "4.1%",
+    "value": "4.0%",
     "trend": "falling",
-    "note": "Oct rate, beat 4.2% forecast",
+    "note": "Nov rate, below 4.1% forecast",
     "hist": [
-     4.3,
      4.2,
      4.1,
      4.1,
      4.2,
-     4.1
+     4.1,
+     4.0
     ]
    },
    "jobs": {
-    "value": "+165k",
-    "trend": "rising",
-    "note": "Oct NFP; Nov fc +92k at 15:30 today; wages 4.08%",
+    "value": "-6k",
+    "trend": "falling",
+    "note": "Nov NFP, fc +92k; Oct revised to +144k; wages 0.2% m/m",
     "hist": [
-     129,
      20,
      21,
      186,
      60,
-     165
+     144,
+     -6
     ]
    },
    "rates": {
     "value": "4.00%",
     "trend": "stable",
-    "note": "Upper bound of 3.75-4.00%; Dec 9 priced 91-95%",
+    "note": "Upper bound of 3.75-4.00%; Dec 9 was 91-95% before the miss",
     "hist": [
      3.5,
      3.75,
