@@ -35,9 +35,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US FOMC decision and dot plot Wednesday at 21:00 - the hike is near certain, so the 2027 median against the two hikes futures price is the trade.",
   "update": {
-   "at": "2026-12-07T12:03:08Z",
-   "title": "US30 midday update",
-   "text": "London is going against the call: the Dow has risen since the open as the oil spike faded and Europe erased its losses. New York first look: Up, low conviction."
+   "at": "2026-12-07T13:54:39Z",
+   "title": "US30 NY update",
+   "text": "New York: Down, low conviction - European stocks gave back their midday recovery and close lower, so the bullish lean from midday is withdrawn. Nothing on the US calendar until the Fed."
   }
  },
  "dailyRead": "The weekend produced the test this file set up on Saturday, and the answer came back cleanly enough to change two calls. Iran's Revolutionary Guards claimed five more tankers hit in the eastern Strait of Hormuz on Saturday evening, taking their claimed total to eight mined since December 2, and UKMTO separately confirmed a tanker struck by an unidentified projectile off Fujairah. Yesterday's file said the crude short survived only while the market refused to pay for unverified claims, and named Monday's open as the cleanest live test anyone would get. The market paid: WTI is 84.39 dollars, up about 1.49% from Friday's close, and Brent is 93.05, up about 1.55%, with the gain holding through the Asian session rather than fading as it did twice last week. That leg of the thesis is broken and the USOIL short is retired to a range. What stops it becoming a long is new and specific: Saudi Arabia cut every one of its January official selling prices for Asian buyers, taking its flagship grade to roughly an eight dollar discount to the Dubai benchmark, the deepest since 2003. That is the physical market saying there is more crude than there are buyers, and ING's read is the same - the attacks justify a higher risk premium but not a sustained rally while Gulf flows continue. A range with two live legs is the honest answer, not a flip. The second and more important change is what the rest of the board did with the same news. Gold is 3,754.59 dollars, down about 1.12%, retreating from a two-week high it only reached on Friday's payroll miss. Silver is 45.818, down about 0.90%. The franc - the designated haven of the eight - lost ground against all seven, with USD/CHF up 0.16% as the largest single FX move of the morning, GBP/CHF up 0.13%, CAD/CHF up 0.11% and NZD/CHF up 0.11%. The yen is flat to lower. If this were a risk-off shock, gold and the franc and the yen would all be bid and they are not; equities are down about 0.8% in Europe and the US ten-year yield is up to 5.037% from 5.019% at Friday's close. Read together, the market is pricing an inflationary supply shock into a central bank that raises rates in two days, which lifts the discount rate instead of lowering it. That is why havens fail here, and it is the single most useful thing to carry into the week: the oil bid is dollar-positive and gold-negative for as long as the Fed is the next event rather than the last one. The third change follows from the same fact and costs the German index its long. Yesterday's GER40 entry named its own invalidator - the cheap-gas leg is physically fragile, so a cold snap reverses it - and that is what happened. EU gas is 82.61 euros per megawatt hour, up about 3.0% from Friday's 80.21, and the counterweight is now documented: EU storage sites were 62.5% full on December 3, roughly nineteen percentage points below the five-year seasonal average, after the fastest early-season drawdown since 2016. With the index itself down about 0.85% to 25,696.5, one of the two legs supporting a medium long has gone, and the honest response is a range rather than a conviction call. EU50 at 6,154.3, down about 0.76%, stays the range it already was: banks are its heaviest sector and the December 17 hike helps that weight, while the technology side is what the OpenAI revenue report is still selling. The policy board itself is unchanged at both ends and that is now a three-session pattern. The loonie is higher against all seven for a third consecutive session - USD/CAD 1.42294, EUR/CAD 1.54007, GBP/CAD 1.84800, AUD/CAD 0.93660, NZD/CAD 0.76541 all lower, CAD/JPY 113.018 and CAD/CHF 0.59969 higher - and it holds plus two into a hike that is roughly 93% priced for Wednesday at 16:45, now with the oil bid behind it rather than draining away underneath it. The caution is honest and new: although five of five houses in one survey expect the hike, several notes describe it as low conviction and at least one expects a hold with a January move instead, while TD Securities calls Wednesday the final hike and December carries a statement only with no new forecast until January. The franc is minus two at the bottom for the same three sessions, and this morning's sweep against it while a war escalates is the strongest evidence yet that zero against six tightening banks beats the haven channel. CAD/CHF is therefore the cleanest four-point score gap on the board, with the caveat that you do not carry size through the Bank of Canada and the FOMC four hours apart. Around them the week is front-loaded and almost entirely about words rather than numbers. The RBA holds at 4.85% on Tuesday at 05:30 with about 97% priced on ASX futures and all four major banks expecting a pause; NAB's chief economist has said plainly that the Bank is done and ANZ now pencils the first cut in June 2027, which is why the Aussie forward stays easing-biased even with inflation at 4.9%, the highest of the eight. Copper lost another 1.37% to 5.5018 dollars a pound, so the commodity leg under it keeps eroding. The RBNZ moves first, at 03:00 on Wednesday, with about 90% priced for 3.00% and the rate track as the release: Westpac expects projections implying at least 3.25% during 2027, two thirds of its survey respondents expect a split vote, TD Securities expects Q4 inflation near 4.2% against the Bank's own lower forecast and warns the track will still underwhelm, and respondents name the exchange rate as the main upside risk - which is the kiwi's trade-weighted index sitting more than 5% below the Bank's December-quarter assumption. Then the FOMC at 21:00 with Warsh at 21:30, where the September dots at 4.1% for both 2026 and 2027 sit about fifty basis points under what futures price for next year, and US November CPI lands the day AFTER at 15:30 on Thursday with core expected to rise to 2.9% from 2.6%. The SNB holds at 0.00% on Thursday at 10:30. Sterling has no decision this week and three Bank of England speakers today - Bailey at 11:15, Breeden at 12:30, Ramsden at 13:30 - with October GDP on Friday at 09:00 the only dated test of a plus one built on price action. The euro's own risk is today: Hernandez de Cos speaks at 15:30 as the week's first red folder, and the first policy meeting he chairs is March 18, the exact meeting carrying the only terminal-rate upside left on this board. One more date to keep in view: US federal funding runs out at the end of Friday, the impasse reportedly centres on funding for the Iran conflict, and appropriators are drafting another stopgap to March or April, so an extension is the base case and a shutdown headline is the tail.",
@@ -662,11 +662,11 @@ window.FX_DATA = {
  "geopolitics": "The weekend answered the question this file left open and the answer changes a trade. Iran closed the Strait of Hormuz after the attacks on it in late February and says it will not reopen the waterway to normal shipping unless Washington lifts the naval blockade it imposed on April 13 and ends the war; live trackers put the closure past its two hundred and eighty-first day, with one tracker citing IMF PortWatch at three transits on November 29 against a pre-crisis baseline of eighty-five a day. On Saturday evening the Revolutionary Guards said five more oil tankers were hit by explosions and fires in the eastern strait, which they attributed to mines on an unauthorised route and to illegal ship-to-ship crude transfers, taking their claimed total to eight tankers mined since December 2. Separately, and with better sourcing, UKMTO reported an Indian-flagged tanker struck by an unidentified projectile off Fujairah, with the fire extinguished and all 33 crew safe. The Houthi campaign against Saudi infrastructure continues in the background, with coalition statements this week describing intercepted cruise missiles aimed at the Riyadh area and drones over the Eastern Province. What is new is that the market finally paid. Twice last week crude spiked on tanker claims and gave the whole move back inside a session, and yesterday's file made Monday's open the explicit test of a short built on that behaviour. WTI is 84.39 dollars, up about 1.49% from Friday's 83.15, Brent is 93.05, up about 1.55% from 91.63, and this time the gain held through the Asian session rather than fading. That leg of the thesis is broken and USOIL moves from SHORT to RANGE. It does not become a long, because the physical counterweight arrived in the same twenty-four hours and is unusually concrete: Saudi Arabia cut every one of its January official selling prices for Asian buyers, taking its flagship grade to roughly an eight dollar discount to the Dubai benchmark, reported as the deepest since 2003. A producer discounting that aggressively into Asia is telling you there is more crude available than there is demand for it, which is consistent with Gulf loadings recovering above 80% of pre-war levels in November and with rising US crude and product stocks. ING's read is the same: the attacks justify a higher risk premium but not a sustained rally while Gulf flows continue. Two live legs, so trade the levels, and keep the invalidator for a genuine trend deliberately high - a verified, sustained loss of Gulf production, or closure physically enforced against transiting traffic. The transmission into FX is where this morning did its real work, and it runs the opposite way to the textbook. If this were a risk-off shock, the franc, the yen and gold would all be bid. None of them was. Gold is 3,754.59 dollars, down about 1.12% from a two-week high it only reached on Friday's payroll miss, silver is 45.818, down about 0.90%, the yen is flat to marginally lower on every cross, and the franc was sold against all seven - USD/CHF up 0.16%, GBP/CHF up 0.13%, CAD/CHF and NZD/CHF up 0.11%. Meanwhile European equities are down about 0.8% and the US ten-year yield is up to 5.037% from 5.019%. The market is pricing an inflationary supply shock, not a flight to safety, and because the next scheduled event is a Federal Reserve hike with a new 2027 dot path on Wednesday at 21:00, that shock raises the discount rate instead of lowering it. The practical consequences are three. The dollar gets a second, non-obvious support that has nothing to do with the dots. Gold's upside skew, which yesterday's file marked mildly positive on a weekend haven bid, is withdrawn - that bid did not exist, so Wednesday's median is now the only route higher. And Canada is the clean beneficiary: the Bank of Canada hikes at 16:45 on Wednesday explicitly to stop high energy prices spreading into other goods and services, against median core inflation of 2.0% and trimmed at 1.8%, and the contradiction of insuring against a premium that was draining away is simply gone. New Zealand sits on the same side rather than the opposite one now, since firmer crude supports a rate track the Reserve Bank already builds on fuel prices. The gas leg runs on its own physics and it has turned against the German index. EU gas is 82.61 euros per megawatt hour, up about 3.0% from Friday's 80.21 after closing last week 3.6% lower, and the counterweight to abundant LNG is now measurable: EU storage sites were 62.5% full on December 3, roughly nineteen percentage points below the five-year seasonal average, after the fastest early-season drawdown since 2016. Yesterday's GER40 entry named that exact risk - the cheap-gas tailwind is physically fragile, so a cold snap reverses it - and with the index down about 0.85% to 25,696.5 the long goes to a range. The domestic leg has not failed: defence and software led a four-day run last week. But half the reason for conviction has, and saying so is more useful than defending it. EU50 at 6,154.3, down 0.76%, stays a range on its own disagreeing legs, with de Cos at 15:30 cutting both ways across its heavy bank weight. The condition that would break the whole board in one session is unchanged: a verified loss of Gulf production. At that point USOIL trends instead of ranging, gold and the franc and the yen finally re-rate together, and the carry structure under AUD/CHF, NZD/CHF and the yen crosses comes apart at once.",
  "us30": {
   "date": "2026-12-07",
-  "stage": "midday",
-  "updatedAt": "2026-12-07T12:03:08Z",
+  "stage": "ny",
+  "updatedAt": "2026-12-07T13:54:39Z",
   "bias": "RANGE",
   "conviction": "low",
-  "headline": "The weekend energy shock faded within hours, crude gave back its gain and yields went flat, so the morning's bearish case is withdrawn.",
+  "headline": "Europe gave back its midday recovery and closes lower while gold is sold again, so the bullish lean is withdrawn and the drift is down.",
   "sessions": {
    "london": {
     "lean": "BEARISH",
@@ -679,36 +679,36 @@ window.FX_DATA = {
     }
    },
    "ny": {
-    "lean": "BULLISH",
+    "lean": "BEARISH",
     "conviction": "low",
-    "note": "The bearish premise is gone: crude gave back the whole weekend gain, the ten-year yield is back to flat and Europe recovered, so dips are likelier to be bought than sold."
+    "note": "European stocks have given back the midday recovery and close lower, gold is being sold again and there is no US data or Fed speaker left today, so rallies are likely to fade."
    }
   },
   "drivers": [
    {
-    "k": "Oil / Iran",
-    "v": "Crude has handed back the whole weekend spike, the third such fade in a week",
-    "s": 1
-   },
-   {
     "k": "Europe",
-    "v": "German and euro-area stocks erased an 0.8% opening loss and turned slightly higher",
-    "s": 1
-   },
-   {
-    "k": "Yields",
-    "v": "The ten-year yield slipped back to about 5.02%, undoing the morning's rise",
-    "s": 1
+    "v": "Stocks there gave back the midday recovery and close about 0.4% lower",
+    "s": -1
    },
    {
     "k": "Momentum",
-    "v": "Buyers have reclaimed the whole overnight drop and hold the upper half of the day",
-    "s": 1
+    "v": "The Dow has drifted lower for two hours off its London high and is back under the open",
+    "s": -1
+   },
+   {
+    "k": "Gold",
+    "v": "Gold is down about 1%, so havens are being sold rather than bought into the Fed",
+    "s": -1
    },
    {
     "k": "Fed",
-    "v": "A hike and a new dot plot on Wednesday at 21:00 limit how far a bounce can run",
-    "s": -1
+    "v": "A hike and a new dot plot Wednesday at 21:00, with the Fed in blackout, cap both sides",
+    "s": 0
+   },
+   {
+    "k": "Oil / Iran",
+    "v": "Crude faded the weekend Hormuz spike and sits only about 0.4% up, no inflation shock",
+    "s": 1
    }
   ]
  },
