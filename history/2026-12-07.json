@@ -35,13 +35,19 @@
     },
     "nextBigEvent": "US FOMC decision and dot plot Wednesday at 21:00 - the hike is near certain, so the 2027 median against the two hikes futures price is the trade.",
     "update": {
-      "at": "2026-12-07T13:54:39Z",
-      "title": "US30 NY update",
-      "text": "New York: Down, low conviction - European stocks gave back their midday recovery and close lower, so the bullish lean from midday is withdrawn. Nothing on the US calendar until the Fed."
+      "at": "2026-12-07T14:30:00Z",
+      "title": "🇪🇺 EUR analysis updated",
+      "text": "De Cos endorsed the ECB’s current tightening path and called trade fragmentation inflationary. The euro beat six of seven; its forward turns hawkish and EUR/CHF is back to medium."
     }
   },
   "dailyRead": "The weekend produced the test this file set up on Saturday, and the answer came back cleanly enough to change two calls. Iran's Revolutionary Guards claimed five more tankers hit in the eastern Strait of Hormuz on Saturday evening, taking their claimed total to eight mined since December 2, and UKMTO separately confirmed a tanker struck by an unidentified projectile off Fujairah. Yesterday's file said the crude short survived only while the market refused to pay for unverified claims, and named Monday's open as the cleanest live test anyone would get. The market paid: WTI is 84.39 dollars, up about 1.49% from Friday's close, and Brent is 93.05, up about 1.55%, with the gain holding through the Asian session rather than fading as it did twice last week. That leg of the thesis is broken and the USOIL short is retired to a range. What stops it becoming a long is new and specific: Saudi Arabia cut every one of its January official selling prices for Asian buyers, taking its flagship grade to roughly an eight dollar discount to the Dubai benchmark, the deepest since 2003. That is the physical market saying there is more crude than there are buyers, and ING's read is the same - the attacks justify a higher risk premium but not a sustained rally while Gulf flows continue. A range with two live legs is the honest answer, not a flip. The second and more important change is what the rest of the board did with the same news. Gold is 3,754.59 dollars, down about 1.12%, retreating from a two-week high it only reached on Friday's payroll miss. Silver is 45.818, down about 0.90%. The franc - the designated haven of the eight - lost ground against all seven, with USD/CHF up 0.16% as the largest single FX move of the morning, GBP/CHF up 0.13%, CAD/CHF up 0.11% and NZD/CHF up 0.11%. The yen is flat to lower. If this were a risk-off shock, gold and the franc and the yen would all be bid and they are not; equities are down about 0.8% in Europe and the US ten-year yield is up to 5.037% from 5.019% at Friday's close. Read together, the market is pricing an inflationary supply shock into a central bank that raises rates in two days, which lifts the discount rate instead of lowering it. That is why havens fail here, and it is the single most useful thing to carry into the week: the oil bid is dollar-positive and gold-negative for as long as the Fed is the next event rather than the last one. The third change follows from the same fact and costs the German index its long. Yesterday's GER40 entry named its own invalidator - the cheap-gas leg is physically fragile, so a cold snap reverses it - and that is what happened. EU gas is 82.61 euros per megawatt hour, up about 3.0% from Friday's 80.21, and the counterweight is now documented: EU storage sites were 62.5% full on December 3, roughly nineteen percentage points below the five-year seasonal average, after the fastest early-season drawdown since 2016. With the index itself down about 0.85% to 25,696.5, one of the two legs supporting a medium long has gone, and the honest response is a range rather than a conviction call. EU50 at 6,154.3, down about 0.76%, stays the range it already was: banks are its heaviest sector and the December 17 hike helps that weight, while the technology side is what the OpenAI revenue report is still selling. The policy board itself is unchanged at both ends and that is now a three-session pattern. The loonie is higher against all seven for a third consecutive session - USD/CAD 1.42294, EUR/CAD 1.54007, GBP/CAD 1.84800, AUD/CAD 0.93660, NZD/CAD 0.76541 all lower, CAD/JPY 113.018 and CAD/CHF 0.59969 higher - and it holds plus two into a hike that is roughly 93% priced for Wednesday at 16:45, now with the oil bid behind it rather than draining away underneath it. The caution is honest and new: although five of five houses in one survey expect the hike, several notes describe it as low conviction and at least one expects a hold with a January move instead, while TD Securities calls Wednesday the final hike and December carries a statement only with no new forecast until January. The franc is minus two at the bottom for the same three sessions, and this morning's sweep against it while a war escalates is the strongest evidence yet that zero against six tightening banks beats the haven channel. CAD/CHF is therefore the cleanest four-point score gap on the board, with the caveat that you do not carry size through the Bank of Canada and the FOMC four hours apart. Around them the week is front-loaded and almost entirely about words rather than numbers. The RBA holds at 4.85% on Tuesday at 05:30 with about 97% priced on ASX futures and all four major banks expecting a pause; NAB's chief economist has said plainly that the Bank is done and ANZ now pencils the first cut in June 2027, which is why the Aussie forward stays easing-biased even with inflation at 4.9%, the highest of the eight. Copper lost another 1.37% to 5.5018 dollars a pound, so the commodity leg under it keeps eroding. The RBNZ moves first, at 03:00 on Wednesday, with about 90% priced for 3.00% and the rate track as the release: Westpac expects projections implying at least 3.25% during 2027, two thirds of its survey respondents expect a split vote, TD Securities expects Q4 inflation near 4.2% against the Bank's own lower forecast and warns the track will still underwhelm, and respondents name the exchange rate as the main upside risk - which is the kiwi's trade-weighted index sitting more than 5% below the Bank's December-quarter assumption. Then the FOMC at 21:00 with Warsh at 21:30, where the September dots at 4.1% for both 2026 and 2027 sit about fifty basis points under what futures price for next year, and US November CPI lands the day AFTER at 15:30 on Thursday with core expected to rise to 2.9% from 2.6%. The SNB holds at 0.00% on Thursday at 10:30. Sterling has no decision this week and three Bank of England speakers today - Bailey at 11:15, Breeden at 12:30, Ramsden at 13:30 - with October GDP on Friday at 09:00 the only dated test of a plus one built on price action. The euro's own risk is today: Hernandez de Cos speaks at 15:30 as the week's first red folder, and the first policy meeting he chairs is March 18, the exact meeting carrying the only terminal-rate upside left on this board. One more date to keep in view: US federal funding runs out at the end of Friday, the impasse reportedly centres on funding for the Iran conflict, and appropriators are drafting another stopgap to March or April, so an extension is the base case and a shutdown headline is the tail.",
   "today": [
+    {
+      "ccy": "EUR",
+      "moved": true,
+      "headline": "Best of the eight after the de Cos hearing endorsed the ECB’s current tightening path instead of softening it.",
+      "read": "EUR/USD 1.08675 up 0.37%, EUR/GBP 0.83674 up 0.37%, EUR/CHF 0.92653 up 0.34%, EUR/AUD 1.64931 up 0.28%, EUR/CAD 1.54481 up 0.26%, EUR/JPY 174.320 up 0.18%, EUR/NZD 2.01196 down 0.02%. The hearing at 15:30 was the week's only euro red folder and the risk was that the incoming president talked the March hike down; instead he called the Governing Council's response to the Iran energy shock appropriate for its size and persistence, named a lasting deviation of inflation from the target as the immediate challenge, and called trade reorganised for resilience rather than efficiency likely inflationary. March 18 - the first meeting he chairs and the euro's only terminal-rate upside - keeps its hike risk, so the forward moves to hawkish while the score stays at plus one on the macro."
+    },
     {
       "ccy": "CHF",
       "moved": true,
@@ -57,20 +63,14 @@
     {
       "ccy": "USD",
       "moved": true,
-      "headline": "Firmer across the board with the ten-year back to 5.037%, because an oil shock before a hike is dollar-positive.",
-      "read": "The Dollar Index is 104.992, up 0.12% and back within a tenth of a percent of a twenty-one month high; EUR/USD 1.08213 down 0.08%, AUD/USD 0.65826 down 0.08%, USD/JPY 160.815 up 0.06%, USD/CHF 0.85329 up 0.16%, GBP/USD 1.29880 up 0.01%. The ten-year yield is 5.037% against 5.019% at Friday's close. The transmission is the point: crude up 1.5% and gas up 3.0% is an inflation input landing two days before a committee publishes a 2027 dot path, which lifts the discount rate rather than the haven bid - gold fell 1.12% in the same hours. USD keeps plus one with a balanced forward, because the September dots at 4.1% for 2027 still sit about fifty basis points under what futures price. The Fed is in blackout until Wednesday at 21:00."
+      "headline": "Gave back the morning bid as the euro repriced on the hearing, with the ten-year a touch lower too.",
+      "read": "The Dollar Index is 104.700, down 0.19% after being up 0.12% this morning, and the euro is 57.6% of that basket: EUR/USD 1.08675 up 0.37%, USD/JPY 160.416 down 0.19%, NZD/USD 0.53966 up 0.31%, AUD/USD 0.65897 up 0.09%, USD/CHF 0.85275 up only 0.05%. The ten-year yield is 5.028% against 5.037% this morning. Nothing American changed - the Fed is in blackout and the calendar is empty until Wednesday - so this is the other side of the euro's move rather than a dollar story, and the 2027 dot median at 21:00 on Wednesday against the two hikes futures price is still the only thing that decides the next leg."
     },
     {
       "ccy": "AUD",
       "moved": true,
       "headline": "Lower against the dollar, the euro and sterling into a hold that is about 97% priced, with copper down again.",
       "read": "AUD/USD 0.65826 down 0.08%, EUR/AUD 1.64423, GBP/AUD 1.97312 up 0.02%, AUD/CAD 0.93660 down 0.04%, AUD/NZD 1.22362 up 0.01%, AUD/CHF 0.56169 up 0.10%, AUD/JPY 105.850 up 0.01%. Copper fell another 1.37% to 5.5018 dollars a pound, about 10% down on the month on its data-centre exposure to the AI trade. Tuesday's hold at 05:30 is about 97% priced on ASX futures with all four majors on a pause, so only Bullock's tone at 06:30 is tradeable - and the peak is now the consensus, with NAB saying the Bank is done and ANZ pencilling a June 2027 cut against CBA calling that premature. AUD stays minus one; the crosses that avoid Wednesday stay the cleanest shorts."
-    },
-    {
-      "ccy": "EUR",
-      "moved": true,
-      "headline": "Softer against the dollar before the week's only euro red folder, with de Cos speaking at 15:30.",
-      "read": "EUR/USD 1.08213 down 0.08%, EUR/CHF 0.92361 up 0.02%, EUR/JPY 174.029 up 0.02%, EUR/GBP 0.83328 down 0.04%, EUR/CAD 1.54007 down 0.06%, EUR/AUD 1.64423 down 0.03%, EUR/NZD 2.01197 down 0.03%. The euro gained on almost nothing this morning and that is the point: EUR/CHF rose only 0.02% while CAD/CHF rose 0.11%, so the euro is the laggard of the strong group. December 17 is between 86% and 98% priced so March is the trade, and the man who will chair March 18 speaks at 15:30 today with reporting pointing to a preference for lower rates - a risk rather than an established fact. Core inflation down to 2.4% and wages at 3.0% do the rest. EUR keeps plus one, forward balanced."
     },
     {
       "ccy": "NZD",
@@ -119,8 +119,8 @@
     },
     {
       "icon": "🇪🇺",
-      "t": "Today's only red folder is the man who will chair the euro's one remaining upside meeting",
-      "s": "ECB President-Designate Hernandez de Cos speaks at 15:30, his first market-relevant outing since EU leaders nominated him on November 26 to replace Lagarde on February 7. December 17 is priced between 86% and 98% and Stournaras has called it highly likely, so March 18 - the first meeting he chairs - carries the only terminal-rate upside left here. Reporting points to a preference for lower rates to support growth, which is flagged as a risk rather than an established fact. EUR keeps plus one with a balanced forward."
+      "t": "The de Cos hearing was the euro risk of the week and it landed hawkish, not dovish: the euro led the board",
+      "s": "At his European Parliament confirmation hearing at 15:30 the incoming ECB president called the Governing Council's response to the Iran energy shock the appropriate response given its size and persistence, named avoiding a lasting deviation of inflation from the target as monetary policy's immediate challenge, and called trade reorganised for resilience rather than efficiency likely inflationary. Nothing in it supported the reporting that he prefers lower rates to support growth. The euro rose against six of the seven afterwards - 0.37% on EUR/USD and EUR/GBP, 0.34% on EUR/CHF - and the dollar index slipped 0.19%. March 18, the first meeting he chairs, keeps the board's only terminal-rate upside."
     },
     {
       "icon": "🇦🇺",
@@ -136,8 +136,8 @@
     },
     "EUR": {
       "next": "hike",
-      "when": "December 17 to 2.75%, priced between 86% and 98%; March 18 is the live meeting",
-      "note": "TradingEconomics carries the deposit facility rate at 2.50%, with the main refinancing rate at 2.65% and marginal lending at 2.90%. December 17 is not the trade: the range of provider reads runs from 86% to 98% and Stournaras has called the hike highly likely. March is, and the market carries roughly 2.97% by the April 29, 2027 meeting, with Nordea expecting the two remaining hikes in December and March while Goldman Sachs and Deutsche Bank have both argued 2.75% is the peak. The personnel risk is today's event. European Union leaders nominated Pablo Hernandez de Cos on November 26 to succeed Christine Lagarde when she leaves on February 7, and his first policy meeting in the chair is March 18 - the exact meeting that carries the only terminal-rate upside left on this board. Reporting on him points to a preference for lower rates to support growth; that is not firmly established and is treated here as a risk rather than a fact. He speaks at 15:30 as the week's only euro red folder. The macro limits are unchanged: inflation 3.7% with core down to 2.4%, wage growth 3.0%, annual growth 1.3% and unemployment up to 6.6%."
+      "when": "December 17 to 2.75%, priced between 86% and 98%; March 18 is the live meeting and now has no dovish-chair discount",
+      "note": "TradingEconomics carries the deposit facility rate at 2.50%, with the main refinancing rate at 2.65% and marginal lending at 2.90%. The personnel risk this file carried into today did not land. At his European Parliament confirmation hearing at 15:30, President-Designate Hernandez de Cos endorsed the course the Governing Council is already on: he called the current response to the Iran energy shock the appropriate response given the size and persistence of the shock and named avoiding a lasting deviation of inflation from the target as the immediate challenge. He framed the reorganisation of trade around resilience rather than efficiency as likely inflationary, set against artificial intelligence as the largest potential productivity boost in decades, said the Bank must remain vigilant about inflation risks, and in his written answers kept the line that policy may need to pivot quickly and forcefully, with all instruments including forward guidance available. No transcript is published - he is still BIS general manager, not yet at the ECB - so this comes from wire reports of the hearing and of those written answers, and he named no terminal rate and said nothing explicit about March 18. December 17 therefore stays where it was, between 86% and 98% priced, with Stournaras calling it highly likely and a Governing Council member reported today saying a further measured hike will probably be needed this month. March 18 remains the live meeting and the only terminal-rate upside on this board, now without the discount the market had applied for a dovish chair: the market carries roughly 2.97% by the April 29, 2027 meeting, Nordea expects the two remaining hikes in December and March, while Goldman Sachs and Deutsche Bank still argue 2.75% is the peak. Parliament votes on December 14 and the European Council is expected to confirm him at the December 17-18 summit; he takes the chair when Lagarde leaves on February 7, and his first policy meeting is March 18. The macro limits are unchanged: inflation 3.7% with core down to 2.4%, wage growth 3.0%, annual growth 1.3% and unemployment up to 6.6%."
     },
     "GBP": {
       "next": "hike",
@@ -180,6 +180,14 @@
       "forward": "🦅 Wednesday at 16:45 is the one decision this week where the data and the market agree, at roughly 93%, with the press conference at 17:30 and Macklem on record that acting early beats waiting for clarity on persistence. This morning completed the repair of the thesis: the contradiction this file carried - a bank tightening explicitly against an energy premium that was draining away - is gone now that crude has actually paid for the Hormuz escalation and held the gain through Asia. What replaces it are two dated caps rather than contradictory ones. TD Securities calls Wednesday the FINAL hike, and December carries a rate statement only, with the full Monetary Policy Report not due until January, so there is no new rate track for anyone to reprice higher. And the decision is less unanimous among forecasters than the 93% suggests: several notes describe it as low conviction and at least one house expects a hold with a January move instead. That keeps plus two honest and keeps USD/CAD at medium rather than high, because the Bank of Canada and the FOMC decide four hours apart and you do not take size through both. What invalidates it is a statement that drops the raise-further language."
     },
     {
+      "ccy": "EUR",
+      "score": 1,
+      "verdict": "MIXED",
+      "tag": "Best of the eight this afternoon because the de Cos hearing landed hawkish rather than dovish, higher against six of the seven",
+      "drivers": "Read after the hearing, the euro is the day's best performer and has reversed a morning in which it gained on almost nothing: EUR/USD 1.08675 up 0.37%, EUR/GBP 0.83674 up 0.37%, EUR/CHF 0.92653 up 0.34%, EUR/AUD 1.64931 up 0.28%, EUR/CAD 1.54481 up 0.26%, EUR/JPY 174.320 up 0.18%, with only EUR/NZD lower at minus 0.02%. TradingEconomics still carries inflation at 3.7% with core down to 2.4%, annual growth 1.3% with 0.4% in the quarter, unemployment up to 6.6%, wage growth down to 3.0%, quarterly employment flat at 0.0% and the deposit facility rate at 2.50% - that macro is why this is plus one and not plus two.",
+      "forward": "🦅 Upgraded from balanced. The one dated euro risk on this week's board has passed and it passed the hawkish way: at his confirmation hearing at 15:30 Hernandez de Cos endorsed the Governing Council's current course, calling the response to the Iran energy shock the appropriate response given the size and persistence of the shock and naming a lasting deviation of inflation from the target as monetary policy's immediate challenge. He described trade reorganised around resilience rather than efficiency as likely inflationary, said the Bank must remain vigilant about inflation risks, and kept in reserve, in his written answers, the line that policy may need to pivot quickly and forcefully with all instruments including forward guidance. Reporting had pointed to a preference for lower rates to support growth; he gave nothing today to support it, and no terminal rate and no word on March 18 either. That is the whole trade, because March 18 is the first meeting he chairs and holds the only terminal-rate upside left on this board, and the discount the market had put on it for a dovish chair is what came out of the euro this afternoon. December 17 at 86% to 98% is still not the event. What would invalidate the upgrade: his two remaining confirmation stages, the Parliament vote on December 14 and the European Council summit on December 17-18, give him two more chances to say something softer, and the macro cap is untouched with core at 2.4%, growth 1.3% and unemployment rising to 6.6%. One practical consequence - the euro is 57.6% of the dollar index, so this now works AGAINST the basket into Wednesday's dots rather than with it, the opposite of what this morning assumed."
+    },
+    {
       "ccy": "USD",
       "score": 1,
       "verdict": "STRENGTHENING",
@@ -194,14 +202,6 @@
       "tag": "The only plus one with nothing riding on Wednesday, which is what makes it this week's useful long leg",
       "drivers": "Sterling was quietly firm: GBP/CHF 1.10827 up 0.13%, GBP/JPY 208.848 up 0.07%, GBP/NZD 2.41423 up 0.05%, GBP/AUD 1.97312 up 0.02%, GBP/USD 1.29880 up 0.01%, EUR/GBP 0.83328 down 0.04%, with only GBP/CAD lower at minus 0.02%. TradingEconomics carries inflation at 3.6% with core at 2.8%, annual growth revised up to 1.9% with 0.7% in the quarter, unemployment down to 4.6%, employment change plus 156 thousand, wage growth 3.6% and Bank Rate at 4.00%.",
       "forward": "🦅 The forward stays hawkish and is the firmest of the three plus ones for a structural reason rather than a new fact: nothing about it depends on Wednesday. December 17 is fully in the price after the 8-1 November hike in which Catherine Mann dissented for 50 basis points, the Bank's own projection has inflation rising to around 5% by the middle of next year before falling back, and it has said activity data were generally stronger than expected while stressing that policy is not on a pre-set path. In a week where the RBNZ, the Bank of Canada and the FOMC all reprice inside twelve hours, a currency with no decision is worth more as a cross leg than it is on its own. Today brings three speakers and no red folder - Governor Bailey at 11:15, Breeden at 12:30, Ramsden at 13:30 - so the only dated test is October GDP on Friday at 09:00, where consensus is soft at 0.1% on the month against 0.2% previously. A miss there is what would take the plus one back, since the score rests partly on price action and has to keep answering to data. The cleanest expressions stay GBP/AUD and GBP/CHF, not GBP/USD, which sits on a zero score gap into the dots."
-    },
-    {
-      "ccy": "EUR",
-      "score": 1,
-      "verdict": "MIXED",
-      "tag": "Holds plus one on relative policy, but it is the laggard of the strong group and today's red folder is its own",
-      "drivers": "The euro gained on very little: EUR/CHF 0.92361 up only 0.02% against CAD/CHF up 0.11%, EUR/JPY 174.029 up 0.02%, EUR/CAD 1.54007 down 0.06%, EUR/GBP 0.83328 down 0.04%, EUR/AUD 1.64423 down 0.03%, EUR/NZD 2.01197 down 0.03%, EUR/USD 1.08213 down 0.08%. TradingEconomics carries inflation at 3.7% with core down to 2.4%, annual growth 1.3% with 0.4% in the quarter, unemployment up to 6.6%, wage growth down to 3.0%, quarterly employment change flat at 0.0%, and the deposit facility rate at 2.50%.",
-      "forward": "⚖️ Balanced, and the risk is dated for 15:30 today. December 17 is between 86% and 98% priced depending on the provider, with Stournaras calling it highly likely, so the decision is not the trade - March is. The market carries about 2.97% by the April 29, 2027 meeting and Nordea expects the two remaining hikes in December and March, while Goldman Sachs and Deutsche Bank both see 2.75% as the peak. The problem is who chairs March: European Union leaders nominated Pablo Hernandez de Cos on November 26 to succeed Lagarde when she leaves on February 7, and the first policy meeting he chairs is March 18 - precisely the meeting holding the only terminal-rate upside left on this board. He speaks today at 15:30, his first market-relevant outing since the nomination and the week's only euro red folder. Reporting points to a preference for lower rates to support growth; that is not firmly established and is flagged as a risk, not a fact. The macro limits do the rest: core down to 2.4%, wages at 3.0%, growth 1.3%, unemployment rising to 6.6%. One practical note from this morning - the euro is 57.6% of the dollar index, so a soft de Cos and a firm dollar push the same way."
     },
     {
       "ccy": "JPY",
@@ -240,9 +240,9 @@
     {
       "sym": "EUR/USD",
       "bias": "RANGE",
-      "conv": "LOW-MED",
-      "why": "At 1.08213, down 0.08%, a zero score gap between two plus ones where the dollar has this morning's oil-and-yields bid and the euro has de Cos at 15:30; the September dots under market pricing are the only thing that breaks it higher.",
-      "risk": "The euro is 57.6% of the dollar index, so a soft de Cos today and a hawkish 2027 median on Wednesday push the same way and would take it through the lows."
+      "conv": "MEDIUM",
+      "why": "At 1.08675, up 0.37% after the hearing, the pre-event asymmetry is gone: de Cos endorsed the current ECB path rather than talking it down, so the euro leg no longer pushes the same way as a hawkish dot plot and this becomes a genuine two-sided range into Wednesday at 21:00.",
+      "risk": "The 2027 dot median is the whole trade - about 4.6% takes it through the lows, a median left near 4.1% against the two hikes futures price squeezes it - and the euro is 57.6% of the basket, so both legs resolve in the same twelve hours."
     },
     {
       "sym": "GBP/USD",
@@ -289,44 +289,44 @@
     {
       "sym": "EUR/JPY",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "At 174.029, up 0.02%, a two-point gap carried on the ECB-versus-BoJ differential rather than momentum, with neither currency doing anything this morning.",
-      "risk": "De Cos at 15:30 is a euro-negative tail today and a soft dot plot on Wednesday is the yen-positive one; both legs sit on events, which is why conviction stays low-to-medium."
+      "conv": "MEDIUM",
+      "why": "At 174.320, up 0.18%, upgraded from low-to-medium because the euro-negative tail has been removed: de Cos backed the current tightening path, leaving a two-point gap carried on an ECB hiking into December 17 against a Bank of Japan still at 1.25%.",
+      "risk": "December 18 is near 93% priced for 1.50% on the best-sourced read, a soft 2027 dot median on Wednesday is the yen-positive trigger, and at 160.4 on USD/JPY the Ministry of Finance is on the board."
     },
     {
       "sym": "EUR/AUD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 1.64423, down 0.03%, a two-point gap and one of only two clean crosses that avoid Wednesday entirely: the RBA holds Tuesday at about 97% priced with the peak now consensus, while the ECB is still tightening into December 17.",
-      "risk": "De Cos at 15:30 hinting at a lower path is the near risk; Bullock declining to rule out another rise at 06:30 is the other."
+      "why": "At 1.64931, up 0.28%, a two-point gap and still one of only two clean crosses that avoid Wednesday entirely - and the near risk named this morning has cleared, with de Cos endorsing the ECB path while the RBA holds Tuesday at about 97% priced and the peak now consensus.",
+      "risk": "Bullock at 06:30 is the only dated risk left: she has called inflation uncomfortably high and declined to rule out another rise, and CBA still calls early-2027 cut talk premature."
     },
     {
       "sym": "EUR/NZD",
       "bias": "LONG",
       "conv": "LOW",
-      "why": "At 2.01197, down 0.03%, a two-point gap kept at low conviction because the short leg is the one with the hawkish event: about 90% priced for 3.00% at 03:00 on Wednesday and a rate track Westpac expects to imply at least 3.25% in 2027.",
-      "risk": "A hawkish Statement plus a soft de Cos today is the combination that reverses it; only a track that underwhelms justifies holding it."
+      "why": "At 2.01196, down 0.02%, the only euro cross that did not rise after the hearing, and that is the kiwi's own hawkish bid rather than a euro problem: about 90% priced for 3.00% at 03:00 on Wednesday with a track Westpac expects to imply at least 3.25% in 2027.",
+      "risk": "Conviction stays low because the short leg owns the event - only a published track that underwhelms pricing justifies holding this, and the euro's improved forward is not enough on its own."
     },
     {
       "sym": "EUR/GBP",
       "bias": "RANGE",
-      "conv": "LOW-MED",
-      "why": "At 0.83328, down 0.04%, a zero score gap between two plus ones where sterling has the firmer forward and no decision, but neither side has a dated catalyst before Friday.",
-      "risk": "De Cos at 15:30 against three Bank of England speakers today is a two-sided day; UK October GDP on Friday at 09:00 is the only release that resolves it."
+      "conv": "MEDIUM",
+      "why": "At 0.83674, up 0.37% and the euro's joint-best cross of the day, a zero score gap between two plus ones where the euro has just had the better news - de Cos backing the ECB path - against a sterling hike on December 17 that is already fully in the price.",
+      "risk": "One session is not a thesis: sterling keeps the firmer macro and no decision this week, so UK October GDP on Friday at 09:00, consensus 0.1% on the month against 0.2% previously, is what would turn this range into a long."
     },
     {
       "sym": "EUR/CAD",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "At 1.54007, down 0.06%, a one-point gap where both legs improved for the short this morning: crude up about 1.49% underpins a loonie higher against all seven, while the euro gained on almost nothing and faces de Cos at 15:30.",
-      "risk": "Wednesday stacks the Bank of Canada at 16:45 and the FOMC at 21:00 into one evening; a statement without the raise-further language is what takes it back."
+      "conv": "LOW-MED",
+      "why": "Downgraded from medium: at 1.54481 it rose 0.26% against the short because the euro leg improved on the de Cos hearing, which narrows a one-point gap that had both legs working this morning.",
+      "risk": "Wednesday stacks the Bank of Canada at 16:45 and the FOMC at 21:00 into one evening, TD Securities calls it the final Canadian hike with no new rate track until January, and the euro now carries a hawkish forward: wait for the statement."
     },
     {
       "sym": "EUR/CHF",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "Downgraded from medium: at 0.92361 the euro managed only 0.02% against a franc that lost 0.11% to 0.16% to the dollar, sterling and the loonie, so it is the weakest expression of the franc short, and de Cos speaks at 15:30.",
-      "risk": "The SNB's intervention language at 11:00 on Thursday is the upside tail; a de Cos hint at a lower path is the near-term reason this is low-to-medium rather than medium."
+      "conv": "MEDIUM",
+      "why": "Upgraded back to medium: at 0.92653 the euro took 0.34% out of the franc after the hearing against the 0.02% it managed this morning, so the weakest expression of the franc short has become a working one - an ECB hiking on December 17 against an SNB holding at zero on Thursday.",
+      "risk": "The SNB's intervention language at 11:00 on Thursday is the upside tail for the franc; something softer from de Cos at the December 14 Parliament vote or the December 17-18 summit is the other side."
     },
     {
       "sym": "GBP/JPY",
@@ -437,8 +437,8 @@
       "sym": "DXY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 104.992, up 0.12% and back within a tenth of a percent of a twenty-one month high, momentum is stretched into the one event that decides the next leg, and the September dots at 4.1% for 2027 still sit about fifty basis points under what futures price.",
-      "risk": "A 2027 median rising to about 4.6% breaks it higher through the high; a flat 4.1% median unwinds it, and the euro is 57.6% of the basket, so de Cos at 15:30 matters too."
+      "why": "At 104.700, down 0.19% and off this morning's high, because the basket's biggest weight repriced the other way: the euro is 57.6% of it and de Cos endorsed the ECB's tightening path instead of softening it. The September dots at 4.1% for 2027 still sit about fifty basis points under what futures price.",
+      "risk": "A 2027 median rising to about 4.6% breaks it higher through the twenty-one month high; a median left near 4.1% unwinds it, and the euro leg now works against the basket rather than with it."
     },
     {
       "sym": "JPYBASKET",
@@ -452,14 +452,14 @@
       "bias": "RANGE",
       "conv": "LOW-MED",
       "why": "Downgraded from a medium LONG because the leg yesterday named as fragile has broken: EU gas is 82.61 euros, up about 3.0% from Friday's 80.21, with EU storage 62.5% full on December 3, roughly nineteen points below the five-year average after the fastest early-season drawdown since 2016. The index is 25,696.5, down about 0.85%.",
-      "risk": "The domestic leg still works - defence and software led last week's four-day run - so this is a range rather than a short; a warm, windy spell restores the long, and a hawkish ECB on December 17 is the other headwind."
+      "risk": "The domestic leg still works - defence and software led last week's four-day run - so this is a range rather than a short; a warm, windy spell restores the long, and the ECB headwind firmed this afternoon with de Cos endorsing the current tightening path into December 17."
     },
     {
       "sym": "EU50",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 6,154.3, down about 0.76%, its two legs still genuinely disagree on their own evidence: banks are its heaviest sector and a December 17 hike that is 86% to 98% priced helps that weight, while technology is what the OpenAI revenue report is still selling. Neither is dominating today.",
-      "risk": "De Cos at 15:30 cuts both ways - a lower path hurts the bank weight and helps the rest; French and Italian political risk that the German index does not carry is the asymmetric tail."
+      "why": "At 6,190.3 it has recovered part of the morning fall, and its two legs still disagree on their own evidence - but the bank leg, its heaviest sector, got the better news this afternoon: de Cos endorsed the ECB path, so a December 17 hike at 86% to 98% and a live March 18 keep the curve working for the lenders, while technology is still what the OpenAI revenue report is selling.",
+      "risk": "Banks dominating is what an upgrade would need and one session does not establish it; a hawkish ECB hurts everything outside that weight, and French and Italian political risk the German index does not carry stays the asymmetric tail."
     },
     {
       "sym": "XAU/USD",
@@ -1066,7 +1066,7 @@
       "event": "Euro area: ECB President-Designate Hernandez de Cos speaks",
       "impact": "high",
       "when": "2026-12-07T13:30:00Z",
-      "note": "At 15:30 Bucharest, the week's first red folder and the only euro event before December 17. His first market-relevant outing since EU leaders nominated him on November 26 to replace Lagarde on February 7. The first policy meeting he chairs is March 18 - the exact meeting carrying the euro's only terminal-rate upside - so any hint on the path beyond December 17 matters more than usual."
+      "note": "At 15:30 Bucharest, the week's only euro red folder before December 17 - his European Parliament confirmation hearing, and his first market-relevant outing since EU leaders nominated him on November 26 to replace Lagarde on February 7. It landed hawkish rather than dovish. He called the Governing Council's current response to the Iran energy shock the appropriate response given the size and persistence of the shock, named avoiding a lasting deviation of inflation from the target as the immediate challenge for monetary policy, described trade reorganised around resilience rather than efficiency as likely inflationary against artificial intelligence as the largest potential productivity boost in decades, and said the Bank must remain vigilant about inflation risks; his written answers of December 2 kept the option that policy may need to pivot quickly and forcefully and that all instruments, forward guidance included, stand ready. He gave no terminal rate and no word on March 18. The euro rose against six of the seven afterwards. Parliament votes on December 14 and the European Council is expected to confirm him at the December 17-18 summit."
     },
     {
       "date": "2026-12-07",
@@ -1250,5 +1250,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-07T13:54:41.768Z"
+  "updatedAt": "2026-12-07T14:20:40.511Z"
 }
