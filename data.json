@@ -35,13 +35,19 @@
     },
     "nextBigEvent": "US FOMC decision and dot plot Wednesday at 21:00 - the hike is near certain, so the 2027 median against the two hikes futures price is the trade.",
     "update": {
-      "at": "2026-12-07T17:05:00Z",
-      "title": "US30 NY midday check",
-      "text": "New York: the Dow has fallen steadily since the open, in line with the Down call - pre-Fed de-risking, and with no data left and the Fed in blackout bounces are likely to fade."
+      "at": "2026-12-08T03:42:00Z",
+      "title": "🇦🇺 AUD analysis updated",
+      "text": "RBA held at 4.85% in line, but unanimously after November's 6-3 rise, and conditions now stay restrictive only for a time: the Aussie fell against all seven. Bullock 06:30."
     }
   },
   "dailyRead": "The weekend produced the test this file set up on Saturday, and the answer came back cleanly enough to change two calls. Iran's Revolutionary Guards claimed five more tankers hit in the eastern Strait of Hormuz on Saturday evening, taking their claimed total to eight mined since December 2, and UKMTO separately confirmed a tanker struck by an unidentified projectile off Fujairah. Yesterday's file said the crude short survived only while the market refused to pay for unverified claims, and named Monday's open as the cleanest live test anyone would get. The market paid: WTI is 84.39 dollars, up about 1.49% from Friday's close, and Brent is 93.05, up about 1.55%, with the gain holding through the Asian session rather than fading as it did twice last week. That leg of the thesis is broken and the USOIL short is retired to a range. What stops it becoming a long is new and specific: Saudi Arabia cut every one of its January official selling prices for Asian buyers, taking its flagship grade to roughly an eight dollar discount to the Dubai benchmark, the deepest since 2003. That is the physical market saying there is more crude than there are buyers, and ING's read is the same - the attacks justify a higher risk premium but not a sustained rally while Gulf flows continue. A range with two live legs is the honest answer, not a flip. The second and more important change is what the rest of the board did with the same news. Gold is 3,754.59 dollars, down about 1.12%, retreating from a two-week high it only reached on Friday's payroll miss. Silver is 45.818, down about 0.90%. The franc - the designated haven of the eight - lost ground against all seven, with USD/CHF up 0.16% as the largest single FX move of the morning, GBP/CHF up 0.13%, CAD/CHF up 0.11% and NZD/CHF up 0.11%. The yen is flat to lower. If this were a risk-off shock, gold and the franc and the yen would all be bid and they are not; equities are down about 0.8% in Europe and the US ten-year yield is up to 5.037% from 5.019% at Friday's close. Read together, the market is pricing an inflationary supply shock into a central bank that raises rates in two days, which lifts the discount rate instead of lowering it. That is why havens fail here, and it is the single most useful thing to carry into the week: the oil bid is dollar-positive and gold-negative for as long as the Fed is the next event rather than the last one. The third change follows from the same fact and costs the German index its long. Yesterday's GER40 entry named its own invalidator - the cheap-gas leg is physically fragile, so a cold snap reverses it - and that is what happened. EU gas is 82.61 euros per megawatt hour, up about 3.0% from Friday's 80.21, and the counterweight is now documented: EU storage sites were 62.5% full on December 3, roughly nineteen percentage points below the five-year seasonal average, after the fastest early-season drawdown since 2016. With the index itself down about 0.85% to 25,696.5, one of the two legs supporting a medium long has gone, and the honest response is a range rather than a conviction call. EU50 at 6,154.3, down about 0.76%, stays the range it already was: banks are its heaviest sector and the December 17 hike helps that weight, while the technology side is what the OpenAI revenue report is still selling. The policy board itself is unchanged at both ends and that is now a three-session pattern. The loonie is higher against all seven for a third consecutive session - USD/CAD 1.42294, EUR/CAD 1.54007, GBP/CAD 1.84800, AUD/CAD 0.93660, NZD/CAD 0.76541 all lower, CAD/JPY 113.018 and CAD/CHF 0.59969 higher - and it holds plus two into a hike that is roughly 93% priced for Wednesday at 16:45, now with the oil bid behind it rather than draining away underneath it. The caution is honest and new: although five of five houses in one survey expect the hike, several notes describe it as low conviction and at least one expects a hold with a January move instead, while TD Securities calls Wednesday the final hike and December carries a statement only with no new forecast until January. The franc is minus two at the bottom for the same three sessions, and this morning's sweep against it while a war escalates is the strongest evidence yet that zero against six tightening banks beats the haven channel. CAD/CHF is therefore the cleanest four-point score gap on the board, with the caveat that you do not carry size through the Bank of Canada and the FOMC four hours apart. Around them the week is front-loaded and almost entirely about words rather than numbers. The RBA holds at 4.85% on Tuesday at 05:30 with about 97% priced on ASX futures and all four major banks expecting a pause; NAB's chief economist has said plainly that the Bank is done and ANZ now pencils the first cut in June 2027, which is why the Aussie forward stays easing-biased even with inflation at 4.9%, the highest of the eight. Copper lost another 1.37% to 5.5018 dollars a pound, so the commodity leg under it keeps eroding. The RBNZ moves first, at 03:00 on Wednesday, with about 90% priced for 3.00% and the rate track as the release: Westpac expects projections implying at least 3.25% during 2027, two thirds of its survey respondents expect a split vote, TD Securities expects Q4 inflation near 4.2% against the Bank's own lower forecast and warns the track will still underwhelm, and respondents name the exchange rate as the main upside risk - which is the kiwi's trade-weighted index sitting more than 5% below the Bank's December-quarter assumption. Then the FOMC at 21:00 with Warsh at 21:30, where the September dots at 4.1% for both 2026 and 2027 sit about fifty basis points under what futures price for next year, and US November CPI lands the day AFTER at 15:30 on Thursday with core expected to rise to 2.9% from 2.6%. The SNB holds at 0.00% on Thursday at 10:30. Sterling has no decision this week and three Bank of England speakers today - Bailey at 11:15, Breeden at 12:30, Ramsden at 13:30 - with October GDP on Friday at 09:00 the only dated test of a plus one built on price action. The euro's own risk is today: Hernandez de Cos speaks at 15:30 as the week's first red folder, and the first policy meeting he chairs is March 18, the exact meeting carrying the only terminal-rate upside left on this board. One more date to keep in view: US federal funding runs out at the end of Friday, the impasse reportedly centres on funding for the Iran conflict, and appropriators are drafting another stopgap to March or April, so an extension is the base case and a shutdown headline is the tail.",
   "today": [
+    {
+      "ccy": "AUD",
+      "moved": true,
+      "headline": "The hold was unanimous after November's 6-3 rise and the stance is now restrictive only for a time: lower against all seven.",
+      "read": "AUD/USD 0.65608 down 0.34%, AUD/NZD 1.21533 down 0.42%, AUD/JPY 105.274 down 0.27%, AUD/CHF 0.56040 down 0.18%, AUD/CAD 0.93682 down 0.12%, EUR/AUD 1.65651 up 0.31%, GBP/AUD 1.97852 up 0.21%. The 4.85% hold was about 97% priced, so the move is about the words: a unanimous vote where November split six to three, and restrictive for a time replacing a further tightening is warranted. Nothing in it signals a cut - inflation is still above 3% for most of 2027 - but the peak is confirmed and the next meeting is not until February 9, which leaves the Aussie static while three other banks tighten inside Wednesday. Bullock at 06:30 is the only way back; the crosses that avoid Wednesday stay the cleanest shorts."
+    },
     {
       "ccy": "EUR",
       "moved": true,
@@ -65,12 +71,6 @@
       "moved": true,
       "headline": "Gave back the morning bid as the euro repriced on the hearing, with the ten-year a touch lower too.",
       "read": "The Dollar Index is 104.700, down 0.19% after being up 0.12% this morning, and the euro is 57.6% of that basket: EUR/USD 1.08675 up 0.37%, USD/JPY 160.416 down 0.19%, NZD/USD 0.53966 up 0.31%, AUD/USD 0.65897 up 0.09%, USD/CHF 0.85275 up only 0.05%. The ten-year yield is 5.028% against 5.037% this morning. Nothing American changed - the Fed is in blackout and the calendar is empty until Wednesday - so this is the other side of the euro's move rather than a dollar story, and the 2027 dot median at 21:00 on Wednesday against the two hikes futures price is still the only thing that decides the next leg."
-    },
-    {
-      "ccy": "AUD",
-      "moved": true,
-      "headline": "Lower against the dollar, the euro and sterling into a hold that is about 97% priced, with copper down again.",
-      "read": "AUD/USD 0.65826 down 0.08%, EUR/AUD 1.64423, GBP/AUD 1.97312 up 0.02%, AUD/CAD 0.93660 down 0.04%, AUD/NZD 1.22362 up 0.01%, AUD/CHF 0.56169 up 0.10%, AUD/JPY 105.850 up 0.01%. Copper fell another 1.37% to 5.5018 dollars a pound, about 10% down on the month on its data-centre exposure to the AI trade. Tuesday's hold at 05:30 is about 97% priced on ASX futures with all four majors on a pause, so only Bullock's tone at 06:30 is tradeable - and the peak is now the consensus, with NAB saying the Bank is done and ANZ pencilling a June 2027 cut against CBA calling that premature. AUD stays minus one; the crosses that avoid Wednesday stay the cleanest shorts."
     },
     {
       "ccy": "NZD",
@@ -124,8 +124,8 @@
     },
     {
       "icon": "🇦🇺",
-      "t": "The Aussie peak is now the consensus, not a call: NAB says the Bank is done and ANZ pencils a June 2027 cut",
-      "s": "Tuesday's hold at 4.85% is about 97% priced on ASX 30-day futures with all four majors expecting a pause, so only Bullock's tone at 06:30 is tradeable - and the November statement had already dropped its reference to raising rates further after a 6-3 vote. CBA pushes back that early-2027 cut talk is premature, which is the two-sided risk. Copper fell another 1.37% to 5.5018 dollars a pound on its data-centre exposure. AUD stays minus one, and the crosses that avoid Wednesday stay the cleanest shorts."
+      "t": "The RBA hold was unanimous and the stance is now restrictive only for a time - the Aussie lost to all seven",
+      "s": "The 4.85% hold was about 97% priced, so the statement was the trade. The vote was unanimous where November's rise passed six to three, and the Board replaced a further tightening in financial conditions is warranted with appropriate for financial conditions to remain restrictive for a time, adding that restriction is weighing on activity and that unemployment has risen a bit more than expected. AUD/USD fell 0.34% to 0.65608 and AUD/NZD 0.42% to 1.21533, with EUR/AUD up 0.31%. It is not a cut signal - inflation stays above 3% for most of 2027 - but the peak is confirmed and nothing follows until February 9. Bullock speaks at 06:30."
     }
   ],
   "ratePaths": {
@@ -151,8 +151,8 @@
     },
     "AUD": {
       "next": "hold",
-      "when": "Tuesday December 8 at 05:30, with Bullock at 06:30; the hold is about 97% priced",
-      "note": "TradingEconomics carries the cash rate at 4.85% after the November rise from 4.60%, an 18-year high. The hold is as close to certain as this week gets - ASX 30-day interbank cash rate futures imply about 97% and all four major banks expect a pause - so only the statement and the press conference are tradeable, and the signal has already been given: the November statement DROPPED its reference to raising rates further, and Bullock said the board would take stock after a 6-3 vote in which three members warned that rising unemployment and falling house prices could push the economy into a sharper downturn. What is new is that the peak is now the consensus rather than a call: NAB's chief economist has said the Bank is done and ANZ pencils the first cut in June 2027, while CBA pushes back that early-2027 cut talk is premature - that disagreement is the two-sided risk in Tuesday's tone. The macro case against the currency is unchanged: October inflation at 4.9% with core at 3.8% is the highest of the eight, but unemployment is 4.9% at a four-year high, employment fell 43.5 thousand, annual growth is down to 1.9% and copper - down another 1.37% this morning and about 10% on the month - keeps attacking the commodity leg underneath."
+      "when": "Tuesday February 9 at 05:30, the first meeting of 2027; the minutes of this one land Tuesday December 22 at 02:30",
+      "note": "TradingEconomics carries the cash rate at 4.85% after Tuesday's hold, which confirms the November rise to an 18-year high as the peak. The decision matched the roughly 97% priced on ASX 30-day interbank cash rate futures, so the tradeable content was the statement, and it moved in one direction. The vote was unanimous where November's rise passed six to three, meaning no member voted to go higher. The guidance was downgraded from a further tightening in financial conditions is warranted to appropriate for financial conditions to remain restrictive for a time, with the Board adding that restrictive conditions are weighing on domestic activity, that unemployment has risen a bit more than expected and is projected to rise further, and that the demand for labour has continued to ease. The energy language softened too: ongoing oil supply disruptions may maintain pressure on prices, against November's are maintaining, and while oil prices have declined domestic fuel costs remain high and are still passing through. None of that is an easing signal - inflation is forecast elevated through much of 2027 and back to the top of the 2-3% band only late next year, labour cost growth is still above target-consistent levels, and the extended period of high inflation is still flagged as an upside risk to expectations. The path is therefore a long flat peak with a dovish tilt: nothing until February 9, which CBA says is live only if inflation runs hotter, NAB saying the Bank is done, and ANZ pencilling the first cut in June 2027."
     },
     "NZD": {
       "next": "hike",
@@ -223,9 +223,9 @@
       "ccy": "AUD",
       "score": -1,
       "verdict": "WEAKENING",
-      "tag": "The peak is now consensus rather than a call, with NAB saying the Bank is done and copper lower again",
-      "drivers": "A third session of broad weakness: AUD/USD 0.65826 down 0.08%, AUD/CAD 0.93660 down 0.04%, EUR/AUD 1.64423 down 0.03%, GBP/AUD 1.97312 up 0.02%, AUD/NZD 1.22362 up 0.01%, AUD/CHF 0.56169 up 0.10%, AUD/JPY 105.850 up 0.01%. TradingEconomics carries inflation at 4.9% with core at 3.8%, both the highest of the eight, against unemployment at 4.9% - a four-year high - employment down 43.5 thousand, annual growth down to 1.9% with 0.3% in the quarter against a 0.5% forecast, wage growth 3.5% and the cash rate at 4.85%. Copper is 5.5018 dollars a pound, down another 1.37% this morning and about 10% over the month.",
-      "forward": "🔻 Tuesday's hold at 05:30 is about 97% priced on ASX 30-day interbank cash rate futures with all four major banks expecting a pause, so the only tradeable content is the tone - and the Bank has already given it, having DROPPED its reference to raising rates further in November while Bullock said the board would take stock after a 6-3 vote in which three members warned that rising unemployment and falling house prices risked a sharper downturn. What changed over the weekend is that the market has stopped treating the peak as a forecast and started treating it as fact: NAB's chief economist says the Bank is done and ANZ now pencils the first cut in June 2027. CBA takes the other side and calls early-2027 cut talk premature, and Bullock has separately called inflation uncomfortably high and declined to rule out another rise, which is the genuine two-sided risk at 06:30. The commodity leg keeps eroding from a direction policy cannot fix: copper fell another 1.37% this morning, TradingEconomics ties the slide directly to data-centre construction and power infrastructure, so the AI trade is selling it, and BHP and Lundin approving the first 8.7 billion dollar phase of an Argentine project adds future supply. A 4.85% cash rate against 4.9% inflation is a peak that cannot defend a zero score."
+      "tag": "The peak is now unanimous and dated: not one member voted to hike, and the stance is restrictive only for a time",
+      "drivers": "Lower against all seven after the decision: AUD/USD 0.65608 down 0.34%, AUD/NZD 1.21533 down 0.42%, AUD/JPY 105.274 down 0.27%, AUD/CHF 0.56040 down 0.18%, AUD/CAD 0.93682 down 0.12%, with EUR/AUD 1.65651 up 0.31% and GBP/AUD 1.97852 up 0.21%. TradingEconomics carries the cash rate held at 4.85% on December 8, inflation at 4.9% with core at 3.8% - both the highest of the eight - unemployment at 4.9% at a four-year high, employment down 43.5 thousand, annual growth 1.9% with 0.3% in the quarter against a 0.5% forecast, and wage growth 3.5%. Copper recovered 1.0% to 5.5573 dollars a pound, its first bounce in a slide of about 10% on the month.",
+      "forward": "🔻 The hold was never the question - it was about 97% priced - and the statement answered the one that was. Two things changed against November. The vote: today's decision was unanimous, where the November rise passed six to three, so the three members who wanted a hold have won it and not one member voted to go higher. The guidance: November judged that a further tightening in financial conditions was warranted, while December judged it appropriate for financial conditions to remain restrictive for a time - the first finite-duration framing of this cycle - and added that restrictive conditions are weighing on domestic activity, with unemployment having risen a bit more than expected and the demand for labour continuing to ease. The Bank also softened its energy leg: ongoing oil supply disruptions may maintain pressure on prices, where November said they are maintaining it. What has not changed is the arithmetic that stops this becoming a cut trade: inflation elevated through much of 2027, back to the top of the 2-3% band only late next year, above 3% for most of it, and labour cost growth still above target-consistent levels. So the score stays at minus one rather than deepening - the figure was in line and the dovish shift is real but incremental - and the currency now faces two months with no policy support, parked at a confirmed peak while the RBNZ, the Bank of Canada and the Fed all move inside Wednesday. Bullock at 06:30 refusing to close the door on another rise is what would invalidate it."
     },
     {
       "ccy": "CHF",
@@ -269,8 +269,8 @@
       "sym": "AUD/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "At 0.65826, down 0.08%, a two-point gap and the cleanest dollar-side short: the RBA holds Tuesday at about 97% priced with NAB saying the Bank is done, while copper fell another 1.37% and the dollar index sits near a twenty-one month high.",
-      "risk": "A dovish 2027 dot median unwinds the dollar leg; Bullock refusing to rule out another rise at 06:30 is the other side."
+      "why": "At 0.65608, down 0.34% and still the cleanest dollar-side short: the RBA has just confirmed its peak with a unanimous hold and a stance that is restrictive only for a time, while the dollar index at 104.72 holds near a twenty-one month high into Wednesday's hike and dot plot.",
+      "risk": "A dovish 2027 dot median on Wednesday unwinds the dollar leg; Bullock refusing to rule out another rise at 06:30 is the nearer side."
     },
     {
       "sym": "NZD/USD",
@@ -297,8 +297,8 @@
       "sym": "EUR/AUD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 1.64931, up 0.28%, a two-point gap and still one of only two clean crosses that avoid Wednesday entirely - and the near risk named this morning has cleared, with de Cos endorsing the ECB path while the RBA holds Tuesday at about 97% priced and the peak now consensus.",
-      "risk": "Bullock at 06:30 is the only dated risk left: she has called inflation uncomfortably high and declined to rule out another rise, and CBA still calls early-2027 cut talk premature."
+      "why": "At 1.65651, up 0.31%, a two-point gap and one of only two clean crosses that avoid Wednesday entirely: de Cos endorsed the ECB path at his hearing, while the RBA has made its peak unanimous and framed restriction as temporary.",
+      "risk": "Bullock at 06:30 is the only dated risk left: she has called inflation uncomfortably high without ruling out another rise, and CBA still calls February live if inflation runs hot."
     },
     {
       "sym": "EUR/NZD",
@@ -339,7 +339,7 @@
       "sym": "GBP/AUD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 1.97312, up 0.02%, a two-point gap and the cleanest cross on the board that avoids Wednesday altogether: sterling has no decision until December 17 while the RBA holds Tuesday with NAB calling the cycle done and copper down another 1.37%.",
+      "why": "At 1.97852, up 0.21%, a two-point gap and the cleanest cross on the board that avoids Wednesday altogether: sterling has no decision until December 17, while the Aussie is now parked until February 9 with not one member voting to hike.",
       "risk": "Bullock refusing to rule out a further rise at 06:30 is the near risk; a soft UK October GDP on Friday at 09:00 is the dated one."
     },
     {
@@ -367,29 +367,29 @@
       "sym": "AUD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 105.850, up 0.01%, both legs are minus one and both banks are at a turn: the RBA holds Tuesday with the peak now consensus while the Bank of Japan is signalled near 93% for December 18, so the carry that drives it is narrowing from both ends.",
+      "why": "At 105.274, down 0.27%, both legs are minus one and the carry that drives it is narrowing from both ends: the RBA has now confirmed its peak unanimously while the Bank of Japan is signalled near 93% for December 18.",
       "risk": "A soft 2027 dot median on Wednesday unwinds carry crosses first and this is where that shows up; renewed risk appetite takes it the other way."
     },
     {
       "sym": "AUD/NZD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 1.22362, up 0.01%, equal minus-one scores where the asymmetry is in the events two days apart: the RBA holds at about 97% priced on Tuesday, then the RBNZ hikes at about 90% priced on Wednesday with a possibly hawkish track.",
-      "risk": "A Statement that underwhelms, as TD Securities expects, plus a hawkish Bullock is the combination that squeezes it; this is a pure event trade, hence low-to-medium."
+      "conv": "MEDIUM",
+      "why": "At 1.21533, down 0.42% and the biggest Aussie decline of the morning: half the event risk has now resolved the right way, with the RBA confirming its peak unanimously, which leaves only the RBNZ hiking Wednesday at 03:00 at about 90% priced with a possibly hawkish track.",
+      "risk": "A Monetary Policy Statement that underwhelms, as TD Securities expects, is the main risk; a hawkish Bullock at 06:30 would squeeze it first."
     },
     {
       "sym": "AUD/CAD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "At 0.93660, down 0.04% and lower again, a three-point score gap and the widest clean gap after the franc crosses: the loonie hikes Wednesday with crude up about 1.49%, while the Aussie holds Tuesday with copper down another 1.37%.",
-      "risk": "A Bank of Canada statement dropping the raise-further language is the main risk; a crude reversal on Saudi discounting would hit the long leg and the short leg at once."
+      "why": "At 0.93682, down 0.12%, a three-point score gap and the widest clean gap after the franc crosses: the loonie hikes Wednesday at 16:45 with roughly 93% priced and the energy premium behind it, while the Aussie sits at a peak it has just made unanimous.",
+      "risk": "A Bank of Canada statement dropping its raise-further language is the main risk; a crude reversal on Saudi discounting would hit the long leg and the short leg at once."
     },
     {
       "sym": "AUD/CHF",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "At 0.56169, up 0.10%, a one-point gap where carry and momentum genuinely disagree: 4.85% against 0.00% argues long, but the Aussie is weakening on copper and jobs while the franc has nothing but its zero rate to be sold for.",
-      "risk": "Both central banks are expected to do nothing this week, which is what keeps it a range; a verified Gulf supply loss would bid the franc and break it."
+      "why": "At 0.56040, down 0.18%, a one-point gap where carry and momentum still disagree: 4.85% against 0.00% argues long, but that 4.85% is now a unanimously confirmed peak while the franc has nothing but its zero rate to be sold for.",
+      "risk": "Neither bank is expected to move again this week, with the SNB staying at zero on Thursday at 10:30, which is what keeps it a range; a verified Gulf supply loss would bid the franc and break it."
     },
     {
       "sym": "NZD/JPY",
@@ -814,14 +814,14 @@
       },
       "rates": {
         "value": "4.85%",
-        "trend": "rising",
-        "note": "Nov hike 6-3, an 18-year high; Dec 8 hold about 97% priced",
+        "trend": "stable",
+        "note": "Dec 8 hold, unanimous after the 6-3 Nov rise; 18-year high",
         "hist": [
           4.35,
           4.35,
           4.35,
-          4.35,
           4.6,
+          4.85,
           4.85
         ]
       }
@@ -1086,14 +1086,23 @@
       "event": "Australia: RBA cash rate decision and rate statement",
       "impact": "high",
       "when": "2026-12-08T03:30:00Z",
-      "note": "At 05:30 Bucharest. A hold at 4.85% is about 97% priced on ASX 30-day interbank cash rate futures with all four major banks expecting a pause, so only the statement is tradeable - and the November version had already dropped its reference to raising rates further after a 6-3 vote."
+      "note": "At 05:30 Bucharest. The hold at 4.85% landed in line at about 97% priced, but the statement carried the content: the decision was unanimous where November's rise passed six to three, and the Board replaced November's judgement that a further tightening was warranted with the judgement that it is appropriate for financial conditions to remain restrictive for a time.",
+      "result": [
+        {
+          "title": "Cash Rate",
+          "actual": "4.85%",
+          "forecast": "4.85%",
+          "previous": "4.85%",
+          "cmp": "in line"
+        }
+      ]
     },
     {
       "date": "2026-12-08",
       "event": "Australia: RBA press conference with Bullock",
       "impact": "high",
       "when": "2026-12-08T04:30:00Z",
-      "note": "At 06:30 Bucharest. The two-sided risk of the week's first event: NAB says the Bank is done and ANZ pencils a June 2027 cut, while CBA calls early-2027 cut talk premature and Bullock has called inflation uncomfortably high at 4.9% without ruling out another rise."
+      "note": "At 06:30 Bucharest, an hour after a statement that was more dovish than the in-line figure. Bullock has to explain how a board that split six to three for a rise in November came to a unanimous hold, and whether restrictive for a time is the step before a cut or simply a long flat peak. She has called inflation uncomfortably high at 4.9% without ruling out another rise, which is the two-sided risk."
     },
     {
       "date": "2026-12-09",
@@ -1255,5 +1264,5 @@
       }
     ]
   },
-  "updatedAt": "2026-12-07T17:03:16.838Z"
+  "updatedAt": "2026-12-08T03:40:31.322Z"
 }
