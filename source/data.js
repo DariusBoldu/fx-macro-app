@@ -35,9 +35,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US FOMC decision and dot plot Wednesday at 21:00 - the hike is priced, so the 2027 median against the two hikes futures carry is the trade.",
   "update": {
-   "at": "2026-12-09T13:54:26Z",
-   "title": "US30 NY update",
-   "text": "New York: Down (low) - Microsoft and the chip names are falling hard, so rallies should fade; easing yields limit the downside until the Fed's 2027 projections at 21:00 decide it."
+   "at": "2026-12-09T16:40:00Z",
+   "title": "🇨🇦 CAD analysis updated",
+   "text": "Hike to 2.75% as forecast, but Macklem called the rate mid-neutral and dropped October's tightening line. The loonie fell against all seven; Canada cuts to plus one."
   }
  },
  "dailyRead": "Two things changed overnight and only one of them was on the calendar. The one that was not is the oil leg, and it matters because yesterday this file put the USOIL short back on and named the single fact that would take it off again: an actual interruption of Gulf flows rather than another vessel hit. That fact has now partly arrived. Crude has stopped falling after four straight down sessions and is holding modest gains above 82 dollars, WTI at 82.13 and Brent at 90.62, and the reason is not a headline but a behaviour - two Japanese-controlled supertankers bound for Fujairah halted their journeys in the Arabian Sea on security grounds, and TradingEconomics describes attacks on tankers in the Persian Gulf as having increased since Friday, now reaching vessels well beyond the strait itself. Ships declining to sail is the beginning of a flow interruption in a way that a burning hull is not. Against that, the glut leg is entirely intact: Saudi Aramco's January prices for Asian buyers are at their lowest in decades, Gulf exports keep recovering, and the EIA has cut its forecast for next year's average US gasoline price to 3.52 dollars a gallon. Two live legs pulling opposite ways is a range, not a short, so USOIL comes off the short and goes back to RANGE - and the honest note is that the short lasted one session before the leg that was supposed to be dead started breathing. The second change was on the calendar, and it is the one that owns the rest of the day. The Fed decides at 21:00 and the hike to 4.00%-4.25% is about 95% priced on FedWatch and 98% on Kalshi, so the event is the dot plot, and the September projection table read from the Fed's own site shows why the asymmetry is sharper than it looks: the end-2027 dots were distributed eight participants at 4.375%, six at 4.125%, three at 3.625% and one at 3.125%, a 4.125% median that sits one participant away from moving. One dot stepping up takes the median to 4.25%, two take it to 4.375%, and futures still carry two further 2027 hikes, so even a hawkish-looking revision can land under market pricing. That is the trap in tonight's release: the dollar can rally on a higher median and still be short of what the strip holds. The dollar goes in near a 21-month high with DXY at 104.779 after Friday's 105.31 peak, EUR/USD at 1.08622 is a 21-month low, and the ten-year has eased three basis points to 4.995% - firm, but not extended, and Chair Warsh submits no dot of his own, so the 21:30 press conference carries the guidance the table will not. Before that there is a second central bank: the Bank of Canada at 16:45 with the press conference at 17:30, where 24 of 30 economists in a Reuters poll and all six big banks look for the quarter point to 2.75% and swaps carry about 90%. Canada earns an upgrade back to plus two today for two separate reasons - the November labour survey that put unemployment at 6.4% with full-time up 47.2 thousand, and the oil leg that flipped against it yesterday flipping back - and the caveat is in the forward rather than the score, because core inflation at 2.0% argues this is the last hike of the cycle rather than the start of a run. The kiwi stays the strongest thing on the board after a decision that cleared both of yesterday's open questions: TradingEconomics now carries the cash rate at 3.00%, the hike was a consensus with no split, and the published track was revised up rather than down, which is why NZD/USD at 0.54236 is up 0.34% and higher against all seven, with EUR/NZD down 0.33% and GBP/NZD down 0.24%. The Australian dollar is the counterweight and it has stopped bleeding - higher against six of the seven after Monday's post-RBA washout, helped by copper above 5.50 dollars a pound on genuine Chinese tightness, with December Shanghai contracts at more than a 5,000 yuan premium to January and November imports of unwrought copper up 17% to 503 thousand tonnes, the most since December 2024. That is enough to narrow Australia from minus two to minus one but not to turn it, because the hard data has not moved: inflation 4.9% and rising, unemployment 4.9% and rising, employment minus 43.5 thousand and a bank that confirmed its own peak. AUD/NZD stays the cleanest ticket on the board at a three-point gap. The euro is where today's cut lands. It is lower against five of the seven, and the fundamentals behind that are not noise: core inflation has fallen to 2.4% from 2.6%, headline to 3.7% from 4.0%, wage growth to 3.0% from 3.4% and unemployment has risen to 6.6%, while the December 17 hike to 2.75% is 97% to 99% priced with the market seeing at most one more after it. A currency whose rate-gap story is nearly finished while the dollar's is not does not belong at plus one, so the euro goes to zero and MIXED. Sterling keeps plus one on an economy that is reaccelerating - GDP 0.7% on the quarter, composite PMI 53.4, unemployment down to 4.6% - but the useful finding today is a split this file had wrong: a December 17 hike is not fully priced. Markets carry 79% to 90%, yet 64 of 65 economists in a Reuters poll expect a hold until February, Deputy Governor Breeden has called a further rise in play but not assured, and that gap is an asymmetric risk under every sterling long into Friday's October GDP at 09:00. The yen is the day's weakest, lower against all seven with USD/JPY through 161.110, and the mechanism is unchanged and worth stating plainly: the December 18 hike to 1.50% is almost fully priced and the yen keeps falling anyway, because the differential and not the direction sets the rate - Commerzbank's point is that a repriced March Fed hike neutralises the BoJ's own increases. With 170 reported as the level that concerns officials, long-yen-cross risk is now a policy risk rather than a rate one. The franc stops at minus one rather than minus two: it is firmer against five of the seven for a second session, gold has snapped a two-day decline and risen toward 3,800 dollars, and the SNB assessment at 10:30 tomorrow carries about 15% to 17% of a move with UBS unwilling to rule a hike out - being maximum short a zero-rate currency into a two-sided event is poor risk for the fundamentals it buys, and those fundamentals have not improved, with inflation 1.4% and falling, core 0.6% and consumer confidence at minus 45. For the Dow the day is a holding pattern with a cliff at the end: Tokyo and Seoul fell about one percent on renewed AI and chip worries, Europe has opened higher with German gas back down at 78.5 euros, the ten-year has eased, and nothing on the US calendar moves before the decision lands two and a half hours into the cash session. The cleanest expressions today are the ones that do not need the dot plot to be right: AUD/NZD short, NZD/CHF long, CAD/JPY and GBP/JPY long, and the two-sided events - the Fed, the Bank of Canada and the SNB tomorrow - are where position size belongs small. Not financial advice.",
@@ -74,8 +74,8 @@ window.FX_DATA = {
   },
   {
    "icon": "🇨🇦",
-   "t": "Canada gets the upgrade back to plus two eight hours before its own hike",
-   "s": "The Bank of Canada decides at 16:45 with the press conference at 17:30, and 24 of 30 economists plus all six big banks look for 2.75% with swaps near 90%. Two things earn the score: November's labour survey, with unemployment at 6.4% and full-time employment up 47.2 thousand, and the oil leg that flipped against the loonie yesterday flipping back. Core inflation at 2.0% is why the caveat sits in the forward - this looks like the cycle's last hike."
+   "t": "Canada delivered the hike and closed the door with it - the loonie is lower against all seven",
+   "s": "The quarter point to 2.75% was in line and the second in a row, but the statement puts the rate at the middle of the neutral zone and drops October's reference to possibly raising further. January pricing fell to about a third, so Canada goes to plus one and the CAD gap narrows a point everywhere."
   }
  ],
  "ratePaths": {
@@ -110,9 +110,9 @@ window.FX_DATA = {
    "note": "TradingEconomics carries the official cash rate at 3.00% after the quarter point from 2.75% at 03:00 yesterday. The Statement and press conference cleared both questions this file had left open: the Committee reached consensus with no split, against October's four-to-three hold, and the published projection was revised up rather than down, showing earlier increases and a slightly higher 2027 peak. Guidance kept the line that further increases are likely to be required, and the Bank lifted its December-quarter inflation peak to 4.3%. Two sentences cap it - the OCR will not necessarily increase at every meeting, and 3.00% is around the central estimate of neutral - and the published path still sits under the OIS strip, so the hawkishness is relative to September rather than to the market. Read that as the next rise at the March 17 Statement rather than February 10. The real economy is improving underneath, with consumer confidence up to 89.5 from 80.4, retail sales 2.2% on the month and manufacturing PMI at 54.9, but unemployment at 5.7% and wage growth at 2.0% remain the board's weakest. The December-quarter CPI on January 27 is the next test."
   },
   "CAD": {
-   "next": "hike",
-   "when": "Today at 16:45, press conference 17:30; about 90% priced",
-   "note": "TradingEconomics carries the overnight rate at 2.50% after the October 28 rise, and the quarter point to 2.75% today is the base case almost everywhere: 24 of 30 economists in a December 4 Reuters poll, all six big banks, and swaps around 90% after the November labour survey. The case is the labour market - unemployment down to 6.4% from 6.7% when a hold was forecast, employment up 23.9 thousand against 19.2 thousand expected, and full-time up 47.2 thousand against part-time down 23.2 thousand - plus annual growth recovering to 1.6% and producer prices up 14.5%. The case against carrying on afterwards is core inflation at 2.0%, down from 2.2% and at the midpoint, with the composite PMI at 47.7 in contraction and retail sales down 1.5% on the month. So the realistic read is a hike today and a long pause, which is why the loonie's upgrade is a score upgrade rather than a forward one, and why the press conference at 17:30 matters more than the number at 16:45."
+   "next": "hold",
+   "when": "January 27 at 16:45 with the Monetary Policy Report; about a third priced",
+   "note": "Changed from hike to hold at the press conference. TradingEconomics now carries the overnight rate at 2.75% after the second straight quarter point, and the Bank used the statement to stop: the two increases together bring the rate to 'the middle of our neutral zone', which 'positions monetary policy well to manage the risks ahead', and October's line about possibly needing to raise rates further has been dropped. The replacement is data dependence with no direction - 'the future path of the policy interest rate will be guided by the implications of incoming economic data' - and Macklem gave no signal on the next move. Reported pricing for another hike in January fell to roughly a third. The next decision is January 27 at 16:45 and it carries a Monetary Policy Report, so that is where a new rate track appears; Macklem speaks on December 15 before it. The hawkish thread that could revive January is cost pass-through, which he kept deliberately: elevated energy prices, trade restrictions, the AI buildout and a weaker Canadian dollar have pushed up producer and import prices, and he does not want them reaching consumer prices. Against it sit core inflation at 2.0%, a composite PMI of 47.7 and retail sales down 1.5%, plus his own warning that new US tariffs will weigh on fourth-quarter exports. So the base case is a long hold with December CPI as the swing input."
   },
   "CHF": {
    "next": "hold",
@@ -121,6 +121,12 @@ window.FX_DATA = {
   }
  },
  "today": [
+  {
+   "ccy": "CAD",
+   "moved": true,
+   "headline": "The hike arrived as forecast and the press conference took it straight back: Macklem placed the rate in the middle of the neutral zone and the loonie fell against all seven.",
+   "read": "USD/CAD is 1.42946 up 0.35% since the decision, EUR/CAD 1.55494 up 0.50%, GBP/CAD 1.86472 up 0.61%, AUD/CAD 0.94355 up 0.55%, NZD/CAD 0.77645 up 0.51%, CAD/JPY 112.748 down 0.32% and CAD/CHF 0.59752 down 0.51% - a clean sweep against it, and this morning's file named exactly this outcome as the base case: a hike with hedged language gives the loonie little. The quarter point to 2.75% was in line and the second in a row. The tradeable content was the language and two things changed in it. October's reference to possibly needing to raise rates further is gone, and in its place the Bank says the two increases together put the rate at 'the middle of our neutral zone', which 'positions monetary policy well to manage the risks ahead'. That is a bank telling you it has finished, and the guidance that remains is directionless data dependence. There was a hawkish half - inflation 'is still too high and cost pressures are elevated', costs 'have been building' and the Bank now reads less slack in an economy that grew 2.4% over three quarters - but it was offered as justification for the rate it has rather than for the next one, and he explicitly noted inflation risks have diminished with lower energy prices while new US tariffs should slow the fourth quarter. So Canada goes to plus one: the data stays strong, the rate-gap story stops. Read the next move at January 27, which brings a Monetary Policy Report and a fresh track, with December CPI the input that decides it and Macklem speaking again on December 15. The practical consequence is that the CAD gap narrows by a point everywhere: USD/CAD and GBP/CAD lose their edge entirely with the Fed still to come at 21:00, while CAD/JPY, CAD/CHF and AUD/CAD keep a two-point gap at lower conviction. Note that the oil leg did not turn - WTI is firmer at 82.48 dollars - so nothing here is a commodity story."
+  },
   {
    "ccy": "NZD",
    "moved": true,
@@ -138,12 +144,6 @@ window.FX_DATA = {
    "moved": true,
    "headline": "The Aussie has stopped bleeding - higher against six of the seven after the post-RBA washout, with copper above 5.50 dollars doing the work - so minus two narrows to minus one.",
    "read": "AUD/USD is 0.65879 up 0.11%, AUD/JPY 106.136 up 0.34%, AUD/CHF 0.56358 up 0.16% and AUD/CAD 0.93840 up 0.13%, with EUR/AUD 1.64891 down 0.21% and GBP/AUD 1.97506 down 0.18%; only AUD/NZD is lower, down 0.05%. The reason to narrow rather than hold is specific and external: copper at 5.5276 dollars a pound is firm on physical tightness in China, with December Shanghai contracts more than 5,000 yuan above January and November imports of unwrought copper up 17% to 503 thousand tonnes, the most since December 2024. The reason not to turn it is that nothing domestic has changed since Monday. TradingEconomics still carries the cash rate at 4.85% after a unanimous hold at which the Board dropped its tightening language and Bullock would not endorse more, inflation is 4.9% and rising with core at 3.8%, unemployment is 4.9% and rising, employment fell 43.5 thousand, vacancies are down to 325 thousand and services PMI is 46.3. A bank that is finished while inflation rises is a weak currency with a stagflationary problem, and swaps now put a first cut about 65% likely by May. Keep AUD/NZD short as the primary expression - a three-point gap rather than four, still the board's widest policy divergence - and treat AUD/JPY as a range now that both legs sit at minus one."
-  },
-  {
-   "ccy": "CAD",
-   "moved": true,
-   "headline": "Back to plus two eight hours before its own hike: the oil leg that flipped against the loonie yesterday has flipped back, on top of a labour survey the Bank cannot ignore.",
-   "read": "USD/CAD is 1.42452 down 0.07%, EUR/CAD 1.54728 down 0.07%, GBP/CAD 1.85346 down 0.09% and CAD/JPY 113.106 up 0.19%, with CAD/CHF 0.60060 essentially unchanged and only the two antipodeans higher against it. Yesterday this file cut Canada to plus one explicitly because crude turned down on the morning of the Bank's own decision; crude has now stopped falling and is holding gains above 82 dollars, so that cut is reversed rather than carried. Underneath it, November's labour force survey remains the strongest single print on the board - unemployment down to 6.4% when 6.7% was forecast to hold, employment up 23.9 thousand against 19.2 thousand expected, full-time up 47.2 thousand against part-time down 23.2 thousand - and annual growth has recovered to 1.6%. The decision comes at 16:45 with the press conference at 17:30: 24 of 30 economists in a December 4 Reuters poll, all six big banks and swaps near 90% look for 2.75%. The forward is where the caution belongs. Core inflation at 2.0% sits at the midpoint, the composite PMI is 47.7 in contraction and retail sales fell 1.5%, so this reads as the cycle's last hike and a long pause rather than the start of a run. That makes the statement language the trade, not the number, and it means EUR/CAD and GBP/CAD shorts are cleaner after 17:30 than before 16:45."
   },
   {
    "ccy": "CHF",
@@ -181,11 +181,11 @@ window.FX_DATA = {
   },
   {
    "ccy": "CAD",
-   "score": 2,
+   "score": 1,
    "verdict": "STRENGTHENING",
-   "tag": "Upgraded from plus one: the oil leg that forced yesterday's cut has flipped back and the hike lands at 16:45 with about 90% priced",
-   "drivers": "TradingEconomics carries the overnight rate at 2.50% into a decision at 16:45 where 24 of 30 economists in a December 4 Reuters poll, all six big banks and swaps near 90% look for 2.75%. The loonie is higher against five of the seven: USD/CAD 1.42452 down 0.07%, EUR/CAD 1.54728 down 0.07%, GBP/CAD 1.85346 down 0.09%, CAD/JPY 113.106 up 0.19%, CAD/CHF 0.60060 flat, with only AUD/CAD up 0.13% and NZD/CAD up 0.17% against it. Two facts earn the upgrade. November's labour force survey is the board's strongest print - unemployment down to 6.4% from 6.7% when a hold was forecast, employment up 23.9 thousand against 19.2 thousand expected, full-time up 47.2 thousand against part-time down 23.2 thousand - and crude has stopped falling, WTI holding gains at 82.13 dollars after the four-session slide that triggered yesterday's cut. Annual growth has recovered to 1.6% from 1.4%, producer prices are up 14.5% and manufacturing PMI is back above water at 50.1. The soft side is real: core inflation 2.0% at the midpoint, composite PMI 47.7, retail sales minus 1.5% on the month.",
-   "forward": "⚖️ Balanced into January, and deliberately so: the score is backward-looking and the forward is not. The hike today is close to fully priced, so the tradeable content is the statement and the 17:30 press conference, and the honest base case is a hike followed by a long pause rather than the start of a run. Core inflation at 2.0% is exactly at the midpoint, the composite PMI at 47.7 says the private economy is contracting, and retail sales fell 1.5%, so the Bank has enough to justify stopping. That means the asymmetry today is dovish: a hike with hedged language is the base case and gives the loonie little, a hike with a clear signal of more is the upside surprise, and a hold - which at least one house expects, with a January move instead - would be the sharpest negative. The second leg of the forward is oil, and it has become two-sided again rather than one-way: attacks on Gulf shipping are increasing and two supertankers have halted voyages, which supports crude and the loonie with it, but Saudi January prices at their lowest in decades pull the other way. What invalidates plus two: hedged BoC language plus a resumption of the crude slide, or a reversal in the January labour survey."
+   "tag": "Cut from plus two: the second straight hike is real, but the Bank declared itself at the middle of neutral and the loonie fell against all seven",
+   "drivers": "TradingEconomics now carries the overnight rate at 2.75% after the quarter point at 16:45, in line with forecast and the second consecutive rise after October. The loonie is lower against all seven since the decision: USD/CAD 1.42946 up 0.35%, EUR/CAD 1.55494 up 0.50%, GBP/CAD 1.86472 up 0.61%, AUD/CAD 0.94355 up 0.55%, NZD/CAD 0.77645 up 0.51%, CAD/JPY 112.748 down 0.32% and CAD/CHF 0.59752 down 0.51%. The backward-looking case is still the board's second best and is why this stays positive rather than flat: unemployment down to 6.4% from the 6.7% it was forecast to hold, employment up 23.9 thousand against 19.2 thousand expected with full-time up 47.2 thousand, and the Bank's own statement putting growth at 2.4% over the first three quarters, which it says 'suggests there is less slack in the economy than we thought'. Q3 growth was 2.2% annualised, in line with its projection. What takes a point off is the guidance, not the data: the rate is now described as mid-neutral, October's tightening language is gone, and January pricing has fallen to about a third. The soft side is unchanged - core inflation 2.0% at the midpoint, composite PMI 47.7 in contraction, retail sales minus 1.5%.",
+   "forward": "🔻 Dovish relative to what was priced this morning, and that is the whole change. The Bank delivered the hike and then closed the door with it: 'a policy interest rate in the middle of the neutral zone positions monetary policy well to manage the risks ahead' is a statement that the work is done, and dropping October's line about possibly needing to raise rates further removes the tightening bias outright. What replaces it is data dependence with no direction - 'the future path of the policy interest rate will be guided by the implications of incoming economic data' - and Macklem declined to signal the next move. Reported January pricing is down to roughly a third from the near-certainty the market carried for a continued 2027 path, so the next live date is January 27 at 16:45, which carries a Monetary Policy Report and therefore a fresh rate track; Macklem speaks again on December 15. The two-sided part is cost pass-through, which is the one hawkish thread he kept: elevated energy prices, trade restrictions, the AI buildout and a weaker Canadian dollar have lifted producer and import prices, so a firm December CPI would put January back in play. The oil leg has not turned against the loonie - WTI is 82.48 dollars and still firmer - so this downgrade is purely about the words. What invalidates plus one: a hot December CPI that revives January, or a resumption of the crude slide, which would take it to zero."
   },
   {
    "ccy": "USD",
@@ -260,10 +260,10 @@ window.FX_DATA = {
   },
   {
    "sym": "USD/CAD",
-   "bias": "SHORT",
+   "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "At 1.42452, down 0.07%, the loonie goes back to plus two against a plus-one dollar: crude has stopped falling, November's labour survey put unemployment at 6.4% with full-time up 47.2 thousand, and the hike to 2.75% lands at 16:45.",
-   "risk": "Both central banks move today, so both are priced and the pair trades on the words - the Bank of Canada press conference at 17:30 and then the Fed at 21:00. Core inflation at 2.0% means hedged BoC language is the base case, which gives the short little."
+   "why": "Flipped from short to range at 1.42946, 0.35% higher since the decision: Canada's cut to plus one against a plus-one dollar leaves no gap at all, because the Bank hiked to 2.75% and then called the rate mid-neutral.",
+   "risk": "The edge now sits entirely in the Fed at 21:00 - a 2027 median above 4.125% takes this higher through a loonie with no rate story left, and dots under pricing are the only route back to the short. Trade the levels until the table prints."
   },
   {
    "sym": "AUD/USD",
@@ -317,9 +317,9 @@ window.FX_DATA = {
   {
    "sym": "EUR/CAD",
    "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "At 1.54728, down 0.07%, a two-point gap after Canada's upgrade to plus two and the euro's cut to zero, with the Bank of Canada hiking at 16:45 and crude no longer falling against the loonie.",
-   "risk": "Core inflation at 2.0% in Canada means the base case is a hike with hedged language, so the short is cleaner after the 17:30 press conference than before the number. A resumption of the crude slide is the other risk."
+   "conv": "LOW",
+   "why": "Still short at 1.55494 but cut to low after a 0.50% bounce: the gap narrows from two points to one, because the Bank of Canada hiked to 2.75% and simultaneously ended its cycle by calling the rate mid-neutral.",
+   "risk": "A one-point gap between two banks that are both nearly finished is thin, and the euro's own hike on December 17 is 97% to 99% priced. A firm December Canadian CPI reviving January 27 is what would widen this again."
   },
   {
    "sym": "EUR/CHF",
@@ -351,10 +351,10 @@ window.FX_DATA = {
   },
   {
    "sym": "GBP/CAD",
-   "bias": "SHORT",
+   "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "At 1.85346, down 0.09%, changed from range to short: Canada went back to plus two on the labour survey and the oil turn, and it hikes at 16:45, while sterling's December vote is the one that is genuinely in doubt.",
-   "risk": "The Bank of Canada is close to the end of its cycle with core inflation at 2.0%, so hedged language at 17:30 would stall this. Friday's UK GDP at 09:00 is the sterling input."
+   "why": "Back to range at 1.86472, up 0.61% since the decision and the biggest mover against the loonie: sterling at plus one now matches Canada at plus one after the Bank hiked and declared itself at the middle of neutral.",
+   "risk": "This is the second change in two days for this pair, which is a reason to size small. Both legs have a live doubt - the December 17 Bank Rate vote is only 79% to 90% priced and Canada's January 27 is about a third - so Friday's UK GDP at 09:00 is the next input."
   },
   {
    "sym": "GBP/CHF",
@@ -380,9 +380,9 @@ window.FX_DATA = {
   {
    "sym": "AUD/CAD",
    "bias": "SHORT",
-   "conv": "MEDIUM",
-   "why": "At 0.93840, up 0.13%, a three-point gap after Canada's upgrade: Canada hikes at 16:45 with unemployment at 6.4% and crude steady, while Australia is finished at 4.85% with unemployment at 4.9% and rising.",
-   "risk": "Both are commodity currencies on opposite commodities right now - copper firm on Chinese restocking against crude that has only just stopped falling - so a copper extension plus hedged Bank of Canada language is what hurts this."
+   "conv": "LOW-MED",
+   "why": "Short held but cut from medium at 0.94355, up 0.55%: a two-point gap rather than three after Canada's downgrade, with Canada at 2.75% and Australia finished at 4.85% with unemployment 4.9% and rising.",
+   "risk": "Both banks have now told the market they are done, which removes the policy divergence that drove this. That leaves the commodity legs in charge - copper firm on Chinese tightness against crude at 82.48 dollars - and copper is the one with momentum."
   },
   {
    "sym": "AUD/CHF",
@@ -400,10 +400,10 @@ window.FX_DATA = {
   },
   {
    "sym": "NZD/CAD",
-   "bias": "RANGE",
+   "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "At 0.77248, up 0.17%, two plus twos and the only pair on the board where both central banks are tightening - New Zealand yesterday, Canada at 16:45 - so there is no directional edge.",
-   "risk": "The event risk is all in the Canadian leg today: a clear signal of more at 17:30 takes this lower, hedged language takes it higher. Trade the levels, not the thesis."
+   "why": "Flipped from range to long at 0.77645, up 0.51%: the reason for the range was that both banks were tightening, and that is now untrue - Canada called its rate mid-neutral while the RBNZ hiked to 3.00% on a consensus vote with its published track revised up.",
+   "risk": "The gap is only one point, so this is a divergence story rather than a wide one, and New Zealand's own next move is not until the March 17 Statement. A hot December Canadian CPI reviving January 27 takes the whole premise away."
   },
   {
    "sym": "NZD/CHF",
@@ -415,16 +415,16 @@ window.FX_DATA = {
   {
    "sym": "CAD/JPY",
    "bias": "LONG",
-   "conv": "MEDIUM",
-   "why": "At 113.106, up 0.19%, upgraded to medium on Canada's return to plus two: a hike at 16:45 with about 90% priced, a labour survey showing unemployment at 6.4%, and crude that has stopped falling against a yen lower against all seven.",
-   "risk": "Hedged Bank of Canada language at 17:30 would stall it, and Japanese intervention risk under 170 on USD/JPY is the tail that moves it most. Crude resuming its slide would take both legs the wrong way."
+   "conv": "LOW-MED",
+   "why": "Long held but cut from medium at 112.748, down 0.32% since the decision: Canada hiked to 2.75% and then shut the door, so the two-point gap is now carried almost entirely by the yen leg rather than by Canada.",
+   "risk": "The yen's December 18 hike to 1.50% is near fully priced and it keeps falling anyway, but with 170 reported as the level that concerns officials the intervention tail is the real risk here. The Fed at 21:00 moves the yen leg more than anything Canadian now."
   },
   {
    "sym": "CAD/CHF",
    "bias": "LONG",
-   "conv": "MEDIUM",
-   "why": "At 0.60060, essentially unchanged, a three-point gap and the better-funded version of the franc short: the Bank of Canada hikes today while the SNB sits at zero with inflation at 1.4% and falling.",
-   "risk": "Two central banks inside twenty-four hours - Canada at 16:45 and the SNB at 10:30 tomorrow - so the risk is a dovish-sounding Canadian statement running into an SNB that surprises hawkish."
+   "conv": "LOW-MED",
+   "why": "Long held but cut from medium at 0.59752, down 0.51% and the loonie's worst cross since the decision: a two-point gap rather than three, with Canada at 2.75% but finished and the SNB still at zero with inflation 1.4% and falling.",
+   "risk": "The SNB assessment at 10:30 tomorrow is the live event and about 15% to 17% of a move is priced, so a dovish-sounding Canada running into an SNB that surprises hawkish is the specific way this goes wrong. Franc fundamentals still justify the direction."
   },
   {
    "sym": "CHF/JPY",
@@ -569,14 +569,23 @@ window.FX_DATA = {
    "event": "Canada: Bank of Canada decision and rate statement",
    "impact": "high",
    "when": "2026-12-09T14:45:00Z",
-   "note": "At 16:45 Bucharest, forecast 2.75% from 2.50%. Swaps carry about 90%, 24 of 30 economists in a December 4 Reuters poll and all six big banks expect it. With core inflation at 2.0% and the composite PMI at 47.7, the realistic read is a hike and a long pause, so the statement language is the trade rather than the number."
+   "note": "Delivered at 16:45 Bucharest. The Bank raised the overnight rate a quarter point to 2.75% from 2.50%, in line with forecast and the second consecutive increase after October, and TradingEconomics carries 2.75%. The Governing Council decides by consensus and publishes no vote split, and December is not a Monetary Policy Report month, so there were no new projections - the next forecast round is January 27. The figure was never the trade and it was not the surprise: the statement language was, and it is on the press conference entry below.",
+   "result": [
+    {
+     "title": "Overnight Rate",
+     "actual": "2.75%",
+     "forecast": "2.75%",
+     "previous": "2.50%",
+     "cmp": "in line"
+    }
+   ]
   },
   {
    "date": "2026-12-09",
    "event": "Canada: Bank of Canada press conference",
    "impact": "high",
    "when": "2026-12-09T15:30:00Z",
-   "note": "At 17:30 Bucharest. This is where the loonie's plus two is confirmed or handed back: hedged language consistent with the end of the cycle is the base case and gives the currency little, while a clear signal of more would be the upside surprise. At least one house expects a hold today and a January move instead."
+   "note": "Held at 17:30 Bucharest, and this is where the loonie's plus two was handed back. The opening statement read from the Bank's own site says the two increases together move the rate to 'the middle of our neutral zone' and that 'a policy interest rate in the middle of the neutral zone positions monetary policy well to manage the risks ahead' - and October's reference to possibly needing to raise rates further is gone, replaced with pure data dependence: 'the future path of the policy interest rate will be guided by the implications of incoming economic data'. Macklem gave no direction on the next move. The hawkish half was real - growth of 2.4% over the first three quarters 'suggests there is less slack in the economy than we thought', inflation 'is still too high and cost pressures are elevated', and 'costs have been building and we don't want them to feed through to consumer prices more broadly' - but it was framed as a reason to sit still rather than go on, and he noted 'inflation risks have diminished with lower energy prices' while new US tariffs are expected to slow fourth-quarter growth. The market read it as the bar for another hike being raised: the loonie fell against all seven and January pricing dropped to around a third."
   },
   {
    "date": "2026-12-09",
@@ -1168,16 +1177,17 @@ window.FX_DATA = {
     ]
    },
    "rates": {
-    "value": "2.50%",
+    "value": "2.75%",
     "trend": "rising",
-    "note": "Overnight rate; 2.75% today is about 90% priced",
+    "note": "Overnight rate; second straight hike, mid-neutral",
     "hist": [
      2.25,
      2.25,
      2.25,
      2.25,
      2.25,
-     2.5
+     2.5,
+     2.75
     ]
    }
   },
