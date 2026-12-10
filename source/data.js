@@ -50,22 +50,22 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US November CPI today at 15:30 - core forecast 0.2% on the month but 2.9% on the year, the first dollar test since the Fed hiked and failed to rally.",
   "update": {
-   "at": "2026-12-10T07:23:27Z",
-   "title": "US30 London update",
-   "text": "London: Range (medium) - the overnight drop has already been bought back and nobody takes size before US inflation at 15:30. New York leans mildly up if it lands soft."
+   "at": "2026-12-10T08:40:15Z",
+   "title": "🇨🇭 CHF analysis updated",
+   "text": "SNB held at 0.00% in line, but upgraded its inflation forecast only a tenth and assumed zero for three years. The franc fell on all seven; four crosses to LONG, CHF/JPY to RANGE."
   }
  },
  "dailyRead": "The board has compressed and it is worth saying why before saying what to do about it. Six of these eight central banks are tightening at once: the Fed hiked 12-0 to 4.00%-4.25% on Wednesday, the Bank of Canada went to 2.75% and the RBNZ to 3.00% this week, and the ECB, the Bank of England and the Bank of Japan all meet next Thursday and Friday with hikes priced. When everybody hikes, nobody gains - the spread from the strongest currency to the weakest is three points this morning and nothing sits above plus one. That is the regime, and it means the edge is no longer in picking the hawk. It is in the two places where the market has mispriced which hike is actually in doubt, and in the one currency that is outperforming for a reason nobody has written down yet. That currency is the franc. TradingEconomics has USD/CHF at 0.85274, down 2.35% over four weeks against a dollar index that rose 1.70% over the same stretch, which makes the Swiss franc - not the dollar - the strongest thing on the board over a month. It is higher against all seven again today: EUR/CHF 0.92728 down 0.23%, GBP/CHF 1.11124 down 0.22%, NZD/CHF 0.46235 down 0.32% as the day's biggest single loser, AUD/CHF 0.56176 down 0.28%, CAD/CHF 0.59616 down 0.14% and CHF/JPY 188.884 up 0.06%. The reason it matters is what is NOT happening alongside it. Gold is 3,780 dollars, down 1.35% on the day and 5.20% over the month, and silver is 45.58, down 3.01% today and 11.78% over the month. A franc that rises while gold falls is not a haven bid - it is a policy repricing, and this file has been scoring it as a weak currency on the strength of a zero policy rate while the market quietly stopped believing that rate stays at zero. The SNB assessment at 10:30 is where that gets tested: November inflation came in at 1.4% against the Bank's own 1.2% fourth-quarter projection and core rose to 0.6% from 0.5%, so the consensus from UBS, Goldman Sachs, ING and Nomura is a hold with upgraded inflation forecasts, UBS already carries hikes in March and June 2027, and Comparis looks for one to two by June. So the franc goes from minus one to zero and MIXED, and the honest framing is that this is a correction of a backward-looking verdict rather than a new call: the price has been telling this story for four weeks. The practical consequence is that every long franc-cross ticket comes off into the 10:30 assessment and the 11:00 press conference - GBP/CHF, EUR/CHF, NZD/CHF and CAD/CHF all go to RANGE, because being short the strongest currency on the board into its own central bank is the wrong side of a two-sided event. The second mispricing is the one worth the most today and it is in sterling, not the dollar. Both the ECB and the Bank of England decide next Thursday, within an hour of each other, and the market prices them almost identically - the ECB hike is 98% priced and the Bank of England around 86% - but the agreement between market and economist is completely different. Every economist in Tuesday's Reuters poll expects the ECB to take the deposit rate to 2.75% on December 17, and a slim majority now expect another next quarter; against that, 64 of 65 economists say the Bank of England waits until February. One of those two priced hikes is doubted by the people who forecast for a living and the other is not, and the surprise risk therefore sits entirely on the sterling leg. That is why EUR/GBP flips from SHORT to LONG today at 0.83471 - a pair that has moved 0.08% in four weeks, which is exactly the kind of flat cross where an asymmetric event is free to express itself - and it is a cleaner way to own that asymmetry than any sterling-dollar trade, because GBP/USD has to survive the inflation print first. Friday's October GDP at 09:00, forecast to slow to 0.1% on the month from 0.2%, is the test on the other leg of the same trade. The dollar comes third because it has to. It hiked, it published the most hawkish projections in years - the end-2027 median at 4.625% from 4.125%, seventeen of eighteen participants above the current midpoint, the longer-run median lifted to 3.4% - and it is 104.608 on the index this morning, up 0.02%. The reason has not changed since yesterday and it is now the governing fact for the dollar: futures already carried two further 2027 hikes, so the revision only drew level with pricing, and then Warsh discounted his own table by submitting no dot and saying he expects a different practice in the new year. The Fed's own calendar makes that concrete - there is no Summary of Economic Projections in January, and the next one is March, which is the first meeting at which the replacement could appear. In the meantime the bond market has voted: the ten-year is 4.943% and the thirty-year 5.318%, both lower after a hike, which is a long end that does not believe the dots. So US November CPI at 15:30 is the live catalyst and the asymmetry is the one that has been building all week. Consensus is minus 0.1% on the headline and 0.2% on core, with the annual core mechanically jumping to 2.9% from 2.6% as a soft base month drops out; Continuum sees core at 3.0% and GazeWire's survey carries 0.3% on the month. A soft core is the cleanest dollar-negative left on the board, a hot one puts a January hike back in play, and the dollar stays at plus one rather than plus two precisely because it could not extend on the single best fundamental release it was going to get. Two scores reversed within a session and both deserve saying plainly. The kiwi came off plus two to plus one: the RBNZ hike to 3.00% and the upgraded track to roughly 3.5% are real and unchanged, but the bid they produced lasted exactly one session - NZD/USD is 0.54215, down 0.24% and last of the eight today, with EUR/NZD up 0.19% and GBP/NZD up 0.03% against yesterday's shorts. The Bank's own statement named the weak New Zealand dollar as a source of inflation rather than a success, unemployment is 5.7% and the highest here, and wage growth 2.0% is the lowest, so plus one is where a hiking bank with a soft labour market belongs. The Australian dollar goes the other way, back to minus two after one session at minus one. Yesterday's narrowing was paid for by a one-day bounce and a copper bid; today the Aussie is higher against none of the seven, AUD/USD 0.65920 is down 3.71% over four weeks and the worst four-week performance on the board, and copper at 5.5513 dollars is down 11.49% over a month even with the Shanghai premium intact - a metal that cannot rally on genuine Chinese tightness is not an offset worth a point. Underneath it the hard data has not moved at all: inflation 4.9% and rising, the highest of the eight, unemployment 4.9% and rising, employment minus 43.5 thousand, growth slowing to 0.3% on the quarter and a Board that has dropped its tightening language. AUD/NZD stays the cleanest ticket on the board at a three-point gap, and AUD/USD, GBP/AUD, EUR/AUD and AUD/CAD all step up to MEDIUM on the widened gap. The yen is the one place to resist a flip. It is higher against six of the seven today, USD/JPY 160.972 down 0.07%, and the news is genuinely supportive: all 70 economists in the Reuters poll expect the move to 1.50% on December 18, Kyodo reports the Bank has told the government it plans exactly that, and Japan's Chief Cabinet Secretary says Tokyo is watching with a high sense of urgency with spot inside the zone where it intervened in July. But the same Reuters sources say a January follow-up is unlikely, and the mechanism that has beaten every yen bull this year is unchanged - a fully priced hike against a Fed with two more in its dots is a narrowing that does not arrive. So the yen stays at minus one and the yen crosses stay long, with one change: conviction comes down. GBP/JPY goes from MEDIUM to LOW-MED and NZD/JPY does the same, because an intervention at 161 and a doubted Bank of England hike are not risks to carry at size in the same ticket. Being short the yen is now a position with a policy stop rather than a rate thesis. For the metals and the index, the thing to notice is that silver has stopped being gold. Gold is down 5.20% over a month and 11.67% over twelve; silver is down 11.78% and 28.27%, falling three times as fast today as gold did, and the reason is the industrial leg - copper down 11.49% on the month, weak solar demand, and Macquarie's point that silver carries downside gold does not because it is both an investment and an industrial metal. That is enough to take XAG/USD from RANGE to SHORT while gold stays a genuine range into the inflation print. Copper itself comes off its long to RANGE for the same reason it costs Australia a point. On the indices, the German index keeps its range on a real energy tailwind - European gas 76.76 euros, down 11.41% over a month even after today's 1.07% rise - against an ECB that hikes in a week, and the euro-area index is the more interesting of the two: the ECB taking the deposit rate to 2.75% with a slim majority of economists seeing another is a direct tailwind to the bank weight that dominates the EU50, and yet it has fallen 3.17% over a month against the DAX's 2.90%. The bank leg is the one leg working and it is not winning, which is why the euro-area index stays a range rather than becoming a long. Oil remains two live legs pulling against each other and today the glut leg got the new fact. WTI is 82.13 and Brent 90.01, both up fractionally, but US commercial crude inventories rose 2.4 million barrels to 424.6 million in the week to December 4, which lands on the same side as Saudi Aramco's January prices for Asia at their lowest in decades. Against that the war leg has not softened: the IMO has now confirmed at least 150 incidents involving commercial vessels, attacks are near-daily, officials have raised the threat level around Fujairah, and Chevron's chief executive says the recent attacks have reversed some of the progress in Gulf exports. Two legs, no trend, so USOIL stays RANGE and Canada keeps plus one from rates and jobs rather than from crude - the second straight hike to 2.75%, unemployment down to 6.4% from 6.7%, full-time employment up 47.2 thousand and core inflation at 2.0% - with the cap being the Governor's own words that further hikes are unlikely in the base case. The new wrinkle is that the Gulf war and the US fiscal calendar are now the same story: federal funding runs out at 06:59 Bucharest on Saturday and Senate Democrats are tying a stopgap to limits on offensive operations against Iran, which makes Friday night a two-sided risk for both oil and the dollar. The cleanest expressions today are the ones that do not need the inflation print to be right: AUD/NZD short at a three-point gap, EUR/AUD and GBP/AUD long, AUD/CAD short, EUR/GBP long on the sterling-versus-economist gap, and XAG/USD short on a broken industrial leg. Everything with a franc leg waits for 10:30, everything with a dollar leg waits for 15:30, and position size belongs small through both. Not financial advice.",
  "snapshot": [
   {
    "icon": "🇨🇭",
-   "t": "The franc is the strongest currency on the board over four weeks and nobody has said so",
-   "s": "USD/CHF is 0.85274, down 2.35% over four weeks against a dollar index that rose 1.70%, and the franc is higher against all seven again today - EUR/CHF down 0.23%, NZD/CHF down 0.32% as the day's biggest loser, GBP/CHF down 0.22%. The tell is that gold fell 5.20% over the same month, so this is a policy repricing rather than a haven bid: November inflation at 1.4% overshot the SNB's own 1.2% fourth-quarter projection and core rose to 0.6%. The franc goes from minus one to zero and every long franc-cross comes off into 10:30."
+   "t": "The franc's four-week rally lost its engine at 10:30 and it fell against all seven",
+   "s": "The SNB held at 0.00% and revised its inflation forecast up by only a tenth, and only in the medium term, to 0.9% for 2027 and 2028. Backward-looking the franc is still the board's best four-week performer, which is why it holds zero rather than dropping back to minus one."
   },
   {
    "icon": "🏦",
-   "t": "The SNB assessment at 10:30 is expected to be a hold with upgraded inflation forecasts",
-   "s": "UBS, Goldman Sachs, ING and Nomura all look for no change from 0.00%, with the interest in the forecast revision from September's 0.7% for 2026 and 0.8% for 2027 and in any willingness to sell foreign currency to support the franc, which would be tightening by another name. The forecasters split hard beyond today: UBS carries hikes in March and June 2027, Comparis one to two by June, ING nothing through 2027 and Nomura nothing before 2028. Press conference at 11:00."
+   "t": "The SNB's own forecast now assumes a zero policy rate for the next three years",
+   "s": "Inflation at 0.7% for 2026 and 0.9% for 2027 and 2028 sits inside the range of price stability on that assumption, so the Bank has said a 1.4% print does not require a hike. The wording on acting in the foreign exchange market is unchanged, with no new readiness to sell foreign currency."
   },
   {
    "icon": "💵",
@@ -131,16 +131,16 @@ window.FX_DATA = {
   },
   "CHF": {
    "next": "hold",
-   "when": "Today at 10:30 with the press conference at 11:00; a hold at 0.00% is the consensus",
-   "note": "TradingEconomics carries the SNB policy rate at 0.00%, where it has sat since mid-2025. UBS, Goldman Sachs, ING and Nomura all expect no change today, but November inflation at 1.4% overshot the Bank's own 1.2% fourth-quarter projection and core rose to 0.6% from 0.5%, so the September forecasts of 0.7% for 2026 and 0.8% for 2027 and 2028 are likely to be revised up - the most hawkish hold in years rather than a neutral one. Watch for firmer language on second-round effects and any readiness to sell foreign currency, which is tightening by another name. UBS carries hikes in March and June 2027; ING sees none through 2027 and Nomura none before 2028."
+   "when": "Held today; the next assessment is Thursday 18 March 2027 at 10:30, with the Quarterly Bulletin on Wednesday 16 December at 16:00",
+   "note": "TradingEconomics carries the SNB policy rate at 0.00% after today's hold, with consensus and previous both 0.00%. The Bank's own conditional forecast now reads 0.7% for 2026 and 0.9% for 2027 and 2028, up a tenth in the medium term from September, and it is explicitly built on the policy rate staying at 0.00% over the entire three-year horizon with inflation inside the range of price stability throughout - the clearest statement yet that no hike is planned. TradingEconomics' own models put the rate at 0.00% at the end of this quarter, around 0.25% in 2027 and 0.50% in 2028. The hawkish hedges are real but unquantified: initial signs of broader inflation dynamics, close monitoring of potential second-round effects, and a promise not to hesitate if medium-term price stability is threatened. A summary of the Governing Board's discussion follows four weeks after the decision."
   }
  },
  "today": [
   {
    "ccy": "CHF",
    "moved": true,
-   "headline": "Higher against all seven for a third session and the strongest currency on the board over four weeks, hours before the SNB assessment at 10:30.",
-   "read": "USD/CHF 0.85274 is down 2.35% over a month against a dollar index up 1.70%, and today EUR/CHF is down 0.23%, NZD/CHF down 0.32%, AUD/CHF down 0.28%, GBP/CHF down 0.22% and CHF/JPY up 0.06%. A hold with upgraded inflation forecasts is the consensus and would extend this; the risk is a genuinely neutral statement, which would be the first excuse to fade the franc in a month."
+   "headline": "The SNB held at 0.00% and upgraded its inflation forecast by only a tenth, and the franc fell against all seven inside the first half hour.",
+   "read": "The new forecast is 0.7% for 2026 and 0.9% for 2027 and 2028, but it assumes a 0.00% policy rate for all three years and still sits inside price stability, so the Bank has told the market that 1.4% inflation needs no hike. USD/CHF 0.85651, EUR/CHF 0.92943 and CHF/JPY 188.131 all moved against the franc. The Governing Board's remarks at 11:00 are the only thing left today that could put a 2027 hike back in the price."
   },
   {
    "ccy": "NZD",
@@ -222,9 +222,9 @@ window.FX_DATA = {
    "ccy": "CHF",
    "score": 0,
    "verdict": "MIXED",
-   "tag": "Up from minus one: the strongest currency on the board over four weeks, on policy repricing rather than a haven bid",
-   "drivers": "USD/CHF is 0.85274, down 0.06% today and 2.35% over four weeks against a dollar index that rose 1.70%, and the franc is higher against all seven for a third session - EUR/CHF 0.92728 down 0.23%, GBP/CHF 1.11124 down 0.22%, NZD/CHF 0.46235 down 0.32%, AUD/CHF 0.56176 down 0.28%, CAD/CHF 0.59616 down 0.14% and CHF/JPY 188.884 up 0.06%. TradingEconomics carries the SNB policy rate at 0.00%, inflation at 1.4% with core 0.6%, growth the best of the eight at 2.5% annual, and unemployment at 3.1% with employment change minus 0.3%. The decisive detail is that gold fell 5.20% over the same four weeks, so this is not havens: November inflation at 1.4% overshot the SNB's own 1.2% fourth-quarter projection.",
-   "forward": "⚖️ Balanced into the 10:30 assessment, and the honest statement is that this score corrects a backward-looking verdict the price has been arguing against for a month. UBS, Goldman Sachs, ING and Nomura all expect a hold at 0.00%, with the September forecasts of 0.7% for 2026 and 0.8% for 2027 and 2028 likely revised up - a hawkish hold rather than a neutral one. The forecasters split hard beyond today: UBS carries hikes in March and June 2027 and Comparis one to two by June, against ING at no change through 2027 and Nomura nothing before 2028. Watch for firmer language on second-round effects and any readiness to sell foreign currency to support the franc, which is tightening by another name. Invalidated by a genuinely neutral statement or an unrevised forecast at 10:30, which would be the first reason in a month to fade the franc; a zero policy rate caps the upside at zero rather than plus one."
+   "tag": "Holds zero, but the engine behind the four-week rally is gone: the SNB upgraded its forecast by a tenth and assumed a zero rate for three more years",
+   "drivers": "TradingEconomics carries the SNB policy rate at 0.00% after today's hold, inflation at 1.4% with core 0.6%, growth the best of the eight at 2.5% annual, and unemployment at 3.1% with employment change minus 0.3%. The franc then fell against all seven inside the first half hour of the 10:30 assessment, its first broad loss in four sessions: USD/CHF 0.85651 from 0.85274, EUR/CHF 0.92943, GBP/CHF 1.11448, CAD/CHF 0.59756, AUD/CHF 0.56269, NZD/CHF 0.46250 and CHF/JPY down to 188.131. The dollar index at 104.914 rose only 0.29% over the same stretch, so the non-dollar crosses are the franc moving and not the dollar. Backward-looking the franc is still the board's strongest four-week performer, which is why the verdict stays MIXED rather than dropping back to minus one on one session.",
+   "forward": "🔻 The forecast upgrade arrived and was worth exactly a tenth. The SNB put average annual inflation at 0.7% for 2026, 0.9% for 2027 and 0.9% for 2028, against 0.7%, 0.8% and 0.8% in September, called the medium-term revision 'slight' and said the shorter term had 'hardly changed'. The decisive sentence is the one that follows it: the forecast sits inside the range of price stability over the entire horizon on the assumption that the policy rate is 0.00% for all three years, which is the Bank saying that 1.4% inflation does not require a hike. The FX leg this file was watching did not come either - the wording on being willing to be active in the foreign exchange market is unchanged, with no new readiness to sell foreign currency to support the franc. Against an ECB and a Bank of England on 17 December and a Bank of Japan on 18 December all carrying priced hikes, the franc is the laggard on forward differentials again. Invalidated if the Governing Board's remarks at 11:00 push the 'initial signs of broader inflation dynamics' and 'will not hesitate' lines hard enough to put a 2027 hike back in the price."
   },
   {
    "ccy": "EUR",
@@ -298,8 +298,8 @@ window.FX_DATA = {
    "sym": "USD/CHF",
    "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "Comes off LONG to RANGE at 0.85274: the franc rises to zero as the strongest currency on the board over four weeks, down 2.35% against a dollar index up 1.70%, and this pair now carries both of today's events.",
-   "risk": "Two red folders on one ticket - the SNB at 10:30 and US CPI at 15:30 - which is the wrong place to hold a directional position of any size."
+   "why": "Stays RANGE at 0.85651, up from 0.85274 before the assessment: the franc leg resolved in the dollar's favour once the SNB assumed a zero rate for three more years, but the second red folder on this ticket is still ahead at 15:30.",
+   "risk": "US CPI at 15:30 decides it, and the dollar has just shown it will not extend on hawkish news - a soft core would hand this move straight back."
   },
   {
    "sym": "EUR/JPY",
@@ -338,10 +338,10 @@ window.FX_DATA = {
   },
   {
    "sym": "EUR/CHF",
-   "bias": "RANGE",
+   "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "Comes off LONG to RANGE at 0.92728, down 0.23%: both score zero now that the franc rises from minus one, and the cross has been falling steadily as the franc outperforms - down 0.35% over four weeks.",
-   "risk": "The SNB at 10:30 decides the near term: a hawkish hold with upgraded forecasts extends the fall, a genuinely neutral statement is the first reason in a month to buy it."
+   "why": "Flips from RANGE to LONG at 0.92943, up 0.23% since 10:30: this pair's stated test was a genuinely neutral SNB, and a forecast built on a zero rate for three years is exactly that, against an ECB meeting on 17 December with a hike priced.",
+   "risk": "Both currencies score zero, so this is a forward rate-gap trade rather than a strength gap; the hard data says the euro's rate-gap story is nearly finished, and the Governing Board at 11:00 could still talk the franc back."
   },
   {
    "sym": "GBP/JPY",
@@ -373,10 +373,10 @@ window.FX_DATA = {
   },
   {
    "sym": "GBP/CHF",
-   "bias": "RANGE",
+   "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "Comes off LONG to RANGE at 1.11124, down 0.22%: being short the board's strongest four-week currency into its own central bank at 10:30 is the wrong side of a two-sided event, and the franc's rise to zero cuts the gap to one point.",
-   "risk": "If the SNB delivers a genuinely neutral statement the long comes straight back; a hawkish hold plus a BoE hold on December 17 would be the double that breaks it lower."
+   "why": "Flips from RANGE to LONG at 1.11448, up 0.29% since the assessment: the SNB assumed a zero rate across its whole forecast while sterling holds plus one on a reaccelerating economy, so the one-point gap now has a policy direction behind it.",
+   "risk": "The Bank of England on 17 December carries the board's widest market-versus-economist gap, so a hold there removes the stronger leg inside a week."
   },
   {
    "sym": "AUD/JPY",
@@ -402,9 +402,9 @@ window.FX_DATA = {
   {
    "sym": "AUD/CHF",
    "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "Changed from RANGE to SHORT at 0.56176, down 0.28% and 1.53% over four weeks: a two-point gap now that the franc rises to zero and the Aussie falls back to minus two.",
-   "risk": "The SNB at 10:30 is the reason this is not MEDIUM - a neutral statement would take the franc leg out, and a zero policy rate limits how far it can run."
+   "conv": "LOW",
+   "why": "Stays SHORT at 0.56269 but conviction drops to LOW: the two-point gap is intact and the Aussie is still the board's weakest at minus two, yet the franc leg lost its engine at 10:30 and the cross rose 0.17% against the position.",
+   "risk": "This is now short the board's strongest four-week performer on the day its own central bank said it will not hike, so the Aussie's own data has to do all the work."
   },
   {
    "sym": "NZD/JPY",
@@ -422,10 +422,10 @@ window.FX_DATA = {
   },
   {
    "sym": "NZD/CHF",
-   "bias": "RANGE",
-   "conv": "LOW-MED",
-   "why": "Comes off LONG to RANGE at 0.46235: it was the single biggest loser on the board today at minus 0.32%, and the reason is on both legs - the franc rises to zero as the strongest four-week performer, the kiwi trims to plus one.",
-   "risk": "A neutral SNB statement at 10:30 restores the long immediately; a hawkish hold with upgraded forecasts keeps the franc bid and sends this lower."
+   "bias": "LONG",
+   "conv": "LOW",
+   "why": "Flips from RANGE to LONG at 0.46250 on the SNB assuming a zero rate for three years, the invalidation this pair named this morning - but it is the one cross that barely moved, up 0.03%, because the kiwi is fading too.",
+   "risk": "Lowest conviction of the four franc longs: the kiwi trimmed to plus one after its bid lasted a single session, so neither leg is reliable."
   },
   {
    "sym": "CAD/JPY",
@@ -436,17 +436,17 @@ window.FX_DATA = {
   },
   {
    "sym": "CAD/CHF",
-   "bias": "RANGE",
+   "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "Comes off LONG to RANGE at 0.59616, down 0.14% and 1.98% over four weeks: the franc's rise to zero cuts the gap to one point, and the franc has beaten the loonie steadily through that stretch.",
-   "risk": "The SNB at 10:30 decides it. A neutral statement restores the long; a hawkish hold keeps the strongest four-week currency on the board bid."
+   "why": "Flips from RANGE to LONG at 0.59756, up 0.23% since the assessment: the loonie holds plus one with its hike delivered and the door shut behind it, against a franc whose Bank has just assumed zero for three years.",
+   "risk": "The franc still beat the loonie by 1.98% over four weeks, so this turns against a strong trend, and crude's glut leg can take the loonie's support away."
   },
   {
    "sym": "CHF/JPY",
-   "bias": "LONG",
+   "bias": "RANGE",
    "conv": "LOW",
-   "why": "Changed from RANGE to LONG at 188.884, up 0.06% and 1.52% over four weeks: the franc rises to zero and is the only currency the yen could not beat today, against a yen whose December hike is fully priced.",
-   "risk": "Low conviction because both legs resolve this month on central-bank words rather than data - the SNB at 10:30 today and the BoJ on December 18 - and either could reverse it."
+   "why": "Comes off LONG to RANGE at 188.131, down 0.40% and the franc's biggest loss of the seven: of the two zero-yielders the franc now has the more dovish bank, with the SNB assuming zero for three years while the BoJ hikes on 18 December.",
+   "risk": "Not a SHORT because the yen stays at minus one and a fully priced BoJ hike has repeatedly failed to lift it; the differential, not the direction, has set this rate all year."
   },
   {
    "sym": "DXY",
@@ -581,14 +581,23 @@ window.FX_DATA = {
    "event": "Switzerland: SNB monetary policy assessment and policy rate",
    "impact": "high",
    "when": "2026-12-10T08:30:00Z",
-   "note": "10:30 Bucharest. A hold at 0.00% is the consensus; the interest is in an upward revision to the September inflation forecasts of 0.7% for 2026 and 0.8% for 2027."
+   "note": "10:30 Bucharest. Held at 0.00%, and the conditional inflation forecast was revised up by only a tenth and only in the medium term - 0.7% for 2026 unchanged, 0.9% for 2027 and 0.9% for 2028 from 0.8% - with the whole forecast built on the policy rate staying at 0.00% over the entire three-year horizon.",
+   "result": [
+    {
+     "title": "SNB Policy Rate",
+     "actual": "0.00%",
+     "forecast": "0.00%",
+     "previous": "0.00%",
+     "cmp": "in line"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
    "event": "Switzerland: SNB press conference",
    "impact": "high",
    "when": "2026-12-10T09:00:00Z",
-   "note": "11:00 Bucharest. Watch for firmer language on second-round effects and any readiness to sell foreign currency to support the franc."
+   "note": "11:00 Bucharest. The statement already answered the FX question - the wording on being willing to be active in the foreign exchange market is unchanged, with no new readiness to sell foreign currency - so what is left is how hard the Governing Board pushes its 'initial signs of broader inflation dynamics' and 'will not hesitate' lines."
   },
   {
    "date": "2026-12-10",
@@ -1205,7 +1214,7 @@ window.FX_DATA = {
    "inflation": {
     "value": "1.4%",
     "trend": "falling",
-    "note": "Nov y/y, above the SNB's own 1.2% Q4 projection; core up to 0.6% from 0.5%",
+    "note": "Nov y/y, up from 0.8% in August; the SNB's new conditional forecast is 0.7% for 2026 and 0.9% for 2027 and 2028",
     "hist": [
      0.5,
      0.4,
@@ -1257,7 +1266,7 @@ window.FX_DATA = {
    "rates": {
     "value": "0.00%",
     "trend": "stable",
-    "note": "SNB policy rate, the lowest here; a hold is the consensus at 10:30 today",
+    "note": "SNB policy rate, held at 0.00% today and assumed at 0.00% across the Bank's whole three-year forecast",
     "hist": [
      0,
      0,
