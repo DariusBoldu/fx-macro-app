@@ -6,44 +6,39 @@ window.FX_DATA = {
   "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
   "regime": "Six of the eight central banks are tightening at once, and overnight that synchronisation turned into something different in kind: equities, gold, silver, copper and crude were sold together while the dollar index broke to a new high at 105.620 and the US ten-year yield fell to 4.88%. A dollar that rises while its own yields fall is a haven and liquidity bid rather than a rate bid, and the confirmation is in the funding currencies - the yen gained against six of the seven and the franc against five as carry trades were closed.",
   "nextEvent": {
-   "event": "UK October GDP m/m",
+   "event": "Bank of England decision",
    "ccy": "GBP",
-   "when": "2026-12-11T07:00:00Z",
+   "when": "2026-12-17T12:00:00Z",
    "figures": [
     {
-     "label": "GDP m/m",
-     "forecast": "0.1%",
-     "previous": "0.2%"
-    },
-    {
-     "label": "Manufacturing production m/m",
-     "forecast": "0.0%",
-     "previous": "0.7%"
-    },
-    {
-     "label": "Industrial production m/m",
-     "forecast": "-0.1%",
-     "previous": "0.3%"
+     "label": "Bank Rate",
+     "forecast": "4.25%",
+     "previous": "4.00%"
     }
    ],
-   "why": "The last UK growth data before next Thursday's Bank of England decision, where the market prices a hike at about 86% while 64 of 65 economists expect February. Sterling has just lost 1.30 and carries the whole surprise risk of that gap.",
-   "priced": "December BoE hike about 86% priced; 64 of 65 economists expect February instead",
+   "why": "The widest market-versus-economist gap on the board, and this morning's flat October GDP has just removed the Bank's own November justification that activity data were stronger than expected. Next Thursday at 14:00, an hour before the ECB.",
+   "priced": "About 86% priced by the market; the Reuters poll majority expects a hold until February",
    "scenarios": [
     {
-     "if": "0.1% or better",
-     "then": "The December hike stays live: sterling steadies, GBP/AUD and GBP/NZD extend, EUR/GBP long comes off"
+     "if": "Quarter point to 4.25%",
+     "then": "The priced outcome: sterling steadies rather than rallies, and the EUR/GBP long comes off"
     },
     {
-     "if": "Flat or negative",
-     "then": "February gets priced and sterling is sold: EUR/GBP long and the GBP/USD short are the cleaner tickets"
+     "if": "Hold at 4.00%",
+     "then": "The unpriced one: sterling is sold hard, GBP/USD extends lower and EUR/GBP is the cleanest long"
     },
     {
-     "if": "0.3% or stronger",
-     "then": "A reacceleration that lets sterling fight the dollar's liquidity bid and cancels the GBP/USD short"
+     "if": "Hike with a split vote and soft guidance",
+     "then": "A hawkish move the market cannot extend: sterling crosses stay range-bound into the new year"
     }
    ]
   },
-  "nextBigEvent": "UK October GDP today at 09:00 - forecast 0.1% from 0.2%, the last data before a Bank of England hike the market prices and economists do not."
+  "update": {
+   "at": "2026-12-11T07:09:40Z",
+   "title": "🇬🇧 GBP analysis updated",
+   "text": "October GDP flat at 0.0% against 0.1% forecast, services -0.1%. Sterling to zero, MIXED; GBP/NZD and GBP/CAD to RANGE, GBP/USD short to MEDIUM."
+  },
+  "nextBigEvent": "Bank of England next Thursday at 14:00 - a quarter point to 4.25% is about 86% priced, and flat October GDP has just weakened the case for it."
  },
  "dailyRead": "Yesterday this file said the dollar had finally extended and the long end had agreed with the dots. Overnight the market did something much bigger than that, and getting the character of it right is worth more today than any single pair. The Dow fell 3.13% to 49,148.59 on Thursday, the S&P 500 2.9% to 7,046.57 and the Nasdaq 100 3.2%, with nearly 95% of S&P members lower and the VIX above 25; Caterpillar, one of the heaviest-weighted members of the price-weighted Dow, lost 7.8% and was its biggest drag. The trigger was financing, not earnings: Nvidia-backed Nscale suspended construction of its West Virginia data centre while it looks for money, and that one headline turned the AI buildout from a demand story into a credit story. Asia carried it on this morning - the Nikkei fell about 3.1% and the Kospi 4.94% - and European futures point to an open about 1.3% to 1.4% lower, with the German index at 25,244 on TradingEconomics against Thursday's 25,605 close and the euro-area index at 6,038. Now the part that matters for FX. The dollar index is 105.620, up 0.62% since yesterday evening and higher against all seven, which on its own reads as the hawkish-Fed trade finally paying. It is not. The US ten-year yield fell to 4.88% from 4.957% after the inflation print, down 25 basis points over a month; the Japanese ten-year fell 11 basis points to 2.53% and the Bund 4 basis points to 3.15%. Money moved into Treasuries and into dollars at the same time, and gold fell 0.83% to 3,653 and silver 0.82% to 42.74 while it happened. Havens do not fall in a haven bid. Metals falling alongside equities, copper and crude while government bonds rally is the signature of forced selling - positions being closed for cash - and the cash everyone needs is dollars. That single observation reorganises the whole board, and it does so in three places. First, the funding currencies. The yen is higher against six of the seven: EUR/JPY 174.084 down 0.63%, GBP/JPY 208.571 down 0.59%, AUD/JPY 104.842 down 1.21% and NZD/JPY 86.524 down 0.91%, losing only to the dollar at 161.556. The franc is higher against five, with EUR/CHF 0.93121 down 0.15% and AUD/CHF 0.56085 down 0.77%. Those are the two currencies the carry trade is short, and they are being bought back. The yen therefore comes off minus one to zero, and the reason is not price alone: Goldman Sachs now expects the Bank of Japan at 1.50% next Friday plus as many as two more moves by June 2027, which is a materially more hawkish path than the Reuters sources who said a January follow-up was unlikely, JPMorgan calls December a foregone conclusion, and Finance Minister Satsuki Katayama has warned of decisive action with spot approaching the 163 area that preceded the 31 July coordinated intervention. The practical effect is that every XXX/JPY long loses its rate thesis and keeps only a policy stop, so EUR/JPY, NZD/JPY, CAD/JPY and GBP/JPY all go to RANGE, AUD/JPY steps up to a MEDIUM short as the cleanest carry-unwind ticket, and USD/JPY comes off its long to RANGE - a two-point gap that cannot be collected because the Ministry of Finance owns the upside. Second, the commodity currencies, where the hard data and the price are now saying the same thing. Copper is 5.40 dollars a pound, down 1.29% today and 12.59% over a month, and it has entered a bear market on its own terms: LME stocks rose to 343,825 tonnes on 4 December from 332,025 on 20 November, the front-running of a possible US tariff on refined copper has unwound since the midterms, and analysts now openly doubt how much AI infrastructure actually buys. A metal that cannot hold a bid with Chinese premiums still elevated is not an offset, so copper comes off its range to a SHORT and the Australian dollar stays at minus two with AUD/USD at 0.64892, down 1.28% today and the worst of the eight again, against inflation of 4.9% and rising, unemployment of 4.9% and rising and employment at minus 43.5 thousand. The kiwi is the harder call and it comes down again, from plus one to zero. The hike to 3.00% and the published track to about 3.5% are real and unchanged, but NZD/USD is 0.53556, down 0.93% and lower against everything except the Aussie, and this is the third straight session in which it has been last or close to it. In a deleveraging regime a hiking bank with the board's highest unemployment at 5.7% and lowest wage growth at 2.0% cannot hold a premium, and that is a regime fact rather than noise - the correction is to the score, not to the RBNZ. Canada comes off plus one to zero for a specific and nameable reason: the oil leg has stopped being two-sided. WTI is 79.19 dollars, down 3.32% today and 10.76% over a month, and it has broken under 80 for the first time since the Strait of Hormuz was effectively shut; Brent is 87.19, down 3.31% and 9.00%. With Governor Macklem having already said the two hikes took the overnight rate to the middle of the neutral zone and further rises are unlikely in the base case, the rate leg is capped and the terms-of-trade leg has turned negative. The good Canadian data is still there - unemployment down to 6.4%, full-time employment up 47.2 thousand, core inflation at 2.0%, the closest to target on the board - which is why this is zero and not minus one. Third, the dollar itself, and why it stays at plus two rather than going to plus three on a session when it beat all seven. The January hike is now about 80% priced, up from 76% before Thursday's in-line inflation print, and the December dots carry an end-2027 median of 4.625% with seventeen of eighteen participants above the current midpoint. That is the fundamental case and it is intact. But the marginal buyer this morning is not pricing rates - it is raising cash, and the proof is the ten-year at 4.88%. A dollar bid that is borrowed from a deleveraging event unwinds when the deleveraging stops, which means today's dollar longs are the trades to size smallest even though they are the ones with the widest score gaps. Sterling keeps plus one and is the single most event-exposed currency on the board for the next hour. GBP/USD is 1.29102, down 0.76% and through 1.30, and October GDP lands at 09:00 with a 0.1% monthly forecast from 0.2%, manufacturing production forecast flat and industrial production at minus 0.1%. The economy underneath still justifies the score - GDP 0.7% on the quarter and 1.9% on the year, unemployment down to 4.6%, employment change plus 156 thousand, an 8-1 November hike with a 50 basis point dissent - but the Bank of England decision next Thursday at 14:00 is about 86% priced against 64 of 65 economists expecting February, and that remains the widest market-versus-economist gap of the eight. EUR/GBP therefore stays long at 0.83466 on the event asymmetry rather than on the score gap, which points the other way: a cross that has gone nowhere in four weeks is where a two-sided event is free to express itself, and the ECB's own hike to 2.75% next Thursday at 15:15 is 98% priced and unanimous among economists. The franc stays at minus one. The SNB spent Thursday's assessment and press conference saying it means zero, with the whole three-year conditional forecast built on a 0.00% policy rate, and one session of carry-unwind demand does not undo that - but it is enough to take the conviction out of every long franc-cross ticket, so EUR/CHF and CAD/CHF drop to LOW and NZD/CHF goes to RANGE. On the indices the thing worth saying is that the German and euro-area tickets flip to shorts for different reasons and the EU50 reason is the interesting one. European gas at 77.84 euros is down 15.63% over a month, which is a genuine tailwind to German industry, but it is nowhere near enough against a global equity drawdown and an ECB that hikes in six days, so the DAX goes short. The EU50 is heaviest in banks, and the bank leg is precisely what has broken: the Bund yield has fallen 18 basis points over a month and 4 today, so the curve is flattening into the hike rather than steepening with it, and an index whose dominant weight needs a rising curve cannot be a long while the curve falls. That is the leg dominating, and it is why the euro-area index is a short on its own evidence rather than a copy of the DAX. Gold and silver stay short for the reason that makes this session legible: they fell in a risk-off. Gold is down 5.76% over a month and 15.00% over twelve, silver 14.55% and 31.07%, and silver keeps the higher conviction because its industrial leg is broken alongside copper. The honest caveat on both is that they are the fastest things to reverse if this stops being a liquidation and starts being a Fed-pause trade. The calendar is thin and the risk is not. There is no US data today; Barkin and Goolsbee speak at 16:40, Waller at 21:00 and Cook at 21:15, and Waller is the most hawkish voice on a Committee that voted 12-0. Federal funding runs out at 07:00 Bucharest on Saturday morning: the House has passed a stopgap through 19 March 2027 by 344-74 and Senate Democrats, who had pushed to attach limits on offensive operations against Iran, are now largely accepting it, with the likely path a Saturday vote and a brief technical lapse rather than a shutdown. That is a de-risking rather than a risk, and it sits alongside a strait that is still not working - Hormuz clearances averaged about 9 million barrels a day in the week to 1 December against a pre-war 17.1 million - while crude falls anyway. The cleanest expressions today are the ones that do not need the dollar's liquidity bid to persist: AUD/USD short at a four-point gap, AUD/JPY and AUD/CAD short as the carry unwind and the copper break in one ticket, GBP/AUD and EUR/AUD long, XCU/USD and XAG/USD short on the broken industrial leg, and USOIL short now that the glut leg has won outright. Everything with a sterling leg waits for 09:00. Size small: in a deleveraging event correlations go to one and the gaps are wider than the stops. Not financial advice.",
  "snapshot": [
@@ -79,8 +74,8 @@ window.FX_DATA = {
   },
   {
    "icon": "🇬🇧",
-   "t": "Sterling lost 1.30 with October GDP due at 09:00 and the December hike still rejected by economists",
-   "s": "GBP/USD is 1.29102, down 0.76%. GDP is forecast at 0.1% on the month from 0.2%, with manufacturing production flat and industrial production at minus 0.1%. The Bank of England decision next Thursday at 14:00 is about 86% priced against 64 of 65 economists expecting February - the board's widest such gap, and the reason EUR/GBP stays long at 0.83466 on the event rather than on the score."
+   "t": "October GDP came in flat and took the justification out of the Bank of England hike priced for next Thursday",
+   "s": "No growth on the month against 0.1% forecast and 0.2% in September, with services minus 0.1% and manufacturing production minus 0.4%; the three-month rate still rose 0.6%, so it is soft rather than bad. But the November decision leaned on activity being stronger than expected, and this is the first month that says otherwise. Sterling held at 1.29115 against a dollar everything else is losing to and slipped elsewhere; the score goes to zero, EUR/GBP long to MEDIUM and GBP/NZD and GBP/CAD back to RANGE."
   }
  ],
  "ratePaths": {
@@ -96,8 +91,8 @@ window.FX_DATA = {
   },
   "GBP": {
    "next": "hike",
-   "when": "Thursday December 17 at 14:00; about 86% priced but 64 of 65 economists say February",
-   "note": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75%, an 8-1 vote in which Catherine Mann wanted 50 basis points and the first increase since August 2023. The Bank expects UK inflation to reach about 5% by the middle of next year from 3.6% now before falling back, and said activity data have generally been stronger than expected. This is the widest market-versus-economist gap on the board and the reason the asymmetric risk under sterling is a hold rather than a hike; Deputy Governor Breeden has called a further rise in play but not assured. October GDP at 09:00 today, forecast at 0.1% on the month from 0.2%, is the last growth data the Committee sees before it votes."
+   "when": "Thursday December 17 at 14:00; about 86% priced, and flat October GDP has weakened the case for December over February",
+   "note": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75%, an 8-1 vote in which Catherine Mann wanted 50 basis points and the first increase since August 2023. The next move is still up - all but a handful of forecasters see a higher rate by the end of the first quarter - but this morning changed the timing argument. The Committee justified November partly on activity data having been generally stronger than expected, and October monthly GDP came in flat against a 0.1% forecast, with services minus 0.1% and manufacturing production minus 0.4%. Against that the three-month rate still rose 0.6%, unemployment fell to 4.6% and the Bank expects inflation near 5% by the middle of next year from 3.6% now, so December remains live. This stays the widest market-versus-economist gap on the board and the asymmetric risk under sterling is still a hold rather than a hike; Deputy Governor Breeden has called a further rise in play but not assured."
   },
   "JPY": {
    "next": "hike",
@@ -126,6 +121,12 @@ window.FX_DATA = {
   }
  },
  "today": [
+  {
+   "ccy": "GBP",
+   "moved": true,
+   "headline": "October GDP came in flat against 0.1% forecast, services fell, and the Bank of England hike priced for next Thursday lost its justification.",
+   "read": "The print is soft rather than bad - the three-month rate still rose 0.6%, production gained 0.3% and construction 0.7%, and monthly GDP on the year ticked up to 2.2% - but services fell 0.1% and manufacturing production came in below forecast at minus 0.4%. What matters is the Committee: its November reason for hiking was that activity had been stronger than expected, and October is the first month that contradicts it. Sterling’s reaction was contained, unchanged against the dollar and the loonie but lower against the yen, the franc, the kiwi, the Aussie and the euro. Score to zero and MIXED; the December 17 vote at 14:00 now carries the whole position, with about 86% priced against a poll majority expecting February."
+  },
   {
    "ccy": "USD",
    "moved": true,
@@ -157,12 +158,6 @@ window.FX_DATA = {
    "read": "The oil leg has stopped being two-sided: WTI is 79.19, down 3.32% today and 10.76% over a month even though Hormuz clearances are still running near 9 million barrels a day against a pre-war 17.1 million. With Macklem having already placed the overnight rate in the middle of the neutral zone and called further hikes unlikely, the rate leg is capped and the terms-of-trade leg has turned negative. The good data is why this is zero and not minus one - unemployment down to 6.4%, full-time employment up 47.2 thousand, core inflation 2.0%. USD/CAD flips from range to a MEDIUM long and USOIL goes short."
   },
   {
-   "ccy": "GBP",
-   "moved": true,
-   "headline": "Lost 1.30 at 1.29102, down 0.76%, with October GDP at 09:00 and the December hike still rejected by economists.",
-   "read": "The economy underneath still justifies plus one - GDP 0.7% on the quarter and 1.9% on the year, unemployment down to 4.6%, employment change plus 156 thousand, an 8-1 November hike with a 50 basis point dissent - and sterling was higher against the Aussie, the kiwi and the loonie. The risk is the vote: next Thursday at 14:00 is about 86% priced against 64 of 65 economists expecting February. GDP is forecast at 0.1% on the month from 0.2%, with manufacturing production flat and industrial production minus 0.1%; a flat or negative print prices February and takes sterling to zero."
-  },
-  {
    "ccy": "CHF",
    "moved": false,
    "headline": "Mid-board: higher against five of the seven in the carry unwind but 0.69% weaker against the dollar at 0.86426.",
@@ -185,14 +180,6 @@ window.FX_DATA = {
    "forward": "🦅 Tightening and the pricing agrees - but read the composition before sizing. The December dots carry an end-2027 median of 4.625% with seventeen of eighteen participants above the current midpoint and a longer-run median of 3.4%, and January is about 80% priced, so the rate case is as strong as it has been all cycle. The problem is that this morning's buyer is not expressing that case: equities, gold, silver, copper and crude were all sold while Treasuries rallied, which is forced selling, and the cash raised is dollars. That is why the score stays at plus two on a session the dollar won against all seven - the fundamental half of the move is worth plus two and the liquidation half is worth nothing durable. The tell to watch is the ten-year: a dollar that keeps rising while the long end rallies is on borrowed time. Invalidated by equities stabilising with the index giving back today's break, by Waller at 21:00 softening the January message, or by a shutdown on Saturday morning delaying US data."
   },
   {
-   "ccy": "GBP",
-   "score": 1,
-   "verdict": "STRENGTHENING",
-   "tag": "Keeps plus one on a reaccelerating economy and is the most event-exposed currency on the board for the next hour",
-   "drivers": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75%, an 8-1 vote in which Catherine Mann wanted a half point and the first increase since August 2023. The economy is reaccelerating: GDP 1.9% annual and 0.7% on the quarter, unemployment down to 4.6% from 4.7%, employment change plus 156 thousand and the employment rate at 75.4%. Inflation is 3.6% and rising with core at 2.8%, and the Bank's own projection has headline near 5% by the middle of next year. Against that the pound lost 1.30, with GBP/USD at 1.29102 down 0.76% today, GBP/JPY 208.571 down 0.59% and GBP/CHF 1.11559 down 0.29%, while it held against the Aussie, the kiwi and the loonie. Payrolled employees fell 34.2 thousand and wage growth eased to 3.6%.",
-   "forward": "🦅 Tightening bias into December 17 at 14:00, with the sharpest two-sided risk of the eight. The market prices about 86% of a quarter point to 4.25% while 64 of 65 economists in the Reuters poll expect a hold until February, and Deputy Governor Breeden has called a further rise in play but not assured. That gap matters more than the direction, because a priced hike that forecasters doubt is asymmetric downside under every sterling long. October GDP at 09:00 is the immediate test - 0.1% forecast on the month from 0.2%, manufacturing production flat, industrial production minus 0.1%, and the last growth data the Committee sees before it votes. The cleanest way to own the asymmetry is still against the euro, whose own hike is 98% priced and unanimous, rather than against a dollar that has a liquidity bid behind it. Invalidated by a flat or negative GDP print this morning, or by a hold on December 17, either of which takes sterling to zero."
-  },
-  {
    "ccy": "JPY",
    "score": 0,
    "verdict": "MIXED",
@@ -207,6 +194,14 @@ window.FX_DATA = {
    "tag": "Holds zero: the December hike is unanimous among economists, and the curve is flattening into it rather than steepening",
    "drivers": "TradingEconomics carries the ECB deposit facility rate at 2.50% with the main refinancing rate at 2.65%. The disinflation is real: headline 3.7% from 4.0%, core 2.4% from 2.6%, wage growth down to 3.0% from 3.4%, unemployment risen to 6.6% - the highest since 2023, with 11,632 thousand unemployed - and employment change flat on the quarter. Growth is 1.3% annual and 0.4% on the quarter, slowing from 0.7%. EUR/USD is 1.07734, down 0.65% since yesterday evening and at a fresh low for this move, with EUR/JPY down 0.63%, EUR/CHF down 0.15%, EUR/GBP flat at 0.83466, EUR/NZD up 0.29% and EUR/AUD up 0.65%. European gas at 77.84 euros is down 15.63% over a month and the Bund yield is 3.15%, down 4 basis points today and 18 over the month.",
    "forward": "🦅 Tightening into December 17 at 15:15, but a tightening the market owns outright. The quarter point to 2.75% is 98% priced and every economist in last Tuesday's Reuters poll expects it, with a slim majority looking for another next quarter. Beyond December the case thins on the Bank's own terms: the minutes note second-round effects have not materialised, the labour market is softer than during the 2022 episode and energy has retreated hard. The new detail is the curve - the Bund has fallen 18 basis points over a month into a hike that is six days away, which says the market reads this cycle as ending in a slowdown, and that is what turns the euro-area equity index into a short on its bank weight. Zero is the right score for a currency whose hiking cycle ends roughly where the dollar's continues. Invalidated upward by core turning back up or an explicit second-hike signal on December 17; downward by headline falling through 3%."
+  },
+  {
+   "ccy": "GBP",
+   "score": 0,
+   "verdict": "MIXED",
+   "tag": "Down from plus one on its own stated invalidation: October GDP came in flat and the Bank of England’s reason for hiking next week went with it",
+   "drivers": "TradingEconomics carries October monthly GDP at 0.0% against a 0.1% forecast and 0.2% in September, with the Office for National Statistics putting services at minus 0.1% on the month, wholesale and retail trade as the largest single drag at minus 0.07 percentage points, manufacturing production at minus 0.4% against a flat forecast, industrial production at plus 0.3% and construction at plus 0.7%. The three-month rate held at 0.6%, a tenth consecutive rise, and monthly GDP on the year rose to 2.2% from 2.1%, so this is a soft month rather than a contraction. Bank Rate is 4.00% after the November 8-1 hike, quarterly growth 1.9% annual and 0.7% on the quarter, unemployment 4.6%, employment change plus 156 thousand, inflation 3.6% with core 2.8%. The reaction was contained: GBP/USD 1.29115 is unchanged on the print and GBP/CAD 1.85967 flat, but EUR/GBP rose to 0.83500 and sterling slipped against the yen at 208.350, the franc at 1.11497, the kiwi at 2.40835 and the Aussie at 1.98812.",
+   "forward": "⚖️ Balanced into December 17 at 14:00, and the downgrade is this file following its own rule rather than reacting to the size of the move. Yesterday’s entry said a flat or negative print takes sterling to zero, and that is exactly what arrived. The reason is specific: the November Monetary Policy Summary justified the first increase since August 2023 partly on activity data having been generally stronger than expected, and a flat October with services falling is the first month that argues the other way, six days before the vote. Pricing still carries about 86% of a quarter point to 4.25% while the Reuters poll majority expects a hold until February, and Deputy Governor Breeden has called a further rise in play but not assured - so the gap that was already the widest on the board now has one less support under it. Zero, not minus one, because the three-month rate is still rising, unemployment is still falling and inflation at 3.6% heading for the Bank’s own 5% projection leaves the Committee a reason to go anyway. Invalidated upward by a hike with a clear majority next Thursday or by a firm November CPI in January; downward by a hold, which would price February and take sterling below zero."
   },
   {
    "ccy": "CAD",
@@ -252,9 +247,9 @@ window.FX_DATA = {
   {
    "sym": "GBP/USD",
    "bias": "SHORT",
-   "conv": "LOW-MED",
-   "why": "Stays SHORT at 1.29102, down 0.76% and through 1.30, on a one-point gap: sterling keeps plus one on its data but the dollar is winning on both rates and cash demand.",
-   "risk": "October GDP at 09:00 is the bigger mover on this ticket - 0.1% forecast from 0.2%, and a 0.3% print would let sterling fight the dollar outright and cancel this. The Bank of England vote next Thursday is 86% priced against 64 of 65 economists."
+   "conv": "MEDIUM",
+   "why": "Stays SHORT and up from LOW-MED at 1.29115: October GDP came in flat against 0.1% forecast and sterling goes to zero, so the one-point gap behind this becomes two against a dollar at a 21-month high on both rates and cash demand.",
+   "risk": "The pair did not fall on the print, which says the December doubt was already in the price - so the move now depends on the dollar more than on sterling. The Bank of England vote next Thursday at 14:00 is the real risk: a hike with a clear majority cancels this."
   },
   {
    "sym": "USD/JPY",
@@ -315,9 +310,9 @@ window.FX_DATA = {
   {
    "sym": "EUR/GBP",
    "bias": "LONG",
-   "conv": "LOW-MED",
-   "why": "Stays LONG at 0.83466, flat on the day and essentially flat over four weeks: the thesis is the event and not the score gap, which points the other way. The ECB hike is 98% priced and unanimous among economists; the Bank of England hike is about 86% priced and 64 of 65 economists expect February.",
-   "risk": "October GDP at 09:00 is the near-term decider - a 0.3% print or better revives the December hike and cancels this. Both decisions land within an hour of each other next Thursday, so this is a one-week position, not a swing to hold through."
+   "conv": "MEDIUM",
+   "why": "Stays LONG and up from LOW-MED at 0.83500, the one GBP cross that moved the right way on the print: both currencies now score zero, but the ECB’s quarter point next Thursday is 98% priced and unanimous among economists while the Bank of England’s is about 86% priced with a poll majority expecting February - and flat October GDP has just taken a support out from under it.",
+   "risk": "Both decisions land within an hour of each other next Thursday, so this is a one-week position and not a swing to hold through. A Bank of England hike with a clear majority cancels it outright."
   },
   {
    "sym": "EUR/CAD",
@@ -337,36 +332,36 @@ window.FX_DATA = {
    "sym": "GBP/JPY",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "Comes off LONG to RANGE at 208.571, down 0.59%: the yen's upgrade to zero cuts the gap to one point, and the two risks now point the same way - a doubted Bank of England hike and a Japanese intervention warning.",
-   "risk": "Trade the levels. October GDP at 09:00 and then both central banks next Thursday and Friday; this is the single most event-crowded cross on the board and not one to carry at size."
+   "why": "Stays RANGE at 208.350, down on the print: sterling’s downgrade to zero closes the gap to the yen completely, and both legs now carry a central bank next week that could disappoint in the same direction.",
+   "risk": "Trade the levels. The Bank of England votes next Thursday at 14:00 and the Bank of Japan on Friday, where all 70 economists polled expect a hike and the Finance Ministry has warned about the level of the yen; this is the most event-crowded cross on the board."
   },
   {
    "sym": "GBP/AUD",
    "bias": "LONG",
-   "conv": "MEDIUM",
-   "why": "Stays LONG at 1.98894 on a three-point gap: sterling keeps plus one on reaccelerating growth and a falling unemployment rate while the Aussie is lower against all seven with copper in a bear market.",
-   "risk": "Both legs carry event risk in the same direction of danger - a soft GDP print at 09:00 and a doubted December hike on the sterling side, a 4.85% carry that snaps back on the Aussie side."
+   "conv": "LOW-MED",
+   "why": "Stays LONG at 1.98812 but down from MEDIUM: flat October GDP cuts the gap from three points to two, and the pair slipped on the print even though the Aussie is the worst currency on the board with copper in a bear market.",
+   "risk": "A long that fell on its own currency’s data is a warning. The Bank of England vote next Thursday is the bigger risk here than anything Australian before February 9."
   },
   {
    "sym": "GBP/NZD",
-   "bias": "LONG",
-   "conv": "LOW-MED",
-   "why": "Flips from RANGE to LONG at 2.41029, up 0.15%: the kiwi downgrade to zero opens a one-point gap, and the kiwi has been last or close to it for three sessions while sterling held against the commodity block.",
-   "risk": "October GDP at 09:00 is the first test and the Bank of England vote next Thursday the second; a hot New Zealand December CPI is the other side."
+   "bias": "RANGE",
+   "conv": "LOW",
+   "why": "Comes off LONG to RANGE at 2.40835 the day after it flipped long: October GDP came in flat, sterling goes to zero and the one-point gap over the kiwi that justified the ticket yesterday has closed.",
+   "risk": "Trade the levels. A flip back needs either a Bank of England hike with a clear majority next Thursday or a soft New Zealand December CPI; a one-day long that reverses on data is the reason this is LOW."
   },
   {
    "sym": "GBP/CAD",
-   "bias": "LONG",
-   "conv": "LOW-MED",
-   "why": "Flips from RANGE to LONG at 1.85989, flat on the day: the loonie's downgrade to zero opens a one-point gap, with WTI under 80 removing Canada's offset while sterling keeps its growth story.",
-   "risk": "The pair went nowhere today despite the new gap, which is the warning. GDP at 09:00 on one leg, crude on the other, and both can cancel this inside a session."
+   "bias": "RANGE",
+   "conv": "LOW",
+   "why": "Comes off LONG to RANGE at 1.85967: flat October GDP closes the one-point gap this flipped long on yesterday, and the pair never moved on the gap in the first place.",
+   "risk": "Trade the levels. Both central banks are now expected to sit still in the base case - the Bank of Canada called further hikes unlikely - so this needs crude or the December 17 vote to move it."
   },
   {
    "sym": "GBP/CHF",
    "bias": "LONG",
-   "conv": "LOW-MED",
-   "why": "Stays LONG at 1.11559 but comes down from MEDIUM: the two-point gap is the cleanest sterling ticket on paper, yet the pair fell 0.29% today because the franc is being bought back in the carry unwind.",
-   "risk": "GDP at 09:00 and the Bank of England vote next Thursday on one leg; a deeper equity drawdown bidding the franc on the other. Two risks pointing the same way is why this is not MEDIUM any more."
+   "conv": "LOW",
+   "why": "Stays LONG at 1.11497 but down to LOW: flat October GDP cuts the gap over the franc from two points to one, and the pair has now fallen two sessions running as the carry unwind buys the franc back.",
+   "risk": "The remaining case is a zero-rate central bank with no path against one that may still hike next Thursday. A hold on December 17, or a deeper equity drawdown bidding the franc, cancels it."
   },
   {
    "sym": "AUD/JPY",
@@ -585,7 +580,16 @@ window.FX_DATA = {
    "event": "UK: October GDP m/m",
    "impact": "high",
    "when": "2026-12-11T07:00:00Z",
-   "note": "09:00 Bucharest. Forecast 0.1% from 0.2%, with manufacturing production flat and industrial production minus 0.1% - the last growth data the Bank of England sees before it votes next Thursday, and the test under the sterling plus one."
+   "note": "09:00 Bucharest. Below forecast: no growth on the month against 0.1% expected and 0.2% in September, with services minus 0.1% and wholesale and retail trade the largest single drag. Manufacturing production also came in below forecast at minus 0.4%, industrial production above at plus 0.3% and construction plus 0.7%, while the three-month rate held at 0.6%, a tenth consecutive rise. This removes the Bank's November line that activity data had been stronger than expected, six days before it votes.",
+   "result": [
+    {
+     "title": "GDP m/m",
+     "actual": "0.0%",
+     "forecast": "0.1%",
+     "previous": "0.2%",
+     "cmp": "▼ below"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -851,7 +855,7 @@ window.FX_DATA = {
    "growth": {
     "value": "1.9%",
     "trend": "rising",
-    "note": "Q3 annual; 0.7% q/q. October GDP today at 09:00, fc 0.1%",
+    "note": "Q3 annual; 0.7% q/q. October monthly GDP flat vs 0.1% fc; 3m rate 0.6%",
     "hist": [
      0.8,
      1.1,
@@ -890,7 +894,7 @@ window.FX_DATA = {
    "rates": {
     "value": "4.00%",
     "trend": "rising",
-    "note": "Bank Rate after the Nov 8-1 hike; Dec 17 is ~86% priced but 64 of 65 economists say February",
+    "note": "Bank Rate after the Nov 8-1 hike; Dec 17 ~86% priced, and flat October GDP weakens it",
     "hist": [
      3.75,
      3.75,
