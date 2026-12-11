@@ -34,9 +34,9 @@ window.FX_DATA = {
    ]
   },
   "update": {
-   "at": "2026-12-11T12:03:09Z",
-   "title": "US30 midday update",
-   "text": "London went against the Down call: the Dow has climbed all session because the AI selling is in chip names, not Dow members. New York: Up (medium), with no US data to interrupt it."
+   "at": "2026-12-11T13:53:39Z",
+   "title": "US30 NY update",
+   "text": "New York: Down (medium) - the Dow handed back its whole London bounce and European shares closed near their lows, so rallies are likely to be sold into the weekend."
   },
   "nextBigEvent": "Bank of England next Thursday at 14:00 - a quarter point to 4.25% is about 86% priced, and flat October GDP has just weakened the case for it."
  },
@@ -658,11 +658,11 @@ window.FX_DATA = {
  "geopolitics": "The transmission chain has changed direction today and it is worth being precise about which link gave way, because this file has carried a two-legged, no-trend read on crude for weeks and one of those legs has now won outright. WTI is 79.19 dollars, down 3.32% today and 10.76% over a month; Brent is 87.19, down 3.31% and 9.00%. Crude has broken under 80 for the first time since the Strait of Hormuz was effectively shut, and it has done so without the war softening at all. Hormuz clearances averaged about 9 million barrels a day in the week to 1 December against a pre-war 17.1 million, roughly 53% of normal; the IMO has confirmed at least 150 incidents involving commercial vessels; the threat level around Fujairah is raised; and Reuters still cannot verify the Revolutionary Guard's claim that naval mines set three vessels ablaze. Against all of that the surplus has simply been bigger: Saudi Aramco's January official selling prices for Asian buyers are the lowest in decades, US production has covered the gap, and US commercial crude inventories rose 2.4 million barrels to 424.6 million in the week to 4 December. The honest reading is that the risk premium has been paid out and the market has decided the strait being half-shut is now the baseline rather than the shock. That is why USOIL comes off its range to a SHORT and the Canadian dollar comes off plus one to zero - the Bank of Canada itself named energy as its upside inflation risk, and that risk has inverted. The important caveat is the shape of the risk rather than its direction: a short into a market where the strait clears half its normal volume is a short against a coiled spring, and a confirmed interruption or credible reports of a fresh US or Israeli strike on Iran would reverse it in hours rather than sessions. The fiscal link has loosened rather than tightened. Federal funding runs out at 07:00 Bucharest on Saturday morning, the House has passed a stopgap through 19 March 2027 by 344-74, and Senate Democrats - who had pushed to write limits on offensive operations against Iran into it - are now largely accepting the House text, with the likely path a Saturday vote and a brief technical lapse rather than a shutdown. So Friday night is now closer to a non-event than to the two-sided risk this file flagged yesterday, and if anything the de-escalation language dropping out of the bill removes a small downside for the risk premium. The haven channel is where the day's real information is, and it points away from geopolitics altogether. Gold is 3,653 dollars, down 0.83% today, 5.76% over a month and 15.00% over twelve; silver is 42.74, down 0.82%, 14.55% and 31.07%. Metals fell in a session when equities fell 3% and government bonds rallied hard - the US ten-year to 4.88%, the Japanese ten-year 11 basis points to 2.53%, the Bund 4 to 3.15%. War is not being paid for in metals and it is not being paid for in crude either; it is being paid for in nothing, because the marginal participant is not hedging a war, it is raising cash. That is the deleveraging read, and the FX consequence is specific: the dollar is bid as the cash of last resort, the two funding currencies are bought back - the yen against six of the seven and the franc against five - and the high-beta commodity currencies are sold regardless of what their central banks have promised. European gas at 77.84 euros per megawatt hour is down 0.38% today and 15.63% over a month, which is the one genuine tailwind under German industry; it is not enough against a global drawdown and an ECB that hikes in six days, which is why the German index flips to a short with the energy leg explicitly noted as the thing working against the trade.",
  "us30": {
   "date": "2026-12-11",
-  "stage": "midday",
-  "updatedAt": "2026-12-11T12:03:09Z",
-  "bias": "BULLISH",
-  "conviction": "medium",
-  "headline": "The AI financing scare is hitting chips, not Dow members, so the Dow is climbing all session even as European shares fall.",
+  "stage": "ny",
+  "updatedAt": "2026-12-11T13:53:39Z",
+  "bias": "BEARISH",
+  "conviction": "low",
+  "headline": "The Dow has handed back its whole London bounce while European shares closed near their lows, so the recovery looks to have failed.",
   "sessions": {
    "london": {
     "lean": "BEARISH",
@@ -675,35 +675,35 @@ window.FX_DATA = {
     }
    },
    "ny": {
-    "lean": "BULLISH",
+    "lean": "BEARISH",
     "conviction": "medium",
-    "note": "Momentum is firmly higher with no US data to interrupt it and the AI selling sits in chip names; the main risk is a stall after a heavy week."
+    "note": "Expect rallies to be sold: the morning recovery has fully unwound, Europe closed near its lows, and few want to carry risk over the weekend after a heavy week."
    }
   },
   "drivers": [
    {
-    "k": "Dow vs chips",
-    "v": "AI financing pain sits in chipmakers and neoclouds, none of them Dow members",
-    "s": 1
-   },
-   {
-    "k": "Momentum",
-    "v": "The Dow has risen steadily through London and holds above the session average price",
-    "s": 1
-   },
-   {
-    "k": "Europe",
-    "v": "German and euro-area shares are down about 1.4%, but the Dow is ignoring it",
+    "k": "Failed bounce",
+    "v": "The Dow has given back its whole London rally over the last two hours",
     "s": -1
    },
    {
-    "k": "Yields",
-    "v": "The ten-year has flattened out near 4.91%, so bonds no longer pressure stocks",
-    "s": 0
+    "k": "Europe",
+    "v": "German and euro-area shares closed near their lows, around 1.8% down",
+    "s": -1
    },
    {
-    "k": "Data",
-    "v": "No US releases today; Barkin and Goolsbee at 16:40, Waller at 21:00",
+    "k": "Weekend risk",
+    "v": "After a week of forced selling, few want to carry risk into the weekend",
+    "s": -1
+   },
+   {
+    "k": "Dow vs chips",
+    "v": "The AI financing pain still sits in chipmakers, not in Dow members",
+    "s": 1
+   },
+   {
+    "k": "Yields",
+    "v": "The ten-year is flat near 4.90%, so bonds neither help nor hurt today",
     "s": 0
    }
   ]
