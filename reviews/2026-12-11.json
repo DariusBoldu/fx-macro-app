@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-11",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's down call missed; New York swung both ways and ended flat.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "medium",
+  "what": "The Dow ended almost unchanged after a bounce in London and a swing up and back down in New York."
+ },
+ "sessions": {
+  "london": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": 11,
+   "what": "The Dow dipped early, then rose through London even as Europe fell.",
+   "why": "The call leaned on Europe opening 1.4% lower and Asia's 3% fall. The AI funding scare hit chip stocks, not the Dow's members.",
+   "error": "europe-signal"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "flat",
+   "movePct": -4,
+   "what": "New York rallied when oil collapsed on Iran de-escalation, then sold back to flat before the weekend.",
+   "why": "The 14:00 update rightly turned up; the 15:50 update turned back down when London's bounce faded. The session ended flat - neither right nor wrong.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Oil collapsed on Iran de-escalation",
+  "The 10-year fell to a two-week low",
+  "Chevron fell 5% on cheap oil",
+  "Weekend risk after a heavy week"
+ ],
+ "learned": "Europe's direction again did not carry the Dow in London.",
+ "tomorrow": "Judge London by the Dow's own drivers, not by Europe's open.",
+ "lessons": [
+  "L3",
+  "L4"
+ ]
+}

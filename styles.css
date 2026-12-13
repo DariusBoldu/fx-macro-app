@@ -642,6 +642,50 @@ nav.tabbar{
 .u3foot{font-size:12px;line-height:1.6;color:var(--dim);text-align:center;margin:2px 0 12px}
 .u3btns.one{grid-template-columns:1fr}
 
+/* US30 daily reviews (v44) */
+.rvcard .rvline{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--txt2)}
+.rvcard .rvlearn{font-size:13px;line-height:1.5;color:var(--txt);margin-top:8px}
+.rvcard .rvopen{width:100%;margin-top:11px}
+.rvres{font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.rvres.right{background:var(--chip-long-bg);color:var(--chip-long-tx)}
+.rvres.wrong{background:var(--chip-short-bg);color:var(--chip-short-tx)}
+.rvres.flat{background:var(--chip-range-bg);color:var(--chip-range-tx)}
+.rvback{background:none;border:0;color:var(--accent);font-size:14px;font-weight:700;padding:2px 0 10px;cursor:pointer}
+.rvbig{display:flex;align-items:baseline;gap:10px;font-size:34px;font-weight:900;color:var(--txt);line-height:1.1}
+.rvbig span{font-size:13px;font-weight:600;color:var(--mut)}
+.rvsplit{display:grid;gap:3px;margin-top:9px;font-size:13px;color:var(--txt2)}
+.rvtrend{font-size:12.5px;color:var(--txt2);margin-top:9px;padding:7px 10px;border-radius:9px;background:var(--panel2)}
+.rvdots{margin-top:11px}
+.rvles{display:flex;gap:10px;padding:9px 0;border-top:1px solid var(--line)}
+.rvles:first-of-type{border-top:0;padding-top:2px}
+.rvid{flex:0 0 auto;font-size:11px;font-weight:800;color:var(--accent);background:var(--accent-bg);border-radius:6px;padding:2px 6px;height:fit-content}
+.rvrule{font-size:13.5px;line-height:1.45;font-weight:700;color:var(--txt)}
+.rvwhy2{font-size:12px;line-height:1.45;color:var(--mut);margin-top:3px}
+.rvwatch{margin-top:8px}
+.rvwatch summary,.rvlb summary{cursor:pointer;font-size:12.5px;font-weight:700;color:var(--accent)}
+.rvlb summary h2{display:inline;margin:0}
+.rvd{border-top:1px solid var(--line);padding:9px 0}
+.rvd:first-of-type{border-top:0;padding-top:0}
+.rvd>summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none}
+.rvd>summary::-webkit-details-marker{display:none}
+.rvdate{font-size:13.5px;font-weight:800;color:var(--txt);min-width:86px}
+.rvchips{display:flex;gap:8px;align-items:center;font-size:12px}
+.rvsum{font-size:14px;line-height:1.5;font-weight:700;color:var(--txt);margin-top:9px}
+.rvday{font-size:13px;line-height:1.5;color:var(--txt2);margin-top:5px}
+.rvsess{margin-top:10px;padding:9px 11px;border-radius:10px;background:var(--panel2);border-left:3px solid var(--line)}
+.rvsess.right{border-left-color:var(--long)} .rvsess.wrong{border-left-color:var(--short)}
+.rvsh{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rvsh .rvres{margin-left:auto}
+.rvflag{font-size:13px;font-weight:800;color:var(--txt)}
+.rvwhat{font-size:13px;line-height:1.5;color:var(--txt);margin-top:6px}
+.rvwhy{font-size:12.5px;line-height:1.5;color:var(--txt2);margin-top:4px}
+.rverr{font-size:11.5px;font-weight:700;color:var(--short);margin-top:5px}
+.rvh{font-size:10.5px;text-transform:uppercase;letter-spacing:.7px;font-weight:800;color:var(--mut);margin-top:11px}
+.rvdrv{margin:4px 0 0 18px;padding:0;font-size:13px;line-height:1.5;color:var(--txt2)}
+.rvtxt{font-size:13px;line-height:1.5;color:var(--txt);margin-top:3px}
+.rvfind{font-size:13px;line-height:1.5;color:var(--txt2);margin-top:9px}
+.rvfind b{display:block;color:var(--txt);font-size:13.5px}
+
 /* calculator: index entry/stop prices + editable US30 CFD point value (v35) */
 .fld[hidden]{display:none}
 .pipbox.edit{padding:0;border:0;background:none}

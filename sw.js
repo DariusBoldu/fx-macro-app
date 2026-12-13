@@ -4,7 +4,7 @@
  *   - cache-first (stale-while-revalidate) for static assets
  *   - Web Push: shows a notification when the push sender fires
  * Bump CACHE when shell assets change to force an update. */
-var CACHE = 'fx-macro-v43';
+var CACHE = 'fx-macro-v44';
 var SHELL = [
   './',
   './index.html',
@@ -47,7 +47,7 @@ self.addEventListener('fetch', function (e) {
 
   // data.json + config.js: network-first so a new report (and any config edit —
   // keys, passcode, provider) applies immediately; cache is the offline fallback.
-  if (/\/(data\.json|config\.js)$/.test(url.pathname)) {
+  if (/\/(data\.json|config\.js|reviews\/index\.json)$/.test(url.pathname)) {
     e.respondWith(
       fetch(req).then(function (res) {
         var copy = res.clone();

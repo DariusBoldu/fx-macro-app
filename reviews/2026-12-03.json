@@ -1,0 +1,44 @@
+{
+ "date": "2026-12-03",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's down call was right; New York reversed it and the sideways call missed.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow fell about 200 points in London, then rose about 440 in New York to close near the day's high."
+ },
+ "sessions": {
+  "london": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -24,
+   "what": "The Dow ground lower through London after a Dow member's guidance miss.",
+   "why": "The 09:20 update switched sideways to down because the overnight selling on the guidance miss was still running - the right call.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 50,
+   "what": "New York bought back the whole London slide.",
+   "why": "The 15:50 update changed the down first look to sideways because the fall had stalled. Then a strong services survey and Nvidia erasing its drop lifted the Dow.",
+   "error": "sideways-on-move-day"
+  }
+ },
+ "drivers": [
+  "Salesforce's guidance miss weighed on the Dow",
+  "The services survey beat, with price pressures at a five-month low",
+  "Nvidia recovered its early drop",
+  "Jobless claims at the lowest since the 1960s"
+ ],
+ "learned": "The third time New York reversed a London fall. New York needed a direction, not a sideways call.",
+ "tomorrow": "If London fell, ask what could lift New York - data at 15:30 and 17:00, the big Dow names - and pick a side.",
+ "lessons": [
+  "L1",
+  "L2",
+  "L4"
+ ]
+}

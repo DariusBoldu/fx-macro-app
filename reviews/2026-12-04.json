@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-04",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "Both wrong: London rose against the sideways call, and New York reversed it.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow rose about 300 points in London, then fell about 540 in New York after the jobs report."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 35,
+   "what": "London rose steadily even though tech sold off worldwide on an OpenAI revenue miss.",
+   "why": "The 08:00 call was down and the 09:20 update made it sideways, expecting weak tech and a weaker Europe to weigh. Instead money rotated out of AI into the Dow's value names.",
+   "error": "sideways-on-move-day"
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": -62,
+   "what": "After weak payrolls the Dow faded all session.",
+   "why": "The call carried London's rally into New York, helped by weak jobs and falling yields. But Nvidia fell 7% on a delayed filing and traders squared up before next week's Fed decision.",
+   "error": "followed-london"
+  }
+ },
+ "drivers": [
+  "Payrolls fell by 6,000 against 92,000 expected, and yields fell",
+  "Nvidia fell about 7% after delaying its filing",
+  "The rotation into Walmart and Visa was too narrow to hold the index",
+  "Traders squared up before the Fed decision"
+ ],
+ "learned": "A fourth case of New York reversing London. Falling yields alone did not hold the Dow up when a big stock fell.",
+ "tomorrow": "Before the New York call, check the big Dow names' pre-market moves.",
+ "lessons": [
+  "L2",
+  "L3"
+ ]
+}

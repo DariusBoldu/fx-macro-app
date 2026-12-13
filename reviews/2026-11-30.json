@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-30",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's up call fizzled; New York kept the up view and drifted lower.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow ended slightly lower; the AI rebound lifted tech and Europe, not the Dow."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "flat",
+   "movePct": 2,
+   "what": "An early push above Friday's high failed and London ended where it began.",
+   "why": "The call leaned on Asia and Europe being higher. The rally lifted tech and Europe, not the Dow's own members.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": -20,
+   "what": "New York drifted lower into the month-end close.",
+   "why": "The 14:00 check had already said London was going against the call, yet the New York call stayed up on month-end buying hopes. The Dow kept lagging tech.",
+   "error": "ignored-check"
+  }
+ },
+ "drivers": [
+  "The AI rebound lifted tech, not the Dow",
+  "Month-end flows",
+  "The 10-year near 4.92% with a Fed hike fully priced"
+ ],
+ "learned": "When the midday check says the morning call is failing, the New York call needs a new reason, not the same hope.",
+ "tomorrow": "Use the 14:00 check: if London failed, look again from scratch for New York.",
+ "lessons": [
+  "L3",
+  "L5"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-10",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London sideways missed the overnight selling; New York's down call caught a 1,000-point fall.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The Dow fell more than 1,600 points over the day, 3.1%, with Caterpillar down 7.8%."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": -36,
+   "what": "The overnight selloff kept going in London.",
+   "why": "The call expected a quiet holding pattern before the 15:30 inflation data, but the selling after the Fed decision was still running.",
+   "error": "sideways-on-move-day"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": -119,
+   "what": "The Dow fell about 1,000 points in New York.",
+   "why": "The 15:50 update flipped the morning's 'relief rally' view to down after firm inflation and the Nscale data-centre funding scare - the right read of fresh news.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Inflation came in firm; a January hike priced at 60-70%",
+  "Nscale paused a 45-billion-dollar data centre - an AI funding scare",
+  "Caterpillar fell 7.8%, the Dow's biggest drag",
+  "Almost 95% of S&P stocks fell"
+ ],
+ "learned": "New York continued London's fall because fresh news pushed the same way - the exception to the reversal pattern.",
+ "tomorrow": "When an overnight selloff is still running at 09:20, don't call London sideways.",
+ "lessons": [
+  "L2",
+  "L4"
+ ]
+}

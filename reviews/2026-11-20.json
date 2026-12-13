@@ -1,0 +1,40 @@
+{
+ "date": "2026-11-20",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "A second big down day: London stayed flat, New York's down call was right.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "low",
+  "what": "The Dow fell about 950 points; the Dow and S&P closed in correction and the Nasdaq-100 lost 5.6%."
+ },
+ "sessions": {
+  "london": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "flat",
+   "movePct": -1,
+   "what": "London went nowhere: the Dow swung both ways and ended where it started.",
+   "why": "The down call matched the trend, but London had no new news to push it. The selling waited for New York.",
+   "error": null
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": -99,
+   "what": "New York fell hard all session.",
+   "why": "Following the trend paid: Nvidia fell 14% on a report of an SEC accounting probe and the selling spread to the whole market.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Nvidia fell 14% on a report of an SEC accounting probe",
+  "AMD and Broadcom fell more than 13%",
+  "The Fed's Waller wants a half-point hike in December",
+  "Options expiry on a Friday after a -6% week"
+ ],
+ "learned": "On a strong news-driven trend day, going with the trend in New York was right; London stayed quiet before the news.",
+ "tomorrow": "On trend days, keep following the trend in New York until the news changes.",
+ "lessons": []
+}

@@ -1,0 +1,69 @@
+name: Notify review ready
+
+# The US30 daily review (Darius, 2026-12-13): when the analyst publishes
+# reviews/index.json after the New York close, push "review ready" to every
+# subscribed device; tapping it opens the Reviews page (./#review).
+# reviews/index.json carries push = { id, at, title, body } (scripts/build-reviews.js).
+# It is sent only when that id is new compared with the version before this push
+# and was written in the last 3 hours, so rebuilds and edits never re-send it.
+
+on:
+  push:
+    branches: [main]
+    paths: ['reviews/index.json']
+
+concurrency:
+  group: review-notify-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Decide whether to notify
+        id: p
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git fetch -q --depth=1 origin "$BEFORE" 2>/dev/null || true
+          node -e '
+            const fs = require("fs"), cp = require("child_process");
+            const cur = JSON.parse(fs.readFileSync("reviews/index.json", "utf8")).push;
+            let prev = null;
+            try { prev = JSON.parse(cp.execSync("git show " + process.env.BEFORE + ":reviews/index.json", { encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] })).push; } catch (e) {}
+            const fresh = !!(cur && cur.at && Date.now() - Date.parse(cur.at) < 3 * 3600e3);
+            const isNew = !!(cur && (!prev || prev.id !== cur.id));
+            const send = fresh && isNew;
+            const w = (k, v) => fs.appendFileSync(process.env.GITHUB_OUTPUT, k + "<<__EOF__\n" + v + "\n__EOF__\n");
+            w("send", send ? "yes" : "no");
+            w("title", cur ? cur.title : "");
+            w("body", cur ? cur.body : "");
+            console.log(send ? "sending: " + cur.title : "no new review push (fresh=" + fresh + ", new=" + isNew + ")");
+          '
+
+      - name: Install push deps
+        if: steps.p.outputs.send == 'yes'
+        working-directory: push
+        run: npm ci --omit=dev || npm install --omit=dev
+
+      - name: Send Web Push
+        if: steps.p.outputs.send == 'yes'
+        working-directory: push
+        env:
+          VAPID_PUBLIC:  ${{ secrets.VAPID_PUBLIC }}
+          VAPID_PRIVATE: ${{ secrets.VAPID_PRIVATE }}
+          VAPID_SUBJECT: ${{ secrets.VAPID_SUBJECT }}
+          SUBS_URL:      ${{ secrets.SUBS_URL }}
+          ADMIN_KEY:     ${{ secrets.ADMIN_KEY }}
+          # through env, never interpolated into the command (see notify.yml)
+          PUSH_TITLE: ${{ steps.p.outputs.title }}
+          PUSH_BODY:  ${{ steps.p.outputs.body }}
+        run: node send-push.js "$PUSH_TITLE" "$PUSH_BODY" "./#review"

@@ -1,0 +1,43 @@
+{
+ "date": "2026-11-25",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's down call was right; New York reversed it and rallied 900 points.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The Dow fell about 500 points in London, dipped further on the inflation data, then rallied about 900 points in New York."
+ },
+ "sessions": {
+  "london": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": -49,
+   "what": "London kept falling as the AI selloff spread around the world.",
+   "why": "The overnight story - Asian chip stocks sold hard - was still running at the open, and London followed it.",
+   "error": null
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": 92,
+   "what": "After a hot core inflation figure the Dow touched the day's low, then rallied into the close.",
+   "why": "The call bet the inflation figure would keep the selling going, and noted that the Dow 'keeps ignoring' falling yields. The 10-year fell about 9 basis points and New York followed the yields, with thin pre-holiday trading adding to the squeeze.",
+   "error": "followed-london"
+  }
+ },
+ "drivers": [
+  "Core inflation hit a fresh high, but it was largely expected",
+  "The 10-year yield fell about 9 basis points",
+  "Short-covering before the Thanksgiving holiday",
+  "Oil rose on mine claims in Hormuz"
+ ],
+ "learned": "Second day in a row that New York reversed a big London move. When yields fall hard, don't bet on more selling.",
+ "tomorrow": "After a big London move, expect New York to reverse it unless fresh news pushes the same way.",
+ "lessons": [
+  "L2",
+  "L4"
+ ]
+}

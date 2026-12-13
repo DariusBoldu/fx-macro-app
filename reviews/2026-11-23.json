@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-23",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London up was right; the New York call was flipped to down late and missed a small gain.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "low",
+  "what": "A strong rebound: the Dow gained about 1,100 points over the day, most of it in London."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 57,
+   "what": "London rallied hard after the weekend.",
+   "why": "The call read the weekend news correctly: Treasury Secretary Bessent's warning against Fed overtightening pulled buyers back after a brutal week.",
+   "error": null
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 13,
+   "what": "New York edged higher, helped by Nvidia after its board reinstated Jensen Huang.",
+   "why": "The first look was up, which would have been right. The 15:50 update cut it to sideways because the move looked stretched, and a re-run after the Huang news turned it down on the idea that the Dow would fund the tech rebound. The Dow still rose.",
+   "error": "late-flip"
+  }
+ },
+ "drivers": [
+  "Bessent: the Fed risks a policy mistake if it overtightens",
+  "Nvidia's board reinstated Jensen Huang",
+  "Broad dip-buying after the worst week in months",
+  "In the evening the Fed's Williams pushed back: more hikes are likely"
+ ],
+ "learned": "The morning's up view was right; the later flips on 'too stretched' and rotation reasoning were wrong.",
+ "tomorrow": "Don't flip a call at the last update only because the move looks stretched.",
+ "lessons": [
+  "L9"
+ ]
+}

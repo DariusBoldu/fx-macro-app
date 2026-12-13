@@ -364,6 +364,33 @@ export function sideStatus(s, dir, bars, fromMs, toMs) {
   }
   return res;
 }
+/* ------------------------------- day review --------------------------------
+ * The daily US30 review (Darius, 2026-12-13): after the New York close the
+ * analyst reviews the day's calls against what the market did. dayCandles()
+ * turns 15-minute candles into what the review reads: the day's session ranges
+ * and an hour-by-hour path in Bucharest time. */
+export const REVIEW_AFTER_CLOSE_MIN = 15;   // review fires 15 min after the NY cash close (23:15 Bucharest)
+export const REVIEW_RETRY_MIN = 45;         // and once more 45 min after that if no review was published
+export function reviewTimes(date) {
+  const t = sessionTimes(date), at = t.nyClose + REVIEW_AFTER_CLOSE_MIN * 60000;
+  return { at, retryAt: at + REVIEW_RETRY_MIN * 60000 };
+}
+export function dayCandles(bars, date) {
+  const t = sessionTimes(date), end = t.nyClose + 60 * 60000;
+  const day = (bars || []).filter((b) => b[0] * 1000 >= t.dayOpen && b[0] * 1000 < end);
+  const w = (from, to) => windowOf(day, from, to, end);
+  const hourly = [];
+  for (const b of day) {
+    const ms = b[0] * 1000, key = bucClock(ms).slice(0, 2) + ':00', h = hourly[hourly.length - 1];
+    if (h && h.t === key && ms - h.ms < 3600000) { h.h = Math.max(h.h, b[2]); h.l = Math.min(h.l, b[3]); h.c = b[4]; }
+    else hourly.push({ t: key, ms, o: b[1], h: b[2], l: b[3], c: b[4] });
+  }
+  return {
+    ranges: { asia: w(t.dayOpen, t.lonOpen), london: w(t.lonOpen, t.nyOpen), ny: w(t.nyOpen, t.nyClose) },
+    hourly: hourly.map((h) => ({ t: h.t, o: r0(h.o), h: r0(h.h), l: r0(h.l), c: r0(h.c) })),
+  };
+}
+
 const SESS = { london: ['lonOpen', 'nyOpen'], ny: ['nyOpen', 'nyClose'] };
 /* Status of the published map (data.json us30 block) for both sessions. */
 export function planStatus(U, bars, td) {

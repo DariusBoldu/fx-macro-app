@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-19",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "A down day: the London bounce call failed, and New York's down call caught a 1,100-point fall.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow fell about 1,100 points, its sixth straight loss, with nine in ten US stocks lower."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": -15,
+   "what": "The Dow drifted lower through London instead of bouncing.",
+   "why": "The call bought a bounce inside a week that was already down almost 4% and below its long-term average. In a falling market the bounce had no buyers.",
+   "error": "counter-trend"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -165,
+   "what": "New York was a rout from the open to the close.",
+   "why": "The 15:50 update read the weak Philly Fed survey, the jump in prices paid and higher yields correctly, and switched the sideways first look to down.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "AI stocks sold hard: Nvidia and AMD fell, and the Anthropic listing did not help tech",
+  "UnitedHealth fell 5.5%, the Dow's biggest drag",
+  "The Philly Fed survey collapsed while prices paid jumped",
+  "The 10-year yield rose back above 5%"
+ ],
+ "learned": "Calling a bounce against a strong down week failed; following the data and the trend in New York was right.",
+ "tomorrow": "Don't call a London bounce inside a strong down trend without a fresh reason.",
+ "lessons": [
+  "L4"
+ ]
+}

@@ -52,7 +52,9 @@ import {
 import {
   US30, fetchMarket, publicMarket, tradeDate, isTradingDay, prevTradingDay, sessionTimes, phaseAt,
   advanceRecord, recordDue, summarizeScores, levelsText, planStatus, openAlert, bucClock, updateFires, retryDue,
+  dayCandles, reviewTimes,
 } from './indices.js';
+import { tvCandles } from './bb.js';
 
 const OANDA_BASE = 'https://api-fxpractice.oanda.com/v3';
 
@@ -91,6 +93,7 @@ export default {
       if (url.pathname === '/routine/test' && request.method === 'POST') return await testRoutine(url, env);
       if (url.pathname === '/routine/index-update' && request.method === 'POST') return await indexRerun(url, env);
       if (url.pathname === '/us30') return await getUs30(url, env);
+      if (url.pathname === '/us30/day') return await getUs30Day(url, env);
       if (url.pathname === '/nas100') return json({ error: 'NAS100 was removed on 2026-11-23; only US30 is tracked' }, 410);
       if (url.pathname === '/push/test' && request.method === 'POST') {
         if (url.searchParams.get('key') !== env.ADMIN_KEY) return json({ error: 'forbidden' }, 403);
@@ -467,6 +470,7 @@ async function indexJob(env, now) {
   const t = sessionTimes(td);
   await indexFire(env, td, t, now);
   try { await indexRetry(env, td, t, now); } catch (e) { /* the retry must never stop the tracker */ }
+  try { await reviewFire(env, td, now); } catch (e) { /* nor the day review */ }
   if (now < t.lonOpen || now > t.nyClose + 15 * 60000) return;
   const rec = (await readRec(env, td)) || { date: td };
   if (!recordDue(rec, now)) return;
@@ -589,6 +593,72 @@ async function indexRerun(url, env) {
   const res = await postRoutineFire(env, text);
   await env.FX_SUBS.put('us30fire:last', JSON.stringify({ date: td, kind, rerun: true, status: res.status, at: new Date().toISOString() }), { expirationTtl: 14 * 86400 });
   return json({ status: res.status, body: res.body, text }, res.status < 300 ? 200 : 502);
+}
+
+/* ============================== US30 day review ==============================
+ * After the NY cash close the Worker starts the analyst routine with
+ * 'US30 DAY REVIEW <date>' (23:15 Bucharest); it writes reviews/<date>.json and
+ * updates the lessons, and a GitHub Action pushes 'review ready' to the phones.
+ * If reviews/index.json does not list the date 45 min later, it fires once more. */
+const REVIEWS_URL = 'https://raw.githubusercontent.com/DariusBoldu/fx-macro-app/main/reviews/index.json';
+async function reviewPublished(td) {
+  try {
+    const r = await fetch(REVIEWS_URL + '?t=' + Date.now(), { cf: { cacheTtl: 0 } });
+    if (!r.ok) return false;
+    const j = await r.json();
+    return (j.days || []).some((d) => d.date === td);
+  } catch (e) { return false; }
+}
+async function reviewFire(env, td, now) {
+  if (env.US30_REVIEW !== 'on' || !env.ROUTINE_ID || !env.ROUTINE_FIRE_TOKEN) return;
+  const r = reviewTimes(td);
+  const first = now >= r.at && now <= r.at + 10 * 60000, retry = now >= r.retryAt && now <= r.retryAt + 10 * 60000;
+  if (!first && !retry) return;
+  const key = (retry ? 'review:retry:' : 'review:fire:') + td;
+  if (await env.FX_SUBS.get(key)) return;
+  if (retry && (!(await env.FX_SUBS.get('review:fire:' + td)) || await reviewPublished(td))) return;
+  await env.FX_SUBS.put(key, '1', { expirationTtl: 3 * 86400 });    // mark BEFORE firing
+  const rec = await readRec(env, td);
+  const callTxt = (w, name) => (w ? `${name}: call ${(w.call && w.call.bias) || 'none'}${w.call && w.call.conviction ? ' (' + w.call.conviction + ')' : ''}, scored ${w.score ? w.score.r + ' (' + (w.score.move > 0 ? '+' : '') + w.score.move + ' points from the session open to its close)' : 'not scored'}` : `${name}: no record`);
+  const text = [
+    `US30 DAY REVIEW ${td}`,
+    retry ? `Automatic retry: the ${bucClock(r.at)} Bucharest review did not publish. Do the review now.` : null,
+    `Worker scores (ATR ${rec && rec.atr ? rec.atr : '?'} points; right = at least 10% of ATR the called way, sideways right = within 15%):`,
+    callTxt(rec && rec.lon, 'London'), callTxt(rec && rec.ny, 'New York'),
+    `Hour-by-hour candles and the session ranges: GET https://fx-macro-proxy.dariusboldu2014.workers.dev/us30/day?date=${td}`,
+  ].filter(Boolean).join('\n');
+  let outcome;
+  try {
+    const res = await postRoutineFire(env, text);
+    outcome = { date: td, kind: 'REVIEW', retry, status: res.status, at: new Date().toISOString() };
+  } catch (e) {
+    outcome = { date: td, kind: 'REVIEW', retry, error: String((e && e.message) || e), at: new Date().toISOString() };
+  }
+  await env.FX_SUBS.put('review:last', JSON.stringify(outcome), { expirationTtl: 14 * 86400 });
+}
+
+/* GET /us30/day?date=YYYY-MM-DD: one day for the review - the Worker's record
+ * (calls, session open/close, scores), the scores list entries, and BlackBull's
+ * 15-minute candles turned into session ranges and an hourly path (Bucharest). */
+async function getUs30Day(url, env) {
+  const d = url.searchParams.get('date') || tradeDate(Date.now());
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return json({ error: 'date must be YYYY-MM-DD' }, 400);
+  const t = sessionTimes(d), rec = await readRec(env, d);
+  let scores = [];
+  try { scores = JSON.parse((await env.FX_SUBS.get(SCORES_KEY)) || '[]').filter((x) => x.date === d); } catch (e) {}
+  let day = null, candleError = null;
+  try {
+    const c = await tvCandles(US30.symbol, [{ id: 'm15', tf: '15', n: 2600 }], {});
+    day = dayCandles(c.m15, d);
+  } catch (e) { candleError = String((e && e.message) || e).slice(0, 160); }
+  const iso = (ms) => new Date(ms).toISOString();
+  return new Response(JSON.stringify({
+    date: d, tradingDay: isTradingDay(d), feed: US30.feed,
+    sessions: { londonOpen: iso(t.lonOpen), nyOpen: iso(t.nyOpen), nyClose: iso(t.nyClose),
+      bucharest: { london: bucClock(t.lonOpen), ny: bucClock(t.nyOpen), close: bucClock(t.nyClose) } },
+    record: rec, scores, ranges: day && day.ranges, hourly: day && day.hourly, candleError,
+    note: 'record.lon / record.ny before 2026-11-24 are CME YM futures (about 100 points above BlackBull); ranges and hourly are BlackBull US30.',
+  }), { headers: cors({ 'Content-Type': 'application/json', 'Cache-Control': 'max-age=120' }) });
 }
 
 /* GET /us30: live BlackBull snapshot, today's ranges, the published map's

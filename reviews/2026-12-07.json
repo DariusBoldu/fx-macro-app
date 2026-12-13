@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-07",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's down call missed as the weekend shock faded; New York's down call was right.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The Dow rose a little in London, then fell about 390 points in New York."
+ },
+ "sessions": {
+  "london": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": 14,
+   "what": "The weekend oil spike faded within hours and the Dow rose through London.",
+   "why": "The call leaned on the weekend energy shock and Europe being indicated 0.8% lower. Both faded and European stocks erased their losses. The 09:20 update that might have caught it never published (the cloud outage).",
+   "error": "europe-signal"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -45,
+   "what": "The Dow fell steadily all afternoon.",
+   "why": "The final call read the pre-Fed de-risking correctly: positioning before Wednesday's hike drove the selling.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "The weekend oil spike faded; crude gave back its gain",
+  "De-risking before Wednesday's Fed decision",
+  "European stocks recovered, then closed slightly lower"
+ ],
+ "learned": "Weekend shocks can fade before the London open; check that the shock is still moving prices at 09:20.",
+ "tomorrow": "Re-check any weekend story at 09:20 before following it.",
+ "lessons": [
+  "L3",
+  "L4",
+  "L7"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "kind": "lookback",
+ "from": "2026-11-19",
+ "to": "2026-12-11",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "headline": "16 days, 32 session calls: 12 right, 14 wrong, 6 flat - 46%, no better than a coin toss yet. Four patterns explain most of the misses.",
+ "findings": [
+  {
+   "title": "New York rarely goes sideways",
+   "text": "New York moved more than a sideways call allows on 12 of 16 days. Our sideways New York calls were right only 1 time in 3 (3 Dec and 8 Dec missed). New York needs a direction."
+  },
+  {
+   "title": "New York often reverses a big London move",
+   "text": "When London moved a lot, New York went the other way on 4 of 6 days. We carried London's move into New York 4 times and were right once - on 10 Dec, when firm inflation and an AI funding scare pushed the same way."
+  },
+  {
+   "title": "Europe is a poor guide for the Dow",
+   "text": "London calls that leaned on Europe's direction were flat or wrong on 30 Nov, 4 Dec, 7 Dec, 8 Dec and 11 Dec. The Dow follows its own drivers: US yields, its big member stocks, and money rotating between tech and value. When tech sold off, money often went into the Dow."
+  },
+  {
+   "title": "London is quiet more often than not",
+   "text": "London stayed within a sideways move on 9 of 16 days. When London did trend, an overnight story was still running at the open (23 Nov, 25 Nov, 3 Dec, 10 Dec). Calling a bounce in a falling week (19 Nov) or following a weekend shock that had already faded (7 Dec) failed."
+  },
+  {
+   "title": "What worked",
+   "text": "Following the trend on big news days: the three biggest falls (19 Nov, 20 Nov, 10 Dec) were all called right in New York. The 15:50 New York update improved the first look 4 times (19 Nov, 1 Dec, 2 Dec, 10 Dec) and made it worse once (23 Nov)."
+  },
+  {
+   "title": "Confidence doesn't mean much yet",
+   "text": "Medium-confidence calls were right 50% of the time and low ones 40%, and there were no high-confidence calls. From now on medium should mean the macro picture and the session's own catalyst agree, and high should be rare."
+  },
+  {
+   "title": "Two updates never published",
+   "text": "The 7 Dec London update failed in a cloud outage and the 10 Dec midday update never ran. An automatic retry is now live, so a failed update is fired again 25 minutes later."
+  }
+ ]
+}

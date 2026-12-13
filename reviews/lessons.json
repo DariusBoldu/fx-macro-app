@@ -1,0 +1,106 @@
+{
+ "updatedAt": "2026-12-13T12:08:09Z",
+ "lessons": [
+  {
+   "id": "L1",
+   "status": "active",
+   "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
+   "why": "New York moved more than a sideways call allows on 12 of 16 days, and sideways New York calls were right only 1 time in 3.",
+   "cases": [
+    "2026-12-03 NY",
+    "2026-12-08 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L2",
+   "status": "active",
+   "rule": "Don't carry a big London move into New York. If London moved a lot, expect New York to reverse it unless data or news at or after 15:30 pushes the same way.",
+   "why": "New York reversed a big London move on 4 of 6 days (24 Nov, 25 Nov, 3 Dec, 4 Dec). It continued only with fresh news (10 Dec: firm inflation and an AI funding scare).",
+   "cases": [
+    "2026-11-24 NY",
+    "2026-11-25 NY",
+    "2026-12-04 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L3",
+   "status": "active",
+   "rule": "Don't base the London call on Europe's direction. Judge the Dow by its own drivers: US yields, its big member stocks, and money moving between tech and value.",
+   "why": "Calls that leaned on Europe were flat or wrong on 30 Nov, 4 Dec, 7 Dec, 8 Dec and 11 Dec; money leaving tech often went into the Dow's value names instead.",
+   "cases": [
+    "2026-11-30 London",
+    "2026-12-04 London",
+    "2026-12-07 London",
+    "2026-12-08 London",
+    "2026-12-11 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L4",
+   "status": "active",
+   "rule": "London: start from sideways. Call a direction only when an overnight story is still moving the Dow itself at 09:20.",
+   "why": "London stayed within a sideways move on 9 of 16 days. Direction calls worked when an overnight story was still running (23 Nov, 25 Nov, 3 Dec, 10 Dec) and failed on a bounce or a faded shock (19 Nov, 7 Dec, 11 Dec).",
+   "cases": [
+    "2026-11-19 London",
+    "2026-12-07 London",
+    "2026-12-11 London",
+    "2026-12-10 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L5",
+   "status": "watch",
+   "rule": "When the 14:00 check says London is going against the call, the New York call needs a new reason, not the same view.",
+   "why": "30 Nov: the check said 'against', New York stayed up and drifted lower.",
+   "cases": [
+    "2026-11-30 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L6",
+   "status": "watch",
+   "rule": "On holiday and half-day sessions, call sideways.",
+   "why": "27 Nov (Black Friday): both up calls ended flat; there was not enough trading to move the Dow.",
+   "cases": [
+    "2026-11-27 London",
+    "2026-11-27 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L7",
+   "status": "watch",
+   "rule": "Weekend shocks can fade before the London open: check at 09:20 that the shock is still moving prices before following it.",
+   "why": "7 Dec: the weekend oil spike faded within hours and the down call missed.",
+   "cases": [
+    "2026-12-07 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L8",
+   "status": "watch",
+   "rule": "On Fed or other big-event days, the direction comes after the event: keep confidence low before it and don't lean on the afternoon's moves.",
+   "why": "9 Dec: a down call based on the afternoon's tech selling missed the rise after the Fed decision.",
+   "cases": [
+    "2026-12-09 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L9",
+   "status": "watch",
+   "rule": "Don't flip a call at the last update only because the move looks stretched.",
+   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' and rotation reasoning; the Dow still rose.",
+   "cases": [
+    "2026-11-23 NY"
+   ],
+   "since": "2026-12-13"
+  }
+ ]
+}

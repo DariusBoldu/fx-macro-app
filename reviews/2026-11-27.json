@@ -1,0 +1,41 @@
+{
+ "date": "2026-11-27",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "Holiday half-day: both up calls ended flat - sideways would have been right.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "low",
+  "what": "A thin Black Friday half session; the Dow barely moved and markets closed early."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "flat",
+   "movePct": 1,
+   "what": "The Dow barely moved in London.",
+   "why": "The direction was fine, but there was nothing to move the market: no data, and half the traders away.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "flat",
+   "movePct": 8,
+   "what": "A short session that ended slightly higher.",
+   "why": "Same story: a quiet holiday session with little volume. Sideways would have been right for both sessions.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Black Friday half session; Wall Street closed early at 20:00",
+  "The AI rebound continued in Asia and Europe",
+  "No US data and no Dow earnings"
+ ],
+ "learned": "On a holiday half-day there is not enough trading to move the Dow far.",
+ "tomorrow": "On holiday and half-day sessions, call sideways.",
+ "lessons": [
+  "L6"
+ ]
+}

@@ -26,3 +26,6 @@ US30_FIRE = "on"
 # "on" = push at the London and NY opens which side of the US30 level map is live
 # (proxy/indices.js openAlert; Darius chose open alerts only, 2026-11-23). Anything else = off.
 US30_OPEN_ALERT = "on"
+# "on" = after the NY close (23:15 Bucharest) start the analyst routine with US30 DAY REVIEW
+# <date> (proxy/worker.js reviewFire; Darius asked for a daily review, 2026-12-13). Anything else = off.
+US30_REVIEW = "on"

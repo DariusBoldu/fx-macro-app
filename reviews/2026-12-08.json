@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-08",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London's up call stayed flat; New York rallied against the sideways call.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow rose about 250 points, nearly all of it in New York."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "flat",
+   "movePct": 6,
+   "what": "An early push higher faded back to where London opened.",
+   "why": "The call followed falling oil and a firmer Europe; buyers waited for the Fed instead.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": 24,
+   "what": "A sharp dip after the open was bought back and the Dow rallied into the close.",
+   "why": "The sideways call assumed the Fed blackout would keep New York quiet. New York still moved, helped by an easing 10-year yield.",
+   "error": "sideways-on-move-day"
+  }
+ },
+ "drivers": [
+  "Crude fell for a fifth day, then bounced",
+  "The 10-year eased below 5%",
+  "Caution before Wednesday's Fed decision"
+ ],
+ "learned": "Even on a 'waiting for the Fed' day, New York moved more than a sideways call allows.",
+ "tomorrow": "Give New York a direction even on quiet-looking days.",
+ "lessons": [
+  "L1",
+  "L3"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-01",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "A quiet day: both sideways calls were right.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "medium",
+  "what": "The Dow moved in a narrow band all day and ended almost unchanged."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": -11,
+   "what": "A narrow band all session; the Dow ignored Europe's rally.",
+   "why": "The call saw that the AI bid was reaching tech, not the Dow, and that few wanted risk with the 10-year at 5%.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": 9,
+   "what": "Two-way chop around the session average.",
+   "why": "The quiet call held: yields were stuck near 5%, and strong job openings and ISM data cut both ways.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "The 10-year yield held around 5%",
+  "Strong job openings and ISM manufacturing data",
+  "A Fed hike next week fully priced"
+ ],
+ "learned": "Sideways worked on a day with no clear driver - but New York is rarely this quiet.",
+ "tomorrow": "Keep sideways for London when nothing is driving the Dow itself.",
+ "lessons": []
+}

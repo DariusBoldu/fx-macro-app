@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-09",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "London sideways was right; New York's down call missed the post-Fed rise.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "low",
+  "what": "A quiet day until the Fed decision at 21:00; the Dow ended about 200 points higher."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": 6,
+   "what": "London went nowhere ahead of the Fed decision.",
+   "why": "Right: nobody took risk before the 21:00 decision.",
+   "error": null
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 18,
+   "what": "The Dow rose after the Fed hiked 12-0 and published its projections.",
+   "why": "The call leaned on the afternoon's chip and Microsoft selling, but the day was always going to be decided by the Fed at 21:00.",
+   "error": "event-risk"
+  }
+ },
+ "drivers": [
+  "The Fed hiked to 4.00-4.25% with a 12-0 vote",
+  "Microsoft and chip stocks were sold during the day",
+  "The 10-year yield eased about 5 basis points"
+ ],
+ "learned": "On Fed day the direction comes after the decision; a down call based on the afternoon's tech selling had little edge.",
+ "tomorrow": "On big-event days, keep confidence low before the event.",
+ "lessons": [
+  "L8"
+ ]
+}

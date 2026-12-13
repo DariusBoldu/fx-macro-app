@@ -1,0 +1,42 @@
+{
+ "date": "2026-11-24",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "Both wrong: London broke out of its quiet range, and New York reversed London's fall.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The Dow fell about 280 points in London, then rallied about 600 in New York and closed higher."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": -28,
+   "what": "The quiet overnight range broke lower in London.",
+   "why": "The sideways call assumed the quiet night would continue. Europe led a leg down and the Dow followed.",
+   "error": "sideways-on-move-day"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "wrong",
+   "movePct": 61,
+   "what": "New York bought back the whole London fall and closed near the day's high.",
+   "why": "The call carried London's selling into New York. But our own drivers pointed up - the 10-year yield, the dollar and oil were all falling - and money leaving chip stocks went into the Dow's value names.",
+   "error": "followed-london"
+  }
+ },
+ "drivers": [
+  "Money left chip stocks for value and retail names, where the Dow's weight sits",
+  "The 10-year yield fell about 5 basis points",
+  "Oil fell below 80 dollars on US-Iran optimism",
+  "The dollar gave back Monday's gains"
+ ],
+ "learned": "Three of the drivers in our own list pointed up while the call went down on London's momentum. New York followed the drivers.",
+ "tomorrow": "When London has moved a lot, look for New York's own reason before calling the same direction.",
+ "lessons": [
+  "L2"
+ ]
+}

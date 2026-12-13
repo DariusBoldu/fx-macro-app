@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-02",
+ "kind": "lookback",
+ "writtenAt": "2026-12-13T12:08:09Z",
+ "summary": "Both right: London ended where it began, and New York rose steadily.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "medium",
+  "what": "The Dow rose about 300 points, led by industrials and energy as money rotated out of tech."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": 7,
+   "what": "London climbed in the morning, then gave most of it back.",
+   "why": "Scored right because London ended near its open, though the 14:00 check rightly noted buyers had the upper hand during the morning.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": 28,
+   "what": "New York rose steadily all session.",
+   "why": "The 14:00 update switched the sideways first look to up when Europe rallied and the 10-year eased, and a benign ADP jobs figure kept it going.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Rotation from tech into industrials and energy, which favours the Dow",
+  "ADP jobs data gave the Fed nothing new",
+  "The 10-year yield eased back from 5%"
+ ],
+ "learned": "The update that followed the rotation into Dow value names paid.",
+ "tomorrow": "Rotation out of tech is a Dow tailwind - weigh it ahead of Europe's direction.",
+ "lessons": [
+  "L3"
+ ]
+}

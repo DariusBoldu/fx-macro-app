@@ -109,10 +109,11 @@
     for (var i = 0; i < views.length; i++) views[i].classList.remove('active');
     $('v-' + v).classList.add('active');
     var tabs = document.querySelectorAll('.tabbtn');
-    for (var k = 0; k < tabs.length; k++) tabs[k].classList.toggle('active', tabs[k].dataset.v === v);
+    for (var k = 0; k < tabs.length; k++) tabs[k].classList.toggle('active', tabs[k].dataset.v === v || (v === 'review' && tabs[k].dataset.v === 'us30'));
     window.scrollTo(0, 0);
     if (v === 'trades') { computeSize(); renderTrades(); }
-    if (IDX[v]) { loadIdxTrack(v); if (DATA) renderIdx(v, DATA); }
+    if (IDX[v]) { loadIdxTrack(v); loadReviews(); if (DATA) renderIdx(v, DATA); }
+    if (v === 'review') { loadReviews(); renderReviews(); }
   }
   document.querySelectorAll('.tabbtn').forEach(function (b) {
     b.addEventListener('click', function () { showView(b.dataset.v); });
@@ -945,19 +946,108 @@
     }
     // 4) Next update + a one-line track record
     var nextUp = U.date === today ? u3Fires(U.date).filter(function (f) { return f.at > now; })[0] : null;
-    var t = idxTrack[k] && idxTrack[k].scores && idxTrack[k].scores.summary, trk = '';
-    if (t) {
-      var part = function (x, lab) { var n = (x.hit || 0) + (x.miss || 0); return n ? lab + ' ' + x.hit + ' of ' + n + ' right' : ''; };
-      trk = [part(t.london || {}, 'London'), part(t.ny || {}, 'New York')].filter(Boolean).join(' · ');
-    }
-    html += '<div class="u3foot">' + (nextUp ? 'Next update ' + bucClock.format(nextUp.at) + ' (' + U3_STAGE[nextUp.k].replace(' update', '') + ')' : '') +
-      (nextUp && trk ? '<br>' : '') + (trk ? 'Track record, last 20 sessions: ' + esc(trk) : '') + '</div>';
+    html += reviewCardHtml();     // 5) the daily reviews: latest verdicts + running score (v44)
+    if (nextUp) html += '<div class="u3foot">Next update ' + bucClock.format(nextUp.at) + ' (' + U3_STAGE[nextUp.k].replace(' update', '') + ')</div>';
     html += '<div class="u3btns one"><button class="btn u3size">Size a ' + ix.label + ' trade</button></div>';
     box.innerHTML = html;
     box.querySelector('.u3size').addEventListener('click', function () { openIdxCalc(k); });
+    var ro = box.querySelector('.rvopen');
+    if (ro) ro.addEventListener('click', function () { showView('review'); });
   }
   setInterval(function () { if (!document.hidden && DATA && IDX[current]) { loadIdxTrack(current); renderIdx(current, DATA); } }, 60000);   // countdowns
   document.addEventListener('visibilitychange', function () { if (!document.hidden && IDX[current]) loadIdxTrack(current); });
+  /* ===== US30 daily reviews (v44, Darius 2026-12-13): after each New York close the
+   * analyst reviews the day's calls against the market (reviews/<date>.json), and the
+   * lessons it keeps (reviews/lessons.json) are read before every new call. The app
+   * reads reviews/index.json, built by scripts/build-reviews.js. Right / wrong is the
+   * Worker's automatic score, never the analyst's own. */
+  var REV = null, revAt = 0;
+  var REV_ERR = { 'followed-london': 'Carried London into New York', 'sideways-on-move-day': 'Called sideways on a moving day',
+    'europe-signal': 'Leaned on Europe\'s direction', 'counter-trend': 'Called against the trend', 'event-risk': 'Guessed before a big event',
+    'missed-news': 'Missed the news', 'late-flip': 'Changed the call too late', 'ignored-check': 'Ignored the midday check',
+    noise: 'Random noise', other: 'Other' };
+  function loadReviews(force) {
+    if (!force && Date.now() - revAt < 5 * 60000) return;
+    revAt = Date.now();
+    fetch('reviews/index.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) {
+        if (!j) return;
+        REV = j;
+        if (current === 'review') renderReviews(); else if (IDX[current] && DATA) renderIdx(current, DATA);
+      })
+      .catch(function () { /* offline: the page says so */ });
+  }
+  function revMark(res) {
+    return res === 'right' ? '<span class="rvres right">✓ Right</span>' : res === 'wrong' ? '<span class="rvres wrong">✗ Wrong</span>' : '<span class="rvres flat">– Flat</span>';
+  }
+  function revDate(d) { return bucDay.format(Date.parse(d + 'T12:00:00Z')); }
+  function reviewCardHtml() {
+    if (!REV || !REV.days || !REV.days.length) return '';
+    var r = REV.days[0], a = (REV.stats && REV.stats.last20) || {}, n = (a.right || 0) + (a.wrong || 0);
+    return '<div class="panel rvcard"><h2>📝 Daily reviews' + (a.rate != null ? ' <span class="sidenote">' + a.rate + '% right · last ' + n + ' calls</span>' : '') + '</h2>' +
+      '<div class="rvline"><b>' + esc(revDate(r.date)) + '</b><span>🇬🇧 ' + revMark(r.sessions.london.result) + '</span><span>🇺🇸 ' + revMark(r.sessions.ny.result) + '</span></div>' +
+      (r.learned ? '<div class="rvlearn">' + esc(r.learned) + '</div>' : '') +
+      '<button class="btn ghost rvopen">Read the reviews and lessons ›</button></div>';
+  }
+  function lessonHtml(l) {
+    return '<div class="rvles"><span class="rvid">' + esc(l.id) + '</span><div><div class="rvrule">' + esc(l.rule) + '</div><div class="rvwhy2">' + esc(l.why) + '</div></div></div>';
+  }
+  function revDayHtml(r, open) {
+    var S = r.sessions || {};
+    var sess = function (k, flag) {
+      var x = S[k];
+      if (!x) return '';
+      return '<div class="rvsess ' + esc(x.result) + '"><div class="rvsh"><span class="rvflag">' + flag + '</span>' + u3Dir(x.call, 'mid') +
+        (x.conviction ? '<span class="u3conf">' + esc(String(x.conviction).toLowerCase()) + '</span>' : '') + revMark(x.result) + '</div>' +
+        (x.what ? '<div class="rvwhat">' + esc(x.what) + '</div>' : '') + (x.why ? '<div class="rvwhy">' + esc(x.why) + '</div>' : '') +
+        (x.error && REV_ERR[x.error] ? '<div class="rverr">Mistake: ' + esc(REV_ERR[x.error]) + '</div>' : '') + '</div>';
+    };
+    var body = '<div class="rvsum">' + esc(r.summary || '') + '</div>' +
+      (r.day && r.day.what ? '<div class="rvday">' + esc(r.day.what) + '</div>' : '') +
+      sess('london', '🇬🇧 London') + sess('ny', '🇺🇸 New York') +
+      ((r.drivers || []).length ? '<div class="rvh">What moved the Dow</div><ul class="rvdrv">' + r.drivers.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') +
+      (r.learned ? '<div class="rvh">What we learned</div><div class="rvtxt">' + esc(r.learned) + '</div>' : '') +
+      (r.tomorrow ? '<div class="rvh">Next time</div><div class="rvtxt">' + esc(r.tomorrow) + '</div>' : '');
+    return '<details class="rvd"' + (open ? ' open' : '') + '><summary><span class="rvdate">' + esc(revDate(r.date)) + '</span>' +
+      '<span class="rvchips">🇬🇧 ' + revMark(S.london && S.london.result) + ' 🇺🇸 ' + revMark(S.ny && S.ny.result) + '</span></summary>' + body + '</details>';
+  }
+  function renderReviews() {
+    var box = $('review');
+    if (!box) return;
+    var html = '<button class="rvback">‹ US30</button>';
+    if (!REV) {
+      box.innerHTML = html + '<div class="notice">Loading the reviews…</div>';
+      box.querySelector('.rvback').addEventListener('click', function () { showView('us30'); });
+      return;
+    }
+    var s = REV.stats || {}, a = s.last20 || {}, D = REV.days || [];
+    var sp = function (k, lab) { var t = s[k] || {}; return '<div><b>' + lab + '</b> ' + (t.right || 0) + ' right · ' + (t.wrong || 0) + ' wrong · ' + (t.flat || 0) + ' flat</div>'; };
+    html += '<div class="panel rvscore"><h2>How the calls are doing</h2>' +
+      '<div class="rvbig">' + (a.rate != null ? a.rate + '%' : '—') + '<span>right in the last ' + ((a.right || 0) + (a.wrong || 0)) + ' decided calls</span></div>' +
+      '<div class="rvsplit">' + sp('london', '🇬🇧 London') + sp('ny', '🇺🇸 New York') + '</div>' +
+      (s.withLessons && s.withLessons.calls
+        ? '<div class="rvtrend">With the lessons (from 14 Dec): <b>' + (s.withLessons.rate != null ? s.withLessons.rate + '%' : '—') + '</b> of ' + ((s.withLessons.right || 0) + (s.withLessons.wrong || 0)) + ' decided · before: ' + (s.beforeLessons ? s.beforeLessons.rate + '%' : '—') + '</div>'
+        : '<div class="rvtrend">The lessons apply from Monday 14 Dec; this line will then compare before and after.</div>') +
+      '<div class="u3hist rvdots">' + (s.recent || []).map(function (x) {
+        var c = x.result === 'right' ? 'hit' : x.result === 'wrong' ? 'miss' : 'flat';
+        return '<i class="' + c + '" title="' + esc(x.date + ' ' + (x.s === 'london' ? 'London' : 'New York') + ': ' + x.result) + '">' + (x.s === 'london' ? 'L' : 'N') + '</i>';
+      }).join('') + '<span>← older · newer →</span></div>' +
+      '<div class="legend">Right or wrong is decided automatically by the market, not by the analyst: a call is right when the session moved at least 10% of a normal day\'s range its way (sideways: stayed within 15%).</div></div>';
+    var L = REV.lessons || [];
+    var act = L.filter(function (l) { return l.status === 'active'; }), wat = L.filter(function (l) { return l.status === 'watch'; });
+    if (act.length || wat.length) html += '<div class="panel"><h2>Lessons guiding every call</h2>' + act.map(lessonHtml).join('') +
+      (wat.length ? '<details class="rvwatch"><summary>Watching ' + wat.length + ' more · they become rules if they happen again</summary>' + wat.map(lessonHtml).join('') + '</details>' : '') + '</div>';
+    if (D.length) html += '<div class="panel"><h2>Latest review</h2>' + revDayHtml(D[0], true) + '</div>';
+    var lb = REV.lookback;
+    if (lb) html += '<details class="panel rvlb"><summary><h2>Look-back · ' + esc(revDate(lb.from)) + ' – ' + esc(revDate(lb.to)) + '</h2></summary>' +
+      '<div class="rvsum">' + esc(lb.headline || '') + '</div>' +
+      (lb.findings || []).map(function (f) { return '<div class="rvfind"><b>' + esc(f.title) + '</b>' + esc(f.text) + '</div>'; }).join('') + '</details>';
+    if (D.length > 1) html += '<div class="panel"><h2>Every day</h2>' + D.slice(1).map(function (r) { return revDayHtml(r, false); }).join('') + '</div>';
+    box.innerHTML = html;
+    box.querySelector('.rvback').addEventListener('click', function () { showView('us30'); });
+  }
+
   // Jump to the size calculator with the last contract used for this index (CFD by default).
   function openIdxCalc(k) {
     showView('trades');
@@ -1945,7 +2035,7 @@
   /* ============================ Version badge ============================ */
   // Bump this together with CACHE in sw.js on every release. Shown in the header
   // so you can confirm the running version; tap it to force-fetch the latest.
-  var APP_VERSION = 'v43';
+  var APP_VERSION = 'v44';
   function initVersion() {
     var el = $('appver'); if (!el) return;
     el.textContent = APP_VERSION + ' ⟳';
