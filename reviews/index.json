@@ -1,0 +1,1016 @@
+{
+ "updatedAt": "2026-12-13T12:23:08.090Z",
+ "stats": {
+  "all": {
+   "right": 12,
+   "wrong": 14,
+   "flat": 6,
+   "calls": 32,
+   "rate": 46
+  },
+  "london": {
+   "right": 6,
+   "wrong": 6,
+   "flat": 4,
+   "calls": 16,
+   "rate": 50
+  },
+  "ny": {
+   "right": 6,
+   "wrong": 8,
+   "flat": 2,
+   "calls": 16,
+   "rate": 43
+  },
+  "last20": {
+   "right": 9,
+   "wrong": 11,
+   "flat": 0,
+   "calls": 20,
+   "rate": 45
+  },
+  "byCall": {
+   "BULLISH": {
+    "right": 2,
+    "wrong": 3,
+    "flat": 4,
+    "calls": 9,
+    "rate": 40
+   },
+   "BEARISH": {
+    "right": 6,
+    "wrong": 6,
+    "flat": 2,
+    "calls": 14,
+    "rate": 50
+   },
+   "RANGE": {
+    "right": 4,
+    "wrong": 5,
+    "flat": 0,
+    "calls": 9,
+    "rate": 44
+   }
+  },
+  "byConviction": {
+   "low": {
+    "right": 4,
+    "wrong": 6,
+    "flat": 2,
+    "calls": 12,
+    "rate": 40
+   },
+   "medium": {
+    "right": 8,
+    "wrong": 8,
+    "flat": 4,
+    "calls": 20,
+    "rate": 50
+   }
+  },
+  "errors": {
+   "counter-trend": 1,
+   "late-flip": 1,
+   "sideways-on-move-day": 5,
+   "followed-london": 3,
+   "ignored-check": 1,
+   "europe-signal": 2,
+   "event-risk": 1
+  },
+  "beforeLessons": {
+   "right": 12,
+   "wrong": 14,
+   "flat": 6,
+   "calls": 32,
+   "rate": 46
+  },
+  "withLessons": {
+   "right": 0,
+   "wrong": 0,
+   "flat": 0,
+   "calls": 0,
+   "rate": null
+  },
+  "recent": [
+   {
+    "date": "2026-11-30",
+    "s": "london",
+    "result": "flat"
+   },
+   {
+    "date": "2026-11-30",
+    "s": "ny",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-01",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-01",
+    "s": "ny",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-02",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-02",
+    "s": "ny",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-03",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-03",
+    "s": "ny",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-04",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-04",
+    "s": "ny",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-07",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-07",
+    "s": "ny",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-08",
+    "s": "london",
+    "result": "flat"
+   },
+   {
+    "date": "2026-12-08",
+    "s": "ny",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-09",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-09",
+    "s": "ny",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-10",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-10",
+    "s": "ny",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-11",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-11",
+    "s": "ny",
+    "result": "flat"
+   }
+  ]
+ },
+ "lessons": [
+  {
+   "id": "L1",
+   "status": "active",
+   "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
+   "why": "New York moved more than a sideways call allows on 12 of 16 days, and sideways New York calls were right only 1 time in 3.",
+   "cases": [
+    "2026-12-03 NY",
+    "2026-12-08 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L2",
+   "status": "active",
+   "rule": "Don't carry a big London move into New York. If London moved a lot, expect New York to reverse it unless data or news at or after 15:30 pushes the same way.",
+   "why": "New York reversed a big London move on 4 of 6 days (24 Nov, 25 Nov, 3 Dec, 4 Dec). It continued only with fresh news (10 Dec: firm inflation and an AI funding scare).",
+   "cases": [
+    "2026-11-24 NY",
+    "2026-11-25 NY",
+    "2026-12-04 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L3",
+   "status": "active",
+   "rule": "Don't base the London call on Europe's direction. Judge the Dow by its own drivers: US yields, its big member stocks, and money moving between tech and value.",
+   "why": "Calls that leaned on Europe were flat or wrong on 30 Nov, 4 Dec, 7 Dec, 8 Dec and 11 Dec; money leaving tech often went into the Dow's value names instead.",
+   "cases": [
+    "2026-11-30 London",
+    "2026-12-04 London",
+    "2026-12-07 London",
+    "2026-12-08 London",
+    "2026-12-11 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L4",
+   "status": "active",
+   "rule": "London: start from sideways. Call a direction only when an overnight story is still moving the Dow itself at 09:20.",
+   "why": "London stayed within a sideways move on 9 of 16 days. Direction calls worked when an overnight story was still running (23 Nov, 25 Nov, 3 Dec, 10 Dec) and failed on a bounce or a faded shock (19 Nov, 7 Dec, 11 Dec).",
+   "cases": [
+    "2026-11-19 London",
+    "2026-12-07 London",
+    "2026-12-11 London",
+    "2026-12-10 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L5",
+   "status": "watch",
+   "rule": "When the 14:00 check says London is going against the call, the New York call needs a new reason, not the same view.",
+   "why": "30 Nov: the check said 'against', New York stayed up and drifted lower.",
+   "cases": [
+    "2026-11-30 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L6",
+   "status": "watch",
+   "rule": "On holiday and half-day sessions, call sideways.",
+   "why": "27 Nov (Black Friday): both up calls ended flat; there was not enough trading to move the Dow.",
+   "cases": [
+    "2026-11-27 London",
+    "2026-11-27 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L7",
+   "status": "watch",
+   "rule": "Weekend shocks can fade before the London open: check at 09:20 that the shock is still moving prices before following it.",
+   "why": "7 Dec: the weekend oil spike faded within hours and the down call missed.",
+   "cases": [
+    "2026-12-07 London"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L8",
+   "status": "watch",
+   "rule": "On Fed or other big-event days, the direction comes after the event: keep confidence low before it and don't lean on the afternoon's moves.",
+   "why": "9 Dec: a down call based on the afternoon's tech selling missed the rise after the Fed decision.",
+   "cases": [
+    "2026-12-09 NY"
+   ],
+   "since": "2026-12-13"
+  },
+  {
+   "id": "L9",
+   "status": "watch",
+   "rule": "Don't flip a call at the last update only because the move looks stretched.",
+   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' and rotation reasoning; the Dow still rose.",
+   "cases": [
+    "2026-11-23 NY"
+   ],
+   "since": "2026-12-13"
+  }
+ ],
+ "lookback": {
+  "kind": "lookback",
+  "from": "2026-11-19",
+  "to": "2026-12-11",
+  "writtenAt": "2026-12-13T12:08:09Z",
+  "headline": "16 days, 32 session calls: 12 right, 14 wrong, 6 flat - 46%, no better than a coin toss yet. Four patterns explain most of the misses.",
+  "findings": [
+   {
+    "title": "New York rarely goes sideways",
+    "text": "New York moved more than a sideways call allows on 12 of 16 days. Our sideways New York calls were right only 1 time in 3 (3 Dec and 8 Dec missed). New York needs a direction."
+   },
+   {
+    "title": "New York often reverses a big London move",
+    "text": "When London moved a lot, New York went the other way on 4 of 6 days. We carried London's move into New York 4 times and were right once - on 10 Dec, when firm inflation and an AI funding scare pushed the same way."
+   },
+   {
+    "title": "Europe is a poor guide for the Dow",
+    "text": "London calls that leaned on Europe's direction were flat or wrong on 30 Nov, 4 Dec, 7 Dec, 8 Dec and 11 Dec. The Dow follows its own drivers: US yields, its big member stocks, and money rotating between tech and value. When tech sold off, money often went into the Dow."
+   },
+   {
+    "title": "London is quiet more often than not",
+    "text": "London stayed within a sideways move on 9 of 16 days. When London did trend, an overnight story was still running at the open (23 Nov, 25 Nov, 3 Dec, 10 Dec). Calling a bounce in a falling week (19 Nov) or following a weekend shock that had already faded (7 Dec) failed."
+   },
+   {
+    "title": "What worked",
+    "text": "Following the trend on big news days: the three biggest falls (19 Nov, 20 Nov, 10 Dec) were all called right in New York. The 15:50 New York update improved the first look 4 times (19 Nov, 1 Dec, 2 Dec, 10 Dec) and made it worse once (23 Nov)."
+   },
+   {
+    "title": "Confidence doesn't mean much yet",
+    "text": "Medium-confidence calls were right 50% of the time and low ones 40%, and there were no high-confidence calls. From now on medium should mean the macro picture and the session's own catalyst agree, and high should be rare."
+   },
+   {
+    "title": "Two updates never published",
+    "text": "The 7 Dec London update failed in a cloud outage and the 10 Dec midday update never ran. An automatic retry is now live, so a failed update is fired again 25 minutes later."
+   }
+  ]
+ },
+ "days": [
+  {
+   "date": "2026-12-11",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's down call missed; New York swung both ways and ended flat.",
+   "day": {
+    "call": "BULLISH",
+    "conviction": "medium",
+    "what": "The Dow ended almost unchanged after a bounce in London and a swing up and back down in New York."
+   },
+   "sessions": {
+    "london": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 11,
+     "what": "The Dow dipped early, then rose through London even as Europe fell.",
+     "why": "The call leaned on Europe opening 1.4% lower and Asia's 3% fall. The AI funding scare hit chip stocks, not the Dow's members.",
+     "error": "europe-signal"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "flat",
+     "movePct": -4,
+     "what": "New York rallied when oil collapsed on Iran de-escalation, then sold back to flat before the weekend.",
+     "why": "The 14:00 update rightly turned up; the 15:50 update turned back down when London's bounce faded. The session ended flat - neither right nor wrong.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Oil collapsed on Iran de-escalation",
+    "The 10-year fell to a two-week low",
+    "Chevron fell 5% on cheap oil",
+    "Weekend risk after a heavy week"
+   ],
+   "learned": "Europe's direction again did not carry the Dow in London.",
+   "tomorrow": "Judge London by the Dow's own drivers, not by Europe's open.",
+   "lessons": [
+    "L3",
+    "L4"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London sideways missed the overnight selling; New York's down call caught a 1,000-point fall.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "medium",
+    "what": "The Dow fell more than 1,600 points over the day, 3.1%, with Caterpillar down 7.8%."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": -36,
+     "what": "The overnight selloff kept going in London.",
+     "why": "The call expected a quiet holding pattern before the 15:30 inflation data, but the selling after the Fed decision was still running.",
+     "error": "sideways-on-move-day"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": -119,
+     "what": "The Dow fell about 1,000 points in New York.",
+     "why": "The 15:50 update flipped the morning's 'relief rally' view to down after firm inflation and the Nscale data-centre funding scare - the right read of fresh news.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Inflation came in firm; a January hike priced at 60-70%",
+    "Nscale paused a 45-billion-dollar data centre - an AI funding scare",
+    "Caterpillar fell 7.8%, the Dow's biggest drag",
+    "Almost 95% of S&P stocks fell"
+   ],
+   "learned": "New York continued London's fall because fresh news pushed the same way - the exception to the reversal pattern.",
+   "tomorrow": "When an overnight selloff is still running at 09:20, don't call London sideways.",
+   "lessons": [
+    "L2",
+    "L4"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London sideways was right; New York's down call missed the post-Fed rise.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "low",
+    "what": "A quiet day until the Fed decision at 21:00; the Dow ended about 200 points higher."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": 6,
+     "what": "London went nowhere ahead of the Fed decision.",
+     "why": "Right: nobody took risk before the 21:00 decision.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 18,
+     "what": "The Dow rose after the Fed hiked 12-0 and published its projections.",
+     "why": "The call leaned on the afternoon's chip and Microsoft selling, but the day was always going to be decided by the Fed at 21:00.",
+     "error": "event-risk"
+    }
+   },
+   "drivers": [
+    "The Fed hiked to 4.00-4.25% with a 12-0 vote",
+    "Microsoft and chip stocks were sold during the day",
+    "The 10-year yield eased about 5 basis points"
+   ],
+   "learned": "On Fed day the direction comes after the decision; a down call based on the afternoon's tech selling had little edge.",
+   "tomorrow": "On big-event days, keep confidence low before the event.",
+   "lessons": [
+    "L8"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's up call stayed flat; New York rallied against the sideways call.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow rose about 250 points, nearly all of it in New York."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "medium",
+     "result": "flat",
+     "movePct": 6,
+     "what": "An early push higher faded back to where London opened.",
+     "why": "The call followed falling oil and a firmer Europe; buyers waited for the Fed instead.",
+     "error": null
+    },
+    "ny": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 24,
+     "what": "A sharp dip after the open was bought back and the Dow rallied into the close.",
+     "why": "The sideways call assumed the Fed blackout would keep New York quiet. New York still moved, helped by an easing 10-year yield.",
+     "error": "sideways-on-move-day"
+    }
+   },
+   "drivers": [
+    "Crude fell for a fifth day, then bounced",
+    "The 10-year eased below 5%",
+    "Caution before Wednesday's Fed decision"
+   ],
+   "learned": "Even on a 'waiting for the Fed' day, New York moved more than a sideways call allows.",
+   "tomorrow": "Give New York a direction even on quiet-looking days.",
+   "lessons": [
+    "L1",
+    "L3"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's down call missed as the weekend shock faded; New York's down call was right.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "medium",
+    "what": "The Dow rose a little in London, then fell about 390 points in New York."
+   },
+   "sessions": {
+    "london": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 14,
+     "what": "The weekend oil spike faded within hours and the Dow rose through London.",
+     "why": "The call leaned on the weekend energy shock and Europe being indicated 0.8% lower. Both faded and European stocks erased their losses. The 09:20 update that might have caught it never published (the cloud outage).",
+     "error": "europe-signal"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -45,
+     "what": "The Dow fell steadily all afternoon.",
+     "why": "The final call read the pre-Fed de-risking correctly: positioning before Wednesday's hike drove the selling.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "The weekend oil spike faded; crude gave back its gain",
+    "De-risking before Wednesday's Fed decision",
+    "European stocks recovered, then closed slightly lower"
+   ],
+   "learned": "Weekend shocks can fade before the London open; check that the shock is still moving prices at 09:20.",
+   "tomorrow": "Re-check any weekend story at 09:20 before following it.",
+   "lessons": [
+    "L3",
+    "L4",
+    "L7"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "Both wrong: London rose against the sideways call, and New York reversed it.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow rose about 300 points in London, then fell about 540 in New York after the jobs report."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 35,
+     "what": "London rose steadily even though tech sold off worldwide on an OpenAI revenue miss.",
+     "why": "The 08:00 call was down and the 09:20 update made it sideways, expecting weak tech and a weaker Europe to weigh. Instead money rotated out of AI into the Dow's value names.",
+     "error": "sideways-on-move-day"
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": -62,
+     "what": "After weak payrolls the Dow faded all session.",
+     "why": "The call carried London's rally into New York, helped by weak jobs and falling yields. But Nvidia fell 7% on a delayed filing and traders squared up before next week's Fed decision.",
+     "error": "followed-london"
+    }
+   },
+   "drivers": [
+    "Payrolls fell by 6,000 against 92,000 expected, and yields fell",
+    "Nvidia fell about 7% after delaying its filing",
+    "The rotation into Walmart and Visa was too narrow to hold the index",
+    "Traders squared up before the Fed decision"
+   ],
+   "learned": "A fourth case of New York reversing London. Falling yields alone did not hold the Dow up when a big stock fell.",
+   "tomorrow": "Before the New York call, check the big Dow names' pre-market moves.",
+   "lessons": [
+    "L2",
+    "L3"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's down call was right; New York reversed it and the sideways call missed.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow fell about 200 points in London, then rose about 440 in New York to close near the day's high."
+   },
+   "sessions": {
+    "london": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -24,
+     "what": "The Dow ground lower through London after a Dow member's guidance miss.",
+     "why": "The 09:20 update switched sideways to down because the overnight selling on the guidance miss was still running - the right call.",
+     "error": null
+    },
+    "ny": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 50,
+     "what": "New York bought back the whole London slide.",
+     "why": "The 15:50 update changed the down first look to sideways because the fall had stalled. Then a strong services survey and Nvidia erasing its drop lifted the Dow.",
+     "error": "sideways-on-move-day"
+    }
+   },
+   "drivers": [
+    "Salesforce's guidance miss weighed on the Dow",
+    "The services survey beat, with price pressures at a five-month low",
+    "Nvidia recovered its early drop",
+    "Jobless claims at the lowest since the 1960s"
+   ],
+   "learned": "The third time New York reversed a London fall. New York needed a direction, not a sideways call.",
+   "tomorrow": "If London fell, ask what could lift New York - data at 15:30 and 17:00, the big Dow names - and pick a side.",
+   "lessons": [
+    "L1",
+    "L2",
+    "L4"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "Both right: London ended where it began, and New York rose steadily.",
+   "day": {
+    "call": "BULLISH",
+    "conviction": "medium",
+    "what": "The Dow rose about 300 points, led by industrials and energy as money rotated out of tech."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": 7,
+     "what": "London climbed in the morning, then gave most of it back.",
+     "why": "Scored right because London ended near its open, though the 14:00 check rightly noted buyers had the upper hand during the morning.",
+     "error": null
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": 28,
+     "what": "New York rose steadily all session.",
+     "why": "The 14:00 update switched the sideways first look to up when Europe rallied and the 10-year eased, and a benign ADP jobs figure kept it going.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Rotation from tech into industrials and energy, which favours the Dow",
+    "ADP jobs data gave the Fed nothing new",
+    "The 10-year yield eased back from 5%"
+   ],
+   "learned": "The update that followed the rotation into Dow value names paid.",
+   "tomorrow": "Rotation out of tech is a Dow tailwind - weigh it ahead of Europe's direction.",
+   "lessons": [
+    "L3"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "A quiet day: both sideways calls were right.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow moved in a narrow band all day and ended almost unchanged."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": -11,
+     "what": "A narrow band all session; the Dow ignored Europe's rally.",
+     "why": "The call saw that the AI bid was reaching tech, not the Dow, and that few wanted risk with the 10-year at 5%.",
+     "error": null
+    },
+    "ny": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": 9,
+     "what": "Two-way chop around the session average.",
+     "why": "The quiet call held: yields were stuck near 5%, and strong job openings and ISM data cut both ways.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "The 10-year yield held around 5%",
+    "Strong job openings and ISM manufacturing data",
+    "A Fed hike next week fully priced"
+   ],
+   "learned": "Sideways worked on a day with no clear driver - but New York is rarely this quiet.",
+   "tomorrow": "Keep sideways for London when nothing is driving the Dow itself.",
+   "lessons": []
+  },
+  {
+   "date": "2026-11-30",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's up call fizzled; New York kept the up view and drifted lower.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow ended slightly lower; the AI rebound lifted tech and Europe, not the Dow."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "medium",
+     "result": "flat",
+     "movePct": 2,
+     "what": "An early push above Friday's high failed and London ended where it began.",
+     "why": "The call leaned on Asia and Europe being higher. The rally lifted tech and Europe, not the Dow's own members.",
+     "error": null
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": -20,
+     "what": "New York drifted lower into the month-end close.",
+     "why": "The 14:00 check had already said London was going against the call, yet the New York call stayed up on month-end buying hopes. The Dow kept lagging tech.",
+     "error": "ignored-check"
+    }
+   },
+   "drivers": [
+    "The AI rebound lifted tech, not the Dow",
+    "Month-end flows",
+    "The 10-year near 4.92% with a Fed hike fully priced"
+   ],
+   "learned": "When the midday check says the morning call is failing, the New York call needs a new reason, not the same hope.",
+   "tomorrow": "Use the 14:00 check: if London failed, look again from scratch for New York.",
+   "lessons": [
+    "L3",
+    "L5"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "Holiday half-day: both up calls ended flat - sideways would have been right.",
+   "day": {
+    "call": "BULLISH",
+    "conviction": "low",
+    "what": "A thin Black Friday half session; the Dow barely moved and markets closed early."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "medium",
+     "result": "flat",
+     "movePct": 1,
+     "what": "The Dow barely moved in London.",
+     "why": "The direction was fine, but there was nothing to move the market: no data, and half the traders away.",
+     "error": null
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "flat",
+     "movePct": 8,
+     "what": "A short session that ended slightly higher.",
+     "why": "Same story: a quiet holiday session with little volume. Sideways would have been right for both sessions.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Black Friday half session; Wall Street closed early at 20:00",
+    "The AI rebound continued in Asia and Europe",
+    "No US data and no Dow earnings"
+   ],
+   "learned": "On a holiday half-day there is not enough trading to move the Dow far.",
+   "tomorrow": "On holiday and half-day sessions, call sideways.",
+   "lessons": [
+    "L6"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London's down call was right; New York reversed it and rallied 900 points.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "medium",
+    "what": "The Dow fell about 500 points in London, dipped further on the inflation data, then rallied about 900 points in New York."
+   },
+   "sessions": {
+    "london": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": -49,
+     "what": "London kept falling as the AI selloff spread around the world.",
+     "why": "The overnight story - Asian chip stocks sold hard - was still running at the open, and London followed it.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 92,
+     "what": "After a hot core inflation figure the Dow touched the day's low, then rallied into the close.",
+     "why": "The call bet the inflation figure would keep the selling going, and noted that the Dow 'keeps ignoring' falling yields. The 10-year fell about 9 basis points and New York followed the yields, with thin pre-holiday trading adding to the squeeze.",
+     "error": "followed-london"
+    }
+   },
+   "drivers": [
+    "Core inflation hit a fresh high, but it was largely expected",
+    "The 10-year yield fell about 9 basis points",
+    "Short-covering before the Thanksgiving holiday",
+    "Oil rose on mine claims in Hormuz"
+   ],
+   "learned": "Second day in a row that New York reversed a big London move. When yields fall hard, don't bet on more selling.",
+   "tomorrow": "After a big London move, expect New York to reverse it unless fresh news pushes the same way.",
+   "lessons": [
+    "L2",
+    "L4"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "Both wrong: London broke out of its quiet range, and New York reversed London's fall.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "medium",
+    "what": "The Dow fell about 280 points in London, then rallied about 600 in New York and closed higher."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": -28,
+     "what": "The quiet overnight range broke lower in London.",
+     "why": "The sideways call assumed the quiet night would continue. Europe led a leg down and the Dow followed.",
+     "error": "sideways-on-move-day"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 61,
+     "what": "New York bought back the whole London fall and closed near the day's high.",
+     "why": "The call carried London's selling into New York. But our own drivers pointed up - the 10-year yield, the dollar and oil were all falling - and money leaving chip stocks went into the Dow's value names.",
+     "error": "followed-london"
+    }
+   },
+   "drivers": [
+    "Money left chip stocks for value and retail names, where the Dow's weight sits",
+    "The 10-year yield fell about 5 basis points",
+    "Oil fell below 80 dollars on US-Iran optimism",
+    "The dollar gave back Monday's gains"
+   ],
+   "learned": "Three of the drivers in our own list pointed up while the call went down on London's momentum. New York followed the drivers.",
+   "tomorrow": "When London has moved a lot, look for New York's own reason before calling the same direction.",
+   "lessons": [
+    "L2"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "London up was right; the New York call was flipped to down late and missed a small gain.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "low",
+    "what": "A strong rebound: the Dow gained about 1,100 points over the day, most of it in London."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": 57,
+     "what": "London rallied hard after the weekend.",
+     "why": "The call read the weekend news correctly: Treasury Secretary Bessent's warning against Fed overtightening pulled buyers back after a brutal week.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 13,
+     "what": "New York edged higher, helped by Nvidia after its board reinstated Jensen Huang.",
+     "why": "The first look was up, which would have been right. The 15:50 update cut it to sideways because the move looked stretched, and a re-run after the Huang news turned it down on the idea that the Dow would fund the tech rebound. The Dow still rose.",
+     "error": "late-flip"
+    }
+   },
+   "drivers": [
+    "Bessent: the Fed risks a policy mistake if it overtightens",
+    "Nvidia's board reinstated Jensen Huang",
+    "Broad dip-buying after the worst week in months",
+    "In the evening the Fed's Williams pushed back: more hikes are likely"
+   ],
+   "learned": "The morning's up view was right; the later flips on 'too stretched' and rotation reasoning were wrong.",
+   "tomorrow": "Don't flip a call at the last update only because the move looks stretched.",
+   "lessons": [
+    "L9"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "A second big down day: London stayed flat, New York's down call was right.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "low",
+    "what": "The Dow fell about 950 points; the Dow and S&P closed in correction and the Nasdaq-100 lost 5.6%."
+   },
+   "sessions": {
+    "london": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "flat",
+     "movePct": -1,
+     "what": "London went nowhere: the Dow swung both ways and ended where it started.",
+     "why": "The down call matched the trend, but London had no new news to push it. The selling waited for New York.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": -99,
+     "what": "New York fell hard all session.",
+     "why": "Following the trend paid: Nvidia fell 14% on a report of an SEC accounting probe and the selling spread to the whole market.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Nvidia fell 14% on a report of an SEC accounting probe",
+    "AMD and Broadcom fell more than 13%",
+    "The Fed's Waller wants a half-point hike in December",
+    "Options expiry on a Friday after a -6% week"
+   ],
+   "learned": "On a strong news-driven trend day, going with the trend in New York was right; London stayed quiet before the news.",
+   "tomorrow": "On trend days, keep following the trend in New York until the news changes.",
+   "lessons": []
+  },
+  {
+   "date": "2026-11-19",
+   "kind": "lookback",
+   "writtenAt": "2026-12-13T12:08:09Z",
+   "summary": "A down day: the London bounce call failed, and New York's down call caught a 1,100-point fall.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "medium",
+    "what": "The Dow fell about 1,100 points, its sixth straight loss, with nine in ten US stocks lower."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": -15,
+     "what": "The Dow drifted lower through London instead of bouncing.",
+     "why": "The call bought a bounce inside a week that was already down almost 4% and below its long-term average. In a falling market the bounce had no buyers.",
+     "error": "counter-trend"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -165,
+     "what": "New York was a rout from the open to the close.",
+     "why": "The 15:50 update read the weak Philly Fed survey, the jump in prices paid and higher yields correctly, and switched the sideways first look to down.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "AI stocks sold hard: Nvidia and AMD fell, and the Anthropic listing did not help tech",
+    "UnitedHealth fell 5.5%, the Dow's biggest drag",
+    "The Philly Fed survey collapsed while prices paid jumped",
+    "The 10-year yield rose back above 5%"
+   ],
+   "learned": "Calling a bounce against a strong down week failed; following the data and the trend in New York was right.",
+   "tomorrow": "Don't call a London bounce inside a strong down trend without a fresh reason.",
+   "lessons": [
+    "L4"
+   ]
+  }
+ ],
+ "push": {
+  "id": "lookback:2026-12-13T12:08:09Z",
+  "at": "2026-12-13T12:08:09Z",
+  "title": "📝 US30 look-back is ready",
+  "body": "32 calls reviewed, 46% right so far. 4 lessons now guide every call."
+ }
+}

@@ -336,7 +336,7 @@ async function testRoutine(url, env) {
   // `text` sends another read-only payload the prompt understands (EGRESS CHECK,
   // which reports what the sandbox can reach). Capped, and admin-gated above.
   const text = (url.searchParams.get('text') || '').slice(0, 2000) || ('TRIGGER TEST ' + new Date().toISOString());
-  if (!/^(TRIGGER TEST|EGRESS CHECK|US INDICES DRY RUN|US30 DRY RUN)\b/.test(text)) return json({ error: 'text must start with TRIGGER TEST, EGRESS CHECK or US30 DRY RUN' }, 400);
+  if (!/^(TRIGGER TEST|EGRESS CHECK|US INDICES DRY RUN|US30 DRY RUN|US30 REVIEW DRY RUN)\b/.test(text)) return json({ error: 'text must start with TRIGGER TEST, EGRESS CHECK, US30 DRY RUN or US30 REVIEW DRY RUN' }, 400);
   const res = await postRoutineFire(env, text);
   return json(res, res.status < 300 ? 200 : 502);
 }
