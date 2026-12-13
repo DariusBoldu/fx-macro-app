@@ -51,7 +51,7 @@ import {
 } from './release-match.js';
 import {
   US30, fetchMarket, publicMarket, tradeDate, isTradingDay, prevTradingDay, sessionTimes, phaseAt,
-  advanceRecord, recordDue, summarizeScores, levelsText, planStatus, openAlert, bucClock, updateFires,
+  advanceRecord, recordDue, summarizeScores, levelsText, planStatus, openAlert, bucClock, updateFires, retryDue,
 } from './indices.js';
 
 const OANDA_BASE = 'https://api-fxpractice.oanda.com/v3';
@@ -466,6 +466,7 @@ async function indexJob(env, now) {
   if (!isTradingDay(td)) return;
   const t = sessionTimes(td);
   await indexFire(env, td, t, now);
+  try { await indexRetry(env, td, t, now); } catch (e) { /* the retry must never stop the tracker */ }
   if (now < t.lonOpen || now > t.nyClose + 15 * 60000) return;
   const rec = (await readRec(env, td)) || { date: td };
   if (!recordDue(rec, now)) return;
@@ -531,10 +532,34 @@ async function indexFire(env, td, t, now) {
   await env.FX_SUBS.put('us30fire:last', JSON.stringify(outcome), { expirationTtl: 14 * 86400 });
 }
 
+/* Retry an update that fired but did not publish (see indices.js retryDue): the
+ * published us30 block's updatedAt must be at or after the fire time. One retry
+ * per update per day; recorded in us30fire:last with retry: true. */
+async function indexRetry(env, td, t, now) {
+  if (env.US30_FIRE !== 'on' || !env.ROUTINE_ID || !env.ROUTINE_FIRE_TOKEN) return;
+  const f = retryDue(td, now);
+  if (!f || !(await env.FX_SUBS.get(f.key + td))) return;          // not fired today: nothing to retry
+  const rk = 'idxretry:' + f.kind + ':' + td;
+  if (await env.FX_SUBS.get(rk)) return;
+  const U = await readUs30(td);
+  const pub = U ? Date.parse(U.updatedAt) : NaN;
+  if (isFinite(pub) && pub >= f.at - 60000) return;                // it landed
+  await env.FX_SUBS.put(rk, '1', { expirationTtl: 3 * 86400 });    // mark BEFORE firing
+  const text = await indexPayload(env, f.kind, td, t, null, `Automatic retry: the ${bucClock(f.at)} Bucharest update did not publish (the first run failed). Do this update now.`);
+  let outcome;
+  try {
+    const res = await postRoutineFire(env, text);
+    outcome = { date: td, kind: f.kind, retry: true, status: res.status, at: new Date().toISOString() };
+  } catch (e) {
+    outcome = { date: td, kind: f.kind, retry: true, error: String((e && e.message) || e), at: new Date().toISOString() };
+  }
+  await env.FX_SUBS.put('us30fire:last', JSON.stringify(outcome), { expirationTtl: 14 * 86400 });
+}
+
 /* The payload for one update: header, session times, then the live BlackBull
  * levels, today's ranges and how the published map has played out so far.
  * Shared by the scheduled fire and the admin re-run. */
-async function indexPayload(env, kind, td, t, note) {
+async function indexPayload(env, kind, td, t, note, extra) {
   const now = Date.now();
   let body;
   try {
@@ -547,6 +572,7 @@ async function indexPayload(env, kind, td, t, note) {
   const at = (ms) => `${new Date(ms).toISOString()} (${bucClock(ms)} Bucharest)`;
   const head = [`US30 ${kind} UPDATE ${td}`, `London open: ${at(t.lonOpen)}; NY cash open: ${at(t.nyOpen)}`];
   if (note) head.push(`Re-run requested by Darius after this news (verify it before using it): ${note}`);
+  if (extra) head.push(extra);
   return head.concat([body]).join('\n');
 }
 

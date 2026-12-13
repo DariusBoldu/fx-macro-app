@@ -131,6 +131,16 @@ export function updateFires(date) {
   ];
 }
 
+/* Safety net (2026-12-07): on that day the 09:20 London update ran but could
+ * not publish (the cloud's command-approval check had an outage), so no update
+ * reached the phones before the open. RETRY_AFTER_MIN after each fire the Worker
+ * checks whether the update landed and, if not, fires it once more - 25 min
+ * leaves time for the retry to publish before the session it serves. */
+export const RETRY_AFTER_MIN = 25;
+export function retryDue(date, now) {
+  return updateFires(date).find((f) => now >= f.at + RETRY_AFTER_MIN * 60000 && now <= f.at + (RETRY_AFTER_MIN + 10) * 60000) || null;
+}
+
 /* --------------------------------- market --------------------------------- */
 const r0 = (v) => (typeof v === 'number' && isFinite(v) ? Math.round(v) : null);
 
