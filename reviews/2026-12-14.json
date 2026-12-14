@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-14",
+ "kind": "daily",
+ "writtenAt": "2026-12-14T21:30:00Z",
+ "summary": "Both up calls missed: the overnight bounce died at the London open and New York sold off all session to close at its lows.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The Dow gave up its overnight gain through London, then fell all afternoon to close about 1% lower and near its lows, with banks and Boeing leading it down."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": -24,
+   "what": "The Dow pushed to the day's high in the first London hour, then slid for the rest of the session and gave back more than it had gained overnight.",
+   "why": "Wrong. The 09:23 update turned a sideways call into up on Japan's business survey, but that bid had already done its work overnight - the high came inside the first London hour. L4 says call a direction only when an overnight story is still moving the Dow at 09:20, and it had stopped. The deeper mistake was buying a bounce against a 3.5% down week with nothing fresh behind it.",
+   "error": "counter-trend"
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": -72,
+   "what": "The Dow fell from the cash open to the close, about 500 points over the session, and finished at its lows ahead of Oracle's results.",
+   "why": "Badly wrong. The 14:00 check had already said London was going against the up call, and the 15:55 update flipped back to up on the same view anyway, borrowing the reversal rule for a London fade far too small to qualify. It named no Dow member, while Boeing's engine-fix failure was public before the open and the banks kept sliding - those two were the day's actual drivers.",
+   "error": "ignored-check"
+  }
+ },
+ "drivers": [
+  "Boeing fell about 5% to a 52-week low after GE said its fix for the 777X engine seal failed testing - the news was out before the open.",
+  "JPMorgan dropped 2.9% and Goldman Sachs 1.8% on bank cyber worries, hitting two of the Dow's heaviest members.",
+  "Money that came back into semiconductors and Oracle never reached the Dow, and tech faded into the close as well.",
+  "Nobody wanted to be long into Oracle's results after the close, so the last hour was sold.",
+  "The ten-year easing to about 4.85% was the only support and it counted for nothing."
+ ],
+ "learned": "A check that says the call is failing is evidence, not noise: flipping back to the view it had just disproved produced the worst miss so far. And the reversal rule only applies after a big London move, not a small fade.",
+ "tomorrow": "When the midday check says against, the New York call needs a new reason and a named Dow member behind it, or it should stay with the morning's direction.",
+ "lessons": [
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L9",
+  "L10"
+ ]
+}
