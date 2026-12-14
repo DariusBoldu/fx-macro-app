@@ -26,9 +26,9 @@ window.FX_DATA =
   },
   "nextBigEvent": "Canada November CPI today at 15:30 - headline seen near 2.6% from 3.1% as petrol fell about 14%, with median and trimmed core both seen firming.",
   "update": {
-   "at": "2026-12-14T07:23:05Z",
-   "title": "US30 London update",
-   "text": "London: Up (low) - a strong Japan survey has kept the Dow bid all night and there is no US data in the London window."
+   "at": "2026-12-14T12:06:00Z",
+   "title": "US30 midday update",
+   "text": "London went against the up call: the overnight bounce failed at the open. New York first look turns down - few will buy ahead of Oracle's AI results after tonight's close."
   },
  },
  "dailyRead": "The weekend put the oil risk premium back on the board and took nothing off the dollar, so the week opens exactly where it ended with one live question in the oil complex. Iran's Revolutionary Guards said on Sunday that five tankers had struck naval mines in the Strait of Hormuz; US Central Command rejects the mine claim and says the lanes remain clear, but the UK Maritime Trade Operations confirmed independently that a projectile struck a tanker leaving the strait off Oman at 02:05 and set it alight. That is enough to stop the slide: WTI is 77.77 dollars and up 0.70% after three days down, Brent is 85.58 and up 0.77%, and the monthly fall that drove Friday's framing narrows to 9.31% from 13.00%. Nothing in the dollar changed. TradingEconomics has the index at 105.533, up 0.03% on the session, 1.92% over four weeks and 7.35% on the year - a seventh consecutive weekly gain and the highest in twenty-one months; EUR/USD at 1.07828 is a twenty-month low, GBP/USD at 1.29125 is near a one-year low, AUD/USD at 0.65146 is down 3.30% over the month and USD/CHF at 0.86337 is up 2.80%. So none of the eight scores move: the dollar stays at plus three on the unanimous 12-0 hike, an end-2027 dot median of 4.625% and January around 80%, the yen stays at plus one and the Aussie at minus two, and that is a judgement about evidence rather than inertia - no central bank spoke and no figure printed between Friday's close and this morning except in Tokyo. What did arrive overnight was Japanese: the Tankan large-manufacturers index came in at 27 against a 26 forecast and 24 before, which removes the last doubt about Friday's quarter point to 1.50% and carried the Nikkei up about 2%; Korean chip names rose with it and Dow futures opened around half a percent higher after the index lost 3.5% last week. Canada's inflation at 15:30 is the only red folder today and the only currency-specific test: headline is seen near 2.6% from 3.1% on that 14% petrol drop, with median at 2.1% and trimmed at 1.9%, both firming, and crude turning back up argues the same way as a firmer core. The cleanest trades are unchanged and sit in the dollar against the Aussie and in the yen crosses against weak currencies; USD/CAD comes down to LOW into the print, XAG/USD goes up to MEDIUM because both its legs now point the same way, and the crude short goes to RANGE because the link that justified it reversed overnight. Then the week narrows fast: US PPI Tuesday at 15:30, UK inflation Wednesday at 09:00, the Bank of England and the ECB seventy-five minutes apart on Thursday and the Bank of Japan Friday at 05:30.",
@@ -227,55 +227,60 @@ window.FX_DATA =
  "geopolitics": "The oil chain reconnected over the weekend, which is the single most important change on this board. Friday's framing rested on de-escalation: Gadi Eisenkot became Prime Minister of Israel on Wednesday 10 December, the Knesset confirming his minority government 58 votes to 50 and ending Benjamin Netanyahu's premiership after he lost his majority in the 27 October election, and the House passed its fourth Iran war powers resolution 213-208 the same day. Eisenkot has pledged major shifts on Iran and is seen as markedly less hawkish than his predecessor; that political change is intact and it is still the structural case for cheaper crude. What happened overnight runs the other way at the shipping level. Iran's Revolutionary Guards said on Sunday that five tankers had struck naval mines and caught fire in the Strait of Hormuz; US Central Command rejects the claim and insists the primary lanes remain clear of mines. Independently of that dispute, the UK Maritime Trade Operations confirmed that a projectile struck a tanker exiting the strait near Oman at 02:05 Bucharest and set it alight - the vessel has not been named and the source of the projectile has not been identified. Price treated the confirmed strike as real and the mine claim as noise: WTI is 77.77 dollars and up 0.70%, halting a three-day slide, and Brent is 85.58 and up 0.77%, so the monthly fall narrows to 9.31% from the 13.00% that drove Friday's analysis. ING's framing is the cap - next year's supply expectations outweigh vessel-attack concerns - which is why USOIL goes to RANGE rather than flipping to a long. The FX transmission is narrow and specific. The Canadian dollar is the direct beneficiary and it arrives on inflation day: the roughly 14% monthly petrol fall behind today's forecast of a 2.6% headline has just stopped, which supports the loonie's position as the strongest of the seven over the month at minus 0.60%, and it is why USD/CAD comes down to LOW and AUD/CAD and CAD/CHF stay in place. The haven leg simply did not fire, and that is the most tradeable observation of the morning: on a confirmed tanker strike USD/CHF rose 0.06%, EUR/CHF rose 0.03% and gold fell 0.47% to 3,707.95 dollars. With the SNB pinned at zero for three years by its own conditional forecast and the Fed priced for January, Middle East headlines are no longer reaching the franc or gold - which keeps USD/CHF a HIGH-conviction long and XAU/USD a short until something closes the strait rather than grazing it. For the Aussie it is a net negative twice over, since the RBA itself named Middle East tensions as a downside growth risk and copper fell another 1.18% on the same tape.",
  "us30": {
   "date": "2026-12-14",
-  "stage": "london-update",
-  "updatedAt": "2026-12-14T07:23:05Z",
-  "bias": "BULLISH",
+  "stage": "midday",
+  "updatedAt": "2026-12-14T12:06:00Z",
+  "bias": "BEARISH",
   "conviction": "low",
-  "headline": "A strong Japan business survey has kept the Dow bid all night, and with no US data today the bounce has room to run.",
+  "headline": "Changed from up: the overnight bounce failed at the London open and nobody wants to be long into tonight's AI earnings test.",
   "sessions": {
    "london": {
     "lean": "BULLISH",
     "conviction": "low",
-    "note": "The overnight bid is still building into the open after Japan's survey beat, and with no US figures in the London window the path of least resistance is slowly higher."
+    "note": "The overnight bid is still building into the open after Japan's survey beat, and with no US figures in the London window the path of least resistance is slowly higher.",
+    "check": {
+     "at": "2026-12-14T12:06:00Z",
+     "status": "against",
+     "note": "The Dow fell straight from the open against the up call, bottomed before midday and has only drifted back; the bounce failed."
+    }
    },
    "ny": {
-    "lean": "BULLISH",
+    "lean": "BEARISH",
     "conviction": "low",
-    "note": "Dip-buying after a 3.5% down week should just carry on with the ten-year steady near 4.90%; a big London rally first would be the main reason to expect a fade instead."
+    "note": "Changed from up: London's bounce failed and few will buy ahead of Oracle's AI results tonight; the fade was too small to expect the usual New York reversal."
    }
   },
   "drivers": [
    {
-    "k": "Asia",
-    "v": "Japan's business survey beat lifted the Nikkei about 2% and the Dow rose with it all night",
-    "s": 1
+    "k": "Momentum",
+    "v": "The bounce off a 3.5% down week failed at the London open and has not been bought back",
+    "s": -1
    },
    {
-    "k": "Momentum",
-    "v": "The Dow fell 3.5% last week, a second losing week, so there is room to bounce",
-    "s": 1
+    "k": "Earnings",
+    "v": "Oracle reports after the close, the next test of whether the AI build-out is financeable",
+    "s": -1
+   },
+   {
+    "k": "Europe",
+    "v": "European stocks are modestly higher but the Dow has ignored them all morning",
+    "s": 0
    },
    {
     "k": "Yields",
-    "v": "The ten-year has steadied near 4.90% rather than pushing higher, so no fresh pressure",
+    "v": "The ten-year is steady near 4.89%, so rates add no fresh pressure today",
     "s": 0
    },
    {
     "k": "Fed",
-    "v": "January is priced near 80% and Musalem speaks at 15:30, with the hawkish chorus intact",
+    "v": "Musalem speaks at 15:30 with January near 80% priced and the hawkish chorus intact",
     "s": -1
-   },
-   {
-    "k": "Data",
-    "v": "No US releases today - Canada's inflation at 15:30 is the only red folder on the board",
-    "s": 0
    }
   ],
   "applied": [
    "L1",
    "L2",
    "L3",
-   "L4"
+   "L5"
   ]
  },
  "macro": {
