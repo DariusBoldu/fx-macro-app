@@ -1,54 +1,60 @@
 {
   "meta": {
     "reportDate": "2026-12-15",
-    "reportLabel": "Thursday's Bank of England hike firmed from a coin-flip to about 80% priced and the dollar made a fresh twenty-one-month high, with UK wages at 09:00 the last thing that can break it.",
+    "reportLabel": "The UK labour report came in softer on every line - unemployment 4.7% against a 4.6% call - and sterling fell on all seven crosses, leaving Wednesday's CPI to carry Thursday's Bank of England vote.",
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Three central-bank decisions land inside sixty hours - the Bank of England Thursday at 14:00, the ECB at 15:15 and the Bank of Japan Friday at 05:30 - and all three are now expected to raise, which is why TradingEconomics has the dollar index at 105.953, a fresh twenty-one-month high and up 0.40% overnight, with EUR/USD at a twenty-month low of 1.07344 and GBP/USD at 1.28456. The new variable is not rates but banks: an AI-driven wave of cyberattacks has pushed the KBW bank and regional bank indices into bear markets, cost the Dow a percent on Monday and is the one channel that could eventually argue against the hawkish path all eight of these banks are standing on.",
     "nextEvent": {
-      "event": "UK labour market report",
-      "ccy": "GBP",
-      "when": "2026-12-15T07:00:00Z",
+      "event": "US November producer prices",
+      "ccy": "USD",
+      "when": "2026-12-15T13:30:00Z",
       "figures": [
         {
-          "label": "Unemployment rate",
-          "forecast": "4.6%",
-          "previous": "4.6%"
+          "label": "PPI m/m",
+          "forecast": "-0.1%",
+          "previous": "0.3%"
         },
         {
-          "label": "Average earnings 3m/y",
-          "forecast": "3.4%",
-          "previous": "3.6%"
-        },
-        {
-          "label": "Claimant count change",
-          "forecast": "25.3K",
-          "previous": "33.2K"
+          "label": "Core PPI m/m",
+          "forecast": "0.2%",
+          "previous": "0.3%"
         }
       ],
-      "why": "The last wage read before Thursday's vote and the one print that can still break it. Earnings are seen slowing to 3.4% from 3.6% while the hike is already around 80% priced, so the risk sits on one side. Tuesday at 09:00.",
-      "priced": "Thursday's hike to 4.25% is about 80% priced on swaps; ForexFactory has the vote at 5-0-4",
+      "why": "The first real test of January Fed pricing since the dot plot, and it lands with the dollar index at a twenty-one-month high and every pair on the board short the other side. Today at 15:30, an hour before the New York cash open.",
+      "priced": "January Fed hike about 77% on Polymarket and near 80% on swaps",
       "scenarios": [
         {
-          "if": "Earnings 3.3% or below",
-          "then": "The 80% pricing unwinds: GBP/USD makes new one-year lows and EUR/GBP turns up into Thursday"
+          "if": "Core PPI 0.3% or above",
+          "then": "January is all but settled: DXY extends, EUR/USD and GBP/USD make new lows, gold gives back its bounce"
         },
         {
-          "if": "Earnings 3.5% or above",
-          "then": "Thursday is all but settled and sterling gains most against the Aussie and the kiwi"
+          "if": "Core PPI 0.1% or below",
+          "then": "The first crack in the dollar bid of this run; AUD/USD and USD/CHF unwind fastest from stretched levels"
         },
         {
-          "if": "In line at 3.4%",
-          "then": "Wednesday's CPI at 09:00 decides the vote and sterling stays a LOW-MED short on the dollar"
+          "if": "In line at 0.2%",
+          "then": "No reprice: Williams at 20:15 and the Bank of England Thursday take over as the board's next inputs"
         }
       ]
     },
-    "nextBigEvent": "UK unemployment and average earnings Tuesday at 09:00 - earnings seen slowing to 3.4% from 3.6%, with Thursday's Bank of England hike now about 80% priced."
+    "nextBigEvent": "US November producer prices today at 15:30 - core forecast at plus 0.2% on the month, the first test of January Fed pricing since the dot plot.",
+    "update": {
+      "at": "2026-12-15T07:09:17Z",
+      "title": "🇬🇧 GBP analysis updated",
+      "text": "Unemployment 4.7% against 4.6% forecast and pay growth 3.3% against 3.4%, employment halved: sterling fell on all seven crosses and Wednesday's CPI now carries Thursday's vote."
+    }
   },
   "dailyRead": [
     "The week's three decisions have stopped being questions about direction and become questions about what comes after, and that is the single change worth trading this morning. Sterling's vote moved first: the Reuters poll now has 34 of 60 economists at 4.25%, swaps price roughly 80%, ForexFactory's vote forecast has shifted from 6-0-3 to 5-0-4, and Goldman Sachs and Deutsche Bank both model a 5-4 split with Breeden, Ramsden, Dhingra and Taylor on the hold side - a week ago this was a coin-flip and weekend previews still called it one. The euro's hike is further gone, at 93% to 95% priced for a 2.75% deposit rate, with MUFG looking through Thursday to a March move and a 3.00% peak while a Bloomberg survey has the majority seeing nothing at all until May 2028; Lagarde's statement and the new staff projections are the whole trade there, not the quarter point. Japan's is nearly spent too, with the policy rate going to 1.50% on Friday at 05:30 and the press conference at 08:30 carrying the information. The dollar has taken all of it: the index is 105.953, up 0.40% overnight to a fresh twenty-one-month high and a seventh straight weekly gain, EUR/USD is 1.07344 at a twenty-month low, GBP/USD 1.28456 and the Aussie lost another 0.93% to 0.64541, the worst of the eight again. What is genuinely new sits outside rates. An AI-driven wave of cyberattacks on the financial system has pushed the KBW bank and regional bank indices into bear markets, more than 20% below their summer highs, after a rare public alert from the National Security Agency; JPMorgan fell 2.9% on Monday, Bank of America and Wells Fargo more than 2%, and the Dow closed 494 points lower at 48,499.55. Asia extended it overnight through the chip complex rather than the banks - the Nikkei lost 1.1%, Taiwan 2.5%, Hong Kong 1.2% after Korea's 4.3% slide on Monday - while the Dow's own contract held a small gain, which is the rotation signature rather than a broad risk-off. The haven channel is still barely answering: gold is 3,697.08 and up 0.91% and silver 42.67 and up 1.76%, both bounces inside monthly falls of 4.14% and 9.10%, and the franc actually lost another 0.55% to the dollar on the night Asian equities fell. Oil has stopped going down without going up, with WTI at 77.95 and Brent at 85.10 near four-month lows: Iran claims five tankers have struck mines since Monday morning and US Central Command denies any were targeted, but with Gulf supply back near pre-war flows and a 2027 surplus in every forecast, confirmed strikes are buying less than a dollar. That leaves the cleanest expressions long dollars against the Aussie and the franc, where nothing is two-way, and a deliberately smaller sterling position into 09:00 - the only print today that can move a central-bank vote, with US producer prices at 15:30 the dollar's own test and Williams at 20:15 the last voice."
   ],
   "today": [
+    {
+      "ccy": "GBP",
+      "moved": true,
+      "headline": "Unemployment rose to 4.7% against a forecast for no change, pay growth slowed to 3.3% and sterling fell on all seven crosses.",
+      "read": "The one print that could move Thursday's vote moved it the dovish way, and the reaction says the market has noticed without yet repricing: GBP/USD slipped to 1.28348 and EUR/GBP rose to 0.83681, but the rise to 4.25% is still roughly 80% priced. Every line was soft - the unemployment rate up to 4.7% rather than holding at 4.6%, total pay at 3.3% against 3.4% expected and down from a revised 3.7%, regular pay 3.4% from 3.6%, the employment change halved to plus 114 thousand and the November claimant count at plus 16.5 thousand against a plus 25.3 thousand forecast. This is precisely the softening Breeden, Ramsden, Dhingra and Taylor said would take them back to a hold, which means Wednesday's CPI at 09:00, forecast at 3.7% from 3.6%, now decides the vote by itself: at or above forecast and Thursday is settled, below and an 80%-priced hike has to come out of the price in a day. GBP/JPY is 207.582, GBP/AUD 1.98643, GBP/CAD 1.84909 and GBP/CHF 1.11295. Sterling stays the short leg against the dollar, and the crosses that were long sterling now deserve less size rather than more."
+    },
     {
       "ccy": "USD",
       "moved": true,
@@ -60,12 +66,6 @@
       "moved": true,
       "headline": "Worst of the eight again: AUD/USD lost another 0.93% to 0.64541 as Asian equities fell through the chip complex.",
       "read": "Nothing about this is new information, which is the problem - the Aussie now falls on days with no Australian news at all. The Board held unanimously on 8 December at 4.85%, named its own peak, and cannot cut with headline inflation at 4.9% and core at 3.8%, so the currency carries a stated ceiling with a deteriorating labour market underneath it: employment was minus 43,531 in October and the unemployment rate has risen for three months to 4.9%. Copper at 5.2506 dollars a pound is up 0.37% today but still down 12.54% over the month, and the overnight selling in Korean and Taiwanese chip names is the industrial-demand read getting worse rather than better. AUD/JPY is 104.424, AUD/NZD 1.20596, AUD/CAD 0.93111 and AUD/CHF 0.56015, all lower again. Thursday's labour force report at 02:30 is the only thing in the week that can change it, with employment forecast at plus 23.0 thousand."
-    },
-    {
-      "ccy": "GBP",
-      "moved": true,
-      "headline": "Sterling fell 0.52% to 1.28456 even as Thursday's hike firmed from a coin-flip to roughly 80% priced.",
-      "read": "That divergence is the day's most tradeable detail: the vote got more likely and the currency got weaker, which says the market is treating 4.25% as the end of the cycle rather than the start of a path. The Reuters poll now has 34 of 60 economists at 4.25%, ForexFactory's vote forecast has moved from 6-0-3 to 5-0-4, and Goldman Sachs and Deutsche Bank both model 5-4 with Breeden, Ramsden, Dhingra and Taylor holding; TD Securities expects 6-3 and says Bank Rate is then held through 2027. Unemployment and average earnings at 09:00 are the last input before the vote, with earnings seen slowing to 3.4% from 3.6% - a downside surprise there is the stated route by which the swing voters go back to a hold. EUR/GBP is 0.83560, GBP/JPY 207.847, GBP/AUD 1.99044 and GBP/CHF 1.11498. The dollar short stays, with less size into 09:00."
     },
     {
       "ccy": "CHF",
@@ -106,8 +106,8 @@
     },
     {
       "icon": "🇬🇧",
-      "t": "Thursday's Bank of England hike has firmed from a coin-flip to roughly 80% priced",
-      "s": "The Reuters poll has 34 of 60 economists at 4.25%, ForexFactory's vote forecast moved from 6-0-3 to 5-0-4, and Goldman Sachs and Deutsche Bank both model 5-4 with Breeden, Ramsden, Dhingra and Taylor holding. Average earnings at 09:00, seen at 3.4% from 3.6%, is the last input."
+      "t": "Every line of the UK labour report came in softer and sterling fell against all seven of its crosses",
+      "s": "Unemployment rose to 4.7% against a forecast for no change at 4.6%, the average earnings index slowed to 3.3% against 3.4% expected, regular pay to 3.4% from 3.6% and the employment change halved to plus 114 thousand. Thursday's hike is still roughly 80% priced, so Wednesday's CPI at 09:00 now carries the vote alone."
     },
     {
       "icon": "💵",
@@ -148,8 +148,8 @@
     },
     "GBP": {
       "next": "hike",
-      "when": "Thursday December 17 at 14:00, to 4.25%; about 80% priced on swaps with the ForexFactory vote forecast now 5-0-4",
-      "note": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75%, an 8-1 vote in which Catherine Mann wanted 50 basis points. The call has firmed through the week rather than loosened: the Reuters poll now has 34 of 60 economists at 4.25%, swaps price roughly 80% with one read at 75%, and ForexFactory's vote forecast has moved from 6-0-3 to 5-0-4. Goldman Sachs and Deutsche Bank both model a 5-4 split with Deputy Governors Breeden and Ramsden plus Dhingra and Taylor on the hold side; TD Securities expects 6-3 and calls it the last move, with Bank Rate then held through 2027. Two prints remain: unemployment and average earnings today at 09:00, with earnings seen slowing to 3.4% from 3.6%, and November CPI on Wednesday at 09:00, forecast at 3.7% from 3.6%. A sharp downside surprise in the labour data is the stated route by which the swing voters go back to holding. Mann speaks Thursday at 21:00."
+      "when": "Thursday December 17 at 14:00, to 4.25%; still about 80% priced on swaps, but this morning's labour report widened the two-way risk",
+      "note": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75%, an 8-1 vote in which Catherine Mann wanted 50 basis points. The call had firmed all week - the Reuters poll at 34 of 60 economists for 4.25%, swaps near 80%, the ForexFactory vote forecast moved from 6-0-3 to 5-0-4 - and this morning's labour report is the first thing to push the other way. The unemployment rate rose to 4.7% against a forecast for no change, the average earnings index slowed to 3.3% against 3.4% expected and a revised 3.7% previous, regular pay excluding bonuses to 3.4% from 3.6%, the employment change halved to plus 114 thousand, and TE has the November claimant count at plus 16.5 thousand against a plus 25.3 thousand forecast. Goldman Sachs and Deutsche Bank both model a 5-4 split with Deputy Governors Breeden and Ramsden plus Dhingra and Taylor on the hold side, and cooling labour demand is the reason those four gave; TD Securities expects 6-3 and calls it the last move, with Bank Rate held through 2027. One print is left: November CPI on Wednesday at 09:00, forecast at 3.7% from 3.6% with core at 2.9%. It now carries the vote on its own - the Bank's own November forecast has inflation rising toward 5% by the middle of next year, which is the case for moving regardless of the jobs numbers. Mann speaks Thursday at 21:00."
     },
     "JPY": {
       "next": "hike",
@@ -195,14 +195,6 @@
       "forward": "🦅 Tightening, and now entirely a press-conference trade. Kyodo has reported the Bank told the government it plans the quarter point at the 18 December meeting, all 70 economists in the Reuters survey of 1-9 December expect it and that poll sees two further moves to 2% during next year, so the 05:30 decision carries no information and the 08:30 press conference carries all of it: whether Ueda names the next move. The evidence that a priced hike is not enough keeps accumulating - the yen failed to gain on Monday's Tankan beat and failed again overnight while the Nikkei lost 1.1% and Asian chip names were sold - so the honest read is that the yen strengthens from here only against the weak currencies, not against the dollar. A Mizuho strategist frames the two-sided risk the same way: further US hikes support yen selling while intervention fear caps the upside, and the level that brings the Ministry of Finance back is 170 rather than the 163 area. Invalidated upward if Ueda names the path to 2% or the board lifts its inflation forecasts, which would make the yen crosses the cleanest shorts on the board; downward if Friday is framed as one-and-done."
     },
     {
-      "ccy": "GBP",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Stays at zero but moves above the euro: the hike firmed to roughly 80% priced while sterling fell 0.52%",
-      "drivers": "TradingEconomics carries Bank Rate at 4.00% after the November rise from 3.75% on an 8-1 vote, October headline CPI at 3.6% y/y from 3.5% with core at 2.8% and headline plus 0.5% on the month, GDP 0.7% on the quarter and 1.9% annual, unemployment 4.6% from 4.7% with 1,680 thousand unemployed, employment change plus 156 thousand, wage growth 3.6% from 3.8% and producer prices 5.1%. GBP/USD is 1.28456 from 1.29125, down 0.52% overnight and roughly 2.5% over the month, near a one-year low. EUR/GBP is 0.83560, GBP/JPY 207.847, GBP/AUD 1.99044, GBP/NZD 2.40033, GBP/CAD 1.85333 and GBP/CHF 1.11498.",
-      "forward": "🦅 Tightening, changed from balanced yesterday, and the specific fact is the pricing rather than any new data: swaps now put Thursday's rise to 4.25% at roughly 80% with one read at 75%, the Reuters poll has 34 of 60 economists there, and ForexFactory's vote forecast has moved from 6-0-3 to 5-0-4. Goldman Sachs and Deutsche Bank both model a 5-4 split with Deputy Governors Breeden and Ramsden plus Dhingra and Taylor on the hold side, while TD Securities expects 6-3 and calls it the final move with Bank Rate held through 2027. The reason the score stays at zero rather than rising is that sterling fell 0.52% as the hike became more likely, which is the market pricing a terminal rate rather than a path. Unemployment and average earnings at 09:00 are the last input, earnings seen slowing to 3.4% from 3.6%, and a sharp downside surprise there is the stated route by which the swing voters return to a hold; November CPI follows Wednesday at 09:00 at a forecast 3.7%. Invalidated upward by a hike delivered with hawkish guidance rather than a reluctant 5-4; downward by soft wages today followed by a hold, the combination that takes sterling to new lows."
-    },
-    {
       "ccy": "EUR",
       "score": 0,
       "verdict": "MIXED",
@@ -217,6 +209,14 @@
       "tag": "Stays at zero: the only published track pointing higher, and the energy premise behind it keeps weakening",
       "drivers": "TradingEconomics carries the official cash rate at 3.00% after the unanimous quarter point from 2.75% on 9 December, third-quarter headline CPI at 3.7% y/y from 4.1% with core at 3.2%, GDP 0.2% on the quarter and 2.6% annual, unemployment 5.7% from 5.6% with 174 thousand unemployed, employment change minus 0.1%, wage growth 2.0% and producer prices 3.7%. NZD/USD is 0.53514 from 0.53762, down 0.46% overnight and about 2.5% over the month. AUD/NZD is 1.20596 from 1.21174, EUR/NZD 2.00574, GBP/NZD 2.40033, NZD/JPY 86.584, NZD/CAD 0.77210 and NZD/CHF 0.46453.",
       "forward": "⚖️ Balanced with a tightening tilt the market keeps refusing to pay for, and the case behind the tilt is eroding. The 9 December Statement raised the OCR to 3.00%, projected the track rising gradually to around 3.5% and justified it explicitly by the risk that higher energy costs drive more persistent inflation - but Brent has fallen more than 20% since the end of October and sits near four-month lows even with Iran claiming five mine strikes in the strait since Monday, so the premise is getting weaker rather than stronger. Against it, third-quarter inflation has already fallen to 3.7% from 4.1%, unemployment is 5.7% and rising, wage growth is 2.0% and the Statement itself named the weak currency as an inflation pressure rather than a policy success. Third-quarter GDP on Wednesday at 23:45, forecast at 0.5% on the quarter from 0.2%, decides whether February stays live. Invalidated upward by a GDP beat with firmer energy, which keeps AUD/NZD a clean short; downward by a GDP miss, which puts the kiwi back alongside the Aussie and takes that short off."
+    },
+    {
+      "ccy": "GBP",
+      "score": -1,
+      "verdict": "MIXED",
+      "tag": "The labour report came in softer on every line and sterling fell against all seven of its crosses",
+      "drivers": "TradingEconomics now carries the October unemployment rate at 4.7% from 4.6% against a forecast for no change, total pay growth at 3.3% from 3.7% against 3.4% expected, regular pay excluding bonuses at 3.4% from 3.6% and the employment change at plus 114 thousand from plus 156 thousand, with the November claimant count at plus 16.5 thousand against a plus 25.3 thousand forecast. Bank Rate is 4.00% after the November rise from 3.75% on an 8-1 vote, October headline CPI is 3.6% y/y with core at 2.8%, GDP 0.7% on the quarter and 1.9% annual. GBP/USD is 1.28348 from 1.28456, still near a one-year low; EUR/GBP rose to 0.83681 from 0.83560, GBP/JPY fell to 207.582, GBP/AUD to 1.98643, GBP/NZD to 2.39600, GBP/CAD to 1.84909 and GBP/CHF to 1.11295 - sterling lost ground on every one.",
+      "forward": "⚖️ Balanced, cut from tightening on this print: the labour data was the one input that could still break Thursday and it broke the hawkish way round, with unemployment rising instead of holding, total pay slowing more than expected and the employment change halved. That is the specific softening Deputy Governors Breeden and Ramsden plus Dhingra and Taylor named as their route back to a hold, and it arrives with the rise to 4.25% still roughly 80% priced and the Reuters poll still at 34 of 60 - so the event is now carrying more two-way risk than it was an hour ago, not less. The score goes to minus one because sterling fell against all seven of its crosses on the release rather than only against the dollar. Wednesday's November CPI at 09:00, forecast at 3.7% from 3.6%, is the last input and now decides the vote on its own. Invalidated upward by a CPI at or above forecast followed by a hike with hawkish guidance; downward by a soft CPI and a hold, the combination that takes sterling to new lows."
     },
     {
       "ccy": "CAD",
@@ -254,9 +254,9 @@
     {
       "sym": "GBP/USD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "Cut from MEDIUM: the thesis is unchanged at 1.28456 near a one-year low, but Thursday's hike firmed to roughly 80% priced with a 5-0-4 vote forecast, so the event is genuinely two-way and the size should be smaller into 09:00.",
-      "risk": "Average earnings at 09:00 above 3.5% followed by a hawkish 5-4 on Thursday; a hike delivered with guidance rather than reluctance would squeeze this hard from a one-year low."
+      "conv": "MEDIUM",
+      "why": "Back to MEDIUM from LOW-MED at 1.28348 near a one-year low: the labour report came in softer on every line, which removes most of the hawkish-guidance squeeze that made Thursday two-way and leaves the dollar the stronger leg into producer prices at 15:30.",
+      "risk": "November CPI Wednesday at 09:00 at or above the 3.7% forecast followed by a hike with hawkish guidance; that sequence settles the vote and squeezes a crowded short off a one-year low."
     },
     {
       "sym": "USD/JPY",
@@ -318,8 +318,8 @@
       "sym": "EUR/GBP",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "0.83560 with two decisions seventy-five minutes apart on Thursday, the Bank of England at 14:00 at roughly 80% priced and the ECB at 15:15 at 95%: the spread between two terminal rates is not a 4H trade before both are known.",
-      "risk": "Soft UK wages at 09:00 today followed by a hold Thursday would turn this into a fast long; a hawkish 5-4 plus a dovish Lagarde does the opposite just as quickly."
+      "why": "0.83681 from 0.83560, with sterling the weaker leg after a soft labour report but the euro facing its own decision seventy-five minutes after the Bank of England on Thursday: the spread between two terminal rates is still not a 4H trade before both are known.",
+      "risk": "The first half of the long case has landed and the second has not - a hold on Thursday turns this into a fast long, while a hawkish 5-4 against a dovish Lagarde reverses it just as quickly."
     },
     {
       "sym": "EUR/CAD",
@@ -338,37 +338,37 @@
     {
       "sym": "GBP/JPY",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "207.847 from 208.612, with both central banks raising inside eighteen hours: the yen's move is Friday's press conference and sterling's is a reluctant 5-4 that the market is already treating as terminal.",
-      "risk": "A hawkish Bank of England guidance surprise at 14:00 Thursday against a one-and-done Bank of Japan at 08:30 Friday - the two legs are only eighteen hours apart."
+      "conv": "MEDIUM",
+      "why": "Raised from LOW-MED at 207.582: both banks are still expected to raise inside eighteen hours, but sterling's case got weaker this morning on rising unemployment and slower pay while Japan's quarter point to 1.50% is reported and fully expected.",
+      "risk": "A hawkish Bank of England guidance surprise at 14:00 Thursday against a one-and-done Bank of Japan at 08:30 Friday; the yen also did not gain on a night Asian equities fell more than a percent."
     },
     {
       "sym": "GBP/AUD",
       "bias": "LONG",
-      "conv": "MEDIUM",
-      "why": "1.99044 and up about 1.7% over the month: sterling at zero with a hike roughly 80% priced against the weakest currency of the eight, and the cross kept rising even as GBP/USD fell 0.52%.",
-      "risk": "A soft UK wage print at 09:00 today followed by a strong Australian jobs report Thursday at 02:30 - the only sequence that unwinds both legs together."
+      "conv": "LOW-MED",
+      "why": "Cut from MEDIUM at 1.98643 from 1.99044: the named risk has half landed, with UK unemployment rising and pay growth slowing, so the sterling leg is no longer the clean one even against the weakest currency of the eight.",
+      "risk": "A strong Australian labour force report Thursday at 02:30, with employment forecast at plus 23.0 thousand, would unwind the second leg while Thursday's vote is still two-way."
     },
     {
       "sym": "GBP/NZD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "2.40033 with both at zero and three events between them: UK earnings at 09:00 today, UK CPI Wednesday, New Zealand GDP Wednesday at 23:45 and the Bank of England Thursday at 14:00.",
-      "risk": "Too many binary inputs inside sixty hours for a 4H position; wait for the Bank of England vote and the GDP print before taking a side."
+      "why": "2.39600 from 2.40033 with one binary gone and three left: UK CPI Wednesday at 09:00, New Zealand GDP Wednesday at 23:45 and the Bank of England Thursday at 14:00, and this morning's soft labour data pushed the cross the wrong way for the long side.",
+      "risk": "Still too many binary inputs inside sixty hours for a 4H position; wait for UK CPI and the New Zealand GDP print before taking a side."
     },
     {
       "sym": "GBP/CAD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "1.85333, down from 1.85742 even though the loonie is the weaker of the two: sterling at zero with a hike coming against a Bank of Canada that is finished and a currency whose energy support is thinning.",
-      "risk": "The cross fell overnight against its own fundamentals, which is the warning - soft UK wages at 09:00 would extend that, and Macklem at 21:20 could firm the other leg."
+      "why": "Flipped out of LONG at 1.84909 from 1.85333: the cross has now fallen two sessions running against its own fundamentals and the soft UK labour report is the fact that explains it, so the sterling leg of the thesis has broken even though the Bank of Canada is finished.",
+      "risk": "Macklem at 21:20 calling November's inflation miss petrol-driven would firm the loonie leg too; a UK CPI at or above forecast Wednesday is what rebuilds the long case."
     },
     {
       "sym": "GBP/CHF",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "1.11498, flat overnight and up about 0.7% over the month: a Bank of England raising to 4.25% against an SNB pinned at zero through 2028 is the widest policy gap available in sterling.",
-      "risk": "Soft UK wages at 09:00 today followed by a hold on Thursday; the franc leg offers nothing either way while the haven channel stays closed."
+      "conv": "LOW",
+      "why": "Cut from LOW-MED at 1.11295 from 1.11498: a Bank of England still expected at 4.25% against an SNB pinned at zero through 2028 is the widest policy gap available in sterling, but the gap narrowed this morning and the cross fell on the print.",
+      "risk": "A soft UK CPI on Wednesday followed by a hold on Thursday removes the only leg that works here, since the franc offers nothing either way while the haven channel stays closed."
     },
     {
       "sym": "AUD/JPY",
@@ -660,29 +660,29 @@
         ]
       },
       "unemployment": {
-        "value": "4.6%",
-        "trend": "falling",
-        "note": "September rate, from 4.7%; 1,680k unemployed. Next print Tuesday at 09:00, seen unchanged",
+        "value": "4.7%",
+        "trend": "rising",
+        "note": "October rate on TE, up from 4.6% against a forecast for no change; first rise in six readings",
         "hist": [
-          5.2,
           4.9,
           4.9,
           4.9,
           4.7,
-          4.6
+          4.6,
+          4.7
         ]
       },
       "jobs": {
-        "value": "+156k",
-        "trend": "rising",
-        "note": "Q3 employment change, from +102k; wage growth 3.6%. The labour report lands today at 09:00",
+        "value": "+114k",
+        "trend": "falling",
+        "note": "October employment change, from +156k; total pay growth 3.3% from 3.7%, regular pay 3.4%",
         "hist": [
-          99,
           147,
           83,
           67,
           102,
-          156
+          156,
+          114
         ]
       },
       "rates": {
@@ -1049,7 +1049,23 @@
       "event": "UK: unemployment rate and average earnings",
       "impact": "high",
       "when": "2026-12-15T07:00:00Z",
-      "note": "09:00 Bucharest and the day's one genuine event. Unemployment forecast unchanged at 4.6%, the average earnings index seen slowing to 3.4% from 3.6%, claimant count at plus 25.3 thousand from plus 33.2 thousand. Thursday's hike is now roughly 80% priced with a 5-0-4 vote forecast, so a soft wage print is the stated route by which Breeden, Ramsden, Dhingra and Taylor take the committee back to a hold."
+      "note": "09:00 Bucharest and it came in softer on every line. The unemployment rate rose to 4.7% against a forecast for no change at 4.6%, the average earnings index slowed to 3.3% against 3.4% expected, regular pay excluding bonuses to 3.4% from 3.6%, and the employment change halved to plus 114 thousand from plus 156 thousand; TradingEconomics carries the November claimant count at plus 16.5 thousand against a forecast of plus 25.3 thousand. This is the labour-market softening Breeden, Ramsden, Dhingra and Taylor said they were waiting for, so Wednesday's CPI at 09:00 now carries Thursday's vote on its own.",
+      "result": [
+        {
+          "title": "Unemployment Rate",
+          "actual": "4.7%",
+          "forecast": "4.6%",
+          "previous": "4.6%",
+          "cmp": "▲ above"
+        },
+        {
+          "title": "Average Earnings Index 3m/y",
+          "actual": "3.3%",
+          "forecast": "3.4%",
+          "previous": "3.6%",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-12-15",
@@ -1268,5 +1284,5 @@
       "L10"
     ]
   },
-  "updatedAt": "2026-12-15T06:19:41.046Z"
+  "updatedAt": "2026-12-15T07:09:39.984Z"
 }
