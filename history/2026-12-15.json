@@ -40,9 +40,9 @@
     },
     "nextBigEvent": "UK November CPI Wednesday at 09:00 - forecast 3.7% from 3.6% - now carries Thursday's Bank of England vote on its own after a soft labour report.",
     "update": {
-      "at": "2026-12-15T14:02:00Z",
-      "title": "US30 NY update",
-      "text": "New York: Down (medium) - core producer prices came in at double the forecast, the Fed path stays hawkish and the banks and industrials are still under pressure."
+      "at": "2026-12-15T17:08:00Z",
+      "title": "US30 NY midday check",
+      "text": "New York is going as called: the Dow has fallen all session and sits at its lows. Nothing has turned it, so expect rallies to keep failing into the close."
     }
   },
   "dailyRead": [
@@ -1248,8 +1248,8 @@
   "geopolitics": "The oil channel has gone quiet in a way that is itself the information. Iran's Revolutionary Guards say five tankers have struck mines in the Strait of Hormuz since Monday morning without naming the vessels; US Central Command disputes the account and says no ships were targeted, while UKMTO independently confirmed one tanker struck by an unknown projectile northeast of Limah, Oman, with a fire aboard and no casualties. Against that, WTI is 77.95 dollars and up 0.55%, Brent 85.10 and up 0.38%, both near four-month lows and with Brent more than 20% below where it traded at the end of October - Gulf supply has recovered to near pre-war flows and every forecast for 2027 carries a surplus, so a confirmed strike on a vessel is now worth less than a dollar a barrel. ANZ has warned that continued attacks could still trigger spikes, and that is the correct framing: the market is pricing the difference between harassment and interruption, and only interruption pays. The FX transmission runs three ways and all three currently point the same direction. For the Canadian dollar, crude near four-month lows removes the offset Macklem would need tonight at 21:20 to argue that November's collapse in inflation was petrol-driven and temporary, which keeps CAD at minus one. For the New Zealand dollar it is worse, because the RBNZ built its 9 December rise and its track to around 3.5% explicitly on the risk that higher energy costs turn persistent - a premise that is weakening by the week. For the Aussie, the Board named Middle East tensions as a downside growth risk rather than an inflation one, and the overnight selling in Korean and Taiwanese chip names is that risk arriving through demand instead of supply. Dutch TTF gas at 70.66 euros, down 16.62% over the month though still 164% above a year ago, is the one unambiguous positive, and it lands on the DAX rather than on any currency. The haven side stays shut: the franc lost 0.55% to the dollar overnight while Asian equities fell more than a percent, and gold's 0.91% bounce sits inside a 4.14% monthly fall with the US ten-year back up at 4.87%. The risk that would actually reprice the board is no longer in the strait at all - it is the AI-driven cyberattack wave that has pushed the global banking sector into a bear market, because that is the one event that forces a hawkish Fed to answer something other than inflation.",
   "us30": {
     "date": "2026-12-15",
-    "stage": "ny",
-    "updatedAt": "2026-12-15T14:02:00Z",
+    "stage": "ny-midday",
+    "updatedAt": "2026-12-15T17:08:00Z",
     "bias": "BEARISH",
     "conviction": "medium",
     "headline": "Core producer prices came in at double the forecast, so the hawkish Fed path is intact and rallies are likely to be sold.",
@@ -1267,18 +1267,23 @@
       "ny": {
         "lean": "BEARISH",
         "conviction": "medium",
-        "note": "Core producer prices at double the forecast keep the Fed hawkish, with banks and industrials still pressured; expect rallies to be sold. Bowman at 17:00 is the upside risk."
+        "note": "Core producer prices at double the forecast keep the Fed hawkish, with banks and industrials still pressured; expect rallies to be sold. Bowman at 17:00 is the upside risk.",
+        "check": {
+          "at": "2026-12-15T17:08:00Z",
+          "status": "as-expected",
+          "note": "The Dow has fallen all session and sits at its lows, in line with the call; a late bounce is possible but sellers still hold it."
+        }
       }
     },
     "drivers": [
       {
         "k": "Data",
-        "v": "Core producer prices rose at double the forecast and the Dow gave back its morning gain",
+        "v": "Core producer prices at double the forecast keep the hawkish Fed path intact",
         "s": -1
       },
       {
         "k": "Yields",
-        "v": "The ten-year pushed up again after the print and the dollar hit a 21-month high",
+        "v": "The ten-year holds near 4.86% and the Fed has signalled more rises next year",
         "s": -1
       },
       {
@@ -1287,14 +1292,14 @@
         "s": -1
       },
       {
-        "k": "Industrials",
-        "v": "Capital goods cut to negative in Europe, a read-across to Caterpillar and Honeywell",
+        "k": "Tech",
+        "v": "New export curbs on Asia knocked chip shares back and killed the morning AI bid",
         "s": -1
       },
       {
-        "k": "Microsoft",
-        "v": "Microsoft is higher with the chip and AI bounce, the main lift for the Dow",
-        "s": 1
+        "k": "Momentum",
+        "v": "Selling has run one way all afternoon, which leaves room for a late short-covering lift",
+        "s": 0
       }
     ],
     "applied": [
@@ -1306,5 +1311,5 @@
       "L10"
     ]
   },
-  "updatedAt": "2026-12-15T13:54:36.788Z"
+  "updatedAt": "2026-12-15T17:02:31.570Z"
 }
