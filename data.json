@@ -40,9 +40,9 @@
     },
     "nextBigEvent": "US November producer prices today at 15:30 - core forecast at plus 0.2% on the month, the first test of January Fed pricing since the dot plot.",
     "update": {
-      "at": "2026-12-15T07:25:45Z",
-      "title": "US30 London update",
-      "text": "London: Up (low) - Oracle's cloud beat is still lifting the Dow into the open. New York stays down: Bowman testifies on bank cyber threats at 17:00 and producer prices at 15:30 decide it."
+      "at": "2026-12-15T12:14:00Z",
+      "title": "US30 midday update",
+      "text": "London is going against the up call - the Oracle bid topped at the open. New York stays down (low): yields are rising, but Bowman offers banks capital relief and producer prices at 15:30 decide it."
     }
   },
   "dailyRead": [
@@ -1232,47 +1232,52 @@
   "geopolitics": "The oil channel has gone quiet in a way that is itself the information. Iran's Revolutionary Guards say five tankers have struck mines in the Strait of Hormuz since Monday morning without naming the vessels; US Central Command disputes the account and says no ships were targeted, while UKMTO independently confirmed one tanker struck by an unknown projectile northeast of Limah, Oman, with a fire aboard and no casualties. Against that, WTI is 77.95 dollars and up 0.55%, Brent 85.10 and up 0.38%, both near four-month lows and with Brent more than 20% below where it traded at the end of October - Gulf supply has recovered to near pre-war flows and every forecast for 2027 carries a surplus, so a confirmed strike on a vessel is now worth less than a dollar a barrel. ANZ has warned that continued attacks could still trigger spikes, and that is the correct framing: the market is pricing the difference between harassment and interruption, and only interruption pays. The FX transmission runs three ways and all three currently point the same direction. For the Canadian dollar, crude near four-month lows removes the offset Macklem would need tonight at 21:20 to argue that November's collapse in inflation was petrol-driven and temporary, which keeps CAD at minus one. For the New Zealand dollar it is worse, because the RBNZ built its 9 December rise and its track to around 3.5% explicitly on the risk that higher energy costs turn persistent - a premise that is weakening by the week. For the Aussie, the Board named Middle East tensions as a downside growth risk rather than an inflation one, and the overnight selling in Korean and Taiwanese chip names is that risk arriving through demand instead of supply. Dutch TTF gas at 70.66 euros, down 16.62% over the month though still 164% above a year ago, is the one unambiguous positive, and it lands on the DAX rather than on any currency. The haven side stays shut: the franc lost 0.55% to the dollar overnight while Asian equities fell more than a percent, and gold's 0.91% bounce sits inside a 4.14% monthly fall with the US ten-year back up at 4.87%. The risk that would actually reprice the board is no longer in the strait at all - it is the AI-driven cyberattack wave that has pushed the global banking sector into a bear market, because that is the one event that forces a hawkish Fed to answer something other than inflation.",
   "us30": {
     "date": "2026-12-15",
-    "stage": "london-update",
-    "updatedAt": "2026-12-15T07:25:45Z",
+    "stage": "midday",
+    "updatedAt": "2026-12-15T12:14:00Z",
     "bias": "RANGE",
     "conviction": "low",
-    "headline": "Oracle's cloud beat has the Dow recovering Monday's drop, but the unfixed bank cyber problem still caps the afternoon.",
+    "headline": "The overnight Oracle bid died at the London open and rising yields cap the afternoon, with producer prices the swing factor.",
     "sessions": {
       "london": {
         "lean": "BULLISH",
         "conviction": "low",
-        "note": "Expect dips to be bought while the Oracle-led bid still runs; the bank cyber risk is real but its catalyst is Bowman at 17:00, so it should bite after London, not during it."
+        "note": "Expect dips to be bought while the Oracle-led bid still runs; the bank cyber risk is real but its catalyst is Bowman at 17:00, so it should bite after London, not during it.",
+        "check": {
+          "at": "2026-12-15T12:14:00Z",
+          "status": "against",
+          "note": "The Dow has slipped since the London open, against the up call - the overnight Oracle bid topped right at the open."
+        }
       },
       "ny": {
         "lean": "BEARISH",
         "conviction": "low",
-        "note": "Bank selling is still unfixed and Bowman testifies on cyber threats at 17:00, which reaches two heavy Dow members; producer prices at 15:30 decide the open."
+        "note": "The bank cyber premise is gone - Bowman offers capital relief instead - but the overnight bid is dead and the ten-year is rising again. Producer prices at 15:30 decide the open."
       }
     },
     "drivers": [
       {
-        "k": "Oracle",
-        "v": "Oracle's cloud beat lifted futures overnight and the bid is still making highs",
-        "s": 1
-      },
-      {
         "k": "Momentum",
-        "v": "The Dow has climbed steadily since the overnight low, so dip buyers are active",
-        "s": 1
+        "v": "The overnight Oracle bid topped at the London open and has faded all morning",
+        "s": -1
       },
       {
-        "k": "Banks",
-        "v": "Bank shares stay in a bear market on the cyber scare, with no fix announced",
+        "k": "Yields",
+        "v": "The ten-year has pushed up again, the usual drag on the Dow's rate-sensitive names",
         "s": -1
       },
       {
         "k": "Bowman",
-        "v": "She testifies to the Senate on bank oversight and AI cyber threats at 17:00",
-        "s": -1
+        "v": "Her prepared remarks give banks capital relief, not the cyber warning that was feared",
+        "s": 1
+      },
+      {
+        "k": "Microsoft",
+        "v": "Microsoft is up over 1% before the open, a lift for one of the Dow's heaviest members",
+        "s": 1
       },
       {
         "k": "Data",
-        "v": "Producer prices at 15:30 are seen cooling; a hot print would lift yields before the open",
+        "v": "Producer prices at 15:30 are seen cooling and decide the New York open",
         "s": 0
       }
     ],
@@ -1280,9 +1285,10 @@
       "L1",
       "L3",
       "L4",
+      "L5",
       "L8",
       "L10"
     ]
   },
-  "updatedAt": "2026-12-15T07:25:48.112Z"
+  "updatedAt": "2026-12-15T12:04:23.978Z"
 }
