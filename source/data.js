@@ -40,9 +40,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "UK November CPI Wednesday at 09:00 - forecast 3.7% from 3.6% - now carries Thursday's Bank of England vote on its own after a soft labour report.",
   "update": {
-   "at": "2026-12-15T13:40:29Z",
-   "title": "🇺🇸 USD analysis updated",
-   "text": "Core PPI plus 0.4% m/m against plus 0.2%, headline minus 0.1% in line. The index made a new high at 106.037; January pricing near 80% is better supported. USD stays plus three."
+   "at": "2026-12-15T14:02:00Z",
+   "title": "US30 NY update",
+   "text": "New York: Down (medium) - core producer prices came in at double the forecast, the Fed path stays hawkish and the banks and industrials are still under pressure."
   }
  },
  "dailyRead": [
@@ -709,11 +709,11 @@ window.FX_DATA = {
  "geopolitics": "The oil channel has gone quiet in a way that is itself the information. Iran's Revolutionary Guards say five tankers have struck mines in the Strait of Hormuz since Monday morning without naming the vessels; US Central Command disputes the account and says no ships were targeted, while UKMTO independently confirmed one tanker struck by an unknown projectile northeast of Limah, Oman, with a fire aboard and no casualties. Against that, WTI is 77.95 dollars and up 0.55%, Brent 85.10 and up 0.38%, both near four-month lows and with Brent more than 20% below where it traded at the end of October - Gulf supply has recovered to near pre-war flows and every forecast for 2027 carries a surplus, so a confirmed strike on a vessel is now worth less than a dollar a barrel. ANZ has warned that continued attacks could still trigger spikes, and that is the correct framing: the market is pricing the difference between harassment and interruption, and only interruption pays. The FX transmission runs three ways and all three currently point the same direction. For the Canadian dollar, crude near four-month lows removes the offset Macklem would need tonight at 21:20 to argue that November's collapse in inflation was petrol-driven and temporary, which keeps CAD at minus one. For the New Zealand dollar it is worse, because the RBNZ built its 9 December rise and its track to around 3.5% explicitly on the risk that higher energy costs turn persistent - a premise that is weakening by the week. For the Aussie, the Board named Middle East tensions as a downside growth risk rather than an inflation one, and the overnight selling in Korean and Taiwanese chip names is that risk arriving through demand instead of supply. Dutch TTF gas at 70.66 euros, down 16.62% over the month though still 164% above a year ago, is the one unambiguous positive, and it lands on the DAX rather than on any currency. The haven side stays shut: the franc lost 0.55% to the dollar overnight while Asian equities fell more than a percent, and gold's 0.91% bounce sits inside a 4.14% monthly fall with the US ten-year back up at 4.87%. The risk that would actually reprice the board is no longer in the strait at all - it is the AI-driven cyberattack wave that has pushed the global banking sector into a bear market, because that is the one event that forces a hawkish Fed to answer something other than inflation.",
  "us30": {
   "date": "2026-12-15",
-  "stage": "midday",
-  "updatedAt": "2026-12-15T12:14:00Z",
-  "bias": "RANGE",
-  "conviction": "low",
-  "headline": "The overnight Oracle bid died at the London open and rising yields cap the afternoon, with producer prices the swing factor.",
+  "stage": "ny",
+  "updatedAt": "2026-12-15T14:02:00Z",
+  "bias": "BEARISH",
+  "conviction": "medium",
+  "headline": "Core producer prices came in at double the forecast, so the hawkish Fed path is intact and rallies are likely to be sold.",
   "sessions": {
    "london": {
     "lean": "BULLISH",
@@ -727,41 +727,41 @@ window.FX_DATA = {
    },
    "ny": {
     "lean": "BEARISH",
-    "conviction": "low",
-    "note": "The bank cyber premise is gone - Bowman offers capital relief instead - but the overnight bid is dead and the ten-year is rising again. Producer prices at 15:30 decide the open."
+    "conviction": "medium",
+    "note": "Core producer prices at double the forecast keep the Fed hawkish, with banks and industrials still pressured; expect rallies to be sold. Bowman at 17:00 is the upside risk."
    }
   },
   "drivers": [
    {
-    "k": "Momentum",
-    "v": "The overnight Oracle bid topped at the London open and has faded all morning",
+    "k": "Data",
+    "v": "Core producer prices rose at double the forecast and the Dow gave back its morning gain",
     "s": -1
    },
    {
     "k": "Yields",
-    "v": "The ten-year has pushed up again, the usual drag on the Dow's rate-sensitive names",
+    "v": "The ten-year pushed up again after the print and the dollar hit a 21-month high",
     "s": -1
    },
    {
-    "k": "Bowman",
-    "v": "Her prepared remarks give banks capital relief, not the cyber warning that was feared",
-    "s": 1
+    "k": "Banks",
+    "v": "Goldman Sachs and JPMorgan stay pressured by the cyberattack wave",
+    "s": -1
+   },
+   {
+    "k": "Industrials",
+    "v": "Capital goods cut to negative in Europe, a read-across to Caterpillar and Honeywell",
+    "s": -1
    },
    {
     "k": "Microsoft",
-    "v": "Microsoft is up over 1% before the open, a lift for one of the Dow's heaviest members",
+    "v": "Microsoft is higher with the chip and AI bounce, the main lift for the Dow",
     "s": 1
-   },
-   {
-    "k": "Data",
-    "v": "Producer prices at 15:30 are seen cooling and decide the New York open",
-    "s": 0
    }
   ],
   "applied": [
    "L1",
+   "L2",
    "L3",
-   "L4",
    "L5",
    "L8",
    "L10"
