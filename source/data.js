@@ -6,43 +6,43 @@ window.FX_DATA = {
   "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
   "regime": "Three central-bank decisions land inside sixty hours - the Bank of England Thursday at 14:00, the ECB at 15:15 and the Bank of Japan Friday at 05:30 - and all three are now expected to raise, which is why TradingEconomics has the dollar index at 105.953, a fresh twenty-one-month high and up 0.40% overnight, with EUR/USD at a twenty-month low of 1.07344 and GBP/USD at 1.28456. The new variable is not rates but banks: an AI-driven wave of cyberattacks has pushed the KBW bank and regional bank indices into bear markets, cost the Dow a percent on Monday and is the one channel that could eventually argue against the hawkish path all eight of these banks are standing on.",
   "nextEvent": {
-   "event": "US November producer prices",
-   "ccy": "USD",
-   "when": "2026-12-15T13:30:00Z",
+   "event": "UK November CPI",
+   "ccy": "GBP",
+   "when": "2026-12-16T07:00:00Z",
    "figures": [
     {
-     "label": "PPI m/m",
-     "forecast": "-0.1%",
-     "previous": "0.3%"
+     "label": "CPI y/y",
+     "forecast": "3.7%",
+     "previous": "3.6%"
     },
     {
-     "label": "Core PPI m/m",
-     "forecast": "0.2%",
-     "previous": "0.3%"
+     "label": "Core CPI y/y",
+     "forecast": "2.9%",
+     "previous": "2.8%"
     }
    ],
-   "why": "The first real test of January Fed pricing since the dot plot, and it lands with the dollar index at a twenty-one-month high and every pair on the board short the other side. Today at 15:30, an hour before the New York cash open.",
-   "priced": "January Fed hike about 77% on Polymarket and near 80% on swaps",
+   "why": "This print now carries Thursday's Bank of England vote on its own, after this morning's labour report came in softer on every line and took the hawkish case back to a coin-flip. Wednesday at 09:00.",
+   "priced": "A rise to 4.25% still about 80% priced on swaps; the vote forecast has moved from 6-0-3 to 5-0-4",
    "scenarios": [
     {
-     "if": "Core PPI 0.3% or above",
-     "then": "January is all but settled: DXY extends, EUR/USD and GBP/USD make new lows, gold gives back its bounce"
+     "if": "At or above the 3.7% forecast",
+     "then": "The vote is settled and a crowded short covers: GBP/USD squeezes off a one-year low, EUR/GBP falls"
     },
     {
-     "if": "Core PPI 0.1% or below",
-     "then": "The first crack in the dollar bid of this run; AUD/USD and USD/CHF unwind fastest from stretched levels"
+     "if": "Below forecast",
+     "then": "An 80%-priced hike has to come out of the price in a day; sterling is the weakest leg on the board into Thursday"
     },
     {
-     "if": "In line at 0.2%",
-     "then": "No reprice: Williams at 20:15 and the Bank of England Thursday take over as the board's next inputs"
+     "if": "In line with core at 2.9%",
+     "then": "No reprice, and Thursday's 14:00 decision and the vote split carry it instead"
     }
    ]
   },
-  "nextBigEvent": "US November producer prices today at 15:30 - core forecast at plus 0.2% on the month, the first test of January Fed pricing since the dot plot.",
+  "nextBigEvent": "UK November CPI Wednesday at 09:00 - forecast 3.7% from 3.6% - now carries Thursday's Bank of England vote on its own after a soft labour report.",
   "update": {
-   "at": "2026-12-15T12:14:00Z",
-   "title": "US30 midday update",
-   "text": "London is going against the up call - the Oracle bid topped at the open. New York stays down (low): yields are rising, but Bowman offers banks capital relief and producer prices at 15:30 decide it."
+   "at": "2026-12-15T13:40:29Z",
+   "title": "🇺🇸 USD analysis updated",
+   "text": "Core PPI plus 0.4% m/m against plus 0.2%, headline minus 0.1% in line. The index made a new high at 106.037; January pricing near 80% is better supported. USD stays plus three."
   }
  },
  "dailyRead": [
@@ -61,8 +61,8 @@ window.FX_DATA = {
   },
   {
    "icon": "💵",
-   "t": "The dollar made a fresh twenty-one-month high and took 0.40% out of the board overnight",
-   "s": "TradingEconomics has the index at 105.953 from 105.533, a seventh straight weekly gain. EUR/USD is 1.07344 at a twenty-month low, GBP/USD 1.28456, AUD/USD 0.64541 after losing another 0.93% and USD/CHF 0.86810 after the franc gave 0.55%."
+   "t": "Core producer prices came in at double the forecast and the dollar made another twenty-one-month high",
+   "s": "November core PPI rose 0.4% on the month against plus 0.2% expected, while the headline fell 0.1% as forecast and the annual rate slowed to 5.7% from 6.3%. TradingEconomics has the index at 106.037 from 105.953: USD/JPY 162.046, AUD/USD 0.64404, EUR/USD 1.07342 and GBP/USD 1.28243, with USD/CAD and NZD/USD not following - the bid is narrow."
   },
   {
    "icon": "📉",
@@ -88,8 +88,8 @@ window.FX_DATA = {
  "ratePaths": {
   "USD": {
    "next": "hike",
-   "when": "Wednesday January 27 at 21:00; around 77-80% priced, with no Summary of Economic Projections to soften it",
-   "note": "TradingEconomics carries the Fed funds rate at 4.25% as the upper bound of the 4.00%-4.25% range after the unanimous 12-0 hike on 9 December, and the projections did the real work: the end-2027 dot median went to 4.625% from 4.125%, the third-year projection sits at 3.6% and the longer-run median rose to 3.4% from 3.2%, while core PCE for 2027 was lifted to 2.7% from 2.5%. Polymarket has January at 77% and swaps near 80%. The new question is whether a banking sector in a cyber-driven bear market changes the arithmetic: the KBW indices are more than 20% off their highs and the NSA has issued a rare public alert, which is the one channel through which this path gets softer without inflation falling. November producer prices today at 15:30, forecast at minus 0.1% on the month with core at plus 0.2%, and retail sales Wednesday at 15:30 are the data tests; Bowman speaks at 14:00 and before the Senate at 17:00 and Williams at 20:15."
+   "when": "Wednesday January 27 at 21:00; around 77-80% priced going in and this morning's core print argues for the top of that, with no Summary of Economic Projections to soften it",
+   "note": "TradingEconomics carries the Fed funds rate at 4.25% as the upper bound of the 4.00%-4.25% range after the unanimous 12-0 hike on 9 December, and the projections did the real work: the end-2027 dot median went to 4.625% from 4.125%, the third-year projection sits at 3.6% and the longer-run median rose to 3.4% from 3.2%, while core PCE for 2027 was lifted to 2.7% from 2.5%. The first scheduled test of that path has now been taken and passed: November core producer prices rose 0.4% on the month against plus 0.2% expected, with the headline down 0.1% as forecast and the annual rate at 5.7% from 6.3%. Polymarket had January at 77% and swaps near 80% before the print and the core line supports the upper end of that, because it is the pipeline that feeds the PCE components rather than the headline that energy pulled lower. The remaining question is whether a banking sector in a cyber-driven bear market changes the arithmetic: the KBW indices are more than 20% off their highs and the NSA has issued a rare public alert, which is now the only channel through which this path gets softer without inflation falling. Retail sales Wednesday at 15:30, with the core measure forecast at minus 0.1% from plus 0.6%, is the last data test of the week; Bowman speaks before the Senate at 17:00 and Williams at 20:15."
   },
   "EUR": {
    "next": "hike",
@@ -129,16 +129,16 @@ window.FX_DATA = {
  },
  "today": [
   {
+   "ccy": "USD",
+   "moved": true,
+   "headline": "Core producer prices came in at plus 0.4% on the month against plus 0.2% expected, and the index made a new high at 106.037.",
+   "read": "The headline was the soft half and the core was the hot half, and the market traded the core. Producer prices fell 0.1% on the month exactly as forecast, with TradingEconomics carrying the annual rate down to 5.7% from 6.3% - the first monthly fall in five months, and almost entirely energy. Core came in at double the call, and that is the line that feeds the PCE components the Fed targets, so an 80%-priced January move is better supported tonight than it was this morning. The reaction was real but narrow: the index went to 106.037 from 105.953, USD/JPY to 162.046 from 161.814 and AUD/USD down to 0.64404, while EUR/USD barely moved at 1.07342, USD/CAD actually slipped to 1.44113 and NZD/USD ticked up to 0.53526 - the bid is concentrated in the low-yielders and the commodity bloc, not the whole board, which is what a stretched seventh straight weekly gain looks like. The Dow gave back its morning gain within minutes of the print. The scheduled risk to the plus-three score is now Wednesday's retail sales, with the core measure already forecast at minus 0.1%; the unscheduled one is Bowman before the Senate Banking Committee at 17:00, where bank cyber stress is the only route left to an easier Fed without softer inflation. Williams closes the day at 20:15."
+  },
+  {
    "ccy": "GBP",
    "moved": true,
    "headline": "Unemployment rose to 4.7% against a forecast for no change, pay growth slowed to 3.3% and sterling fell on all seven crosses.",
    "read": "The one print that could move Thursday's vote moved it the dovish way, and the reaction says the market has noticed without yet repricing: GBP/USD slipped to 1.28348 and EUR/GBP rose to 0.83681, but the rise to 4.25% is still roughly 80% priced. Every line was soft - the unemployment rate up to 4.7% rather than holding at 4.6%, total pay at 3.3% against 3.4% expected and down from a revised 3.7%, regular pay 3.4% from 3.6%, the employment change halved to plus 114 thousand and the November claimant count at plus 16.5 thousand against a plus 25.3 thousand forecast. This is precisely the softening Breeden, Ramsden, Dhingra and Taylor said would take them back to a hold, which means Wednesday's CPI at 09:00, forecast at 3.7% from 3.6%, now decides the vote by itself: at or above forecast and Thursday is settled, below and an 80%-priced hike has to come out of the price in a day. GBP/JPY is 207.582, GBP/AUD 1.98643, GBP/CAD 1.84909 and GBP/CHF 1.11295. Sterling stays the short leg against the dollar, and the crosses that were long sterling now deserve less size rather than more."
-  },
-  {
-   "ccy": "USD",
-   "moved": true,
-   "headline": "The index made a fresh twenty-one-month high at 105.953, up 0.40% overnight and a seventh straight weekly gain.",
-   "read": "This is the largest overnight gain in a week and it came without a single American data point, which tells you the bid is positional into Thursday and Friday rather than a reaction to anything. EUR/USD is 1.07344 at a twenty-month low, GBP/USD 1.28456, AUD/USD 0.64541, NZD/USD 0.53514, USD/CHF 0.86810 and USD/JPY 161.814. Two things sit against the score today and neither is in the price yet: November producer prices at 15:30 are forecast at minus 0.1% on the month with core at plus 0.2%, the first real test of January pricing near 80%, and the banking sector is in a cyber-driven bear market that is the only channel through which the Fed's path softens without inflation falling. Bowman speaks at 14:00 and before the Senate Banking Committee at 17:00, Williams at 20:15. Until a print argues otherwise the dollar stays the long leg in every pair on the board."
   },
   {
    "ccy": "AUD",
@@ -182,9 +182,9 @@ window.FX_DATA = {
    "ccy": "USD",
    "score": 3,
    "verdict": "STRENGTHENING",
-   "tag": "Stays at plus three on a fresh twenty-one-month high, and the only crack is in the banks rather than the data",
-   "drivers": "TradingEconomics carries the Fed funds rate at 4.25% as the upper bound of the 4.00%-4.25% range after the unanimous 12-0 hike on 9 December, November headline CPI at 3.7% y/y with core back up to 2.9% from 2.6%, headline minus 0.1% on the month and core plus 0.2%, GDP 4.3% on the quarter annualised and 2.3% annual, unemployment 4.0% from 4.1%, November payrolls minus 6 thousand and wage growth 4.08% from 3.96%. The index is 105.953 from 105.533, up 0.40% overnight on a seventh straight weekly gain: EUR/USD 1.07344, GBP/USD 1.28456, AUD/USD 0.64541, NZD/USD 0.53514, USD/CAD 1.44312, USD/CHF 0.86810, USD/JPY 161.814. The ten-year is 4.87%, up 0.02 points on the session but down 0.27 over the month.",
-   "forward": "🦅 Tightening, and the projections rather than the hike are what hold the score. The December Summary of Economic Projections put the end-2027 dot median at 4.625% from 4.125%, the third-year projection at 3.6% and the longer-run median at 3.4% from 3.2%, and lifted 2027 core PCE to 2.7% from 2.5%; there is no projection round in January to soften it, and Polymarket has January at 77% with swaps near 80%. The non-obvious development is not in the rates market at all. An AI-driven cyberattack wave has pushed the KBW bank and regional bank indices more than 20% below their summer highs, the National Security Agency has issued a rare public alert, and JPMorgan, Bank of America and Wells Fargo all fell more than 2% on Monday - that is the single channel through which this path gets easier without inflation falling, and it is the thing to watch in Bowman's Senate testimony at 17:00 rather than in the data. Invalidated downward by producer prices at 15:30 missing hard enough to break January pricing, by Wednesday's retail sales with the core measure already seen at minus 0.1%, or by bank stress turning into a credit event the Fed has to answer; upward by nothing, since this is the maximum score."
+   "tag": "Stays at plus three and the scheduled test confirmed it: core producer prices came in at double the forecast",
+   "drivers": "TradingEconomics carries the Fed funds rate at 4.25% as the upper bound of the 4.00%-4.25% range after the unanimous 12-0 hike on 9 December. November core producer prices rose 0.4% on the month against plus 0.2% expected while the headline fell 0.1% as forecast and the annual rate slowed to 5.7% from 6.3%; November headline CPI is 3.7% y/y with core back up to 2.9% from 2.6%, GDP 4.3% on the quarter annualised and 2.3% annual, unemployment 4.0% from 4.1%, November payrolls minus 6 thousand and wage growth 4.08% from 3.96%. The index is 106.037 after the print, a fresh twenty-one-month high from 105.953: EUR/USD 1.07342, GBP/USD 1.28243, AUD/USD 0.64404, NZD/USD 0.53526, USD/CAD 1.44113, USD/CHF 0.86814, USD/JPY 162.046. The ten-year is 4.87%.",
+   "forward": "🦅 Tightening, and the one scheduled thing that could have softened it has now gone the other way. The December Summary of Economic Projections put the end-2027 dot median at 4.625% from 4.125%, the third-year projection at 3.6% and the longer-run median at 3.4% from 3.2%, and lifted 2027 core PCE to 2.7% from 2.5%; there is no projection round in January to soften it, and this morning's core producer prices at plus 0.4% feed the PCE components the Fed actually targets rather than the headline that fell. Polymarket had January at 77% and swaps near 80% going in and the print argues for more, not less. The non-obvious development is still not in the rates market. An AI-driven cyberattack wave has pushed the KBW bank and regional bank indices more than 20% below their summer highs, the National Security Agency has issued a rare public alert, and JPMorgan, Bank of America and Wells Fargo all fell more than 2% on Monday - with the data now firmer, that is the only remaining channel through which this path gets easier, which makes Bowman's Senate testimony at 17:00 the day's real event rather than any number. Invalidated downward by Wednesday's retail sales with the core measure already seen at minus 0.1% badly missing, or by bank stress turning into a credit event the Fed has to answer; upward by nothing, since this is the maximum score."
   },
   {
    "ccy": "JPY",
@@ -248,50 +248,50 @@ window.FX_DATA = {
    "sym": "EUR/USD",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "Dollar plus three against a euro at zero, and EUR/USD is 1.07344 at a fresh twenty-month low after losing 0.45% overnight; Thursday's hike is 93-95% priced so the quarter point buys the euro nothing.",
-   "risk": "A hawkish set of staff projections or an explicitly named March rise at 15:45 Thursday; US producer prices at 15:30 today missing hard enough to break January pricing near 80%."
+   "why": "Dollar plus three against a euro at zero, and EUR/USD is 1.07342 and pinned at a twenty-month low; it barely moved on a core producer price print at double the forecast, which is what a market with no euro bid left looks like into a 93-95% priced hike.",
+   "risk": "A hawkish set of staff projections or an explicitly named March rise at 15:45 Thursday - with today's US test out of the way, Thursday's statement is now the only scheduled thing that can turn this pair."
   },
   {
    "sym": "GBP/USD",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "Back to MEDIUM from LOW-MED at 1.28348 near a one-year low: the labour report came in softer on every line, which removes most of the hawkish-guidance squeeze that made Thursday two-way and leaves the dollar the stronger leg into producer prices at 15:30.",
+   "why": "1.28243 near a one-year low and lower again after the US print: the labour report came in softer on every line this morning while core producer prices came in hot, so both legs moved the same way inside one session.",
    "risk": "November CPI Wednesday at 09:00 at or above the 3.7% forecast followed by a hike with hawkish guidance; that sequence settles the vote and squeezes a crowded short off a one-year low."
   },
   {
    "sym": "USD/JPY",
    "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "The hike to 1.50% is near fully priced for Friday at 05:30 and the yen failed to gain again overnight while the Nikkei fell 1.1%, so the rate gap still wins; 161.814 leaves about eight figures to the 170 level that brings intervention talk back.",
-   "risk": "Ueda naming the path to 2% at the 08:30 press conference, or a Ministry of Finance verbal shot - this is the lowest reward-to-risk long on the board and the conviction reflects it."
+   "why": "The best-performing dollar leg on the print, up to 162.046 from 161.814: the hike to 1.50% is near fully priced for Friday at 05:30 and core producer prices at 0.4% widened the gap the other way, leaving about eight figures to the 170 level that brings intervention talk back.",
+   "risk": "Ueda naming the path to 2% at the 08:30 press conference Friday, or a Ministry of Finance verbal shot - a higher spot level makes that shot likelier, which is why this stays the lowest reward-to-risk long on the board."
   },
   {
    "sym": "USD/CAD",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "January 27 is priced out after every line of Monday's inflation came in below forecast, and the energy offset thinned further with WTI at 77.95 near four-month lows; 1.44312 is holding above the month's highs.",
-   "risk": "Macklem at 21:20 tonight keeping a third rise explicitly open, or a strait closure that actually lifts crude; a soft US producer price print at 15:30 cuts the dollar leg."
+   "why": "January 27 is priced out after every line of Monday's inflation came in below forecast, and the energy offset stays thin with WTI near four-month lows; 1.44113 did not follow the dollar higher on the print, so this is a loonie trade rather than a dollar one now.",
+   "risk": "Macklem at 21:20 tonight keeping a third rise explicitly open, or a strait closure that actually lifts crude - the pair ignored a hot US core print, so the catalyst that matters tonight is Canadian."
   },
   {
    "sym": "AUD/USD",
    "bias": "SHORT",
    "conv": "HIGH",
-   "why": "The cleanest short on the board: 0.64541 after another 0.93% overnight, the worst of the eight, with a stated RBA peak, unemployment up three months to 4.9%, employment minus 43,531 and copper down 12.54% over the month.",
+   "why": "Still the cleanest short on the board and it took the print worst of the eight, down to 0.64404: a stated RBA peak, unemployment up three months to 4.9%, employment minus 43,531 and copper down 12.54% over the month against a Fed whose core pipeline just came in at double the call.",
    "risk": "Thursday's labour force report at 02:30, employment forecast at plus 23.0 thousand after minus 43.5 thousand - a strong print plus a copper turn is the only combination that reverses this."
   },
   {
    "sym": "NZD/USD",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "0.53514 after losing 0.46%, and the published track to 3.5% has bought the kiwi nothing for a week; the energy premise the RBNZ named is weakening with Brent down more than 20% since the end of October.",
-   "risk": "Third-quarter GDP Wednesday at 23:45, forecast at 0.5% on the quarter from 0.2% - a clear beat keeps February live and would force this to RANGE."
+   "why": "0.53526 and the one dollar pair that ticked up through the print, which says the kiwi is no longer the preferred short even with the published track to 3.5% buying it nothing; the energy premise the RBNZ named keeps weakening with Brent more than 20% below its end-October level.",
+   "risk": "Third-quarter GDP Wednesday at 23:45, forecast at 0.5% on the quarter from 0.2% - a clear beat keeps February live and would force this to RANGE, and the pair's refusal to break on a hot US print is the early warning for it."
   },
   {
    "sym": "USD/CHF",
    "bias": "LONG",
    "conv": "HIGH",
-   "why": "0.86810 after the franc gave another 0.55% on a night Asian equities fell more than a percent: the SNB's own forecast assumes zero through 2028, so there is no path to price against a Fed with a 3.4% longer-run dot.",
-   "risk": "A genuine banking accident out of the cyberattack wave, or a Hormuz escalation that actually closes the strait - nothing short of that has moved this pair in a month."
+   "why": "0.86814 and holding its range after the franc gave another 0.55% on a night Asian equities fell more than a percent: the SNB's own forecast assumes zero through 2028, so there is no path to price against a Fed whose core pipeline came in at plus 0.4% against plus 0.2%.",
+   "risk": "A genuine banking accident out of the cyberattack wave, or a Hormuz escalation that actually closes the strait - nothing short of that has moved this pair in a month, and the pair's flat reaction to today's print says the same thing."
   },
   {
    "sym": "EUR/JPY",
@@ -444,8 +444,8 @@ window.FX_DATA = {
    "sym": "DXY",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "105.953 from 105.533, a fresh twenty-one-month high on a seventh straight weekly gain, with EUR 57.6% of the basket at a twenty-month low and GBP 11.9% near a one-year low; January is priced near 80%.",
-   "risk": "Producer prices at 15:30 today and retail sales Wednesday are the scheduled tests; the unscheduled one is bank stress turning into a credit event, which is the only route to an easier Fed without softer inflation."
+   "why": "106.037 from 105.953, a fresh twenty-one-month high on the core producer price beat and a seventh straight weekly gain, with EUR 57.6% of the basket at a twenty-month low and GBP 11.9% near a one-year low after a soft labour report.",
+   "risk": "The scheduled test is now Wednesday's retail sales, with the core measure already forecast at minus 0.1% from plus 0.6%; the unscheduled one is bank stress turning into a credit event, and seven straight weekly gains is itself the reason this is MEDIUM rather than HIGH."
   },
   {
    "sym": "JPYBASKET",
@@ -472,28 +472,28 @@ window.FX_DATA = {
    "sym": "XAU/USD",
    "bias": "SHORT",
    "conv": "LOW-MED",
-   "why": "3,697.08 and up 0.91%, but inside a 4.14% monthly and 14.09% yearly fall with the ten-year back up at 4.87%: a bounce while real rates rise reads as short-covering rather than a haven bid returning.",
-   "risk": "The bank cyberattack wave is the live upside risk and the reason the conviction stays low - a credit event would bid gold properly, and that is what invalidates this."
+   "why": "A core producer price print at double the forecast with the ten-year at 4.87% is the wrong combination for gold, and the 0.91% bounce sits inside a 4.14% monthly and 14.09% yearly fall - rising real rates keep reading as short-covering rather than a haven bid returning.",
+   "risk": "The bank cyberattack wave is the live upside risk and the reason the conviction stays low - a credit event would bid gold properly even with the Fed hiking, and that is what invalidates this."
   },
   {
    "sym": "XAG/USD",
    "bias": "SHORT",
    "conv": "MEDIUM",
-   "why": "42.67 and up 1.76% on the day but down 9.10% over the month and 33.05% on the year, and the industrial leg got worse overnight with Taiwan down 2.5% and Korea down 4.3% on Monday through the chip names.",
+   "why": "42.67 and up 1.76% on the day but down 9.10% over the month and 33.05% on the year, and the hot core print adds the real-rates leg to an industrial leg that got worse overnight with Taiwan down 2.5% and Korea down 4.3% on Monday through the chip names.",
    "risk": "A genuine haven bid out of the banking story would pull silver up with gold; a Fed that softens on bank stress rather than inflation does the same."
   },
   {
    "sym": "XCU/USD",
    "bias": "SHORT",
    "conv": "LOW-MED",
-   "why": "5.2506 dollars a pound, up 0.37% today but down 12.54% over the month: the Asian chip selloff is the demand side of this trade deteriorating, and it ties straight back to the Aussie short.",
+   "why": "5.2506 dollars a pound, up 0.37% today but down 12.54% over the month: the Asian chip selloff is the demand side of this trade deteriorating, and a firmer dollar on the core producer price beat is a second headwind on top of it; it ties straight back to the Aussie short.",
    "risk": "A tariff or stockpiling headline out of the G20, or a Chinese stimulus surprise; the AUD and copper legs now move together, so one position is really two."
   },
   {
    "sym": "USOIL",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "77.95 and up 0.55%, near four-month lows: Iran claims five tankers have struck mines since Monday and US Central Command denies any were targeted, and confirmed strikes are buying less than a dollar with Gulf flows back near pre-war levels.",
+   "why": "Near four-month lows and the US producer price report is the evidence rather than the driver - energy is what pulled the headline to minus 0.1% while core ran at plus 0.4%; Iran claims five tankers have struck mines since Monday and US Central Command denies any were targeted.",
    "risk": "A strike that actually interrupts transit rather than one vessel; against that sit every 2027 surplus forecast and a Brent price more than 20% below its end-October level."
   }
  ],
@@ -533,7 +533,23 @@ window.FX_DATA = {
    "event": "US: November PPI and core PPI",
    "impact": "high",
    "when": "2026-12-15T13:30:00Z",
-   "note": "15:30 Bucharest, an hour before the New York cash open. PPI forecast at minus 0.1% on the month from plus 0.3% and core at plus 0.2% from plus 0.3%. The first real test of January pricing near 80% and the cleanest route by which the plus-three dollar score comes down; it also feeds the PCE components the Fed actually targets."
+   "note": "15:30 Bucharest, an hour before the New York cash open, and the core line came in at double the forecast. Core producer prices rose 0.4% on the month against plus 0.2% expected, while the headline fell 0.1% exactly as forecast and TradingEconomics has the annual rate slowing to 5.7% from 6.3%. The split is the whole information: energy dragged the headline into its first monthly fall in five months while the core pipeline accelerated, and it is the core line the PCE components are built from. That supports January pricing near 80% rather than threatening it - the index printed a new twenty-one-month high at 106.037 within minutes and the Dow handed back its morning gain. Bowman before the Senate at 17:00 and Williams at 20:15 now speak into a firmer print.",
+   "result": [
+    {
+     "title": "Core PPI m/m",
+     "actual": "0.4%",
+     "forecast": "0.2%",
+     "previous": "0.3%",
+     "cmp": "▲ above"
+    },
+    {
+     "title": "PPI m/m",
+     "actual": "-0.1%",
+     "forecast": "-0.1%",
+     "previous": "0.3%",
+     "cmp": "in line"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -756,7 +772,7 @@ window.FX_DATA = {
    "inflation": {
     "value": "3.7%",
     "trend": "stable",
-    "note": "November y/y on TE; core 2.9% from 2.6%, headline minus 0.1% m/m. Producer prices today at 15:30",
+    "note": "November y/y on TE; core 2.9% from 2.6%, headline minus 0.1% m/m. Core producer prices plus 0.4% m/m against plus 0.2%",
     "hist": [
      3.5,
      3.5,
