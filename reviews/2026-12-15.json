@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-15",
+ "kind": "daily",
+ "writtenAt": "2026-12-15T21:30:00Z",
+ "summary": "London's up call missed again on a non-Dow earnings bid, but New York's down call was right and the Dow fell almost a full day's range.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "medium",
+  "what": "The overnight Oracle bid topped at the London open and faded all morning, then hot core producer prices sent New York down from the open to the close, about 1.6% lower and erasing the Dow's 2026 gain."
+ },
+ "sessions": {
+  "london": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": -30,
+   "what": "The Dow made the day's high in the first minutes of London, then slid for the whole session and gave back the entire overnight gain.",
+   "why": "Wrong, and Monday's mistake again. The 08:00 report had London sideways; the 09:25 update turned it up on Oracle's cloud beat. Oracle is not a Dow member - it rose almost 10% while the Dow fell - so that was an AI-sentiment bid, not a Dow one, exactly what L3 warns against. L4 was overridden while the overnight climb still ran, but it topped at the open. The note set L10 aside too, and banks fell through London.",
+   "error": "counter-trend"
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "medium",
+   "result": "right",
+   "movePct": -98,
+   "what": "The Dow fell from the cash open with barely a bounce, dropping about 950 points over the session and closing at its lows.",
+   "why": "Right, and for the stated reason. Core producer prices at 15:30 rose 0.4% against a 0.2% forecast, January hike odds went to about 85%, and the 14:02 update named that print, the rising ten-year and the pressured banks. L5 working too: the 14:00 check said against, and the call kept the down lean on a fresh catalyst instead of flipping back. Nvidia's slide and Williams backing more tightening deepened it.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Core producer prices rose at double the forecast, reviving bets on a January rate rise to about 85% and keeping the ten-year near 4.85%.",
+  "New York Fed's Williams said further tightening will likely be appropriate next year, which took the afternoon lower still.",
+  "Nvidia fell more than 3% to a new 2026 low on doubts about AI funding and demand, with the whole tech sector now in a bear market.",
+  "Bank shares stayed under pressure from the cyberattack wave and European banks hit a six-month low, hurting two heavy Dow members.",
+  "Oracle's near 10% jump on its cloud beat lifted futures overnight but never reached the Dow, because Oracle is not in it."
+ ],
+ "learned": "A rally in a stock the Dow does not hold is not a reason to call the Dow up, and a bank sector still falling is a reason not to. New York was right because the morning check was believed and a fresh print, not the old view, set the call.",
+ "tomorrow": "Before calling London up, name the Dow member that is doing the buying. If the only bid is in an AI name outside the index while banks keep sliding, start from sideways or down.",
+ "lessons": [
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L10"
+ ]
+}

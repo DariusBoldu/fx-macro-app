@@ -1,48 +1,48 @@
 {
- "updatedAt": "2026-12-14T21:20:32.593Z",
+ "updatedAt": "2026-12-15T21:20:28.612Z",
  "stats": {
   "all": {
-   "right": 12,
-   "wrong": 16,
+   "right": 13,
+   "wrong": 17,
    "flat": 6,
-   "calls": 34,
+   "calls": 36,
    "rate": 43
   },
   "london": {
    "right": 6,
-   "wrong": 7,
+   "wrong": 8,
    "flat": 4,
-   "calls": 17,
-   "rate": 46
+   "calls": 18,
+   "rate": 43
   },
   "ny": {
-   "right": 6,
+   "right": 7,
    "wrong": 9,
    "flat": 2,
-   "calls": 17,
-   "rate": 40
+   "calls": 18,
+   "rate": 44
   },
   "last20": {
-   "right": 8,
-   "wrong": 12,
+   "right": 9,
+   "wrong": 11,
    "flat": 0,
    "calls": 20,
-   "rate": 40
+   "rate": 45
   },
   "byCall": {
    "BULLISH": {
     "right": 2,
-    "wrong": 5,
+    "wrong": 6,
     "flat": 4,
-    "calls": 11,
-    "rate": 29
+    "calls": 12,
+    "rate": 25
    },
    "BEARISH": {
-    "right": 6,
+    "right": 7,
     "wrong": 6,
     "flat": 2,
-    "calls": 14,
-    "rate": 50
+    "calls": 15,
+    "rate": 54
    },
    "RANGE": {
     "right": 4,
@@ -55,21 +55,21 @@
   "byConviction": {
    "low": {
     "right": 4,
-    "wrong": 8,
+    "wrong": 9,
     "flat": 2,
-    "calls": 14,
-    "rate": 33
+    "calls": 15,
+    "rate": 31
    },
    "medium": {
-    "right": 8,
+    "right": 9,
     "wrong": 8,
     "flat": 4,
-    "calls": 20,
-    "rate": 50
+    "calls": 21,
+    "rate": 53
    }
   },
   "errors": {
-   "counter-trend": 2,
+   "counter-trend": 3,
    "late-flip": 1,
    "sideways-on-move-day": 5,
    "followed-london": 3,
@@ -85,24 +85,14 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 0,
-   "wrong": 2,
+   "right": 1,
+   "wrong": 3,
    "flat": 0,
-   "calls": 2,
-   "rate": 0
+   "calls": 4,
+   "rate": 25
   },
   "recent": [
    {
-    "date": "2026-12-01",
-    "s": "london",
-    "result": "right"
-   },
-   {
-    "date": "2026-12-01",
-    "s": "ny",
-    "result": "right"
-   },
-   {
     "date": "2026-12-02",
     "s": "london",
     "result": "right"
@@ -191,6 +181,16 @@
     "date": "2026-12-14",
     "s": "ny",
     "result": "wrong"
+   },
+   {
+    "date": "2026-12-15",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-15",
+    "s": "ny",
+    "result": "right"
    }
   ]
  },
@@ -199,38 +199,41 @@
    "id": "L1",
    "status": "active",
    "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
-   "why": "New York moved more than a sideways call allows on 12 of 16 days, and sideways New York calls were right only 1 time in 3. 14 Dec backs it again: New York moved 72% of the day's range, so sideways would have missed too.",
+   "why": "New York moved more than a sideways call allows on 13 of 17 days, and sideways New York calls were right only 1 time in 3. 14 and 15 Dec back it again: New York moved 72% and then 98% of the day's range.",
    "cases": [
     "2026-12-03 NY",
     "2026-12-08 NY",
-    "2026-12-14 NY"
+    "2026-12-14 NY",
+    "2026-12-15 NY"
    ],
    "since": "2026-12-13"
   },
   {
    "id": "L2",
    "status": "active",
-   "rule": "Don't carry a big London move into New York - expect a reversal - but only when London really moved a lot, about a third of the day's range or more. A small morning fade is not a reversal setup.",
-   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it only on fresh news (10 Dec). On 14 Dec the rule was stretched to a London fade of a quarter of the range and New York kept falling.",
+   "rule": "Don't carry a big London move into New York expecting a reversal unless London moved about a third of the day's range or more AND no fresh catalyst lands after it. A new US print in the afternoon means continuation.",
+   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10 Dec). 15 Dec confirms the qualifier: London faded 30% of the range, hot producer prices followed, and New York kept falling.",
    "cases": [
     "2026-11-24 NY",
     "2026-11-25 NY",
-    "2026-12-04 NY"
+    "2026-12-04 NY",
+    "2026-12-15 NY"
    ],
    "since": "2026-12-13"
   },
   {
    "id": "L3",
    "status": "active",
-   "rule": "Don't base the London call on Europe's direction. Judge the Dow by its own drivers: US yields, its big member stocks, and money moving between tech and value.",
-   "why": "Calls that leaned on Europe were flat or wrong on 30 Nov, 4 Dec, 7 Dec, 8 Dec and 11 Dec; money leaving tech often went into the Dow's value names instead. On 14 Dec the New York call named no Dow member while Boeing and the banks fell.",
+   "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
+   "why": "Calls leaning on Europe were flat or wrong on 30 Nov, 4, 7, 8 and 11 Dec. On 15 Dec London was turned up on Oracle's cloud beat; Oracle is not a Dow member, it rose almost 10% and the Dow fell all session.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
     "2026-12-07 London",
     "2026-12-08 London",
     "2026-12-11 London",
-    "2026-12-14 NY"
+    "2026-12-14 NY",
+    "2026-12-15 London"
    ],
    "since": "2026-12-13"
   },
@@ -238,13 +241,14 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 9 of 16 days. Direction calls worked while an overnight story was still running (23, 25 Nov, 3, 10 Dec) and failed on a faded shock: 19 Nov, 7 Dec (the oil spike), 11 Dec, and 14 Dec, when Japan's survey bid topped in the first London hour.",
+   "why": "London stayed sideways on 9 of 17 days. Direction calls worked while an overnight story still ran (23, 25 Nov, 3, 10 Dec) and failed on a faded shock: 19 Nov, 7, 11, 14 Dec, and 15 Dec, when the Oracle bid topped in the first minutes of London.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
     "2026-12-10 London",
     "2026-12-11 London",
-    "2026-12-14 London"
+    "2026-12-14 London",
+    "2026-12-15 London"
    ],
    "since": "2026-12-13"
   },
@@ -252,10 +256,11 @@
    "id": "L5",
    "status": "active",
    "rule": "When the 14:00 check says London is going against the call, the New York call needs a new reason, not the same view.",
-   "why": "30 Nov: the check said 'against', New York stayed up and drifted lower. 14 Dec: the check said 'against' at 14:00, the 15:55 update flipped back to up on the same reasoning, and New York then fell all session - the worst miss so far.",
+   "why": "30 Nov: the check said against, New York stayed up and drifted lower. 14 Dec: the 15:55 update flipped back to up on the same reasoning and New York fell all session. 15 Dec: the call kept the down lean on a fresh print and was the day's best call.",
    "cases": [
     "2026-11-30 NY",
-    "2026-12-14 NY"
+    "2026-12-14 NY",
+    "2026-12-15 NY"
    ],
    "since": "2026-12-13"
   },
@@ -292,11 +297,12 @@
   },
   {
    "id": "L10",
-   "status": "watch",
+   "status": "active",
    "rule": "When the banks are the sector under pressure, don't call the Dow up: Goldman Sachs and JPMorgan are among its heaviest members, so a bank selloff caps any rally.",
-   "why": "14 Dec: JPMorgan fell 2.9% and Goldman Sachs 1.8% on bank cyber worries and the Dow closed about 1% lower at its lows, even though semiconductors bounced.",
+   "why": "14 Dec: JPMorgan fell 2.9% and Goldman Sachs 1.8% on bank cyber worries and the Dow closed about 1% lower at its lows. 15 Dec: the London up call argued banks would bite only later, they kept falling through the morning and the Dow faded from the open.",
    "cases": [
-    "2026-12-14 NY"
+    "2026-12-14 NY",
+    "2026-12-15 London"
    ],
    "since": "2026-12-14"
   }
@@ -339,6 +345,54 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-15",
+   "kind": "daily",
+   "writtenAt": "2026-12-15T21:30:00Z",
+   "summary": "London's up call missed again on a non-Dow earnings bid, but New York's down call was right and the Dow fell almost a full day's range.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "medium",
+    "what": "The overnight Oracle bid topped at the London open and faded all morning, then hot core producer prices sent New York down from the open to the close, about 1.6% lower and erasing the Dow's 2026 gain."
+   },
+   "sessions": {
+    "london": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": -30,
+     "what": "The Dow made the day's high in the first minutes of London, then slid for the whole session and gave back the entire overnight gain.",
+     "why": "Wrong, and Monday's mistake again. The 08:00 report had London sideways; the 09:25 update turned it up on Oracle's cloud beat. Oracle is not a Dow member - it rose almost 10% while the Dow fell - so that was an AI-sentiment bid, not a Dow one, exactly what L3 warns against. L4 was overridden while the overnight climb still ran, but it topped at the open. The note set L10 aside too, and banks fell through London.",
+     "error": "counter-trend"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "right",
+     "movePct": -98,
+     "what": "The Dow fell from the cash open with barely a bounce, dropping about 950 points over the session and closing at its lows.",
+     "why": "Right, and for the stated reason. Core producer prices at 15:30 rose 0.4% against a 0.2% forecast, January hike odds went to about 85%, and the 14:02 update named that print, the rising ten-year and the pressured banks. L5 working too: the 14:00 check said against, and the call kept the down lean on a fresh catalyst instead of flipping back. Nvidia's slide and Williams backing more tightening deepened it.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Core producer prices rose at double the forecast, reviving bets on a January rate rise to about 85% and keeping the ten-year near 4.85%.",
+    "New York Fed's Williams said further tightening will likely be appropriate next year, which took the afternoon lower still.",
+    "Nvidia fell more than 3% to a new 2026 low on doubts about AI funding and demand, with the whole tech sector now in a bear market.",
+    "Bank shares stayed under pressure from the cyberattack wave and European banks hit a six-month low, hurting two heavy Dow members.",
+    "Oracle's near 10% jump on its cloud beat lifted futures overnight but never reached the Dow, because Oracle is not in it."
+   ],
+   "learned": "A rally in a stock the Dow does not hold is not a reason to call the Dow up, and a bank sector still falling is a reason not to. New York was right because the morning check was believed and a fresh print, not the old view, set the call.",
+   "tomorrow": "Before calling London up, name the Dow member that is doing the buying. If the only bid is in an AI name outside the index while banks keep sliding, start from sideways or down.",
+   "lessons": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L10"
+   ]
+  },
   {
    "date": "2026-12-14",
    "kind": "daily",
@@ -1061,9 +1115,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-14:2026-12-14T21:30:00Z",
-  "at": "2026-12-14T21:30:00Z",
-  "title": "📝 US30 day review · Mon 14 Dec",
-  "body": "London ✗ wrong · New York ✗ wrong. A check that says the call is failing is evidence, not noise: flipping back to the view it had just disproved produced the worst miss so far. And the reversal rule only applies after a "
+  "id": "day:2026-12-15:2026-12-15T21:30:00Z",
+  "at": "2026-12-15T21:30:00Z",
+  "title": "📝 US30 day review · Tue 15 Dec",
+  "body": "London ✗ wrong · New York ✓ right. A rally in a stock the Dow does not hold is not a reason to call the Dow up, and a bank sector still falling is a reason not to. New York was right because the morning check was believe"
  }
 }
