@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-15T21:20:28.612Z",
+ "updatedAt": "2026-12-16T21:22:00.333Z",
  "stats": {
   "all": {
    "right": 13,
-   "wrong": 17,
+   "wrong": 19,
    "flat": 6,
-   "calls": 36,
-   "rate": 43
+   "calls": 38,
+   "rate": 41
   },
   "london": {
    "right": 6,
-   "wrong": 8,
+   "wrong": 9,
    "flat": 4,
-   "calls": 18,
-   "rate": 43
+   "calls": 19,
+   "rate": 40
   },
   "ny": {
    "right": 7,
-   "wrong": 9,
+   "wrong": 10,
    "flat": 2,
-   "calls": 18,
-   "rate": 44
+   "calls": 19,
+   "rate": 41
   },
   "last20": {
-   "right": 9,
-   "wrong": 11,
+   "right": 7,
+   "wrong": 13,
    "flat": 0,
    "calls": 20,
-   "rate": 45
+   "rate": 35
   },
   "byCall": {
    "BULLISH": {
@@ -39,40 +39,40 @@
    },
    "BEARISH": {
     "right": 7,
-    "wrong": 6,
+    "wrong": 7,
     "flat": 2,
-    "calls": 15,
-    "rate": 54
+    "calls": 16,
+    "rate": 50
    },
    "RANGE": {
     "right": 4,
-    "wrong": 5,
+    "wrong": 6,
     "flat": 0,
-    "calls": 9,
-    "rate": 44
+    "calls": 10,
+    "rate": 40
    }
   },
   "byConviction": {
    "low": {
     "right": 4,
-    "wrong": 9,
+    "wrong": 10,
     "flat": 2,
-    "calls": 15,
-    "rate": 31
+    "calls": 16,
+    "rate": 29
    },
    "medium": {
     "right": 9,
-    "wrong": 8,
+    "wrong": 9,
     "flat": 4,
-    "calls": 21,
-    "rate": 53
+    "calls": 22,
+    "rate": 50
    }
   },
   "errors": {
    "counter-trend": 3,
    "late-flip": 1,
-   "sideways-on-move-day": 5,
-   "followed-london": 3,
+   "sideways-on-move-day": 6,
+   "followed-london": 4,
    "ignored-check": 2,
    "europe-signal": 2,
    "event-risk": 1
@@ -86,23 +86,13 @@
   },
   "withLessons": {
    "right": 1,
-   "wrong": 3,
+   "wrong": 5,
    "flat": 0,
-   "calls": 4,
-   "rate": 25
+   "calls": 6,
+   "rate": 17
   },
   "recent": [
    {
-    "date": "2026-12-02",
-    "s": "london",
-    "result": "right"
-   },
-   {
-    "date": "2026-12-02",
-    "s": "ny",
-    "result": "right"
-   },
-   {
     "date": "2026-12-03",
     "s": "london",
     "result": "right"
@@ -191,6 +181,16 @@
     "date": "2026-12-15",
     "s": "ny",
     "result": "right"
+   },
+   {
+    "date": "2026-12-16",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-16",
+    "s": "ny",
+    "result": "wrong"
    }
   ]
  },
@@ -212,12 +212,13 @@
    "id": "L2",
    "status": "active",
    "rule": "Don't carry a big London move into New York expecting a reversal unless London moved about a third of the day's range or more AND no fresh catalyst lands after it. A new US print in the afternoon means continuation.",
-   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10 Dec). 15 Dec confirms the qualifier: London faded 30% of the range, hot producer prices followed, and New York kept falling.",
+   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10, 15 Dec). 16 Dec is the clearest yet: London faded over a third of the range with retail sales already out, and New York reversed the whole fade while the rule sat in applied.",
    "cases": [
     "2026-11-24 NY",
     "2026-11-25 NY",
     "2026-12-04 NY",
-    "2026-12-15 NY"
+    "2026-12-15 NY",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-13"
   },
@@ -225,7 +226,7 @@
    "id": "L3",
    "status": "active",
    "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe were flat or wrong on 30 Nov, 4, 7, 8 and 11 Dec. On 15 Dec London was turned up on Oracle's cloud beat; Oracle is not a Dow member, it rose almost 10% and the Dow fell all session.",
+   "why": "Calls leaning on Europe or on a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 16 Dec shows the other edge: chips outside the index were used as a reason to call the Dow down and it rose anyway - and Nvidia, up 3%, is a Dow member.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
@@ -233,7 +234,8 @@
     "2026-12-08 London",
     "2026-12-11 London",
     "2026-12-14 NY",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-13"
   },
@@ -241,14 +243,15 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 9 of 17 days. Direction calls worked while an overnight story still ran (23, 25 Nov, 3, 10 Dec) and failed on a faded shock: 19 Nov, 7, 11, 14 Dec, and 15 Dec, when the Oracle bid topped in the first minutes of London.",
+   "why": "London stayed sideways on 9 of 17 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). First failure of the rule itself on 16 Dec: no overnight story ran, sideways was right by the book, and the morning still ground a quarter of a day's range lower.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
     "2026-12-10 London",
     "2026-12-11 London",
     "2026-12-14 London",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 London"
    ],
    "since": "2026-12-13"
   },
@@ -289,7 +292,7 @@
    "id": "L9",
    "status": "watch",
    "rule": "Don't flip a call at the last update only because the move looks stretched.",
-   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' and rotation reasoning; the Dow still rose.",
+   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' reasoning and the Dow still rose. Counter-case 16 Dec: after five losing sessions the midday note saw a snapback coming, the NY update dropped it, and the snapback came. Stretch cuts both ways.",
    "cases": [
     "2026-11-23 NY"
    ],
@@ -299,12 +302,23 @@
    "id": "L10",
    "status": "active",
    "rule": "When the banks are the sector under pressure, don't call the Dow up: Goldman Sachs and JPMorgan are among its heaviest members, so a bank selloff caps any rally.",
-   "why": "14 Dec: JPMorgan fell 2.9% and Goldman Sachs 1.8% on bank cyber worries and the Dow closed about 1% lower at its lows. 15 Dec: the London up call argued banks would bite only later, they kept falling through the morning and the Dow faded from the open.",
+   "why": "14 Dec: JPMorgan fell 2.9%, Goldman Sachs 1.8% and the Dow closed near its lows. 15 Dec: an up call argued banks would bite later and the Dow faded from the open. 16 Dec marks the limit: banks stayed pressured and the Dow still rose - it blocks an up call, it does not make a down one.",
    "cases": [
     "2026-12-14 NY",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-14"
+  },
+  {
+   "id": "L11",
+   "status": "watch",
+   "rule": "A New York down call needs a fresh bearish catalyst of its own. A faded premarket bounce, rotation out of the index and pressured banks are reasons not to call the Dow up, not reasons to call it down.",
+   "why": "16 Dec: the NY update raised conviction to medium on a drained bounce, rotation and banks, with nothing left on the calendar. The Dow made the day's low minutes after the cash open and then climbed all afternoon, about 27% of a day's average range.",
+   "cases": [
+    "2026-12-16 NY"
+   ],
+   "since": "2026-12-16"
   }
  ],
  "lookback": {
@@ -345,6 +359,54 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-16",
+   "kind": "daily",
+   "writtenAt": "2026-12-16T21:30:00Z",
+   "summary": "Both calls missed: London ground lower past the sideways band, and New York bottomed just after the open and rallied all afternoon.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "low",
+    "what": "The Dow drifted lower all morning, made the day's low minutes after the cash open, then climbed for the rest of the session to close about 0.4% higher as chip shares led a broad rebound."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": -26,
+     "what": "It popped at the London open, topped inside the first hour and then ground steadily lower all morning, ending the session near its lows after retail sales at 15:30.",
+     "why": "Wrong, but only just - about a quarter of a day's average range against a 15% sideways band. L4 was followed by the book: no overnight story was still moving the Dow at 09:20, and the fade was a slow grind, not a trend. The 14:00 check was honest, calling the tilt down inside the sideways status. The lesson is small: a morning that grinds below the average price hour after hour is a down session.",
+     "error": "sideways-on-move-day"
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "medium",
+     "result": "wrong",
+     "movePct": 27,
+     "what": "It fell to the day's low in the first half hour of the cash session, then climbed through the whole afternoon and closed near the day's highs.",
+     "why": "Wrong, and the error was carrying London's fade into the afternoon. The 15:53 update raised conviction to medium because the premarket bounce had drained away - and the low came minutes after the open. L2's own clause pointed the other way: London had faded over a third of the range and retail sales was already out, the setup for a reversal. The case was rotation, banks and a dead bounce, with no catalyst of its own.",
+     "error": "followed-london"
+    }
+   },
+   "drivers": [
+    "Chip shares led a broad rebound: Micron rose about 8% on an Apple memory deal, AMD about 9% and Nvidia about 3%, and Nvidia is a Dow member.",
+    "Reports that Washington may allow more computing-chip exports to China kept the AI bid running through the US afternoon.",
+    "Retail sales at 15:30 was flat with core just above forecast - not the hawkish shock the down call needed, and the selling soon stopped.",
+    "The ten-year yield rose about 6 basis points to near 4.90% and the dollar hit a 21-month high, and the Dow rose anyway.",
+    "Five losing sessions and the year's gains gone left it stretched, so the snapback ran from the cash open to the close."
+   ],
+   "learned": "A dead morning bounce, rotation and pressured banks are reasons not to buy the Dow, not reasons to sell it. When London has already faded a third of the range and the day's data is out, the afternoon reverses more often than it extends.",
+   "tomorrow": "Before calling New York down, name the fresh bearish catalyst still ahead. If London has already done the selling and the calendar is empty, lean sideways or with the snapback instead.",
+   "lessons": [
+    "L2",
+    "L3",
+    "L4",
+    "L9",
+    "L10",
+    "L11"
+   ]
+  },
   {
    "date": "2026-12-15",
    "kind": "daily",
@@ -1115,9 +1177,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-15:2026-12-15T21:30:00Z",
-  "at": "2026-12-15T21:30:00Z",
-  "title": "📝 US30 day review · Tue 15 Dec",
-  "body": "London ✗ wrong · New York ✓ right. A rally in a stock the Dow does not hold is not a reason to call the Dow up, and a bank sector still falling is a reason not to. New York was right because the morning check was believe"
+  "id": "day:2026-12-16:2026-12-16T21:30:00Z",
+  "at": "2026-12-16T21:30:00Z",
+  "title": "📝 US30 day review · Wed 16 Dec",
+  "body": "London ✗ wrong · New York ✗ wrong. A dead morning bounce, rotation and pressured banks are reasons not to buy the Dow, not reasons to sell it. When London has already faded a third of the range and the day's data is out,"
  }
 }

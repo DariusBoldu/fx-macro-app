@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T21:30:00Z",
+ "updatedAt": "2026-12-16T21:30:00Z",
  "lessons": [
   {
    "id": "L1",
@@ -18,12 +18,13 @@
    "id": "L2",
    "status": "active",
    "rule": "Don't carry a big London move into New York expecting a reversal unless London moved about a third of the day's range or more AND no fresh catalyst lands after it. A new US print in the afternoon means continuation.",
-   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10 Dec). 15 Dec confirms the qualifier: London faded 30% of the range, hot producer prices followed, and New York kept falling.",
+   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10, 15 Dec). 16 Dec is the clearest yet: London faded over a third of the range with retail sales already out, and New York reversed the whole fade while the rule sat in applied.",
    "cases": [
     "2026-11-24 NY",
     "2026-11-25 NY",
     "2026-12-04 NY",
-    "2026-12-15 NY"
+    "2026-12-15 NY",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-13"
   },
@@ -31,7 +32,7 @@
    "id": "L3",
    "status": "active",
    "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe were flat or wrong on 30 Nov, 4, 7, 8 and 11 Dec. On 15 Dec London was turned up on Oracle's cloud beat; Oracle is not a Dow member, it rose almost 10% and the Dow fell all session.",
+   "why": "Calls leaning on Europe or on a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 16 Dec shows the other edge: chips outside the index were used as a reason to call the Dow down and it rose anyway - and Nvidia, up 3%, is a Dow member.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
@@ -39,7 +40,8 @@
     "2026-12-08 London",
     "2026-12-11 London",
     "2026-12-14 NY",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-13"
   },
@@ -47,14 +49,15 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 9 of 17 days. Direction calls worked while an overnight story still ran (23, 25 Nov, 3, 10 Dec) and failed on a faded shock: 19 Nov, 7, 11, 14 Dec, and 15 Dec, when the Oracle bid topped in the first minutes of London.",
+   "why": "London stayed sideways on 9 of 17 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). First failure of the rule itself on 16 Dec: no overnight story ran, sideways was right by the book, and the morning still ground a quarter of a day's range lower.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
     "2026-12-10 London",
     "2026-12-11 London",
     "2026-12-14 London",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 London"
    ],
    "since": "2026-12-13"
   },
@@ -95,7 +98,7 @@
    "id": "L9",
    "status": "watch",
    "rule": "Don't flip a call at the last update only because the move looks stretched.",
-   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' and rotation reasoning; the Dow still rose.",
+   "why": "23 Nov: New York was turned from up to sideways to down on 'too stretched' reasoning and the Dow still rose. Counter-case 16 Dec: after five losing sessions the midday note saw a snapback coming, the NY update dropped it, and the snapback came. Stretch cuts both ways.",
    "cases": [
     "2026-11-23 NY"
    ],
@@ -105,12 +108,23 @@
    "id": "L10",
    "status": "active",
    "rule": "When the banks are the sector under pressure, don't call the Dow up: Goldman Sachs and JPMorgan are among its heaviest members, so a bank selloff caps any rally.",
-   "why": "14 Dec: JPMorgan fell 2.9% and Goldman Sachs 1.8% on bank cyber worries and the Dow closed about 1% lower at its lows. 15 Dec: the London up call argued banks would bite only later, they kept falling through the morning and the Dow faded from the open.",
+   "why": "14 Dec: JPMorgan fell 2.9%, Goldman Sachs 1.8% and the Dow closed near its lows. 15 Dec: an up call argued banks would bite later and the Dow faded from the open. 16 Dec marks the limit: banks stayed pressured and the Dow still rose - it blocks an up call, it does not make a down one.",
    "cases": [
     "2026-12-14 NY",
-    "2026-12-15 London"
+    "2026-12-15 London",
+    "2026-12-16 NY"
    ],
    "since": "2026-12-14"
+  },
+  {
+   "id": "L11",
+   "status": "watch",
+   "rule": "A New York down call needs a fresh bearish catalyst of its own. A faded premarket bounce, rotation out of the index and pressured banks are reasons not to call the Dow up, not reasons to call it down.",
+   "why": "16 Dec: the NY update raised conviction to medium on a drained bounce, rotation and banks, with nothing left on the calendar. The Dow made the day's low minutes after the cash open and then climbed all afternoon, about 27% of a day's average range.",
+   "cases": [
+    "2026-12-16 NY"
+   ],
+   "since": "2026-12-16"
   }
  ]
 }
