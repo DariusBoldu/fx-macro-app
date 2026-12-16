@@ -40,9 +40,9 @@
     },
     "nextBigEvent": "Bank of England Thursday at 14:00 - forecast 4.25% on a 5-0-4 vote - where the split and the guidance now matter more than the rise itself.",
     "update": {
-      "at": "2026-12-16T13:53:46Z",
-      "title": "US30 NY update",
-      "text": "New York: Down (medium) - the chips-led premarket bounce has fully drained away and firm retail sales keep a January hike priced, so rallies are likely to be sold."
+      "at": "2026-12-16T17:03:27Z",
+      "title": "US30 NY midday check",
+      "text": "New York is going against the call: the Dow sold off at the open, then turned up with the chip rebound. Its own big members still lag, and nothing is left on the US calendar today."
     }
   },
   "dailyRead": [
@@ -1161,11 +1161,11 @@
   "geopolitics": "The Iran war and the Strait of Hormuz have stopped being a one-way risk premium and become a two-sided supply story, and that is the single biggest change in the transmission channel this month. TradingEconomics reports that several vessels which had halted their journeys to load oil at Fujairah and Sohar in the Gulf of Oman have resumed operations, suggesting growing confidence in the Hormuz shuttle trade that has become the alternative channel for Gulf energy exports; Saudi Arabia and Abu Dhabi have cut prices to stay competitive as supplies rise and Iraq has introduced substantial discounts to attract buyers despite the security situation. Against that, oil and gas vessels continue to face almost daily attacks across the region, and on the gas side another LNG tanker has been damaged while Qatar's Ras Laffan units show signs of recovery. The result is WTI at 76.374 and Brent at 83.686, both up slightly today but near their lowest since August and down about 11% and 10% on the month, with Dutch gas at 71.43 euros, 16.4% lower on the month and close to Monday's two-and-a-half-month low of 69.40 even after Equinor extended the Visund platform outage to 26 January. Read through to FX and the chain is clean but it now runs the other way from the autumn. A draining premium takes the Canadian dollar's export offset away just as core inflation there has fallen to 1.8%, which is why the loonie stays at minus one with nothing scheduled for six weeks. It undercuts the Reserve Bank of New Zealand's stated reason for hiking - the December statement named the direct and indirect effects of higher fuel prices as the thing lifting core measures to 3.0% - while the 3.5% track stays published, which is the contradiction behind a kiwi that fell 0.34% overnight despite being the only currency with a rising official path. It helps the euro area and Germany most through input costs, which is a genuine tailwind for the DAX that is currently being swamped by a German ZEW that fell more sharply than expected and by bank weakness. And it removes an upside inflation risk the Reserve Bank of Australia explicitly listed in November alongside AI-driven global growth uncertainty - except that the Australian board also named high domestic fuel costs feeding through despite lower global oil prices, so Australia gets the inflation without the terms-of-trade benefit, which is exactly why it sits at minus two. The franc is the instrument that proves the regime: with equities falling two sessions running and Asia lower overnight, a haven currency should be bid, and USD/CHF rose 0.28% to 0.87023 instead. Havens are not working because this is a tightening squeeze rather than a war scare, and the only asset absorbing the flow is the dollar itself.",
   "us30": {
     "date": "2026-12-16",
-    "stage": "ny",
-    "updatedAt": "2026-12-16T13:53:46Z",
-    "bias": "BEARISH",
-    "conviction": "medium",
-    "headline": "The chips-led bounce has drained away and the Dow has handed back its whole premarket gain before the cash open.",
+    "stage": "ny-midday",
+    "updatedAt": "2026-12-16T17:03:27Z",
+    "bias": "RANGE",
+    "conviction": "low",
+    "headline": "The Dow has swung both ways and ended up near the middle of a wide range: the chip rebound lifted it, but its own members are not joining.",
     "sessions": {
       "london": {
         "lean": "RANGE",
@@ -1180,34 +1180,39 @@
       "ny": {
         "lean": "BEARISH",
         "conviction": "medium",
-        "note": "The chips-led bounce has drained away and firm retail sales keep the hikes coming, so expect rallies to be sold; Bowman at 16:00 is the one risk to that."
+        "note": "The chips-led bounce has drained away and firm retail sales keep the hikes coming, so expect rallies to be sold; Bowman at 16:00 is the one risk to that.",
+        "check": {
+          "at": "2026-12-16T17:03:27Z",
+          "status": "against",
+          "note": "It fell to the day's low after the open, then turned and climbed back above it, against the call; the chip bid is leading now."
+        }
       }
     },
     "drivers": [
       {
-        "k": "Failed bounce",
-        "v": "A chips-led premarket rally has fully drained away before the cash open",
-        "s": -1
+        "k": "Chips bid",
+        "v": "Nvidia and the chip names have rebounded hard and are pulling the whole market up",
+        "s": 1
       },
       {
         "k": "Rotation",
-        "v": "The bid is in chips and AI names, not in the Dow’s own heaviest members",
+        "v": "The buying is in chips, not in the Dow’s heaviest members, so it lags the Nasdaq",
         "s": -1
       },
       {
-        "k": "Banks",
-        "v": "European banks fell again and the cyber alert still caps Goldman, JPMorgan and Amex",
+        "k": "Yields",
+        "v": "The ten-year yield is rising again and the dollar sits at a 21-month high",
         "s": -1
       },
       {
-        "k": "Data",
-        "v": "Core retail sales came in above forecast, keeping a January hike near fully priced",
+        "k": "Housing",
+        "v": "Homebuilder sentiment fell to its weakest since 2011, a poor demand signal",
         "s": -1
       },
       {
-        "k": "Fed",
-        "v": "Bowman on bank supervision at 16:00 is the one thing that could lift the banks",
-        "s": 1
+        "k": "Event risk",
+        "v": "Nothing left on the US calendar today; the Bank of England and ECB decide tomorrow",
+        "s": 0
       }
     ],
     "applied": [
@@ -1219,5 +1224,5 @@
       "L10"
     ]
   },
-  "updatedAt": "2026-12-16T13:53:49.344Z"
+  "updatedAt": "2026-12-16T17:03:29.857Z"
 }
