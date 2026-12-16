@@ -40,9 +40,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "Bank of England Thursday at 14:00 - forecast 4.25% on a 5-0-4 vote - where the split and the guidance now matter more than the rise itself.",
   "update": {
-   "at": "2026-12-16T07:07:53Z",
-   "title": "🇬🇧 GBP analysis updated",
-   "text": "November CPI 3.6% and core 2.8%, both below forecast and neither accelerating. Thursday's hike still stands; the dovish vote split is now sterling's risk."
+   "at": "2026-12-16T07:24:22Z",
+   "title": "US30 London update",
+   "text": "London: Sideways (low) - the overnight bounce off the lows topped before dawn and nothing is pushing the Dow now; retail sales at 15:30 can break the range."
   }
  },
  "dailyRead": [
@@ -606,48 +606,48 @@ window.FX_DATA = {
  "geopolitics": "The Iran war and the Strait of Hormuz have stopped being a one-way risk premium and become a two-sided supply story, and that is the single biggest change in the transmission channel this month. TradingEconomics reports that several vessels which had halted their journeys to load oil at Fujairah and Sohar in the Gulf of Oman have resumed operations, suggesting growing confidence in the Hormuz shuttle trade that has become the alternative channel for Gulf energy exports; Saudi Arabia and Abu Dhabi have cut prices to stay competitive as supplies rise and Iraq has introduced substantial discounts to attract buyers despite the security situation. Against that, oil and gas vessels continue to face almost daily attacks across the region, and on the gas side another LNG tanker has been damaged while Qatar's Ras Laffan units show signs of recovery. The result is WTI at 76.374 and Brent at 83.686, both up slightly today but near their lowest since August and down about 11% and 10% on the month, with Dutch gas at 71.43 euros, 16.4% lower on the month and close to Monday's two-and-a-half-month low of 69.40 even after Equinor extended the Visund platform outage to 26 January. Read through to FX and the chain is clean but it now runs the other way from the autumn. A draining premium takes the Canadian dollar's export offset away just as core inflation there has fallen to 1.8%, which is why the loonie stays at minus one with nothing scheduled for six weeks. It undercuts the Reserve Bank of New Zealand's stated reason for hiking - the December statement named the direct and indirect effects of higher fuel prices as the thing lifting core measures to 3.0% - while the 3.5% track stays published, which is the contradiction behind a kiwi that fell 0.34% overnight despite being the only currency with a rising official path. It helps the euro area and Germany most through input costs, which is a genuine tailwind for the DAX that is currently being swamped by a German ZEW that fell more sharply than expected and by bank weakness. And it removes an upside inflation risk the Reserve Bank of Australia explicitly listed in November alongside AI-driven global growth uncertainty - except that the Australian board also named high domestic fuel costs feeding through despite lower global oil prices, so Australia gets the inflation without the terms-of-trade benefit, which is exactly why it sits at minus two. The franc is the instrument that proves the regime: with equities falling two sessions running and Asia lower overnight, a haven currency should be bid, and USD/CHF rose 0.28% to 0.87023 instead. Havens are not working because this is a tightening squeeze rather than a war scare, and the only asset absorbing the flow is the dollar itself.",
  "us30": {
   "date": "2026-12-16",
-  "stage": "london",
-  "updatedAt": "2026-12-16T06:17:14Z",
+  "stage": "london-update",
+  "updatedAt": "2026-12-16T07:24:22Z",
   "bias": "BEARISH",
   "conviction": "low",
-  "headline": "A cooling AI build-out and pressured banks still point the Dow lower, and retail sales at 15:30 is the day's one real test.",
+  "headline": "Rate-hike bets near their highs and pressured banks still point the Dow lower, and retail sales at 15:30 is the day's one real test.",
   "sessions": {
    "london": {
     "lean": "RANGE",
-    "conviction": "medium",
-    "note": "The overnight bounce off the lows topped before dawn and has been fading since, and nothing in the European morning speaks to the Dow, so expect choppy two-way trade."
+    "conviction": "low",
+    "note": "The overnight bounce off the lows topped before dawn and has gone quiet, and Europe's PMIs say nothing about the Dow, so expect two-way trade into 15:30."
    },
    "ny": {
     "lean": "BEARISH",
     "conviction": "low",
-    "note": "Retail sales at 15:30 is the test and both outcomes lean the same way: a soft print feeds the growth worry, a hot one adds to Fed hikes. Low until the number prints."
+    "note": "Retail sales at 15:30 is the test and both outcomes lean the same way: a flat print feeds the growth worry, a hot one feeds the January hike. Low until it prints."
    }
   },
   "drivers": [
    {
-    "k": "AI capex",
-    "v": "Copper at a one-year low and a paused data-centre project say the build-out is cooling",
+    "k": "Fed",
+    "v": "Hot producer prices leave a January rate rise about 83% priced, and Williams backed more",
     "s": -1
    },
    {
     "k": "Banks",
-    "v": "Goldman Sachs and JPMorgan stay pressured by the cyberattack wave, which caps rallies",
+    "v": "American Express, JPMorgan and Goldman Sachs all fell hard again yesterday and cap rallies",
     "s": -1
-   },
-   {
-    "k": "Tech",
-    "v": "The overnight tech rebound is led by names the Dow does not hold, so it barely reaches it",
-    "s": 0
    },
    {
     "k": "Yields",
-    "v": "The ten-year is near its lowest since September, the one genuine support for stocks",
-    "s": 1
+    "v": "The ten-year is flat at 4.84%, off the month's high but no help while hikes are priced",
+    "s": 0
    },
    {
     "k": "Data",
-    "v": "Retail sales at 15:30 is forecast soft, and either way it feeds the bearish case",
+    "v": "Retail sales at 15:30 is forecast flat, and both outcomes read badly for the Dow",
     "s": -1
+   },
+   {
+    "k": "Momentum",
+    "v": "The bounce off the overnight lows topped before dawn and has gone sideways since",
+    "s": 0
    }
   ],
   "applied": [
