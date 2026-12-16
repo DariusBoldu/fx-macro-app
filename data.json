@@ -40,15 +40,21 @@
     },
     "nextBigEvent": "Bank of England Thursday at 14:00 - forecast 4.25% on a 5-0-4 vote - where the split and the guidance now matter more than the rise itself.",
     "update": {
-      "at": "2026-12-16T17:03:27Z",
-      "title": "US30 NY midday check",
-      "text": "New York is going against the call: the Dow sold off at the open, then turned up with the chip rebound. Its own big members still lag, and nothing is left on the US calendar today."
+      "at": "2026-12-16T21:58:00Z",
+      "title": "🇳🇿 NZD analysis updated",
+      "text": "Third-quarter GDP rose 0.3% against a 0.5% forecast and annual growth was revised to 1.7% from 2.6%. February's hike is now in doubt; the kiwi is cut to minus one."
     }
   },
   "dailyRead": [
     "Nothing has been released since yesterday's New York close, so the currency scores are where they were, and saying that plainly is more useful this morning than manufacturing a change: the dollar stays at plus three, the yen at plus one, the euro and the kiwi at zero, sterling, the loonie and the franc at minus one and the Aussie at minus two. What moved overnight is the cross-asset picture underneath those scores, and it moved in one direction. Copper fell to 5.2593 dollars a pound, a one-year low and roughly 25% below the record set in late September, with TradingEconomics putting the blame on a hawkish Fed and cooling AI infrastructure momentum - Nscale has paused its Anthropic data-centre project and debt-laden developers are feeling the credit squeeze. Gold is 3,684.34 and below 3,700 for the first time this week, down 4.3% on the month and 15.1% on the year; silver is 42.424, down 10.4% on the month and 35.9% on the year. Oil is near its lowest since August at 76.374 for WTI and 83.686 for Brent, down about 11% and 10% on the month, because crude is flowing through Hormuz again even as tankers keep being hit. And the US ten-year is 4.85%, up a single basis point today but 0.27 points lower on the month and close to its lowest since September. Read those together and the message is not a haven rotation - the franc lost 0.28% to the dollar overnight and the yen could not hold a bid through a falling Asian session either. It is a tightening squeeze in which the only asset that works is the dollar itself, and the long end of the Treasury curve is quietly pricing the damage rather than the inflation. That is the frame for three decisions in thirty-six hours. Sterling goes first: Tuesday's labour report came in softer on every line, unemployment to 4.7% against a forecast for no change at 4.6% and the earnings index to 3.3% from 3.6%, which took a 9-0-0 November vote to a 5-0-4 forecast for Thursday, so November CPI at 09:00 - forecast 3.7% from 3.6% - now settles the vote by itself. The euro's hike is the most fully priced of the three and therefore the least interesting; what is interesting is that the premise has weakened underneath it, with euro-area headline inflation down to 3.7% from 4.0% and core to 2.4% from 2.6%, Dutch gas 16.4% lower on the month and the German ZEW falling more sharply than expected in December. A hike delivered into falling inflation with no urgency beyond it is how a currency sells the fact, and that is the asymmetry on Thursday at 15:15. The yen's problem is the opposite and starker: a hike to 1.50% is all but confirmed for Friday, inflation has risen to 2.3%, and USD/JPY is still 161.996 - the market has simply stopped paying for Bank of Japan tightening, which makes the Friday press conference at 08:30 the only thing that can change it. For today the clean trades stay where the data is doing the work: short the Aussie, which carries 4.9% inflation with unemployment also at 4.9% and has just lost the copper leg that used to offset it, and long the dollar against the franc, where a zero policy rate meets 4.25% and the haven premise has now failed twice in a week. Sterling is the pair to leave alone until 09:00. US retail sales at 15:30 - headline forecast 0.0% and core minus 0.1% after plus 0.6% - is the one scheduled thing that can dent the dollar's plus three, and Bowman speaks at 16:00."
   ],
   "today": [
+    {
+      "ccy": "NZD",
+      "moved": true,
+      "headline": "Third-quarter GDP rose 0.3% against a 0.5% forecast and annual growth was revised down to 1.7%, and the kiwi extended its fall to 0.53208.",
+      "read": "The awkward currency on the board just got less awkward, in the wrong direction. The Reserve Bank was the only one of the eight with a published track pointing higher, and the market was already refusing to believe it; tonight gives the market the evidence. The miss itself is modest - 0.3% against 0.5% - but the revisions are not: annual growth is now 1.7% where 2.6% was published for the June quarter, and that quarter is now 0.0% rather than 0.2%, so the recovery the Bank called uneven was weaker than anyone was working from. Both of the Bank's stated conditions are now impaired at once - the fuel pass-through it hiked against is reversing with WTI near its August lows, and the medium-term outlook it made further rises conditional on has been marked down. February 10 stops being the base case and becomes a question the December-quarter CPI in late January answers. The score goes to minus one and the policy-only longs against the loonie and the franc go flat; the next risk is Australian employment Thursday at 02:30, because a strong jobs print there turns the AUD/NZD short that tonight only narrowed."
+    },
     {
       "ccy": "USD",
       "moved": true,
@@ -60,12 +66,6 @@
       "moved": true,
       "headline": "November CPI held at 3.6% against a 3.7% forecast and core held at 2.8% against 2.9%, so neither of the numbers the committee argues over accelerated.",
       "read": "The event that was carrying sterling has passed and it passed softly rather than violently, which is why GBP/USD only lost another 0.23% to 1.27991 instead of repricing: a tenth below forecast on headline and core does not remove an 80%-priced hike, it removes the hawkish fuel behind it. The forward read is that Thursday at 14:00 is now a vote-split and guidance trade, not a rate trade - ForexFactory forecasts 5-0-4 against November's 9-0-0, and a five-four hike delivered into a 4.7% unemployment rate and a CPI that has stopped rising is hard to dress up as hawkish. RPI at 4.5% from 4.2% is the one firm line and it is the least tradeable of the three. The risk to that lean is positioning: at a one-year low the short side is crowded, so any hawkish dissent squeezes. EUR/GBP at 0.83877 remains the cleaner expression, with the caveat that the ECB seventy-five minutes later carries the same sell-the-fact problem on its own leg."
-    },
-    {
-      "ccy": "NZD",
-      "moved": true,
-      "headline": "The kiwi is the weakest major overnight, down 0.34% to 0.53468, with third-quarter GDP tonight at 23:45.",
-      "read": "This is the awkward one on the board. The Reserve Bank is the only central bank among the eight with a published track pointing higher - 3.00% now and roughly 3.5% signalled - and the kiwi is still the day's biggest loser, which tells you the market does not believe the track. The reason is in the Bank's own words: December's unanimous hike was taken to guard against higher energy costs driving persistent inflation, and the average of core measures rose to 3.0% on the direct and indirect effects of higher fuel prices. WTI is now near its lowest since August and down about 11% on the month, so the premise is draining while the track stays published. GDP tonight at 23:45 is forecast at plus 0.5% from plus 0.2%; a miss there and February stops being live at all, which is the risk that matters more than anything in the next twenty-four hours. Unemployment is 5.7% from 5.6% and wage growth just 2.0%, so there is nothing in the labour market to defend the hike either."
     },
     {
       "ccy": "AUD",
@@ -163,8 +163,8 @@
     },
     "NZD": {
       "next": "hike",
-      "when": "February 10 at 03:00; the Bank's own published track points to roughly 3.5%, but the fuel-cost premise behind it is draining",
-      "note": "TradingEconomics carries the official cash rate at 3.00% after a unanimous 25 basis point rise in December, the third this year, taken to guard against the risk that higher energy costs drive more persistent inflation. Annual CPI eased to 3.7% in the September quarter from 4.1% but is expected to rise again in December before returning to the 1-3% band by mid-2027, and the average of core measures rose to 3.0% on the direct and indirect effects of higher fuel prices. The Bank signalled further increases are likely while making them conditional on the medium-term outlook. The conditionality is now the story: WTI is near its lowest since August and down about 11% on the month, which undercuts the Bank's own stated reason for hiking. Third-quarter GDP tonight at 23:45, forecast plus 0.5% from plus 0.2%."
+      "when": "February 10 at 03:00, but the 3.5% track now rests on neither growth nor fuel costs",
+      "note": "TradingEconomics carries the official cash rate at 3.00% after a unanimous 25 basis point rise in December, the third this year, taken to guard against the risk that higher energy costs drive more persistent inflation, with a published track toward about 3.5%. Third-quarter GDP has now undercut the other half of the case: 0.3% on the quarter against a 0.5% forecast, annual growth rewritten to 1.7% from the 2.3% TE now shows for the June quarter - 2.6% as first published - and that quarter cut to 0.0%. Annual CPI eased to 3.7% in the September quarter and the Bank still expects a December-quarter re-acceleration, but the fuel pass-through behind that expectation is reversing with WTI near its lowest since August. A hike remains the only direction priced for this Bank; February is no longer the likely date, and the December-quarter CPI in late January decides."
     },
     "CAD": {
       "next": "hold",
@@ -203,20 +203,20 @@
       "forward": "⚖️ Balanced into Thursday with a dovish tail, which is not the consensus read. The November minutes had a large number of members arguing that broader, more persistent energy price pressures justified further tightening, and most policymakers have since backed 25 basis points on 17 December - ForexFactory forecasts the refi rate at 2.90%, taking the deposit rate to 2.75%. But every leg of that premise has weakened since: headline inflation down two months running to 3.7%, core to 2.4%, Dutch gas 16.4% lower on the month at 71.43 euros, Brent about 10% lower, and a German ZEW that fell more sharply than expected. TradingEconomics now states plainly that additional hikes beyond December are unlikely to be urgent, citing no significant second-round effects, a labour market softer than in 2022 and retreating energy prices, and notes the leadership transition with Pablo Hernández de Cos expected to take over next year. A hike delivered into falling inflation with nothing named beyond it is how a currency sells the fact, and at a twenty-month low the short side is crowded. Invalidated upward by staff projections that lift 2027 inflation or a March move named at 15:45; downward by an explicit one-and-done."
     },
     {
-      "ccy": "NZD",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Stays at zero and was the weakest major overnight: the only rising published track, built on a fuel premise that is draining",
-      "drivers": "TradingEconomics carries the official cash rate at 3.00% after a unanimous 25 basis point rise in December, the third this year, with the Bank projecting the OCR to rise gradually to around 3.5%. Annual CPI eased to 3.7% in the September quarter from 4.1% with core at 3.2%, unemployment rose to 5.7% from 5.6%, employment fell 0.1% on the quarter, wage growth is just 2.0% and GDP was 0.2% on the quarter with 2.6% annual. NZD/USD is 0.53468 and down 0.34%, the biggest fall on the board; AUD/NZD 1.20112, NZD/JPY 86.565 down 0.31%, NZD/CAD 0.77192 down 0.25%, NZD/CHF 0.46504, EUR/NZD 2.00849, GBP/NZD 2.39706.",
-      "forward": "⚖️ Balanced, and the reason is that the Bank's stated reason is disappearing. December's hike was taken explicitly to guard against higher energy costs driving more persistent inflation, and the Bank said the average of core measures rose to 3.0% on the direct and indirect effects of higher fuel prices. WTI is now 76.374, near its lowest since August and down about 11% on the month, with Hormuz flows recovering and Gulf producers discounting - so the pass-through the Bank is hiking against is reversing in real time while the 3.5% track stays published. The Bank hedged it itself, making the timing and extent of further rises conditional on the medium-term outlook. Against that, a weaker currency adds to imported inflation, which is the one leg still intact. Third-quarter GDP tonight at 23:45, forecast plus 0.5% from plus 0.2%, is the near-term test and the first thing that can take February off the table. Invalidated downward by a GDP miss or December quarter CPI coming in below the Bank's re-acceleration; upward by oil turning back up."
-    },
-    {
       "ccy": "GBP",
       "score": -1,
       "verdict": "MIXED",
       "tag": "Holds minus one after a CPI print a tenth below forecast on both headline and core - the hike still comes Thursday, but the dovish vote split is now the live risk",
       "drivers": "TradingEconomics and the ONS put November headline CPI at 3.6% y/y, unchanged from October and below the 3.7% forecast, with core unchanged at 2.8% against 2.9% expected, consumer prices down 0.3% on the month and RPI up to 4.5% from 4.2%. Bank Rate is 4.00% after the 8-1 hike on 5 November, Mann for 50 basis points, and the Bank still expects inflation near 5% by mid-2027. Tuesday's labour report was soft on every line: unemployment 4.7% against a forecast for no change at 4.6%, the earnings index 3.3% from 3.6%, regular pay 3.4% and employment change plus 114 thousand from plus 156 thousand. Growth is the offsetting half at 0.7% on the quarter and 1.9% annual, though October GDP was flat. The reaction was contained: GBP/USD 1.27991 and down 0.23%, EUR/GBP 0.83877 up 0.02%, GBP/JPY 207.480, GBP/CAD 1.84882 down 0.19%, GBP/CHF 1.11408, GBP/AUD 1.99561, GBP/NZD 2.39580.",
       "forward": "⚖️ Balanced, with the dovish tail now the heavier one. The binary resolved on the soft side rather than the shock side: a tenth below forecast on headline and on core, and crucially neither series accelerated, so the re-acceleration the Bank forecast for the spring has not shown up in the month it was supposed to start. That does not stop Thursday - 4.25% is about 80% priced and TE still carries a rise - but it changes what the hike will look like. ForexFactory's vote forecast is 5-0-4 from the 9-0-0 that delivered November's move, and a committee that hikes five to four into a softening labour market and a CPI that stopped rising will struggle to attach hawkish guidance to it. That is the non-obvious part: the risk for sterling is no longer the decision, it is a delivered hike with nothing named beyond it, which is the same sell-the-fact asymmetry the euro carries seventy-five minutes later. The offsetting leg is positioning - at 1.27991 and a one-year low the short side is crowded, so a hawkish dissent squeezes hard. Invalidated upward by a 6-3 or better hike with the spring peak restated at 14:00 Thursday; downward by a 5-4 hike with softened guidance, or by any vote for a hold."
+    },
+    {
+      "ccy": "NZD",
+      "score": -1,
+      "verdict": "WEAKENING",
+      "tag": "Cut from zero to minus one: the GDP miss and the downward revisions took the growth leg out of the 3.5% track",
+      "drivers": "Third-quarter GDP rose 0.3% on the quarter against a 0.5% forecast, and TradingEconomics now carries annual growth at 1.7% from 2.3% for the June quarter - 2.6% as first published - with the June quarter revised to 0.0% from 0.2%. The official cash rate is 3.00% after a unanimous 25 basis point rise in December, the third this year, with a published track toward about 3.5%. Annual CPI eased to 3.7% in the September quarter with core at 3.2%, unemployment is 5.7% from 5.6%, employment fell 0.1% on the quarter and wage growth is 2.0%. NZD/USD fell from 0.53468 before the release to 0.53208, NZD/JPY 86.565 to 86.221, NZD/CAD 0.77192 to 0.76972 and NZD/CHF 0.46504 to 0.46391, while EUR/NZD 2.00657 and AUD/NZD 1.20077 are marginally lower - the damage is concentrated against the dollar and the yen, not against the other weak legs.",
+      "forward": "🔻 The Bank gave two reasons for December's hike and tonight took one of them. The hike was explicitly to guard against higher energy costs driving persistent inflation, with the average of core measures up to 3.0% on direct and indirect fuel effects - and WTI is near its lowest since August, down about 11% on the month, so that pass-through is reversing. The second was a medium-term outlook the Bank itself made the hikes conditional on, and annual growth has just been rewritten from 2.6% to 1.7%, which widens the output gap the Bank was closing. Unemployment at 5.7% and 2.0% wage growth were never defending the track either. A hike is still the only direction anyone prices for this Bank - nothing here argues for a cut - but February 10 is no longer the likely date, and the December-quarter CPI in late January decides it. Invalidated upward by oil turning back up or that CPI confirming the Bank's re-acceleration; further down by the December labour data."
     },
     {
       "ccy": "CAD",
@@ -283,8 +283,8 @@
       "sym": "NZD/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "0.53372 and still the weakest major: the Reserve Bank's 3.5% track was built explicitly on fuel-cost pass-through while WTI sits near its lowest since August, and the dollar leg strengthened again when core retail sales refused to go negative.",
-      "risk": "GDP tonight at 23:45 beating the plus 0.5% forecast and reviving February pricing - a weaker kiwi also feeds the imported inflation the Bank says it is hiking against, which is the one self-correcting leg."
+      "why": "0.53208 after the print and the weakest major again: third-quarter GDP came in at 0.3% against a 0.5% forecast with annual growth revised down to 1.7%, so the growth support under the Reserve Bank's 3.5% track is gone while the dollar holds a twenty-one-month high.",
+      "risk": "The risk named before this print - a beat reviving February pricing - has cleared, which leaves price as the risk: the dollar leg is stretched into thin year-end liquidity, and a weaker kiwi still feeds the imported inflation the Bank says it is hiking against."
     },
     {
       "sym": "USD/CHF",
@@ -309,10 +309,10 @@
     },
     {
       "sym": "EUR/NZD",
-      "bias": "RANGE",
-      "conv": "LOW",
-      "why": "2.00849 and going nowhere between two currencies scored at zero, with a near-certain euro hike Thursday against a kiwi whose own published track points higher - genuinely offsetting, so trade the levels rather than the direction.",
-      "risk": "Two red folders on opposite sides inside twenty-four hours - New Zealand GDP tonight at 23:45 and the ECB Thursday at 15:15 - can break it either way; this is a pair to leave until both have printed."
+      "bias": "LONG",
+      "conv": "LOW-MED",
+      "why": "2.00657 and barely moved, but the standoff that made this a range broke on the kiwi side tonight - GDP at 0.3% with annual growth revised to 1.7% leaves only one of the two published tracks with support under it, against a near-certain euro hike Thursday at 15:15.",
+      "risk": "The second red folder has not cleared: an ECB that raises into falling inflation and guides softly at the press conference undoes the euro leg inside a session, which is why this is low-medium rather than a clean long."
     },
     {
       "sym": "EUR/GBP",
@@ -353,8 +353,8 @@
       "sym": "GBP/NZD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "2.39580 and effectively unchanged. One of the two prints has now cleared - UK CPI came in a tenth below forecast on headline and core, which was not enough to move the pair - and New Zealand third-quarter GDP tonight at 23:45 plus Thursday's Bank of England vote are still ahead, so there is no clean fundamental edge yet.",
-      "risk": "Both events landing the same way would move this hard in that direction; a New Zealand GDP beat against a dovish five-four hike is the sharper of the two combinations."
+      "why": "2.39908 and only a shade firmer after New Zealand GDP missed at 0.3% - the kiwi leg of the range resolved weak, but this is now two minus-ones against each other and sterling's own test is still ahead.",
+      "risk": "The Bank of England Thursday at 14:00 is the whole trade now: an 80%-priced hike arriving hawkish on the vote squeezes sterling up out of this range, a dovish one leaves tonight's kiwi damage as the only thing holding it."
     },
     {
       "sym": "GBP/CAD",
@@ -380,9 +380,9 @@
     {
       "sym": "AUD/NZD",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "1.20112 between minus two and zero: the Reserve Bank of New Zealand has a published track to 3.5% and raised unanimously in December, while Australia's board held unanimously and faces 4.9% inflation it cannot answer.",
-      "risk": "Both legs have a red folder inside twenty-four hours - New Zealand GDP tonight at 23:45 and Australian employment Thursday at 02:30 - and a GDP miss against a strong jobs print would reverse this quickly."
+      "conv": "LOW-MED",
+      "why": "1.20077 and unmoved, but the gap behind the short narrowed from two points to one: the kiwi's 0.3% GDP and the revision to 1.7% took the growth leg out of the 3.5% track, while Australia's unanimous hold against 4.9% inflation is unchanged - so conviction is cut rather than the bias.",
+      "risk": "The reversal flagged before this print is half-triggered; Australian employment Thursday at 02:30 is the other half, and a strong jobs print against tonight's miss turns this long quickly."
     },
     {
       "sym": "AUD/CAD",
@@ -401,23 +401,23 @@
     {
       "sym": "NZD/JPY",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "86.565 and down 0.31%, the kiwi being the weakest major overnight against a yen being hiked on Friday - and the kiwi's 3.5% track rests on fuel pass-through that oil near its August lows is reversing.",
-      "risk": "New Zealand GDP tonight at 23:45 beating plus 0.5% while Friday's Bank of Japan press conference disappoints; the yen's failure to rally on risk-off is the standing problem with every short-JPY-leg cross."
+      "conv": "MEDIUM",
+      "why": "86.221 after the print and upgraded from low-medium: the kiwi's growth leg went tonight with GDP at 0.3% against 0.5% and annual growth cut to 1.7%, against a yen the Bank of Japan is expected to raise on Friday at 05:30.",
+      "risk": "The standing problem with every short-JPY-leg cross is the yen's failure to rally on risk-off; a Friday press conference that frames the rise as the last one would leave this holding only the kiwi's side of the trade."
     },
     {
       "sym": "NZD/CAD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "0.77192 and down 0.25%, long a zero against a minus one on policy only: New Zealand is still signalling rises toward 3.5% while Canada has explicitly stopped with core inflation at 1.8%.",
-      "risk": "Both currencies are oil-sensitive in opposite directions, which is why conviction stays low - falling crude hurts the loonie through exports but also undercuts the kiwi's stated reason for hiking."
+      "why": "0.76972, out of LONG because the single leg behind it broke: the long was policy only - New Zealand signalling rises against a Canada that has explicitly stopped - and tonight's miss with annual growth revised to 1.7% puts both currencies at minus one.",
+      "risk": "Both are oil-sensitive in opposite directions, so a crude rebound splits them again - up for the loonie through exports, and back into the kiwi's stated reason for hiking."
     },
     {
       "sym": "NZD/CHF",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "0.46504, a zero against a minus one where the kiwi has a rising published track and the franc has a zero rate and an SNB that has restated it will sell francs as necessary.",
-      "risk": "New Zealand GDP tonight at 23:45 missing the plus 0.5% forecast would take February pricing off the table and leave only the carry; the franc also strengthens in a genuine credit event."
+      "why": "0.46391, out of LONG on exactly the invalidation written before the print: a GDP miss takes February pricing off the table and leaves only the carry, and 0.3% against a 0.5% forecast with annual growth revised to 1.7% is that miss.",
+      "risk": "The 3.00% against zero carry still pays and the SNB has restated it will sell francs as necessary, so this is a level trade rather than a short; the franc also strengthens in a genuine credit event."
     },
     {
       "sym": "CAD/JPY",
@@ -848,16 +848,17 @@
         ]
       },
       "growth": {
-        "value": "2.6%",
-        "trend": "rising",
-        "note": "Q2 annual, from 1.7%; 0.2% q/q. Q3 GDP tonight at 23:45, forecast plus 0.5%",
+        "value": "1.7%",
+        "trend": "falling",
+        "note": "Q3 annual on TE, from 2.3% for Q2 - 2.6% as first published; 0.3% q/q against a 0.5% forecast, with Q2 revised to 0.0%",
         "hist": [
           0.3,
           1.3,
           1.5,
           1.5,
           1.7,
-          2.6
+          2.6,
+          1.7
         ]
       },
       "unemployment": {
@@ -1109,7 +1110,16 @@
       "event": "New Zealand: third-quarter GDP",
       "impact": "high",
       "when": "2026-12-16T21:45:00Z",
-      "note": "23:45 Bucharest. Forecast plus 0.5% on the quarter from plus 0.2%. This is the first test of a Reserve Bank that raised unanimously to 3.00% in December and published a track toward 3.5% while describing the recovery as uneven and unemployment as rising to 5.7%. A miss takes February off the table; the kiwi was already the weakest major overnight at 0.53468."
+      "note": "Released at 23:45 Bucharest. GDP rose 0.3% on the quarter against a 0.5% forecast, and the revisions flagged in the previews landed hard: TradingEconomics now carries annual growth at 1.7% for the third quarter against 2.3% for the June quarter, which was 2.6% as first published, and the June quarter itself at 0.0% rather than 0.2%. The Reserve Bank raised unanimously to 3.00% in December on an energy pass-through argument and published a track toward 3.5%; tonight removes the growth support under it.",
+      "result": [
+        {
+          "title": "GDP q/q",
+          "actual": "0.3%",
+          "forecast": "0.5%",
+          "previous": "0.2%",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -1224,5 +1234,5 @@
       "L10"
     ]
   },
-  "updatedAt": "2026-12-16T17:03:29.857Z"
+  "updatedAt": "2026-12-16T21:56:59.848Z"
 }
