@@ -2,9 +2,9 @@ window.FX_DATA = {
  "meta": {
   "reportDate": "2026-12-17",
   "update": {
-   "at": "2026-12-17T07:25:00Z",
-   "title": "US30 London update",
-   "text": "London: Sideways (low) - the overnight oil and copper bounce is already in the price and the Dow has gone quiet under yesterday's high; the Bank of England at 14:00 is the first test."
+   "at": "2026-12-17T12:03:32Z",
+   "title": "US30 midday update",
+   "text": "London is going against the sideways call - the Dow has climbed all morning. New York: Up (medium) - the chip rebound is broad, Nvidia is a Dow member, and the Philly Fed is forecast to improve."
   },
   "reportLabel": "Oil, copper, silver and the ten-year all turned up overnight while the dollar slipped, so the one-way tightening squeeze is being tested on the morning the Bank of England and the ECB both decide.",
   "horizon": "4H swing",
@@ -617,56 +617,60 @@ window.FX_DATA = {
  "geopolitics": "The Hormuz channel reversed direction this week, and that is the single biggest change in the transmission mechanism since the autumn. The reason crude fell to a four-month low while the strait stayed effectively closed was that the bypass held: AIS estimates put crude loaded at Fujairah and piped past the strait at about 1.81 million barrels a day over seven days, above its pre-war level, with roughly 2.21 million loaded at Yanbu on the Red Sea, against Hormuz crude flow of about 0.85 million in the twenty-four hours to 16 December and a seven-day average near 1.86 million - against a pre-war baseline close to twenty million. Commercial traffic through the strait runs at roughly 15% of normal. The market spent the fourth quarter de-rating Hormuz headlines precisely because that rerouting worked, and Bloomberg's framing before this week's bounce was that crude was flowing through the strait despite the attacks. What changed is geography rather than volume. UKMTO confirmed four vessels struck inside the strait on 16 December, a Qatari LNG carrier was hit by an unidentified object on 14 December, and press counts put at least nine vessels attacked in and around Hormuz between 13 and 16 December; Iran's IRGC Navy claimed naval mines were involved, a claim US Central Command publicly rejected. The move that mattered was the report of drone strikes on tankers loading near Basra - outside the strait, and therefore outside the bypass that has been absorbing the closure. That report is carried by aggregators citing the Financial Times rather than by UKMTO or CENTCOM, so treat it as unconfirmed, but it is the thing that reprices complacency, and the 2.074 million barrel US crude draw on 16 December - the first in six weeks against a consensus for a build - gave it a second leg. The politics hardened with it: security chief Mohsen Rezaei said on 14 December that Tehran has abandoned optimism about talks and that the strait stays closed until Washington formally accepts seven conditions, Iran reportedly ordered its forces to strike US ships approaching within a set distance, foreign minister Abbas Araghchi offered to reopen within forty-eight hours if the US implements the Islamabad agreement on day one, and Trump has said publicly that the US no longer needs an agreement with Tehran. The US naval blockade reimposed on 14 July remains in force. Against all of that stands the reason not to extrapolate: OPEC+ failed to set 2027 quotas at all on 29 November, deferring them to 6 June with Iraq rejecting a 4.9 million barrel capacity baseline and arguing for 6.0, so there is no coordinated supply response either way, and the IEA still projects a surplus of about 2.5 million barrels a day for 2027. The FX read runs through the loonie first: the Bank of Canada explicitly named Middle East energy prices as an upside risk when it raised to 2.75%, so WTI at 79.95 and up 2.06% is the leg that lifts the Canadian dollar from minus one to zero and turns USOIL from a range call into a long, with AUD/CAD short the cleanest expression. It restores part of the fuel pass-through the Reserve Bank of New Zealand hiked against, though not enough to repair the growth hole underneath the kiwi. It is a hawkish complication for both the ECB and the Fed, since energy persistence is the argument the November minutes used and the one Wednesday's falling selling-price inflation had started to dismantle. On the gas side the direction is still the other way: Dutch TTF is 67.67 euros near a two-and-a-half-month low on strong LNG imports and mild weather, which remains a tailwind for German industry and for Italy, Europe's most exposed energy importer. And for the franc and for gold, the Hormuz escalation is the one scenario that would pay a haven trade in a week when nothing else has - a credit or supply event rather than an equity de-rating.",
  "us30": {
   "date": "2026-12-17",
-  "stage": "london-update",
-  "updatedAt": "2026-12-17T07:25:00Z",
+  "stage": "midday",
+  "updatedAt": "2026-12-17T12:03:32Z",
   "bias": "BULLISH",
-  "conviction": "low",
-  "headline": "A quiet coil under yesterday's high on a light US calendar, with the reflation bounce and a steeper curve still tilting the Dow higher.",
+  "conviction": "medium",
+  "headline": "A broad tech-led rebound and a Bank of England hold have the Dow grinding higher, with only a light US calendar in the way.",
   "sessions": {
    "london": {
     "lean": "RANGE",
     "conviction": "low",
-    "note": "Two-way trade is likely: the overnight oil and copper bounce is already in the price and the morning has gone quiet, with the Bank of England at 14:00 the first test."
+    "note": "Two-way trade is likely: the overnight oil and copper bounce is already in the price and the morning has gone quiet, with the Bank of England at 14:00 the first test.",
+    "check": {
+     "at": "2026-12-17T12:03:32Z",
+     "status": "against",
+     "note": "The Dow has climbed through the morning instead of holding sideways, and the buying broadened again as the Bank of England held."
+    }
    },
    "ny": {
     "lean": "BULLISH",
-    "conviction": "low",
-    "note": "Dips are likely to be bought: a steeper curve helps the banks, the oil bounce helps the industrials, and the Philly Fed at 15:30 is forecast to improve sharply."
+    "conviction": "medium",
+    "note": "Dips are likely to be bought: the chip rebound has pulled the whole market higher, Nvidia is a Dow member, and the Philly Fed at 15:30 is forecast to improve sharply."
    }
   },
   "drivers": [
    {
-    "k": "Yields",
-    "v": "The ten-year sits at the top of its range and a push to 5% is what broke the Dow all month",
-    "s": -1
-   },
-   {
-    "k": "Curve",
-    "v": "Long yields are rising faster than short ones, and a steeper curve helps the Dow banks",
-    "s": 1
-   },
-   {
-    "k": "Reflation",
-    "v": "Oil and copper bounced hard overnight, lifting the energy and industrial members",
+    "k": "Tech rebound",
+    "v": "Nvidia is up about 5% before the open on easier chip export worries, and it is a Dow name",
     "s": 1
    },
    {
     "k": "Momentum",
-    "v": "It closed near the highs after a five-day losing streak and held the gains overnight",
+    "v": "A second day of buying after five losing sessions, with the volatility index falling",
     "s": 1
    },
    {
+    "k": "Data",
+    "v": "The Philly Fed at 15:30 is forecast to improve sharply; the US calendar is otherwise bare",
+    "s": 1
+   },
+   {
+    "k": "Yields",
+    "v": "The ten-year is still grinding higher near 4.95%, what broke the Dow all month",
+    "s": -1
+   },
+   {
     "k": "Central banks",
-    "v": "The ECB is expected to raise at 15:15 and the Bank of England at 14:00 is a coin flip",
+    "v": "The Bank of England held at 4% on a 5-4 vote; the ECB decides at 15:15",
     "s": 0
    }
   ],
   "applied": [
    "L1",
+   "L2",
    "L3",
-   "L4",
-   "L8",
-   "L11"
+   "L5"
   ]
  },
  "macro": {
