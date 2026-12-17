@@ -2,9 +2,9 @@ window.FX_DATA = {
  "meta": {
   "reportDate": "2026-12-17",
   "update": {
-   "at": "2026-12-17T14:52:00Z",
-   "title": "🇪🇺 EUR analysis updated",
-   "text": "Lagarde named no path and called policy only borderline restrictive, but inflation risks are now more balanced and the euro gave back half its pop. EUR holds plus one."
+   "at": "2026-12-17T17:12:00Z",
+   "title": "US30 NY midday check",
+   "text": "New York is going as called: the Dow has risen all afternoon on an Nvidia-led chip rally, with no pause yet. Rising yields are the only brake; Micron reports after the close."
   },
   "reportLabel": "Oil, copper, silver and the ten-year all turned up overnight while the dollar slipped, so the one-way tightening squeeze is being tested on the morning the Bank of England and the ECB both decide.",
   "horizon": "4H swing",
@@ -637,11 +637,11 @@ window.FX_DATA = {
  "geopolitics": "The Hormuz channel reversed direction this week, and that is the single biggest change in the transmission mechanism since the autumn. The reason crude fell to a four-month low while the strait stayed effectively closed was that the bypass held: AIS estimates put crude loaded at Fujairah and piped past the strait at about 1.81 million barrels a day over seven days, above its pre-war level, with roughly 2.21 million loaded at Yanbu on the Red Sea, against Hormuz crude flow of about 0.85 million in the twenty-four hours to 16 December and a seven-day average near 1.86 million - against a pre-war baseline close to twenty million. Commercial traffic through the strait runs at roughly 15% of normal. The market spent the fourth quarter de-rating Hormuz headlines precisely because that rerouting worked, and Bloomberg's framing before this week's bounce was that crude was flowing through the strait despite the attacks. What changed is geography rather than volume. UKMTO confirmed four vessels struck inside the strait on 16 December, a Qatari LNG carrier was hit by an unidentified object on 14 December, and press counts put at least nine vessels attacked in and around Hormuz between 13 and 16 December; Iran's IRGC Navy claimed naval mines were involved, a claim US Central Command publicly rejected. The move that mattered was the report of drone strikes on tankers loading near Basra - outside the strait, and therefore outside the bypass that has been absorbing the closure. That report is carried by aggregators citing the Financial Times rather than by UKMTO or CENTCOM, so treat it as unconfirmed, but it is the thing that reprices complacency, and the 2.074 million barrel US crude draw on 16 December - the first in six weeks against a consensus for a build - gave it a second leg. The politics hardened with it: security chief Mohsen Rezaei said on 14 December that Tehran has abandoned optimism about talks and that the strait stays closed until Washington formally accepts seven conditions, Iran reportedly ordered its forces to strike US ships approaching within a set distance, foreign minister Abbas Araghchi offered to reopen within forty-eight hours if the US implements the Islamabad agreement on day one, and Trump has said publicly that the US no longer needs an agreement with Tehran. The US naval blockade reimposed on 14 July remains in force. Against all of that stands the reason not to extrapolate: OPEC+ failed to set 2027 quotas at all on 29 November, deferring them to 6 June with Iraq rejecting a 4.9 million barrel capacity baseline and arguing for 6.0, so there is no coordinated supply response either way, and the IEA still projects a surplus of about 2.5 million barrels a day for 2027. The FX read runs through the loonie first: the Bank of Canada explicitly named Middle East energy prices as an upside risk when it raised to 2.75%, so WTI at 79.95 and up 2.06% is the leg that lifts the Canadian dollar from minus one to zero and turns USOIL from a range call into a long, with AUD/CAD short the cleanest expression. It restores part of the fuel pass-through the Reserve Bank of New Zealand hiked against, though not enough to repair the growth hole underneath the kiwi. It is a hawkish complication for both the ECB and the Fed, since energy persistence is the argument the November minutes used and the one Wednesday's falling selling-price inflation had started to dismantle. On the gas side the direction is still the other way: Dutch TTF is 67.67 euros near a two-and-a-half-month low on strong LNG imports and mild weather, which remains a tailwind for German industry and for Italy, Europe's most exposed energy importer. And for the franc and for gold, the Hormuz escalation is the one scenario that would pay a haven trade in a week when nothing else has - a credit or supply event rather than an equity de-rating.",
  "us30": {
   "date": "2026-12-17",
-  "stage": "ny",
-  "updatedAt": "2026-12-17T13:56:41Z",
+  "stage": "ny-midday",
+  "updatedAt": "2026-12-17T17:12:00Z",
   "bias": "BULLISH",
-  "conviction": "low",
-  "headline": "A tech-led rebound with Nvidia and Merck both higher is holding the Dow up, even after weak US factory data and another rise in yields.",
+  "conviction": "medium",
+  "headline": "A market-wide chip and AI rally led by Nvidia has pulled the Dow up all afternoon, beating even a further rise in yields.",
   "sessions": {
    "london": {
     "lean": "RANGE",
@@ -656,14 +656,29 @@ window.FX_DATA = {
    "ny": {
     "lean": "BULLISH",
     "conviction": "low",
-    "note": "Dips are likely to be bought while Nvidia and Merck lead the rebound, but the Dow lags the tech rally badly and the ten-year yield keeps rising, so progress should be slow."
+    "note": "Dips are likely to be bought while Nvidia and Merck lead the rebound, but the Dow lags the tech rally badly and the ten-year yield keeps rising, so progress should be slow.",
+    "check": {
+     "at": "2026-12-17T17:12:00Z",
+     "status": "as-expected",
+     "note": "The Dow has risen without a pause since the open, in line with the call; Micron results after the close are the next risk."
+    }
    }
   },
   "drivers": [
    {
-    "k": "Tech rebound",
-    "v": "Nvidia is up about 5%, a Dow member leading a market-wide chip rebound",
+    "k": "Chips / AI",
+    "v": "Nvidia is up about 8%, a Dow member leading a broad chip and AI rally",
     "s": 1
+   },
+   {
+    "k": "Momentum",
+    "v": "The cash open was the day’s low and the Dow has climbed every hour since",
+    "s": 1
+   },
+   {
+    "k": "Yields",
+    "v": "The ten-year is near 4.98%, still rising, and the rally has ignored it so far",
+    "s": -1
    },
    {
     "k": "Dow members",
@@ -671,19 +686,9 @@ window.FX_DATA = {
     "s": 1
    },
    {
-    "k": "Data",
-    "v": "Philadelphia factory activity fell a fourth month, far below forecast; import prices jumped",
-    "s": -1
-   },
-   {
-    "k": "Yields",
-    "v": "The ten-year is up about 5 basis points near 4.94%, what has broken the Dow all month",
-    "s": -1
-   },
-   {
-    "k": "Momentum",
-    "v": "A second day of buying after five losing sessions, and the gain survived the data",
-    "s": 1
+    "k": "Earnings",
+    "v": "Micron reports after the close, the next test of the chip and AI bid",
+    "s": 0
    }
   ],
   "applied": [
