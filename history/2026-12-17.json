@@ -2,53 +2,59 @@
   "meta": {
     "reportDate": "2026-12-17",
     "update": {
-      "at": "2026-12-17T12:03:32Z",
-      "title": "US30 midday update",
-      "text": "London is going against the sideways call - the Dow has climbed all morning. New York: Up (medium) - the chip rebound is broad, Nvidia is a Dow member, and the Philly Fed is forecast to improve."
+      "at": "2026-12-17T12:17:00Z",
+      "title": "🇬🇧 GBP analysis updated",
+      "text": "Bank Rate held at 4.00% against a forecast 4.25%, five-four with four wanting a rise. Sterling cut to minus two; GBP/NZD and GBP/CHF flip short, GBP/AUD to range."
     },
     "reportLabel": "Oil, copper, silver and the ten-year all turned up overnight while the dollar slipped, so the one-way tightening squeeze is being tested on the morning the Bank of England and the ECB both decide.",
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Yesterday's frame was a one-way tightening squeeze in which every asset fell except the dollar; overnight every leg of it turned at once. WTI is 79.95 and up 2.06% after UKMTO confirmed four vessels struck in the Strait of Hormuz on 16 December and the attacks spread to loading points outside it, copper is 5.3668 and up 2.81%, silver 43.02 and up 1.93%, gold 3,680.31 and up 0.65% off a two-week low, and the US ten-year has rebounded to 4.938% from about 4.84% on Tuesday. Against that the dollar index slipped 0.09% to 106.488, its first lower session of the week at a twenty-one-month high, and it lost ground to seven of the eight majors. None of that is a trend yet - one session off multi-month lows is a bounce, not a reversal - but it tests the commodity leg of three currency scores at once, and it does so on the morning the Bank of England decides at 14:00 and the ECB at 15:15.",
     "nextEvent": {
-      "event": "UK Bank of England decision",
-      "ccy": "GBP",
-      "when": "2026-12-17T12:00:00Z",
+      "event": "Euro area ECB decision",
+      "ccy": "EUR",
+      "when": "2026-12-17T13:15:00Z",
       "figures": [
         {
-          "label": "Official Bank Rate",
-          "forecast": "4.25%",
-          "previous": "4.00%"
+          "label": "Main refinancing rate",
+          "forecast": "2.90%",
+          "previous": "2.65%"
         },
         {
-          "label": "MPC vote, hike-hold-cut",
-          "forecast": "5-0-4",
-          "previous": "9-0-0"
+          "label": "Deposit facility rate",
+          "forecast": "2.75%",
+          "previous": "2.50%"
         }
       ],
-      "why": "The rise to 4.25% is about 80% priced, so the vote is the trade: every member voted to raise in November, the forecast is a bare five-four, and Societe Generale calls a hold outright. Thursday at 14:00.",
-      "priced": "About 80% priced; 2027 pricing cut from three hikes to two after Tuesday's wage miss",
+      "why": "The rate is the least interesting part: all seventy-three economists in the Reuters poll expect 2.75%. The question is whether a 2027 path is named, after a six-month-low flash PMI and a third straight fall in selling prices.",
+      "priced": "About 93 to 95% priced in swaps; ING already calls it the last hike of the cycle",
       "scenarios": [
         {
-          "if": "Hawkish 6-3 hike",
-          "then": "A crowded short covers off a one-year low: GBP/USD squeezes and EUR/GBP turns back down"
+          "if": "Hike with a 2027 path named",
+          "then": "The one hawkish channel left: EUR/USD and EUR/GBP hold their gains and EUR/CHF turns up"
         },
         {
-          "if": "Dovish 5-4 hike",
-          "then": "The priced move is sold inside a session and sterling is the weakest leg on the board again"
+          "if": "Hike signalled as the last",
+          "then": "Sell-the-fact: the euro gives back the move into the close and EUR/JPY is the weakest leg"
         },
         {
-          "if": "No change at 4.00%",
-          "then": "The real surprise: sterling falls hard and GBP/CAD becomes the cleanest short on the board"
+          "if": "Higher 2027 inflation projected",
+          "then": "Lagarde at 15:45 decides it; a firmer euro, and GER40 banks outperform the index"
         }
       ]
     },
-    "nextBigEvent": "Bank of England Thursday at 14:00 - 4.25% forecast on a five-four vote, where the split and the guidance matter far more than the rise itself."
+    "nextBigEvent": "ECB Thursday at 15:15 - a 2.75% deposit rate is near-certain, so Lagarde at 15:45 and whether a 2027 path is named are the event."
   },
   "dailyRead": [
     "Every leg of yesterday's story turned overnight, and the honest way to say that is to name what changed rather than to pretend the scores moved with it. The frame on Wednesday was a global tightening squeeze in which equities, metals and oil all fell together and only the dollar worked. Since the New York close, WTI has risen 2.06% to 79.95 and Brent 2.25% to 88.12 - about 4.7% above Monday's four-month low - copper is 5.3668 and up 2.81%, silver 43.02 and up 1.93%, gold 3,680.31 and up 0.65% after touching a two-week low near 3,640, and the US ten-year has rebounded to 4.938% from roughly 4.84% on Tuesday. The dollar index, meanwhile, slipped 0.09% to 106.488 and lost ground to seven of the eight majors. The oil move is the one with a cause rather than a chart behind it. UKMTO confirmed four vessels struck in the Strait of Hormuz on 16 December, a Qatari LNG carrier was hit on 14 December, and press counts put at least nine vessels attacked in and around the strait between 13 and 16 December. What matters for price is not the count but the geography: the reason crude fell to a four-month low while Hormuz stayed shut was that the bypass held, with Fujairah piping about 1.81 million barrels a day past the strait - above its pre-war level - and Yanbu loading about 2.21 million on the Red Sea, against Hormuz crude flow of roughly 0.85 million in the twenty-four hours to 16 December versus a pre-war baseline near twenty million. Reports that drones struck tankers loading near Basra take the attacks outside that bypass, and that is what the market repriced, helped by a US crude draw of 2.074 million barrels, the first in six weeks against a consensus for a build. Treat the Basra reports with care - they are carried by aggregators citing the Financial Times rather than by UKMTO or CENTCOM - but the direction of travel on the week is not in doubt, and OPEC+ has no answer to it: the 29 November ministerial failed to set 2027 quotas at all and deferred them to 6 June, with Iraq rejecting a 4.9 million capacity baseline and arguing for 6.0. The cap on all of this is the IEA's projected surplus of about 2.5 million barrels a day for 2027, which is why this is a repricing of complacency rather than a new bull market. The yield move has a separate and more hawkish cause. The fall to about 4.84% on Tuesday was never dovish - it was safe-haven demand from the AI selloff, with the S&P 500 down about 10.8% from its 6 October high and Nvidia down 50.2% from its early-October record. Three things turned it: John Williams said on Tuesday that more rate increases are likely to be needed next year, the sixth Fed official to lean that way since the 9 December hike; core PPI came in at 0.4% on the month against 0.2% expected; and Wednesday's retail sales were far stronger underneath than the flat headline suggested, with the control group up 0.7% against 0.4% expected and sales ex-gasoline up 0.5%, the headline held down by a 5.3% fall in gas-station receipts. Two-year to ten-year was the flattest since December 2024 on Tuesday at fourteen to seventeen basis points; the ten-year's rebound of about ten basis points since has steepened it by roughly that much, which matters more than the level because the Dow's heaviest member is Goldman Sachs. That is the frame for the two decisions this afternoon, and both carry the same shape. Sterling goes first at 14:00. The rise to 4.25% is about 80% priced, but the data since Monday argued against it rather than for it: unemployment rose to 4.7% against a forecast for no change, regular pay growth slowed to 3.4% and failed to beat inflation for the first time since June 2023, and November CPI held at 3.6% against a 3.7% forecast with core at 2.8%. The market has cut 2027 pricing from three hikes to two, Goldman and Deutsche forecast a bare five-four split against a November meeting at which all nine voted to raise, and Societe Generale forecasts no change at all. The non-obvious detail is the ONS caveat that an HMRC payroll problem may have understated whole-economy pay growth by about 0.2 points since the start of 2026, which is the one thing that could make a hawkish dissent defensible. The euro's hike at 15:15 is the more certain of the two and therefore the less interesting on the rate: all seventy-three economists in the Reuters poll expect a 2.75% deposit rate, and swaps price it at about 93 to 95%. What is interesting is that its premise weakened again on the day before. Wednesday's flash composite PMI fell to 51.3 from 51.9 against a 52.0 consensus, a six-month low, with France at 46.0 in a third month of contraction and Germany down sharply to 53.1 - and, crucially, selling-price inflation fell for a third straight month to its lowest since March, which is the series the energy-persistence argument rested on. ING's Carsten Brzeski calls this likely the last hike of the cycle, and Lagarde leaves on 7 February. The one hawkish channel left is that December is a projection round, and the previews look for higher 2027 inflation. The yen's position is different again: a rise to 1.50% on Friday at 05:30 is about 95% priced, and the reason USD/JPY is 162.104 and slightly lower this morning is not the hike but intervention fear - Finance Minister Katayama has pledged decisive action, Mimura says excessive moves will naturally be corrected, the last actual operation was on 31 July, and holiday liquidity is thin. Underneath, the September vote was 7-2 with two dovish dissents, so the hawkish consensus is less solid than the pricing. On the board, the one score that moves is the Canadian dollar, from minus one to zero: of its three bearish legs, oil near its August lows has now reversed on a supply event, while core inflation at 1.8% below target and a Bank that says it is finished have not. The Australian dollar stays at minus two despite leading the majors overnight, because a 2.81% bounce off a one-year low is not the range reclaim its invalidation required - exchange inventories are at a record 1,006,114 tonnes and the 15% refined-copper tariff due on 1 January is still undecided with two weeks to run - but AUD/USD comes off high conviction, and the cleanest expression of the split is AUD/CAD short, copper against crude with a two-point score gap behind it."
   ],
   "today": [
+    {
+      "ccy": "GBP",
+      "moved": true,
+      "headline": "The Bank of England held at 4.00% against a forecast 4.25% on a five-four vote, and GBP/USD is 1.27249 with sterling lower against all seven of its crosses.",
+      "read": "The rate was about 80% priced, so the hold is the surprise: Bailey, Breeden, Dhingra, Ramsden and Taylor held while Greene, Lombardelli, Mann and Pill voted for 4.25%, the most hawkish composition a hold could have had. That is why the repricing is measured rather than violent - GBP/CHF is 1.10694 and the weakest leg at about 0.65% lower, GBP/AUD about 0.5% lower, GBP/CAD 1.83933 and about 0.4% lower, cable about 0.33% lower from 1.27671 before the decision. The forward-looking part is the projection rather than the vote: the Bank cut its expected inflation peak to around 4% by the middle of 2027 from the roughly 5% it published in November, with staff near 3.75% in the first quarter, which takes away the case the hawks had been building even with the Ofgem cap up about 26% in January. The text still says a rise is possible as soon as February and the next decision is Thursday 4 February at 14:00, so a crowded short at a one-year low keeps squeeze risk; the cleaner expressions are against the currencies with their own support rather than against the dollar. UK retail sales Friday at 09:00 are forecast at minus 0.3%."
+    },
     {
       "ccy": "AUD",
       "moved": true,
@@ -66,12 +72,6 @@
       "moved": true,
       "headline": "EUR/USD is 1.06794 and up 0.10% off its twenty-month low, with a 2.75% deposit rate near-certain at 15:15 and the press conference at 15:45.",
       "read": "The rate is not the trade and has not been for weeks: all seventy-three economists in the Reuters poll expect 2.75%, swaps put it at 93 to 95%, and PIMCO expects a unanimous Governing Council. The trade is what the premise has done underneath it, and yesterday it weakened again. December's flash composite PMI fell to 51.3 from 51.9 against a 52.0 consensus, a six-month low, with France at 46.0 in a third month of contraction and Germany down sharply to 53.1 - and the detail that matters most is that selling-price inflation eased for a third straight month to its lowest since March, because broader and more persistent energy price pressure is exactly what the November minutes used to justify tightening. Headline inflation is already down to 3.7% from 4.0% and core to 2.4%. ING's Carsten Brzeski calls Thursday's move likely the last of the cycle, and Lagarde chairs only this meeting and 4 February before she leaves on 7 February. That is a hike delivered into falling inflation by a departing president, which is the textbook setup for selling the fact - and at a twenty-month low the short side is crowded enough that it need not be smooth. The one hawkish channel is that December is a projection round and the previews look for higher 2027 inflation; that, not the rate, is where a euro squeeze would come from."
-    },
-    {
-      "ccy": "GBP",
-      "moved": true,
-      "headline": "GBP/USD is 1.27671 and up 0.08% into a decision at 14:00 that is about 80% priced on the rate and genuinely open on the vote.",
-      "read": "Everything released this week argued against the hike rather than for it, which is why the split rather than the rate is the event. Unemployment rose to 4.7% against a forecast for no change at 4.6%, regular pay growth slowed to 3.4% from 3.6% and failed to beat inflation for the first time since June 2023, and November CPI held at 3.6% against a 3.7% forecast with core unchanged at 2.8%. The market has cut 2027 pricing from three hikes to two. Goldman Sachs and Deutsche Bank both forecast a bare five-four with Breeden, Ramsden, Dhingra and Taylor preferring to hold, ING sees six-three, and Societe Generale forecasts no change at all - against a November meeting at which all nine members voted to raise and Catherine Mann dissented because she wanted 4.25% rather than 4.00%. The non-obvious detail cuts the other way: the ONS itself flags that an HMRC payroll problem may have understated whole-economy pay growth by about 0.2 points since the start of 2026, which is the one piece of evidence a hawkish dissenter can lean on. At a one-year low the short side is crowded, so the asymmetry on a six-three is a squeeze; on a five-four with softened guidance sterling is the weakest leg on the board again. GBP/CAD is now the cleaner expression than GBP/USD."
     },
     {
       "ccy": "JPY",
@@ -116,8 +116,8 @@
     },
     {
       "icon": "🏦",
-      "t": "Two priced hikes land seventy-five minutes apart this afternoon, and both carry the same sell-the-fact shape",
-      "s": "The Bank of England at 14:00 is about 80% priced at 4.25%, but the forecast vote is a bare five-four against a November meeting where all nine voted to raise, and Societe Generale forecasts a hold. The ECB at 15:15 is near-certain at a 2.75% deposit rate - all seventy-three economists in the Reuters poll - with the press conference at 15:45 and a new projection round the only hawkish channel left."
+      "t": "The Bank of England declined the hike the market had already paid for, and the euro now carries the afternoon alone",
+      "s": "Bank Rate was held at 4.00% against a forecast 4.25% that was about 80% priced, on a five-four vote in which Greene, Lombardelli, Mann and Pill wanted the rise. The text keeps February open, but the Bank cut its expected inflation peak to around 4% by the middle of 2027 from the roughly 5% it published in November, which is the part that matters beyond today. Sterling fell against all seven crosses, most against the franc. The ECB at 15:15 is near-certain at a 2.75% deposit rate, with the 15:45 press conference the event."
     },
     {
       "icon": "🔩",
@@ -148,8 +148,8 @@
     },
     "GBP": {
       "next": "hike",
-      "when": "Thursday December 17 at 14:00",
-      "note": "To 4.25%, about 80% priced. The forecast vote is five-four against a November meeting at which all nine members voted to raise, Goldman and Deutsche both see five-four, ING sees six-three and Societe Generale forecasts no change."
+      "when": "Thursday February 4 at 14:00",
+      "note": "Held at 4.00% in December on a five-four vote with four members wanting 4.25%. The Bank says a further rise is possible as soon as February, but it cut its expected inflation peak to around 4% by mid-2027 from about 5%, so February is conditional on pay settlements rather than pencilled in."
     },
     "JPY": {
       "next": "hike",
@@ -211,14 +211,6 @@
       "forward": "⚖️ Balanced now rather than easing, because the energy offset the Bank itself flagged has arrived. The Governing Council named upside risks from Middle East energy prices when it raised to 2.75%, and that is exactly what is now happening: UKMTO confirmed four vessels struck in the Strait of Hormuz on 16 December, reports place drone attacks on tankers loading near Basra outside the Fujairah and Yanbu bypass that had kept crude cheap through a closed strait, US crude drew 2.074 million barrels against a consensus for a build, and OPEC+ failed to set 2027 quotas at all on 29 November - deferring them to 6 June with Iraq rejecting a 4.9 million capacity baseline. WTI is about 4.7% above Monday's four-month low. What has not changed is the domestic half: Macklem said December's rise put the policy rate in the middle of the neutral zone, the Council said further hikes are unlikely in its base case, and core inflation at 1.8% sits below target - so this is a currency upgrade, not a policy upgrade, and zero rather than plus one. The labour market holds it up underneath, with employment up 23.9 thousand and unemployment down three tenths. Nothing is scheduled before the 27 January Monetary Policy Report. Invalidated downward by crude giving the move back, which the IEA's projected 2.5 million barrel surplus for 2027 makes entirely possible; upward by the attacks spreading further into the bypass."
     },
     {
-      "ccy": "GBP",
-      "score": -1,
-      "verdict": "MIXED",
-      "tag": "Holds minus one into a decision where the rate is about 80% priced and the vote is open from six-three to an outright hold",
-      "drivers": "Bank Rate 4.00% with 4.25% expected, November CPI held at 3.6% against a 3.7% forecast and core at 2.8%, unemployment up to 4.7% and regular pay growth down to 3.4% - flat in real terms for the first time since June 2023.",
-      "forward": "⚖️ Balanced, with the dovish tail still the heavier one and the whole event now resting on four votes. Everything released this week argued against the hike: unemployment rose to 4.7% against a forecast for no change, regular pay slowed to 3.4% and failed to beat inflation for the first time since June 2023, total pay at 3.3% is the weakest since autumn 2020, and November CPI held at 3.6% against a 3.7% forecast with core unchanged at 2.8%. The market has cut 2027 pricing from three hikes to two. Goldman Sachs and Deutsche Bank forecast a bare five-four with Breeden, Ramsden, Dhingra and Taylor preferring to hold, ING sees six-three, and Societe Generale forecasts no change - against a November meeting at which all nine voted to raise and Catherine Mann dissented only because she wanted 4.25% rather than 4.00%. The non-obvious detail runs the other way: the ONS flags that an HMRC payroll problem may have understated whole-economy pay growth by about 0.2 points since the start of 2026, which is the one number a hawkish dissenter can point at. So the risk for sterling is not the decision, it is a delivered hike with nothing named beyond it - the same sell-the-fact shape the euro carries seventy-five minutes later - set against a crowded short at a one-year low. Invalidated upward by a six-three or better with the spring peak restated; downward by a five-four with softened guidance, or by any vote for a hold."
-    },
-    {
       "ccy": "NZD",
       "score": -1,
       "verdict": "WEAKENING",
@@ -233,6 +225,14 @@
       "tag": "Stays at minus one, and this morning tests the haven premise from the other side: risk assets rose and the franc crept up against the dollar anyway",
       "drivers": "Policy rate held at 0.00% for a sixth meeting on 10 December with the 2027 and 2028 conditional inflation forecasts raised to 0.9%, inflation 1.4% and core 0.6%, unemployment 3.1%.",
       "forward": "🔻 Easing by standstill. A zero policy rate against a US upper bound of 4.25% is too wide a gap to carry a haven trade through, and the 10 December statement repeated that the Bank will intervene in the foreign exchange market as necessary - a standing threat to sell francs into any rally. The hawkish element in that decision was real but small: conditional inflation forecasts for 2027 and 2028 were raised to 0.9% on early signs of price pressure spreading beyond energy, and the 2026 growth forecast was narrowed to 1.7%, with Schlegel leaving the door open to a change if price stability required it. That is not a route off zero before 18 March, and with headline inflation easing to 1.4% and core at 0.6% there is nothing pushing at that door. The evidence this week runs both ways and lands in the same place: the franc was sold through two genuine risk-off sessions, and this morning, with oil, copper and silver all bouncing, it gained slightly on the dollar while losing ground to the euro. Read the crosses as carry rather than insurance. Invalidated upward by a credit event rather than an equity de-rating - the Hormuz escalation reaching the bypass in earnest is the live candidate - or by Swiss inflation re-accelerating through the forecast band."
+    },
+    {
+      "ccy": "GBP",
+      "score": -2,
+      "verdict": "WEAKENING",
+      "tag": "Cut to minus two: the Bank declined a hike that was about 80% priced, and a hawkish text does not give the rate back",
+      "drivers": "Bank Rate held at 4.00% against a forecast 4.25% on a five-four vote, with the expected inflation peak cut to around 4% by mid-2027 from about 5% in November; November CPI 3.6% and core 2.8%, both a tenth below forecast, unemployment up to 4.7% and regular pay growth down to 3.4%, flat in real terms for the first time since June 2023.",
+      "forward": "🔻 Dovish on what was paid for, hawkish on what was written, and the first of those is the one that settles today. The committee held at 4.00% when about 80% of a rise to 4.25% was priced, so sterling loses a rate advantage it had already been paid for; Bailey, Breeden, Dhingra, Ramsden and Taylor formed the majority against Greene, Lombardelli, Mann and Pill. The genuinely dovish line is not the vote but the projection: the expected inflation peak was cut to around 4% by the middle of 2027 from the roughly 5% published in November, with staff putting CPI near 3.75% in the first quarter, which removes the argument the hawks have been making all autumn even though the Ofgem cap rises about 26% in January. Against that the text keeps a rise possible as soon as February and four of nine wanted one today, so this is a hawkish hold rather than the end of a cycle - which is why the move was measured rather than violent and why a one-year-low short stays vulnerable to a squeeze into 4 February. Invalidated upward by February pay settlements and services inflation turning back up, or by any member switching to the hawks; downward by the dissents thinning out or by Friday retail sales confirming the consumer is going with the labour market."
     },
     {
       "ccy": "AUD",
@@ -254,9 +254,9 @@
     {
       "sym": "GBP/USD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 1.27671 with 4.25% about 80% priced and the vote open: a forecast five-four against November's unanimous rise, after unemployment at 4.7%, regular pay at 3.4% and CPI a tenth below forecast.",
-      "risk": "A six-three hike with the spring peak restated squeezes a one-year-low short hard; conviction stays low until 14:00 resolves it."
+      "conv": "MEDIUM",
+      "why": "At 1.27249 and about 0.33% lower after the Bank held at 4.00% against a forecast 4.25%: minus two against a dollar at plus three, with the hike sterling had been paid for taken away and the inflation peak cut to around 4%.",
+      "risk": "Four of nine wanted a rise and February is explicitly left open, so a one-year-low short squeezes on any hawkish follow-through; the dollar also had its first lower session of the week."
     },
     {
       "sym": "USD/JPY",
@@ -317,9 +317,9 @@
     {
       "sym": "EUR/GBP",
       "bias": "LONG",
-      "conv": "LOW",
-      "why": "At 0.83637 two priced hikes land seventy-five minutes apart with the same sell-the-fact shape, and the euro's is the more certain on the rate while sterling's vote is open from six-three to a hold - which makes this the definition of a low-conviction day.",
-      "risk": "Two binaries in seventy-five minutes; a hawkish Bank of England vote at 14:00 reverses this before the ECB speaks at all."
+      "conv": "LOW-MED",
+      "why": "At 0.83990 and about 0.4% higher: the sterling leg has now resolved dovishly - a hold at 4.00% against a priced 4.25% - which leaves zero against minus two, but the euro leg is still a binary at 15:15.",
+      "risk": "The ECB decision and the 15:45 press conference land within the hour; a hike delivered as the last of the cycle sells the euro into the close and takes this straight back down."
     },
     {
       "sym": "EUR/CAD",
@@ -338,37 +338,37 @@
     {
       "sym": "GBP/JPY",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 206.975 minus one against plus one, with sterling's hike at risk of a bare five-four and the yen's at 95% priced but carrying intervention risk underneath it.",
-      "risk": "A hawkish Bank of England vote at 14:00 against a dovish Ueda presser Friday would reverse both legs at once."
+      "conv": "MEDIUM",
+      "why": "At 206.216 and about 0.37% lower: minus two against plus one now the Bank has declined the hike that was priced, against a yen whose own rise to 1.50% is about 95% priced for Friday at 05:30.",
+      "risk": "A dovish Ueda press conference Friday at 08:30, or a named path that disappoints after the hike, reverses the yen leg while the sterling leg is already paid out."
     },
     {
       "sym": "GBP/AUD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "At 1.99370 and down 0.16%: minus one against minus two is a thin gap, and the Aussie led the majors overnight, so this is a ranking trade rather than a conviction trade.",
-      "risk": "A dovish five-four at 14:00 on top of copper holding its bounce flips the thin gap the other way."
+      "why": "At 1.98335 and about 0.5% lower: the thin gap this was trading has closed to nothing - sterling is cut to minus two and now sits level with the Aussie, so there is no ranking left to trade.",
+      "risk": "Copper giving back its 2.81% bounce reopens the gap upward, while any hawkish sterling follow-through does the same; a direction needs one of the two scores to move again."
     },
     {
       "sym": "GBP/NZD",
-      "bias": "RANGE",
-      "conv": "LOW",
-      "why": "At 2.40139 and up 0.20%: both sit at minus one, both central banks have a credibility problem with their own published paths, and sterling's resolves at 14:00 while the kiwi's waits for late-January CPI.",
-      "risk": "The Bank of England vote is the only thing that breaks this today; a hold would take it sharply lower."
+      "bias": "SHORT",
+      "conv": "LOW-MED",
+      "why": "At 2.39310 and about 0.35% lower: this was range while both sat at minus one, and the hold at 4.00% is exactly the outcome that was named as the one thing that would break it - minus two against minus one now.",
+      "risk": "A one-point gap is thin and the kiwi has its own problem waiting at late-January CPI; a February hike being restated by a Bank of England speaker closes this quickly."
     },
     {
       "sym": "GBP/CAD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "At 1.84676 and down 0.03%: now the cleaner sterling short than GBP/USD - minus one against a loonie upgraded to zero on a genuine oil supply event, with the Bank of England's dovish-vote risk unresolved at 14:00.",
-      "risk": "A six-three hike squeezes a crowded sterling short; crude giving back the Hormuz move removes the other leg."
+      "conv": "MEDIUM",
+      "why": "At 1.83933 and about 0.4% lower: the widest sterling gap on the board at minus two against a loonie upgraded to zero on a genuine oil supply event, with the dovish-vote risk now resolved dovishly.",
+      "risk": "Crude giving back the Hormuz premium removes the Canadian leg, and Canadian core inflation at 1.8% below target still argues the loonie upgrade is about oil rather than about the Bank of Canada."
     },
     {
       "sym": "GBP/CHF",
-      "bias": "RANGE",
-      "conv": "LOW",
-      "why": "At 1.11419 and up 0.06%: both at minus one with no score gap to trade, and the only live differentiator is the Bank of England vote at 14:00 against a franc that does nothing until 18 March.",
-      "risk": "A hold or a dovish five-four at 14:00 is the one thing that gives this a direction."
+      "bias": "SHORT",
+      "conv": "LOW-MED",
+      "why": "At 1.10694 and about 0.65% lower, the weakest sterling leg of the seven: the decision was named as the only thing that could give this a direction, and the hold at 4.00% gave it one - minus two against minus one.",
+      "risk": "The franc is at minus one on an SNB that does nothing until 18 March, so this rests on the sterling leg alone; a hawkish follow-through into February unwinds it."
     },
     {
       "sym": "AUD/JPY",
@@ -687,14 +687,14 @@
       },
       "rates": {
         "value": "4.00%",
-        "trend": "rising",
-        "note": "Bank Rate after November's 8-1 rise, Mann wanting 4.25%",
+        "trend": "stable",
+        "note": "Bank Rate held at 4.00% on a five-four December vote, four members wanting 4.25%",
         "hist": [
           3.75,
           3.75,
           3.75,
           3.75,
-          3.75,
+          4,
           4
         ]
       }
@@ -1071,7 +1071,23 @@
       "event": "UK: Bank of England decision, Monetary Policy Summary and MPC vote",
       "impact": "high",
       "when": "2026-12-17T12:00:00Z",
-      "note": "14:00 Bucharest Thursday. ForexFactory forecasts Bank Rate at 4.25% from 4.00% on a 5-0-4 vote, against a November meeting at which all nine members voted to raise and Catherine Mann dissented only because she wanted 4.25%. Goldman and Deutsche see five-four, ING six-three, Societe Generale no change; about 80% priced on swaps."
+      "note": "Released at 14:00. Bank Rate was held at 4.00% against a forecast rise to 4.25% that was about 80% priced, on a five-four vote: Bailey, Breeden, Dhingra, Ramsden and Taylor held, while Greene, Lombardelli, Mann and Pill voted for 4.25%. The Bank says a further increase is possible as soon as February, but cut its expected inflation peak to around 4% by the middle of 2027 from the roughly 5% it published in November, with staff putting CPI near 3.75% in the first quarter.",
+      "result": [
+        {
+          "title": "Official Bank Rate",
+          "actual": "4.00%",
+          "forecast": "4.25%",
+          "previous": "4.00%",
+          "cmp": "▼ below"
+        },
+        {
+          "title": "MPC Official Bank Rate Votes",
+          "actual": "4-0-5",
+          "forecast": "5-0-4",
+          "previous": "9-0-0",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -1213,5 +1229,5 @@
       "L5"
     ]
   },
-  "updatedAt": "2026-12-17T12:03:37.117Z"
+  "updatedAt": "2026-12-17T12:09:46.951Z"
 }
