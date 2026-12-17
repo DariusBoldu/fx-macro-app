@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-16T21:22:00.333Z",
+ "updatedAt": "2026-12-17T21:20:05.354Z",
  "stats": {
   "all": {
-   "right": 13,
+   "right": 15,
    "wrong": 19,
    "flat": 6,
-   "calls": 38,
-   "rate": 41
+   "calls": 40,
+   "rate": 44
   },
   "london": {
-   "right": 6,
+   "right": 7,
    "wrong": 9,
    "flat": 4,
-   "calls": 19,
-   "rate": 40
+   "calls": 20,
+   "rate": 44
   },
   "ny": {
-   "right": 7,
+   "right": 8,
    "wrong": 10,
    "flat": 2,
-   "calls": 19,
-   "rate": 41
+   "calls": 20,
+   "rate": 44
   },
   "last20": {
    "right": 7,
@@ -31,11 +31,11 @@
   },
   "byCall": {
    "BULLISH": {
-    "right": 2,
+    "right": 3,
     "wrong": 6,
     "flat": 4,
-    "calls": 12,
-    "rate": 25
+    "calls": 13,
+    "rate": 33
    },
    "BEARISH": {
     "right": 7,
@@ -45,20 +45,20 @@
     "rate": 50
    },
    "RANGE": {
-    "right": 4,
+    "right": 5,
     "wrong": 6,
     "flat": 0,
-    "calls": 10,
-    "rate": 40
+    "calls": 11,
+    "rate": 45
    }
   },
   "byConviction": {
    "low": {
-    "right": 4,
+    "right": 6,
     "wrong": 10,
     "flat": 2,
-    "calls": 16,
-    "rate": 29
+    "calls": 18,
+    "rate": 38
    },
    "medium": {
     "right": 9,
@@ -85,24 +85,14 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 1,
+   "right": 3,
    "wrong": 5,
    "flat": 0,
-   "calls": 6,
-   "rate": 17
+   "calls": 8,
+   "rate": 38
   },
   "recent": [
    {
-    "date": "2026-12-03",
-    "s": "london",
-    "result": "right"
-   },
-   {
-    "date": "2026-12-03",
-    "s": "ny",
-    "result": "wrong"
-   },
-   {
     "date": "2026-12-04",
     "s": "london",
     "result": "wrong"
@@ -191,6 +181,16 @@
     "date": "2026-12-16",
     "s": "ny",
     "result": "wrong"
+   },
+   {
+    "date": "2026-12-17",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-17",
+    "s": "ny",
+    "result": "right"
    }
   ]
  },
@@ -199,12 +199,13 @@
    "id": "L1",
    "status": "active",
    "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
-   "why": "New York moved more than a sideways call allows on 13 of 17 days, and sideways New York calls were right only 1 time in 3. 14 and 15 Dec back it again: New York moved 72% and then 98% of the day's range.",
+   "why": "New York moved more than a sideways call allows on 14 of 18 days, and sideways New York calls were right only 1 time in 3. 14, 15 and 17 Dec back it again: New York moved 72%, then 98%, then 99% of the day's average range.",
    "cases": [
     "2026-12-03 NY",
     "2026-12-08 NY",
     "2026-12-14 NY",
-    "2026-12-15 NY"
+    "2026-12-15 NY",
+    "2026-12-17 NY"
    ],
    "since": "2026-12-13"
   },
@@ -226,7 +227,7 @@
    "id": "L3",
    "status": "active",
    "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe or on a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 16 Dec shows the other edge: chips outside the index were used as a reason to call the Dow down and it rose anyway - and Nvidia, up 3%, is a Dow member.",
+   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 16 Dec: chips outside the index argued the Dow down and it rose. 17 Dec: Nvidia, a Dow member, rose 12% and the up call it justified was the month's best.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
@@ -235,7 +236,8 @@
     "2026-12-11 London",
     "2026-12-14 NY",
     "2026-12-15 London",
-    "2026-12-16 NY"
+    "2026-12-16 NY",
+    "2026-12-17 NY"
    ],
    "since": "2026-12-13"
   },
@@ -243,7 +245,7 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 9 of 17 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). First failure of the rule itself on 16 Dec: no overnight story ran, sideways was right by the book, and the morning still ground a quarter of a day's range lower.",
+   "why": "London stayed sideways on 10 of 18 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). The rule itself failed on 16 Dec, when a slow grind took a quarter of a range. 17 Dec it worked: the morning pop round-tripped and the session closed flat.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
@@ -251,7 +253,8 @@
     "2026-12-11 London",
     "2026-12-14 London",
     "2026-12-15 London",
-    "2026-12-16 London"
+    "2026-12-16 London",
+    "2026-12-17 London"
    ],
    "since": "2026-12-13"
   },
@@ -312,13 +315,34 @@
   },
   {
    "id": "L11",
-   "status": "watch",
+   "status": "active",
    "rule": "A New York down call needs a fresh bearish catalyst of its own. A faded premarket bounce, rotation out of the index and pressured banks are reasons not to call the Dow up, not reasons to call it down.",
-   "why": "16 Dec: the NY update raised conviction to medium on a drained bounce, rotation and banks, with nothing left on the calendar. The Dow made the day's low minutes after the cash open and then climbed all afternoon, about 27% of a day's average range.",
+   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow bottomed after the open and climbed all afternoon. 17 Dec: the rule held the up call through a bad Philadelphia Fed and rising yields, and it ran 99%.",
    "cases": [
-    "2026-12-16 NY"
+    "2026-12-16 NY",
+    "2026-12-17 NY"
    ],
    "since": "2026-12-16"
+  },
+  {
+   "id": "L12",
+   "status": "watch",
+   "rule": "Let conviction follow the catalyst. When a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium - don't cut back to low on a lagging-index or rising-yield hedge.",
+   "why": "17 Dec: the midday update had New York at medium on the chip rebound, the 15:56 update cut it to low and said progress should be slow, and the Dow rose almost a full day's range from the open to the close.",
+   "cases": [
+    "2026-12-17 NY"
+   ],
+   "since": "2026-12-17"
+  },
+  {
+   "id": "L13",
+   "status": "watch",
+   "rule": "Judge a sideways call's midday check by how far the Dow sits from the session open, not by the direction of the last few hours. An excursion that can round-trip is not yet 'against'.",
+   "why": "17 Dec: the 14:00 check called the morning climb against the London sideways call; the move gave itself back and the session closed within a whisker of its open, scored right.",
+   "cases": [
+    "2026-12-17 London"
+   ],
+   "since": "2026-12-17"
   }
  ],
  "lookback": {
@@ -359,6 +383,54 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-17",
+   "kind": "daily",
+   "writtenAt": "2026-12-17T21:40:00Z",
+   "summary": "Both calls were right: London held sideways after a morning pop faded, and New York rose from the open to the close.",
+   "day": {
+    "call": "BULLISH",
+    "conviction": "medium",
+    "what": "The Dow coiled through London, then climbed every hour from the cash open to close about 2.2% higher at the day's high, its best day in weeks, as Nvidia led a market-wide chip and AI rally."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": 7,
+     "what": "It edged up through the morning to about a quarter of a day's range above the open, then gave it all back and finished the session within a whisker of where it started.",
+     "why": "Right, and for the stated reason. L4 by the book: the overnight oil and copper bounce was already in the price and nothing was still moving the Dow at 09:20. The Bank of England's hold on a 5-4 vote at 14:00 did not move it either. The flaw was the 14:00 check, which called the morning climb 'against' - the excursion was real but it round-tripped, and open-to-close is what gets scored.",
+     "error": null
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": 99,
+     "what": "The cash open was the day's low and it climbed without a meaningful pause for the whole session, almost a full day's average range, closing at the high.",
+     "why": "Right, and the best direction call of the month - but held at low conviction. L3 did the work: Nvidia is a Dow member and rose nearly 12%, so the chip rally was a Dow story. L11 kept the call from flipping down when the Philadelphia Fed missed badly at 15:30 and the ten-year rose again. The error was sizing: the 15:56 update cut conviction to low and said progress would be slow, on a 99% day.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Nvidia rose nearly 12% after the Commerce Secretary's Senate hearing on chip smuggling eased export-rule fears, and it is a Dow member.",
+    "Reports that Anthropic may buy about 17 billion dollars of Nvidia hardware added to the AI bid through the afternoon.",
+    "The chip complex rallied with it - AMD about 12%, Micron about 7% before its results - and the Nasdaq closed about 4% higher.",
+    "Jobless claims at 15:30 fell to 181,000 against a 195,000 forecast, the year's lowest - a growth worry removed without a Fed one added.",
+    "The ten-year still rose about 8 basis points to near 4.97% and the Dow gained 2.2% anyway - a second day of the yield leg failing."
+   ],
+   "learned": "When a named Dow member is leading a broad, market-wide rally, that is the whole call: cutting conviction on a lagging-index or rising-yield hedge got the direction right and the size wrong on the month's biggest up day.",
+   "tomorrow": "Let the conviction follow the catalyst. If a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium through the New York update instead of hedging it back to low.",
+   "lessons": [
+    "L1",
+    "L3",
+    "L4",
+    "L11",
+    "L12",
+    "L13"
+   ]
+  },
   {
    "date": "2026-12-16",
    "kind": "daily",
@@ -1177,9 +1249,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-16:2026-12-16T21:30:00Z",
-  "at": "2026-12-16T21:30:00Z",
-  "title": "📝 US30 day review · Wed 16 Dec",
-  "body": "London ✗ wrong · New York ✗ wrong. A dead morning bounce, rotation and pressured banks are reasons not to buy the Dow, not reasons to sell it. When London has already faded a third of the range and the day's data is out,"
+  "id": "day:2026-12-17:2026-12-17T21:40:00Z",
+  "at": "2026-12-17T21:40:00Z",
+  "title": "📝 US30 day review · Thu 17 Dec",
+  "body": "London ✓ right · New York ✓ right. When a named Dow member is leading a broad, market-wide rally, that is the whole call: cutting conviction on a lagging-index or rising-yield hedge got the direction right and the size w"
  }
 }

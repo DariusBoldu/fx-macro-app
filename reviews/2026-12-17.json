@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-17",
+ "kind": "daily",
+ "writtenAt": "2026-12-17T21:40:00Z",
+ "summary": "Both calls were right: London held sideways after a morning pop faded, and New York rose from the open to the close.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "medium",
+  "what": "The Dow coiled through London, then climbed every hour from the cash open to close about 2.2% higher at the day's high, its best day in weeks, as Nvidia led a market-wide chip and AI rally."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 7,
+   "what": "It edged up through the morning to about a quarter of a day's range above the open, then gave it all back and finished the session within a whisker of where it started.",
+   "why": "Right, and for the stated reason. L4 by the book: the overnight oil and copper bounce was already in the price and nothing was still moving the Dow at 09:20. The Bank of England's hold on a 5-4 vote at 14:00 did not move it either. The flaw was the 14:00 check, which called the morning climb 'against' - the excursion was real but it round-tripped, and open-to-close is what gets scored.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 99,
+   "what": "The cash open was the day's low and it climbed without a meaningful pause for the whole session, almost a full day's average range, closing at the high.",
+   "why": "Right, and the best direction call of the month - but held at low conviction. L3 did the work: Nvidia is a Dow member and rose nearly 12%, so the chip rally was a Dow story. L11 kept the call from flipping down when the Philadelphia Fed missed badly at 15:30 and the ten-year rose again. The error was sizing: the 15:56 update cut conviction to low and said progress would be slow, on a 99% day.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Nvidia rose nearly 12% after the Commerce Secretary's Senate hearing on chip smuggling eased export-rule fears, and it is a Dow member.",
+  "Reports that Anthropic may buy about 17 billion dollars of Nvidia hardware added to the AI bid through the afternoon.",
+  "The chip complex rallied with it - AMD about 12%, Micron about 7% before its results - and the Nasdaq closed about 4% higher.",
+  "Jobless claims at 15:30 fell to 181,000 against a 195,000 forecast, the year's lowest - a growth worry removed without a Fed one added.",
+  "The ten-year still rose about 8 basis points to near 4.97% and the Dow gained 2.2% anyway - a second day of the yield leg failing."
+ ],
+ "learned": "When a named Dow member is leading a broad, market-wide rally, that is the whole call: cutting conviction on a lagging-index or rising-yield hedge got the direction right and the size wrong on the month's biggest up day.",
+ "tomorrow": "Let the conviction follow the catalyst. If a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium through the New York update instead of hedging it back to low.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L4",
+  "L11",
+  "L12",
+  "L13"
+ ]
+}
