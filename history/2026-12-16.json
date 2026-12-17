@@ -40,15 +40,21 @@
     },
     "nextBigEvent": "Bank of England Thursday at 14:00 - forecast 4.25% on a 5-0-4 vote - where the split and the guidance now matter more than the rise itself.",
     "update": {
-      "at": "2026-12-16T21:58:00Z",
-      "title": "🇳🇿 NZD analysis updated",
-      "text": "Third-quarter GDP rose 0.3% against a 0.5% forecast and annual growth was revised to 1.7% from 2.6%. February's hike is now in doubt; the kiwi is cut to minus one."
+      "at": "2026-12-17T00:41:00Z",
+      "title": "🇦🇺 AUD analysis updated",
+      "text": "Jobs +17.9K vs 21.5K forecast and unemployment 4.8% vs 4.9%, but all part-time: full-time fell 41.8k, participation slipped. Score stays minus two; AUD/NZD short cut to range."
     }
   },
   "dailyRead": [
     "Nothing has been released since yesterday's New York close, so the currency scores are where they were, and saying that plainly is more useful this morning than manufacturing a change: the dollar stays at plus three, the yen at plus one, the euro and the kiwi at zero, sterling, the loonie and the franc at minus one and the Aussie at minus two. What moved overnight is the cross-asset picture underneath those scores, and it moved in one direction. Copper fell to 5.2593 dollars a pound, a one-year low and roughly 25% below the record set in late September, with TradingEconomics putting the blame on a hawkish Fed and cooling AI infrastructure momentum - Nscale has paused its Anthropic data-centre project and debt-laden developers are feeling the credit squeeze. Gold is 3,684.34 and below 3,700 for the first time this week, down 4.3% on the month and 15.1% on the year; silver is 42.424, down 10.4% on the month and 35.9% on the year. Oil is near its lowest since August at 76.374 for WTI and 83.686 for Brent, down about 11% and 10% on the month, because crude is flowing through Hormuz again even as tankers keep being hit. And the US ten-year is 4.85%, up a single basis point today but 0.27 points lower on the month and close to its lowest since September. Read those together and the message is not a haven rotation - the franc lost 0.28% to the dollar overnight and the yen could not hold a bid through a falling Asian session either. It is a tightening squeeze in which the only asset that works is the dollar itself, and the long end of the Treasury curve is quietly pricing the damage rather than the inflation. That is the frame for three decisions in thirty-six hours. Sterling goes first: Tuesday's labour report came in softer on every line, unemployment to 4.7% against a forecast for no change at 4.6% and the earnings index to 3.3% from 3.6%, which took a 9-0-0 November vote to a 5-0-4 forecast for Thursday, so November CPI at 09:00 - forecast 3.7% from 3.6% - now settles the vote by itself. The euro's hike is the most fully priced of the three and therefore the least interesting; what is interesting is that the premise has weakened underneath it, with euro-area headline inflation down to 3.7% from 4.0% and core to 2.4% from 2.6%, Dutch gas 16.4% lower on the month and the German ZEW falling more sharply than expected in December. A hike delivered into falling inflation with no urgency beyond it is how a currency sells the fact, and that is the asymmetry on Thursday at 15:15. The yen's problem is the opposite and starker: a hike to 1.50% is all but confirmed for Friday, inflation has risen to 2.3%, and USD/JPY is still 161.996 - the market has simply stopped paying for Bank of Japan tightening, which makes the Friday press conference at 08:30 the only thing that can change it. For today the clean trades stay where the data is doing the work: short the Aussie, which carries 4.9% inflation with unemployment also at 4.9% and has just lost the copper leg that used to offset it, and long the dollar against the franc, where a zero policy rate meets 4.25% and the haven premise has now failed twice in a week. Sterling is the pair to leave alone until 09:00. US retail sales at 15:30 - headline forecast 0.0% and core minus 0.1% after plus 0.6% - is the one scheduled thing that can dent the dollar's plus three, and Bowman speaks at 16:00."
   ],
   "today": [
+    {
+      "ccy": "AUD",
+      "moved": true,
+      "headline": "Employment rose 17.9 thousand against a 21.5 thousand forecast and unemployment fell to 4.8%, but every job added was part-time.",
+      "read": "The feared second contraction did not arrive, and that is the whole of the good news. TradingEconomics carries full-time employment down 41,845 on the month after minus 9,195, part-time up 59,700, and participation at 66.5% against a 66.7% consensus - so the jobless rate fell a tenth below forecast because the labour force shrank, not because hiring improved, and vacancies slipped to 325.0 thousand from 329.5 thousand. For a board holding at 4.85% against a 4.9% inflation indicator with the trimmed core at 3.8%, that is neither the labour-market loosening it says it needs nor the strength that would force its hand, so February 9 stays a hold and the Aussie keeps no new support from it. The reaction was muted: AUD/USD is 0.64055 with the dollar index at 106.549 near its twenty-one-month high, and copper is unchanged at a one-year low. From here the Aussie is a dollar and copper trade into the Bank of England at 14:00, the ECB at 15:15 and the Bank of Japan Friday at 05:30, with nothing Australian on the calendar until February."
+    },
     {
       "ccy": "NZD",
       "moved": true,
@@ -66,12 +72,6 @@
       "moved": true,
       "headline": "November CPI held at 3.6% against a 3.7% forecast and core held at 2.8% against 2.9%, so neither of the numbers the committee argues over accelerated.",
       "read": "The event that was carrying sterling has passed and it passed softly rather than violently, which is why GBP/USD only lost another 0.23% to 1.27991 instead of repricing: a tenth below forecast on headline and core does not remove an 80%-priced hike, it removes the hawkish fuel behind it. The forward read is that Thursday at 14:00 is now a vote-split and guidance trade, not a rate trade - ForexFactory forecasts 5-0-4 against November's 9-0-0, and a five-four hike delivered into a 4.7% unemployment rate and a CPI that has stopped rising is hard to dress up as hawkish. RPI at 4.5% from 4.2% is the one firm line and it is the least tradeable of the three. The risk to that lean is positioning: at a one-year low the short side is crowded, so any hawkish dissent squeezes. EUR/GBP at 0.83877 remains the cleaner expression, with the caveat that the ECB seventy-five minutes later carries the same sell-the-fact problem on its own leg."
-    },
-    {
-      "ccy": "AUD",
-      "moved": true,
-      "headline": "The Aussie fell another 0.30% to 0.64165 and copper broke to a one-year low, which removes the last offset.",
-      "read": "The Aussie has been falling on days with no Australian news for a week, and this morning it has Australian-adjacent news that is worse than none. Copper is 5.2593 dollars a pound, a one-year low and about 25% below the late-September record, and TradingEconomics attributes it to a hawkish Fed, a stronger dollar and cooling AI infrastructure momentum, with Nscale pausing its Anthropic data-centre project and debt-laden developers facing cash crunches. The terms-of-trade story that normally cushions a weak Aussie is now the second leg working against it. The domestic picture is unchanged and bad: the monthly inflation indicator is 4.9% from 4.3% with the trimmed core 3.8% from 3.6%, unemployment is 4.9% from 4.7%, employment fell 43.5 thousand and job advertisements fell 3.2%, against a cash rate the board unanimously held at 4.85% in November. Employment data Thursday at 02:30, forecast plus 23.0 thousand, is the first chance to break the run, and a second negative print would make minus two look generous."
     },
     {
       "ccy": "CHF",
@@ -159,7 +159,7 @@
     "AUD": {
       "next": "hold",
       "when": "Tuesday February 9 at 05:30; no move priced, and the board has said restrictive conditions are needed for some time yet",
-      "note": "TradingEconomics carries the cash rate at 4.85% after a unanimous hold in November, the highest since late 2008 and the level left by five hikes earlier this year. The board noted that easing labour demand has yet to offset persistent inflation, with high domestic fuel costs feeding through despite lower global oil prices, and expects inflation above 3% for most of 2027 before returning to band late next year. The monthly indicator has since gone the wrong way, to 4.9% from 4.3% with the core trimmed measure 3.8% from 3.6%, while unemployment rose to 4.9% and employment fell 43.5 thousand. That is a board with no good option. Employment data Thursday at 02:30, forecast plus 23.0 thousand with unemployment unchanged at 4.9%."
+      "note": "TradingEconomics carries the cash rate at 4.85% after a unanimous hold in November, the highest since late 2008 and the level left by five hikes earlier this year. The board noted that easing labour demand has yet to offset persistent inflation, with high domestic fuel costs feeding through despite lower global oil prices, and expects inflation above 3% for most of 2027 before returning to band late next year. November employment, out at 02:30 Bucharest Thursday, does not move that: jobs rose 17.9 thousand against a 21.5 thousand forecast and the unemployment rate fell to 4.8% from 4.9%, but full-time employment fell 41.8 thousand and participation dropped to 66.5%, so the better rate is a smaller labour force rather than firmer demand. With the monthly inflation indicator at 4.9% from 4.3% and the trimmed core at 3.8%, the board has no case to move either way and no scheduled event until February 9."
     },
     "NZD": {
       "next": "hike",
@@ -238,9 +238,9 @@
       "ccy": "AUD",
       "score": -2,
       "verdict": "WEAKENING",
-      "tag": "Stays at minus two and copper's break to a one-year low has removed the last offset it had",
-      "drivers": "TradingEconomics carries the cash rate at 4.85% after a unanimous November hold, the highest since late 2008. The monthly inflation indicator rose to 4.9% from 4.3% with the trimmed core at 3.8% from 3.6% and the quarterly rate at 3.9%; unemployment rose to 4.9% from 4.7%, employment fell 43,531, job advertisements fell 3.2%, wage growth is 3.5% and GDP was 0.3% on the quarter with 1.9% annual. Copper is 5.2593 dollars a pound, a one-year low and about 25% below the late-September record. AUD/USD is 0.64165 and down 0.30%, AUD/JPY 104.046, AUD/NZD 1.20112, AUD/CAD 0.92667 down 0.17%, AUD/CHF 0.55815, EUR/AUD 1.67160, GBP/AUD 1.99769.",
-      "forward": "🔻 Easing bias on a board with no good option, and the second leg has now broken. Domestically this is stagflation in miniature: inflation at 4.9% and rising with unemployment also at 4.9% and rising, against a cash rate the board held unanimously while saying restrictive conditions remain necessary for some time and that inflation will stay above 3% for most of 2027. The board specifically named high domestic fuel costs feeding into other goods despite lower global oil prices, which is an admission that the pass-through is local rather than policy-driven. The external leg used to cushion that, and it no longer does: copper at a one-year low, roughly 25% below the September record, on a hawkish Fed, a stronger dollar and cooling AI infrastructure demand - TradingEconomics cites Nscale pausing its Anthropic data-centre project and cash crunches among debt-laden developers. The board also listed AI-driven global growth uncertainty as a risk, and it is now arriving through the commodity channel. Employment data Thursday at 02:30, forecast plus 23.0 thousand with unemployment held at 4.9%, is the first chance to break a losing run. Invalidated upward by a strong jobs print plus a copper bounce; downward by a second negative employment print."
+      "tag": "Stays at minus two: the jobless rate fell a tenth below forecast, but every job added in November was part-time and full-time employment fell 41.8 thousand",
+      "drivers": "TradingEconomics carries the cash rate at 4.85% after a unanimous November hold, the highest since late 2008. November employment rose 17,900 against a 21,500 forecast after minus 43,500, and the unemployment rate fell to 4.8% from 4.9% against a forecast of no change - but full-time employment fell 41,845 after minus 9,195, part-time rose 59,700, participation fell to 66.5% against a 66.7% consensus and vacancies are 325.0 thousand from 329.5 thousand. The monthly inflation indicator is 4.9% from 4.3% with the trimmed core at 3.8% from 3.6% and the quarterly rate at 3.9%; wage growth is 3.5% and GDP was 0.3% on the quarter with 1.9% annual. Copper is 5.2593 dollars a pound, a one-year low and about 25% below the late-September record. After the print AUD/USD is 0.64055, AUD/JPY 103.695, AUD/NZD 1.20324, AUD/CAD 0.92596, AUD/CHF 0.55818, EUR/AUD 1.66834 and GBP/AUD 1.99413.",
+      "forward": "🔻 Easing bias held at minus two, with the tail risk removed and the premise intact. The scheduled chance to break the losing run came and went: the headline stopped contracting, which matters, but the quality was poor enough that it changes nothing the board is looking at. Full-time employment fell 41.8 thousand for the second month running while part-time rose 59.7 thousand, and the jobless rate only fell to 4.8% because participation dropped to 66.5%, below the 66.7% consensus - a shrinking labour force, not firmer demand. That leaves the domestic picture as it was: inflation at 4.9% and rising with the trimmed core at 3.8%, against a cash rate held unanimously at 4.85% with the board saying restrictive conditions remain necessary for some time and inflation stays above 3% for most of 2027. A falling participation rate is the one detail that cuts both ways - it keeps the unemployment rate from confirming the slowdown the board says it needs. The external leg still offers nothing: copper sits at a one-year low, roughly 25% below the September record, on a hawkish Fed, a stronger dollar and cooling AI infrastructure demand. The stated upward invalidation was a strong jobs print plus a copper bounce; the print missed forecast on the headline and was part-time underneath, and copper has not bounced, so neither half landed. With the calendar now empty until the February 9 meeting, the Aussie trades on the dollar, on copper and on the three central-bank decisions in the next thirty-six hours rather than on anything of its own. Invalidated upward by copper reclaiming its range or a Fed that blinks in January; downward by the December inflation indicator holding near 5%."
     }
   ],
   "symbols": [
@@ -276,8 +276,8 @@
       "sym": "AUD/USD",
       "bias": "SHORT",
       "conv": "HIGH",
-      "why": "The cleanest fundamental short on the board and now through 0.64 at 0.63986: 4.9% inflation with unemployment also at 4.9%, employment down 43.5 thousand, a board unanimously on hold, and copper at a one-year low removing the terms-of-trade offset while the dollar's own scheduled risk has passed.",
-      "risk": "Employment Thursday at 02:30 beating the plus 23.0 thousand forecast decisively while copper bounces - at high conviction the position is already consensus, and with retail sales behind it the dollar leg now needs equities to stay weak rather than a data beat."
+      "why": "Still the cleanest fundamental short on the board at 0.64055, and its one scheduled risk has now passed without damage: employment rose 17.9 thousand against a 21.5 thousand forecast with full-time jobs down 41.8 thousand, and the fall to 4.8% unemployment came from participation dropping to 66.5%, not from hiring. Inflation at 4.9%, a board unanimously on hold and copper at a one-year low are all unchanged, against a dollar index at 106.549.",
+      "risk": "The 4.8% headline is the kind of number that draws short-covering even when the internals are poor, and at high conviction the position is consensus; with nothing Australian on the calendar until February 9, the risk now sits entirely on the dollar leg - a dovish surprise from Bowman's cohort or a copper bounce."
     },
     {
       "sym": "NZD/USD",
@@ -304,8 +304,8 @@
       "sym": "EUR/AUD",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "1.67160, long a zero against a minus two: the euro at least has a hike landing Thursday, while Australia carries 4.9% inflation with rising unemployment and has just lost the copper leg that used to offset it.",
-      "risk": "Australian employment Thursday at 02:30 coming in strongly above plus 23.0 thousand, or a dovish one-and-done ECB at 15:45 that takes the euro's only advantage away."
+      "why": "1.66834, long a zero against a minus two, and the Australian half did not improve where it counts: the headline jobs gain was all part-time, full-time employment fell 41.8 thousand and the 4.8% jobless rate came from a smaller labour force. The euro still has a hike landing at 15:15 Thursday; Australia has nothing until February.",
+      "risk": "This is now almost entirely a euro trade - a dovish one-and-done ECB at 15:45 that names nothing beyond December takes the long's only advantage away, and the Aussie has no domestic catalyst left to offset it."
     },
     {
       "sym": "EUR/NZD",
@@ -346,8 +346,8 @@
       "sym": "GBP/AUD",
       "bias": "LONG",
       "conv": "LOW",
-      "why": "1.99561 and up 0.10%, long a minus one against a minus two, but conviction comes down from low-medium because the sterling leg just weakened: a CPI print below forecast makes Thursday's hike a dovish five-four rather than the clean carry advantage this trade was leaning on. The Australian half is unchanged, with 4.9% inflation, unemployment at 4.9% and a board unanimously on hold.",
-      "risk": "Australian employment Thursday at 02:30 is the live risk on the other leg, and a strong print against a softly-guided Bank of England would hit both halves inside twelve hours."
+      "why": "1.99413, long a minus one against a minus two, and conviction stays low because both legs are soft: sterling's hike at 14:00 Thursday now looks like a dovish five-four after a CPI print below forecast, while Australia's jobs report added 17.9 thousand part-time positions, lost 41.8 thousand full-time ones and saw participation fall to 66.5%.",
+      "risk": "The Bank of England vote split at 14:00 is the whole trade now that the Australian catalyst has passed - a four-five hold or a softly-guided hike leaves this long with no leg to stand on."
     },
     {
       "sym": "GBP/NZD",
@@ -374,29 +374,29 @@
       "sym": "AUD/JPY",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "104.046 and the cleanest cross expression of minus two against plus one: Australia holds at 4.85% with inflation and unemployment both at 4.9%, Japan raises to 1.50% on Friday, and copper's one-year low hits the Aussie leg directly.",
+      "why": "103.695 and the cleanest cross expression of minus two against plus one: Australia holds at 4.85% with a jobs report that added only part-time work and lost 41.8 thousand full-time positions, Japan raises to 1.50% on Friday, and copper's one-year low still hits the Aussie leg directly.",
       "risk": "The yen refusing to rally is the live problem - it took no bid from a third risk-off session - so a Bank of Japan presser at 08:30 Friday that says nothing new leaves this pair supported by carry alone."
     },
     {
       "sym": "AUD/NZD",
-      "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "1.20077 and unmoved, but the gap behind the short narrowed from two points to one: the kiwi's 0.3% GDP and the revision to 1.7% took the growth leg out of the 3.5% track, while Australia's unanimous hold against 4.9% inflation is unchanged - so conviction is cut rather than the bias.",
-      "risk": "The reversal flagged before this print is half-triggered; Australian employment Thursday at 02:30 is the other half, and a strong jobs print against tonight's miss turns this long quickly."
+      "bias": "RANGE",
+      "conv": "LOW",
+      "why": "Reversed out of a short to range at 1.20324: the two-point gap this trade was built on has closed from both ends inside a day. The kiwi lost its growth leg on Wednesday night, with GDP at 0.3% against 0.5% and annual growth revised to 1.7%, and now Australia's jobless rate has fallen to 4.8% against a forecast of no change. Neither currency has a catalyst left - the Reserve Bank of New Zealand and the Reserve Bank of Australia both sit out until February - and the composition of the Australian report was too poor to justify a long.",
+      "risk": "This is two weakening currencies with no edge between them, so it will drift with risk appetite; a copper bounce turns it long, and a New Zealand inflation surprise in January turns it short again."
     },
     {
       "sym": "AUD/CAD",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "0.92667 and down 0.17%: a minus two against a minus one, where the Aussie's loss of the copper leg at a one-year low outweighs the loonie's own problem of core inflation at 1.8% and a Bank that is finished.",
-      "risk": "WTI near its August lows is a live drag on the loonie leg, so this is two weak currencies and the edge is thin; Australian employment Thursday at 02:30 is the clean catalyst."
+      "why": "0.92596: a minus two against a minus one, where the Aussie's loss of the copper leg at a one-year low still outweighs the loonie's own problem of core inflation at 1.8% and a Bank that is finished. November employment gave the Aussie nothing to work with - a part-time-only gain and 41.8 thousand full-time jobs lost.",
+      "risk": "WTI near its August lows is a live drag on the loonie leg, so this is two weak currencies and the edge is thin; with the Australian catalyst behind us, oil is now the only mover either side."
     },
     {
       "sym": "AUD/CHF",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "0.55815, short the weakest fundamental on the board against a franc that is weak for a different reason - Australia's problem is stagflation with no policy answer, Switzerland's is simply a zero rate.",
-      "risk": "The franc's zero rate makes it the funding currency of choice, so a broad risk rally lifts this pair fast; Australian employment Thursday at 02:30 is the direct test."
+      "why": "0.55818, short the weakest fundamental on the board against a franc that is weak for a different reason - Australia's problem is stagflation with no policy answer, confirmed again by a jobs report whose only gain was part-time, Switzerland's is simply a zero rate.",
+      "risk": "The franc's zero rate makes it the funding currency of choice, so a broad risk rally lifts this pair fast; with no Australian data until February this trade now depends on risk appetite staying poor."
     },
     {
       "sym": "NZD/JPY",
@@ -794,29 +794,29 @@
         ]
       },
       "unemployment": {
-        "value": "4.9%",
-        "trend": "rising",
-        "note": "October rate, from 4.7% - level with the inflation rate",
+        "value": "4.8%",
+        "trend": "falling",
+        "note": "November rate, from 4.9% - but participation fell to 66.5% against a 66.7% consensus",
         "hist": [
-          4.4,
           4.4,
           4.5,
           4.6,
           4.7,
-          4.9
+          4.9,
+          4.8
         ]
       },
       "jobs": {
-        "value": "-43.5k",
-        "trend": "falling",
-        "note": "October employment change, from -36.4k; job advertisements -3.2%, wage growth 3.5%",
+        "value": "+17.9k",
+        "trend": "rising",
+        "note": "November employment change, from -43.5k - all part-time: full-time fell 41.8k, part-time rose 59.7k",
         "hist": [
-          80.2,
           -15.8,
           39.5,
           -39.3,
           -36.4,
-          -43.5
+          -43.5,
+          17.9
         ]
       },
       "rates": {
@@ -1126,7 +1126,23 @@
       "event": "Australia: November employment change and unemployment rate",
       "impact": "high",
       "when": "2026-12-17T00:30:00Z",
-      "note": "02:30 Bucharest Thursday. Forecast plus 23.0 thousand after minus 43,531, with the unemployment rate held at 4.9%. The Aussie is the weakest currency on the board at minus two with inflation at 4.9% and unemployment also at 4.9%, and copper's break to a one-year low has just removed the terms-of-trade offset. A second negative print would be the clearest stagflation signal of the cycle; a strong one is the first chance to break a losing run."
+      "note": "Released at 02:30 Bucharest Thursday. Employment rose 17.9 thousand against a 21.5 thousand forecast after October's 43.5 thousand fall, and the unemployment rate fell to 4.8% from 4.9% against a forecast of no change. The composition is the story and it is weak: TradingEconomics carries full-time employment down 41,845 on the month after minus 9,195, part-time up 59,700, and the participation rate at 66.5% against a 66.7% consensus. The jobless rate therefore fell because the labour force shrank, not because labour demand improved, and job vacancies are 325.0 thousand from 329.5 thousand. The run of negative headline prints has ended, so the second-consecutive-contraction scenario is off the table, but nothing here gives the board at 4.85% a reason to move or the Aussie a reason to rally. The reaction was muted.",
+      "result": [
+        {
+          "title": "Employment Change",
+          "actual": "17.9K",
+          "forecast": "21.5K",
+          "previous": "-43.5K",
+          "cmp": "▼ below"
+        },
+        {
+          "title": "Unemployment Rate",
+          "actual": "4.8%",
+          "forecast": "4.9%",
+          "previous": "4.9%",
+          "cmp": "▼ below"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -1234,5 +1250,5 @@
       "L10"
     ]
   },
-  "updatedAt": "2026-12-16T21:56:59.848Z"
+  "updatedAt": "2026-12-17T00:37:16.330Z"
 }
