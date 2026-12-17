@@ -2,37 +2,43 @@ window.FX_DATA = {
  "meta": {
   "reportDate": "2026-12-17",
   "update": {
-   "at": "2026-12-17T13:56:41Z",
-   "title": "US30 NY update",
-   "text": "New York: Up (low) - Nvidia and Merck are lifting the Dow, but weak factory data and a rising ten-year yield cap it, so confidence is lower than this morning."
+   "at": "2026-12-17T14:52:00Z",
+   "title": "🇪🇺 EUR analysis updated",
+   "text": "Lagarde named no path and called policy only borderline restrictive, but inflation risks are now more balanced and the euro gave back half its pop. EUR holds plus one."
   },
   "reportLabel": "Oil, copper, silver and the ten-year all turned up overnight while the dollar slipped, so the one-way tightening squeeze is being tested on the morning the Bank of England and the ECB both decide.",
   "horizon": "4H swing",
   "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
   "regime": "Yesterday's frame was a one-way tightening squeeze in which every asset fell except the dollar; overnight every leg of it turned at once. WTI is 79.95 and up 2.06% after UKMTO confirmed four vessels struck in the Strait of Hormuz on 16 December and the attacks spread to loading points outside it, copper is 5.3668 and up 2.81%, silver 43.02 and up 1.93%, gold 3,680.31 and up 0.65% off a two-week low, and the US ten-year has rebounded to 4.938% from about 4.84% on Tuesday. Against that the dollar index slipped 0.09% to 106.488, its first lower session of the week at a twenty-one-month high, and it lost ground to seven of the eight majors. None of that is a trend yet - one session off multi-month lows is a bounce, not a reversal - but it tests the commodity leg of three currency scores at once, and it does so on the morning the Bank of England decides at 14:00 and the ECB at 15:15.",
   "nextEvent": {
-   "event": "ECB press conference",
-   "ccy": "EUR",
-   "when": "2026-12-17T13:45:00Z",
-   "figures": [],
-   "why": "The decision paid nothing, so Lagarde at 15:45 is where the euro is decided: the statement did not pre-commit to a rate path, which leaves whether she frames this third hike as the last of the cycle as the only open question.",
-   "priced": "Swaps had 93 to 95% on today's hike; ING still calls it the last of the cycle",
+   "event": "Bank of Japan decision",
+   "ccy": "JPY",
+   "when": "2026-12-18T03:30:00Z",
+   "figures": [
+    {
+     "label": "BoJ Policy Rate",
+     "forecast": "<1.50%",
+     "previous": "<1.25%"
+    }
+   ],
+   "why": "The rise to 1.50% at 05:30 Friday is about 95% priced, so the decision pays nothing and Ueda at 08:30 is the trade. September's vote was 7-2 with two dovish dissents, so the hawkish consensus is thinner than the pricing.",
+   "priced": "About 95% on Friday's rise to 1.50%; the yen is bid on intervention fear, not the hike",
    "scenarios": [
     {
-     "if": "Refuses to call it the last",
-     "then": "The euro keeps the tail it won at 15:15; EUR/GBP and EUR/NZD extend, EUR/CHF turns up"
+     "if": "Ueda names a path beyond 1.50%",
+     "then": "The yen finally gets paid for its hikes; USD/JPY breaks down and EUR/JPY and GBP/JPY go with it"
     },
     {
-     "if": "Signals the cycle is finished",
-     "then": "Sell-the-fact: EUR/USD hands the short back and the euro gives up the decision move"
+     "if": "Boilerplate data-dependence",
+     "then": "A two-year-old short stays comfortable near 161; the carry trade is rebuilt into thin holiday liquidity"
     },
     {
-     "if": "Calls the energy shock temporary",
-     "then": "The upgraded 2027 projections lose their force; GER40 steadies, EU50 banks fade"
+     "if": "A dovish dissent reappears",
+     "then": "Intervention is the only yen support left, and Katayama has not acted since 31 July"
     }
    ]
   },
-  "nextBigEvent": "Lagarde's press conference Thursday at 15:45: the statement named no path, so whether she calls this the last hike of the cycle is the euro trade."
+  "nextBigEvent": "Ueda's press conference Friday at 08:30: the 1.50% rise is paid for, so whether he names a path beyond it is the whole yen trade."
  },
  "dailyRead": [
   "Every leg of yesterday's story turned overnight, and the honest way to say that is to name what changed rather than to pretend the scores moved with it. The frame on Wednesday was a global tightening squeeze in which equities, metals and oil all fell together and only the dollar worked. Since the New York close, WTI has risen 2.06% to 79.95 and Brent 2.25% to 88.12 - about 4.7% above Monday's four-month low - copper is 5.3668 and up 2.81%, silver 43.02 and up 1.93%, gold 3,680.31 and up 0.65% after touching a two-week low near 3,640, and the US ten-year has rebounded to 4.938% from roughly 4.84% on Tuesday. The dollar index, meanwhile, slipped 0.09% to 106.488 and lost ground to seven of the eight majors. The oil move is the one with a cause rather than a chart behind it. UKMTO confirmed four vessels struck in the Strait of Hormuz on 16 December, a Qatari LNG carrier was hit on 14 December, and press counts put at least nine vessels attacked in and around the strait between 13 and 16 December. What matters for price is not the count but the geography: the reason crude fell to a four-month low while Hormuz stayed shut was that the bypass held, with Fujairah piping about 1.81 million barrels a day past the strait - above its pre-war level - and Yanbu loading about 2.21 million on the Red Sea, against Hormuz crude flow of roughly 0.85 million in the twenty-four hours to 16 December versus a pre-war baseline near twenty million. Reports that drones struck tankers loading near Basra take the attacks outside that bypass, and that is what the market repriced, helped by a US crude draw of 2.074 million barrels, the first in six weeks against a consensus for a build. Treat the Basra reports with care - they are carried by aggregators citing the Financial Times rather than by UKMTO or CENTCOM - but the direction of travel on the week is not in doubt, and OPEC+ has no answer to it: the 29 November ministerial failed to set 2027 quotas at all and deferred them to 6 June, with Iraq rejecting a 4.9 million capacity baseline and arguing for 6.0. The cap on all of this is the IEA's projected surplus of about 2.5 million barrels a day for 2027, which is why this is a repricing of complacency rather than a new bull market. The yield move has a separate and more hawkish cause. The fall to about 4.84% on Tuesday was never dovish - it was safe-haven demand from the AI selloff, with the S&P 500 down about 10.8% from its 6 October high and Nvidia down 50.2% from its early-October record. Three things turned it: John Williams said on Tuesday that more rate increases are likely to be needed next year, the sixth Fed official to lean that way since the 9 December hike; core PPI came in at 0.4% on the month against 0.2% expected; and Wednesday's retail sales were far stronger underneath than the flat headline suggested, with the control group up 0.7% against 0.4% expected and sales ex-gasoline up 0.5%, the headline held down by a 5.3% fall in gas-station receipts. Two-year to ten-year was the flattest since December 2024 on Tuesday at fourteen to seventeen basis points; the ten-year's rebound of about ten basis points since has steepened it by roughly that much, which matters more than the level because the Dow's heaviest member is Goldman Sachs. That is the frame for the two decisions this afternoon, and both carry the same shape. Sterling goes first at 14:00. The rise to 4.25% is about 80% priced, but the data since Monday argued against it rather than for it: unemployment rose to 4.7% against a forecast for no change, regular pay growth slowed to 3.4% and failed to beat inflation for the first time since June 2023, and November CPI held at 3.6% against a 3.7% forecast with core at 2.8%. The market has cut 2027 pricing from three hikes to two, Goldman and Deutsche forecast a bare five-four split against a November meeting at which all nine voted to raise, and Societe Generale forecasts no change at all. The non-obvious detail is the ONS caveat that an HMRC payroll problem may have understated whole-economy pay growth by about 0.2 points since the start of 2026, which is the one thing that could make a hawkish dissent defensible. The euro's hike at 15:15 is the more certain of the two and therefore the less interesting on the rate: all seventy-three economists in the Reuters poll expect a 2.75% deposit rate, and swaps price it at about 93 to 95%. What is interesting is that its premise weakened again on the day before. Wednesday's flash composite PMI fell to 51.3 from 51.9 against a 52.0 consensus, a six-month low, with France at 46.0 in a third month of contraction and Germany down sharply to 53.1 - and, crucially, selling-price inflation fell for a third straight month to its lowest since March, which is the series the energy-persistence argument rested on. ING's Carsten Brzeski calls this likely the last hike of the cycle, and Lagarde leaves on 7 February. The one hawkish channel left is that December is a projection round, and the previews look for higher 2027 inflation. The yen's position is different again: a rise to 1.50% on Friday at 05:30 is about 95% priced, and the reason USD/JPY is 162.104 and slightly lower this morning is not the hike but intervention fear - Finance Minister Katayama has pledged decisive action, Mimura says excessive moves will naturally be corrected, the last actual operation was on 31 July, and holiday liquidity is thin. Underneath, the September vote was 7-2 with two dovish dissents, so the hawkish consensus is less solid than the pricing. On the board, the one score that moves is the Canadian dollar, from minus one to zero: of its three bearish legs, oil near its August lows has now reversed on a supply event, while core inflation at 1.8% below target and a Bank that says it is finished have not. The Australian dollar stays at minus two despite leading the majors overnight, because a 2.81% bounce off a one-year low is not the range reclaim its invalidation required - exchange inventories are at a record 1,006,114 tonnes and the 15% refined-copper tariff due on 1 January is still undecided with two weeks to run - but AUD/USD comes off high conviction, and the cleanest expression of the split is AUD/CAD short, copper against crude with a two-point score gap behind it."
@@ -70,8 +76,8 @@ window.FX_DATA = {
   },
   {
    "icon": "🇪🇺",
-   "t": "The ECB hiked a third time and then refused to name the end of the cycle",
-   "s": "A 2.75% deposit rate from 23 December as priced, but staff revised headline inflation up to 3.1% for both 2026 and 2027 with core at 2.8% next year, and the Governing Council did not pre-commit to a rate path. Lagarde at 15:45 is the only thing that can unwind it."
+   "t": "Lagarde refused to end the cycle and called policy only borderline restrictive, but the euro still handed back half its pop",
+   "s": "The statement pre-commits to no rate path and nothing declared the cycle finished, and in the Q&A she said of the stance \"I think it's more of a borderline issue than a categorically restrictive characterization\" - 2.75% is only borderline restrictive on the ECB's own account. The counterweight is that inflation risks are \"still to the upside\" but \"have become more balanced\", growth risks stay tilted down near term and energy pass-through to core is \"limited so far\". EUR/USD ran to about 1.0723 and settled at 1.06981; Reuters has the market pricing the next rise by March 2027, after Lagarde has gone."
   }
  ],
  "ratePaths": {
@@ -83,7 +89,7 @@ window.FX_DATA = {
   "EUR": {
    "next": "hold",
    "when": "Thursday February 4 at 15:15",
-   "note": "Delivered the 2.75% deposit rate on 17 December and did not pre-commit to a path, so February is open rather than priced. Staff see inflation above 2% until 2029 and core rising to 2.8% in 2027, which keeps a further rise live; it is Lagarde's last meeting before she steps down on 7 February."
+   "note": "Lagarde named no path at 15:45 and called policy only borderline restrictive at 2.75%, so a further rise stays live - but she will not tie her successor's hands. Reuters has the market pricing the next hike by March 2027 and a peak by July, and ECB watchers split roughly in half on whether today was the last. February is Lagarde's final meeting before Hernandez de Cos takes over; March is his."
   },
   "GBP": {
    "next": "hike",
@@ -120,8 +126,8 @@ window.FX_DATA = {
   {
    "ccy": "EUR",
    "moved": true,
-   "headline": "The ECB hiked to a 2.75% deposit rate exactly as priced, then revised 2027 inflation up to 3.1% and refused to name a rate path; EUR/USD is back above 1.07 from 1.06794 before the decision.",
-   "read": "The rate was never the trade and it paid nothing, but the projection round - the one hawkish channel the euro had left - fired. Staff now see headline inflation at 3.1% this year and next, 2.3% in 2028 and 2.0% only in 2029, with core at 2.8% in 2027 against 2.4% this year, because the energy shock that began in March is feeding through to underlying prices faster than September assumed. The Governing Council explicitly did not pre-commit to a path and did not mark the cycle as finished, which is the opposite of the one-and-done framing the market had settled on. That leaves the euro with a tightening tail into 4 February that was priced out a week ago, and it is why the dollar index has slipped to 106.137 and sterling, which lost its own hike this morning, is the cleanest thing to sell it against. All of this can be unwound in one sentence at 15:45: Lagarde is the only person who can call this the last hike, and the commentary pass will carry what she says."
+   "headline": "Lagarde refused to call this the last hike and said 2.75% leaves policy only borderline restrictive, but she also called inflation risks more balanced, and EUR/USD gave back half its pop to 1.06981 from a 1.0723 high.",
+   "read": "The press conference confirmed the decision read without extending it, which is why the score stays at plus one rather than going to plus two. The door is open: no path was pre-committed, nothing marked the cycle as finished, and in the Q&A she said of the stance \"I think it's more of a borderline issue than a categorically restrictive characterization\" - on the Bank's own account 2.75% is only borderline restrictive, so there is room above it. The door is also not pointed anywhere: inflation risks are \"still to the upside\" but \"have become more balanced\", growth risks stay tilted down near term, energy pass-through to core is \"limited so far\", and long-term expectations sit around 2%. Reuters has the market pricing the next rise by March 2027, not at Lagarde's final meeting on 4 February, and she will not bind Hernandez de Cos. The market's own verdict is the tell: spot ran to about 1.0723 and settled at 1.06981 against 1.06794 before the decision, while the dollar index recovered from 106.137 to 106.310 with the ten-year up again at 4.978%. The one thing worth carrying forward is that she named the exchange rate as a source of inflation pressure, which puts a soft floor under the euro that the score gap does not show. Sterling, which lost its own hike this morning, stays the cleanest thing to buy it against."
   },
   {
    "ccy": "GBP",
@@ -171,7 +177,7 @@ window.FX_DATA = {
    "ccy": "USD",
    "score": 3,
    "verdict": "STRENGTHENING",
-   "tag": "Holds plus three but stopped making new highs: the index slipped 0.09% and lost ground to seven of the eight majors, with nothing American left on the calendar",
+   "tag": "Holds plus three and got the afternoon back: the index slipped to 106.137 on the ECB hike, then recovered to 106.310 as the euro faded and the ten-year pushed on to 4.978%",
    "drivers": "Fed funds 4.25% upper bound after the unanimous 9 December rise, core CPI 2.9% and headline 3.7%, the retail sales control group up 0.7% against 0.4% expected, and the ten-year back to 4.938%.",
    "forward": "🦅 Tightening, and the December projections are the anchor: the 2027 fed funds median jumped to 4.6% from 4.1%, implying two more rises, 2027 core PCE was lifted to 2.7% from 2.5%, longer-run neutral went to 3.4%, and 2026 GDP growth was revised up to 2.9% from 2.3%. Six officials have leaned hawkish since the hike, John Williams on Tuesday saying rates will likely need to rise further next year, and 27 January is about 80% priced with no projection round to soften it. Two things qualify the maximum score rather than break it. First, the curve: two-year to ten-year was the flattest since December 2024 on Tuesday, and while the ten-year's rebound to 4.938% has steepened it by about ten basis points, a hiking Fed with a bid for duration is still the market pricing a policy mistake rather than growth. Second, the dollar has now gone a session without a new high, and the next two catalysts are the Bank of England and the ECB, so the risk is other central banks catching up rather than US data disappointing. Invalidated downward by the ECB naming a 2027 path at 15:45, by a hawkish Bank of England vote, or by the AI capex de-rating turning into a credit event; upward by nothing, since plus three is the maximum."
   },
@@ -187,9 +193,9 @@ window.FX_DATA = {
    "ccy": "EUR",
    "score": 1,
    "verdict": "STRENGTHENING",
-   "tag": "Up to plus one: the hike was priced, but the projection round that was the only hawkish channel left actually delivered - 2027 inflation revised up and no path named",
+   "tag": "Holds plus one through the press conference rather than extending: Lagarde refused to end the cycle and called policy only borderline restrictive, but inflation risks are now more balanced and the euro gave back half its decision pop",
    "drivers": "Deposit facility 2.75% and main refinancing 2.90% from 23 December, the third rise of 2026; staff project headline inflation 3.1% in 2026 and 3.1% in 2027, 2.3% in 2028 and 2.0% only in 2029, with core at 2.8% in 2027; headline 3.7% y/y, core 2.4%, December flash composite PMI 51.3, unemployment 6.6%.",
-   "forward": "🦅 The dovish tail that dominated this morning is now the thinner side of the trade. The rate itself carried no information - 2.90% main refinancing and a 2.75% deposit rate were what all seventy-three economists polled expected - but the statement did three hawkish things. It says the Governing Council \"is not pre-committing to a particular rate path\" and says nothing at all about the cycle ending, against ING's expectation that this would be flagged as the last hike. The December projections were revised up from September because the energy shock that began in March has lasted longer than expected and is feeding into core: headline 3.1% in 2026 and again in 2027, 2.3% in 2028 and 2.0% only in 2029. And core inflation is projected at 2.8% in 2027, higher than the 2.4% seen this year, so the Bank now has underlying inflation accelerating next year and at target nowhere in its horizon. Growth risks stay to the downside and inflation risks to the upside though more balanced. The next decision is 4 February at 15:15, Lagarde's last before she steps down on 7 February. Invalidated downward if she frames today as the end of the cycle at 15:45, or if the energy shock unwinds into January CPI; upward if she repeats that the projections speak for themselves."
+   "forward": "🦅 The hawkish side of this morning's upgrade survived the press conference, but it did not grow, and the honest read is that the tail moved rather than lengthened. What held: the statement says the Governing Council \"is not pre-committing to a particular rate path\" and keeps a \"data-dependent and meeting-by-meeting approach\", nothing marked the cycle as finished against ING's expectation that it would be, and the December projections were revised up - headline 3.1% in 2026 and 3.1% again in 2027, 2.3% in 2028 and 2.0% only in 2029, with core at 2.8% in 2027 against 2.4% this year. The single most tradeable thing said was in the Q&A: asked whether policy is now restrictive, Lagarde answered \"I think it's more of a borderline issue than a categorically restrictive characterization\". On the Bank's own account 2.75% is only borderline restrictive, which is the cleanest argument that there is room above it. What cut the other way is real and is why the score does not move: inflation risks are \"still to the upside\" but \"have become more balanced\", a softening of the upside framing the euro had been leaning on; growth risks remain tilted down, particularly in the near term, with staff growth of only 1.1% this year and 1.4% thereafter; the energy shock's pass-through to underlying inflation is \"limited so far\"; long-term inflation expectations sit \"around 2%\"; and financial conditions \"have eased slightly\", which she framed as a rebalancing from strong tightening rather than a problem. The non-obvious piece is that she named the exchange rate as one of the factors adding to inflation pressure - the ECB has now put euro weakness on its own list of inflation sources, which is a soft policy floor under the currency and makes euro shorts carry more risk than the score gap suggests. Reuters has the market pricing the next rise by March 2027 and a peak by July, and Lagarde will not commit her successor: 4 February is her last meeting, Hernandez de Cos takes over, and March is his. Invalidated downward if January flash CPI shows the energy shock unwinding or a Council dove frames today as the end in the next fortnight; upward if the account of this meeting shows a push for more."
   },
   {
    "ccy": "CAD",
@@ -237,8 +243,8 @@ window.FX_DATA = {
    "sym": "EUR/USD",
    "bias": "RANGE",
    "conv": "LOW-MED",
-   "why": "The premise for the short broke at 15:15: the Governing Council did not pre-commit to a path, said nothing about the cycle ending, and lifted staff inflation to 3.1% for both 2026 and 2027 with core at 2.8% next year, so the euro keeps a tightening tail the market had written off. Spot is back above 1.07 from 1.06794 before the decision while the dollar index slipped to 106.137.",
-   "risk": "Plus three against plus one is still a dollar score gap and the December dots imply two more Fed rises in 2027, so this is a stand-aside rather than a long; Lagarde calling today the last hike at 15:45 hands the short straight back."
+   "why": "The press conference kept the short away without turning this into a long: no path was pre-committed, nothing ended the cycle, and Lagarde called 2.75% only \"a borderline issue than a categorically restrictive characterization\", so there is room above it. But inflation risks are now \"more balanced\" and spot has already handed back half the move, at 1.06981 from a 1.0723 high and 1.06794 before the decision.",
+   "risk": "Plus three against plus one is still the score gap, the ten-year is back up at 4.978% and the index has recovered to 106.310, so the dollar won the afternoon back; this stays a stand-aside, and January flash CPI showing the energy shock unwinding hands the short back."
   },
   {
    "sym": "GBP/USD",
@@ -286,43 +292,43 @@ window.FX_DATA = {
    "sym": "EUR/JPY",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "Both currencies are plus one and both banks hike inside eighteen hours, so the score gap that carried the short has gone: the ECB has delivered and kept its tail alive, and the Bank of Japan is about 95% priced to 1.50% at 05:30 Friday. Spot is 172.809 from 173.101 before the decision.",
-   "risk": "Two press conferences decide it rather than the rates: Ueda naming a path beyond 1.50% at 08:30 Friday breaks it lower, a dovish Lagarde at 15:45 does the same."
+   "why": "The euro leg resolved as well as it could and still did not move this: both currencies are plus one, the ECB kept its tail alive without pointing it, and the Bank of Japan is about 95% priced to 1.50% at 05:30 Friday. Spot is 172.610 from 172.809 at the decision, with the yen bid on intervention fear.",
+   "risk": "Ueda at 08:30 Friday decides it, not Lagarde: a named path beyond 1.50% breaks it lower, boilerplate data-dependence lets the carry back in."
   },
   {
    "sym": "EUR/AUD",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "Plus one against minus two, the joint-widest gap: the euro leaves today with staff projecting inflation above target until 2029 and no path ruled out, while Australia has nothing scheduled before 9 February and its December hold was unanimous. Spot is 1.66750.",
-   "risk": "This morning's jobs print was firmer than forecast with unemployment at 4.8%, which keeps the RBA tail alive, and copper extending its 2.81% bounce works the same way; Lagarde at 15:45 is the quicker threat."
+   "why": "Plus one against minus two, the joint-widest gap, and the euro leg survived the press conference: policy is only borderline restrictive on the ECB's own account with inflation projected above target until 2029, while Australia has nothing scheduled before 9 February and its December hold was unanimous. Spot is 1.66655.",
+   "risk": "This morning's firmer jobs print with unemployment at 4.8% keeps an RBA tail alive, and copper extending its 2.81% bounce works the same way; the euro's own path now points to March rather than February."
   },
   {
    "sym": "EUR/NZD",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "The kiwi's growth leg went on Wednesday night - GDP 0.3% against a 0.5% forecast with downward revisions - and the euro's one hawkish channel fired at 15:15, with 2027 headline inflation revised up to 3.1% and the Governing Council refusing to name a path. Spot is 2.00847.",
-   "risk": "The Reserve Bank's published track still points to about 3.5% and late-January CPI can revive it; a one-and-done framing from Lagarde at 15:45 removes the euro leg."
+   "why": "The kiwi's growth leg went on Wednesday night with GDP at 0.3% against a 0.5% forecast and downward revisions, and the euro leg held this afternoon: no path pre-committed, the cycle not declared over and 2027 headline inflation revised up to 3.1%. Spot is near 2.0085.",
+   "risk": "The Reserve Bank's published track still points to about 3.5% and late-January CPI can revive it; the euro's tightening tail is now a March question for Lagarde's successor."
   },
   {
    "sym": "EUR/GBP",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "Both halves resolved the same way within three hours: the Bank of England declined the 4.25% the market had already paid for, then the ECB hiked and published higher 2027 inflation with no path named. Plus one against minus two is now the widest score gap on the board, and spot is 0.83892.",
-   "risk": "Lagarde at 15:45 calling this the last hike of the cycle, or the four MPC dissenters getting February pay settlements on their side."
+   "why": "The one risk that could have broken this did not happen: Lagarde declined to call today the last hike and said policy is only borderline restrictive, hours after the Bank of England refused the 4.25% the market had already paid for. Plus one against minus two is the widest gap on the board and spot is 0.83999, up from 0.83892 at the decision.",
+   "risk": "The euro leg is now a March story under a new president rather than a February one under Lagarde, so this pays slowly; February pay settlements going the four MPC dissenters' way is the other side."
   },
   {
    "sym": "EUR/CAD",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "Plus one against zero is too narrow to trade while the loonie has a live oil bid: WTI is up about 2% on the Hormuz attacks spreading beyond the strait, and the euro's hawkish projection round landed at 15:15 - the two legs cancel. Spot is 1.54456.",
-   "risk": "One side has to clear: Lagarde at 15:45, or crude extending if more loading points outside the strait are hit."
+   "why": "Plus one against zero is too narrow to trade and the press conference did not widen it: Lagarde kept the door open but called inflation risks more balanced, while the loonie still has a live oil bid with WTI up about 2% on the Hormuz attacks spreading beyond the strait. Spot is near 1.5450.",
+   "risk": "Crude extending on more strikes at loading points outside the strait is the faster mover now that the euro's event risk is behind it."
   },
   {
    "sym": "EUR/CHF",
    "bias": "LONG",
    "conv": "LOW-MED",
-   "why": "A 2.75% deposit rate against a franc pinned at zero, and the ECB now projects inflation above target until 2029 with nothing from the SNB until 18 March - but spot is 0.93033, below the 0.93195 it held before the decision, because the Hormuz haven bid is paying the franc first.",
-   "risk": "The haven leg is what is beating the carry: more vessels struck in or beyond the strait keeps the franc bid whatever the rate gap does, and a dovish Lagarde at 15:45 removes the rate leg."
+   "why": "The rate leg came through the press conference intact - 2.75% against a franc pinned at zero, inflation projected above target until 2029, no path ruled out and nothing from the SNB until 18 March - and spot has recovered to 0.93163 from 0.93033 after the decision, though still under the 0.93195 it held before it.",
+   "risk": "The haven bid is still beating the carry: more vessels struck in or beyond Hormuz keeps the franc paid whatever the rate gap does, and \"more balanced\" inflation risks slow the euro leg."
   },
   {
    "sym": "GBP/JPY",
@@ -433,8 +439,8 @@ window.FX_DATA = {
    "sym": "DXY",
    "bias": "LONG",
    "conv": "MEDIUM",
-   "why": "At 106.488 and down 0.09% after reaching its highest since March 2025: the December dots imply two more rises in 2027 and 27 January is about 80% priced, but the index has now gone a session without a new high.",
-   "risk": "The euro is 57.6% of the index and the ECB speaks at 15:45; a named 2027 path there does more damage than any US data could this week."
+   "why": "The week's one real threat to this has passed without damage: the euro is 57.6% of the index, the ECB hiked and named no path, and the index still recovered from 106.137 at the decision to 106.310 as the pop faded, with the ten-year back up at 4.978% and 27 January about 80% priced.",
+   "risk": "It has now gone two sessions without a new high at a twenty-one-month peak, and Lagarde naming euro weakness as a source of inflation puts a soft floor under the index's biggest component."
   },
   {
    "sym": "JPYBASKET",
@@ -447,15 +453,15 @@ window.FX_DATA = {
    "sym": "GER40",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "The hike landed and the hope of cheaper money in 2027 went with it: staff see inflation above 2% until 2029 and the Governing Council named no path, while Brent up 2.25% removes the energy tailwind that Dutch gas near a two-and-a-half-month low was providing, against a German composite PMI down to 53.1. Index at 25,105.9.",
-   "risk": "Staff growth of 1.4% for 2027 on AI investment and defence spending is the offsetting leg, and a softer tone from Lagarde at 15:45 would let it dominate."
+   "why": "The press conference left both legs standing: Lagarde named private consumption, AI-related investment and government spending on infrastructure and defence as the main growth drivers and staff see 1.4% from 2027, against policy she calls borderline restrictive, growth risks tilted down near term and Brent up 2.25% removing the energy tailwind.",
+   "risk": "A German composite PMI down at 53.1 is the near-term evidence for the downside leg; gas turning back up or crude extending breaks the tie the wrong way."
   },
   {
    "sym": "EU50",
    "bias": "RANGE",
    "conv": "LOW",
-   "why": "The leg that made this a short has been overtaken: banks are the heaviest sector and a hawkish projection round with no path named is exactly the steeper curve they need, which now offsets the French problem of a 46.0 composite PMI in a third month of contraction and a 2027 budget passing on National Rally forbearance. Index at 6,013.8.",
-   "risk": "France can still dominate if the budget arithmetic breaks; and if Lagarde at 15:45 calls this the last hike, the bank weight loses its support and this goes back to a short."
+   "why": "The bank weight kept its support but no more: policy only borderline restrictive at 2.75% with the next rise priced by March 2027 is still the steeper curve banks need, which offsets France at a 46.0 composite PMI in a third month of contraction - but inflation risks called \"more balanced\" trims how much curve is left to come.",
+   "risk": "This is a tie, not a view: French budget arithmetic breaking makes it a short, while a hawkish account of today's meeting would let the bank weight dominate again."
   },
   {
    "sym": "XAU/USD",
@@ -559,7 +565,7 @@ window.FX_DATA = {
    "event": "Euro area: ECB press conference with Lagarde",
    "impact": "high",
    "when": "2026-12-17T13:45:00Z",
-   "note": "15:45 Bucharest Thursday. The event rather than the decision: whether a path into 2027 is named or this is signalled as the last hike of the cycle. ING's Carsten Brzeski expects the latter. Lagarde chairs only this meeting and 4 February before stepping down on 7 February."
+   "note": "15:45 Bucharest Thursday. Delivered: no path named and no end to the cycle declared. The statement says the Governing Council \"is not pre-committing to a particular rate path\" and keeps a \"data-dependent and meeting-by-meeting approach\". Asked whether policy is now restrictive, Lagarde said \"I think it's more of a borderline issue than a categorically restrictive characterization\" - on the Bank's own account 2.75% is only borderline restrictive, which is the cleanest argument that the cycle has room. Against that, inflation risks are \"still to the upside\" but \"have become more balanced\", growth risks stay tilted down in the near term, energy pass-through to underlying inflation is \"limited so far\", and long-term expectations sit \"around 2%\". She also named the exchange rate as one of the factors adding to inflation pressure. The ECB publishes no vote split and none was reported."
   },
   {
    "date": "2026-12-17",
