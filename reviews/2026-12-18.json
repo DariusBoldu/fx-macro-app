@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-18",
+ "kind": "daily",
+ "writtenAt": "2026-12-18T21:30:00Z",
+ "summary": "New York's up call delivered a big afternoon, but London's sideways call missed by a whisker as the Dow drifted higher all morning.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "medium",
+  "what": "The Dow drifted gently higher through London, then climbed from the cash open to close about 1.2% up on a third straight gain, while Micron's warning left the memory names behind."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 16,
+   "what": "It traded a narrow band all morning, each hour closing a little above the open, and finished the session about 140 points up - just past the band a sideways call is allowed.",
+   "why": "Wrong by a whisker: the close sat 16% of a day's average range above the open against a 15% sideways band. L4 was followed properly - nothing overnight was still moving the Dow at 09:20 - and the session's whole range was only a third of a day. The flaw repeats 16 Dec: hour after hour closed on the same side of the open and the drift never gave itself back, which is a direction, not a range.",
+   "error": "sideways-on-move-day"
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 63,
+   "what": "The cash open was near the session low; it rose steadily to the day's high about two hours in, gave a little back, then held and closed near the top of the range.",
+   "why": "Right, and the rotation leg held: Micron fell about 6% on soft guidance and the memory names lagged all day, yet the Dow rose 1.2% - L3 and L11 at work, with no Dow-member reason to sell. The engine was misnamed: the 19:05 note credited Nvidia leading a chip rally when Nvidia ended near flat, and the real lift came from Michigan sentiment at a ten-month high at 17:00. Low conviction under-sized a 63% day again.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Micron fell about 6% after its guidance underwhelmed and the memory names fell with it - but Micron is not a Dow member.",
+  "Final Michigan consumer sentiment at 17:00 came in at a ten-month high, and the day's strongest leg started in that hour.",
+  "The rally was broad rather than chip-led: the Dow outpaced the S&P through most of the afternoon while semis lagged.",
+  "The ten-year yield rose to about 4.97% and the Dow climbed anyway - the third day running that the yield leg failed to bite.",
+  "Reports that Nvidia's board was reinstating Jensen Huang helped the afternoon, though the stock itself ended close to flat."
+ ],
+ "learned": "A one-way London drift is a direction even when the range is narrow: judge the morning by where each hour closes, not by how wide it is. And a warning in a memory stock outside the index is no reason to sell the Dow - breadth paid again.",
+ "tomorrow": "In London, when every hour keeps closing on the same side of the open, read the midday check by that drift instead of calling it flat, and carry it into the New York lean.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L4",
+  "L11",
+  "L12",
+  "L13",
+  "L14"
+ ]
+}

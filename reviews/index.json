@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-17T21:20:05.354Z",
+ "updatedAt": "2026-12-18T21:21:35.664Z",
  "stats": {
   "all": {
-   "right": 15,
-   "wrong": 19,
+   "right": 16,
+   "wrong": 20,
    "flat": 6,
-   "calls": 40,
+   "calls": 42,
    "rate": 44
   },
   "london": {
    "right": 7,
-   "wrong": 9,
+   "wrong": 10,
    "flat": 4,
-   "calls": 20,
-   "rate": 44
+   "calls": 21,
+   "rate": 41
   },
   "ny": {
-   "right": 8,
+   "right": 9,
    "wrong": 10,
    "flat": 2,
-   "calls": 20,
-   "rate": 44
+   "calls": 21,
+   "rate": 47
   },
   "last20": {
    "right": 7,
@@ -31,11 +31,11 @@
   },
   "byCall": {
    "BULLISH": {
-    "right": 3,
+    "right": 4,
     "wrong": 6,
     "flat": 4,
-    "calls": 13,
-    "rate": 33
+    "calls": 14,
+    "rate": 40
    },
    "BEARISH": {
     "right": 7,
@@ -46,19 +46,19 @@
    },
    "RANGE": {
     "right": 5,
-    "wrong": 6,
+    "wrong": 7,
     "flat": 0,
-    "calls": 11,
-    "rate": 45
+    "calls": 12,
+    "rate": 42
    }
   },
   "byConviction": {
    "low": {
-    "right": 6,
-    "wrong": 10,
+    "right": 7,
+    "wrong": 11,
     "flat": 2,
-    "calls": 18,
-    "rate": 38
+    "calls": 20,
+    "rate": 39
    },
    "medium": {
     "right": 9,
@@ -71,7 +71,7 @@
   "errors": {
    "counter-trend": 3,
    "late-flip": 1,
-   "sideways-on-move-day": 6,
+   "sideways-on-move-day": 7,
    "followed-london": 4,
    "ignored-check": 2,
    "europe-signal": 2,
@@ -85,24 +85,14 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 3,
-   "wrong": 5,
+   "right": 4,
+   "wrong": 6,
    "flat": 0,
-   "calls": 8,
-   "rate": 38
+   "calls": 10,
+   "rate": 40
   },
   "recent": [
    {
-    "date": "2026-12-04",
-    "s": "london",
-    "result": "wrong"
-   },
-   {
-    "date": "2026-12-04",
-    "s": "ny",
-    "result": "wrong"
-   },
-   {
     "date": "2026-12-07",
     "s": "london",
     "result": "wrong"
@@ -189,6 +179,16 @@
    },
    {
     "date": "2026-12-17",
+    "s": "ny",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-18",
+    "s": "london",
+    "result": "wrong"
+   },
+   {
+    "date": "2026-12-18",
     "s": "ny",
     "result": "right"
    }
@@ -199,13 +199,14 @@
    "id": "L1",
    "status": "active",
    "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
-   "why": "New York moved more than a sideways call allows on 14 of 18 days, and sideways New York calls were right only 1 time in 3. 14, 15 and 17 Dec back it again: New York moved 72%, then 98%, then 99% of the day's average range.",
+   "why": "New York moved more than a sideways call allows on 15 of 19 days, and sideways New York calls were right only 1 time in 3. 14, 15, 17 and 18 Dec back it again: New York moved 72%, 98%, 99% and 63% of the day's average range.",
    "cases": [
     "2026-12-03 NY",
     "2026-12-08 NY",
     "2026-12-14 NY",
     "2026-12-15 NY",
-    "2026-12-17 NY"
+    "2026-12-17 NY",
+    "2026-12-18 NY"
    ],
    "since": "2026-12-13"
   },
@@ -227,7 +228,7 @@
    "id": "L3",
    "status": "active",
    "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 16 Dec: chips outside the index argued the Dow down and it rose. 17 Dec: Nvidia, a Dow member, rose 12% and the up call it justified was the month's best.",
+   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 17 Dec: Nvidia, a Dow member, rose 12% and justified the month's best call. 18 Dec the mirror: Micron, not in the index, fell 6% and the Dow rose 1.2%.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
@@ -237,7 +238,8 @@
     "2026-12-14 NY",
     "2026-12-15 London",
     "2026-12-16 NY",
-    "2026-12-17 NY"
+    "2026-12-17 NY",
+    "2026-12-18 NY"
    ],
    "since": "2026-12-13"
   },
@@ -245,7 +247,7 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 10 of 18 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). The rule itself failed on 16 Dec, when a slow grind took a quarter of a range. 17 Dec it worked: the morning pop round-tripped and the session closed flat.",
+   "why": "London stayed sideways on 10 of 19 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). But the rule itself has now failed twice on one-way drifts in narrow ranges: 16 Dec a quarter of a range down, 18 Dec a sixth of one up. See L14.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
@@ -254,7 +256,8 @@
     "2026-12-14 London",
     "2026-12-15 London",
     "2026-12-16 London",
-    "2026-12-17 London"
+    "2026-12-17 London",
+    "2026-12-18 London"
    ],
    "since": "2026-12-13"
   },
@@ -317,10 +320,11 @@
    "id": "L11",
    "status": "active",
    "rule": "A New York down call needs a fresh bearish catalyst of its own. A faded premarket bounce, rotation out of the index and pressured banks are reasons not to call the Dow up, not reasons to call it down.",
-   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow bottomed after the open and climbed all afternoon. 17 Dec: the rule held the up call through a bad Philadelphia Fed and rising yields, and it ran 99%.",
+   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. On 17 and 18 Dec the rule held the up call through a bad Philadelphia Fed, Micron's warning and a ten-year near 5%, and both ran.",
    "cases": [
     "2026-12-16 NY",
-    "2026-12-17 NY"
+    "2026-12-17 NY",
+    "2026-12-18 NY"
    ],
    "since": "2026-12-16"
   },
@@ -328,7 +332,7 @@
    "id": "L12",
    "status": "watch",
    "rule": "Let conviction follow the catalyst. When a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium - don't cut back to low on a lagging-index or rising-yield hedge.",
-   "why": "17 Dec: the midday update had New York at medium on the chip rebound, the 15:56 update cut it to low and said progress should be slow, and the Dow rose almost a full day's range from the open to the close.",
+   "why": "17 Dec: the midday update had New York at medium on the chip rebound, the 15:56 update cut it to low, and the Dow rose almost a full range. 18 Dec came close without being a case: the call sat at low and ran 63%, but no heavy member was up big.",
    "cases": [
     "2026-12-17 NY"
    ],
@@ -338,11 +342,22 @@
    "id": "L13",
    "status": "watch",
    "rule": "Judge a sideways call's midday check by how far the Dow sits from the session open, not by the direction of the last few hours. An excursion that can round-trip is not yet 'against'.",
-   "why": "17 Dec: the 14:00 check called the morning climb against the London sideways call; the move gave itself back and the session closed within a whisker of its open, scored right.",
+   "why": "17 Dec: the 14:00 check called the morning climb against the London sideways call; the move round-tripped and the session closed within a whisker of its open, scored right. 18 Dec adds the limit: a drift that never round-trips takes the session out of the band.",
    "cases": [
     "2026-12-17 London"
    ],
    "since": "2026-12-17"
+  },
+  {
+   "id": "L14",
+   "status": "active",
+   "rule": "In London, a drift where each hour keeps closing on the same side of the open is a direction, not a range, even when the whole range is narrow: read the midday check by that drift and carry it into the New York lean.",
+   "why": "16 Dec: a slow grind lower took a quarter of a day's range and the sideways call missed. 18 Dec the mirror: the Dow closed every hour above the open, finished a sixth of a range up and missed again. Both ranges were narrow; both sessions had a direction.",
+   "cases": [
+    "2026-12-16 London",
+    "2026-12-18 London"
+   ],
+   "since": "2026-12-18"
   }
  ],
  "lookback": {
@@ -383,6 +398,55 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-18",
+   "kind": "daily",
+   "writtenAt": "2026-12-18T21:30:00Z",
+   "summary": "New York's up call delivered a big afternoon, but London's sideways call missed by a whisker as the Dow drifted higher all morning.",
+   "day": {
+    "call": "BULLISH",
+    "conviction": "medium",
+    "what": "The Dow drifted gently higher through London, then climbed from the cash open to close about 1.2% up on a third straight gain, while Micron's warning left the memory names behind."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 16,
+     "what": "It traded a narrow band all morning, each hour closing a little above the open, and finished the session about 140 points up - just past the band a sideways call is allowed.",
+     "why": "Wrong by a whisker: the close sat 16% of a day's average range above the open against a 15% sideways band. L4 was followed properly - nothing overnight was still moving the Dow at 09:20 - and the session's whole range was only a third of a day. The flaw repeats 16 Dec: hour after hour closed on the same side of the open and the drift never gave itself back, which is a direction, not a range.",
+     "error": "sideways-on-move-day"
+    },
+    "ny": {
+     "call": "BULLISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": 63,
+     "what": "The cash open was near the session low; it rose steadily to the day's high about two hours in, gave a little back, then held and closed near the top of the range.",
+     "why": "Right, and the rotation leg held: Micron fell about 6% on soft guidance and the memory names lagged all day, yet the Dow rose 1.2% - L3 and L11 at work, with no Dow-member reason to sell. The engine was misnamed: the 19:05 note credited Nvidia leading a chip rally when Nvidia ended near flat, and the real lift came from Michigan sentiment at a ten-month high at 17:00. Low conviction under-sized a 63% day again.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Micron fell about 6% after its guidance underwhelmed and the memory names fell with it - but Micron is not a Dow member.",
+    "Final Michigan consumer sentiment at 17:00 came in at a ten-month high, and the day's strongest leg started in that hour.",
+    "The rally was broad rather than chip-led: the Dow outpaced the S&P through most of the afternoon while semis lagged.",
+    "The ten-year yield rose to about 4.97% and the Dow climbed anyway - the third day running that the yield leg failed to bite.",
+    "Reports that Nvidia's board was reinstating Jensen Huang helped the afternoon, though the stock itself ended close to flat."
+   ],
+   "learned": "A one-way London drift is a direction even when the range is narrow: judge the morning by where each hour closes, not by how wide it is. And a warning in a memory stock outside the index is no reason to sell the Dow - breadth paid again.",
+   "tomorrow": "In London, when every hour keeps closing on the same side of the open, read the midday check by that drift instead of calling it flat, and carry it into the New York lean.",
+   "lessons": [
+    "L1",
+    "L3",
+    "L4",
+    "L11",
+    "L12",
+    "L13",
+    "L14"
+   ]
+  },
   {
    "date": "2026-12-17",
    "kind": "daily",
@@ -1249,9 +1313,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-17:2026-12-17T21:40:00Z",
-  "at": "2026-12-17T21:40:00Z",
-  "title": "📝 US30 day review · Thu 17 Dec",
-  "body": "London ✓ right · New York ✓ right. When a named Dow member is leading a broad, market-wide rally, that is the whole call: cutting conviction on a lagging-index or rising-yield hedge got the direction right and the size w"
+  "id": "day:2026-12-18:2026-12-18T21:30:00Z",
+  "at": "2026-12-18T21:30:00Z",
+  "title": "📝 US30 day review · Fri 18 Dec",
+  "body": "London ✗ wrong · New York ✓ right. A one-way London drift is a direction even when the range is narrow: judge the morning by where each hour closes, not by how wide it is. And a warning in a memory stock outside the inde"
  }
 }
