@@ -35,9 +35,9 @@ window.FX_DATA = {
   },
   "nextBigEvent": "US November core PCE at 15:30 on Wednesday 23 December is the next red folder and the last US inflation print before the 27 January Fed.",
   "update": {
-   "at": "2026-12-18T13:53:41Z",
-   "title": "US30 NY update",
-   "text": "New York: Up (low) - Micron\u2019s warning has hit the memory names all morning without dragging the Dow down, and nothing bearish is left on the calendar."
+   "at": "2026-12-18T17:05:07Z",
+   "title": "US30 NY midday check",
+   "text": "New York is going as called: the Dow has risen all session on a second day of the chip relief rally, and the expiry close is the last flow risk today."
   }
  },
  "dailyRead": [
@@ -571,11 +571,11 @@ window.FX_DATA = {
  "geopolitics": "The oil story stopped being a premium and became a supply event. At least eight tankers were attacked in 24 hours around the Strait of Hormuz, six of them carrying crude, with incidents reported near Fujairah in the UAE, off Iraq's Basra port and inside the strait itself; Iran's Revolutionary Guards Navy said four tankers were on fire and declared a new phase of management of the waterway, a claim Reuters could not verify and which US Central Command has already contradicted on a separate claim that five tankers caught fire on naval mines on Sunday. WTI settled about 4% higher, its biggest day since the war with Iran began, and sits at 81.24 with Brent at 89.34, both easing 0.37% this morning. What makes this different from the last six weeks is geography: the attacks now reach loading points outside the strait as well as inside it, which is exactly the bypass that kept crude cheap through a nominally closed waterway, and Washington is holding an oil blockade intended to push Tehran towards a deal. The honest caveat is that analysts say Middle East oil movements look intact despite the violence and the IEA still projects a 2.5 million barrel surplus for 2027, so this is a risk premium on flows that are still moving - the direction from here hinges on whether the attacks continue at this pace, spread further, or reach the very large crude carriers. The FX read is narrow and consistent: it is a Canadian dollar story first, which is why CAD holds at zero with the risk to the upside and USD/CAD long is only low-to-medium conviction; it is a Norwegian-style tailwind the New Zealand dollar partly borrows through the fuel pass-through the RBNZ named in December; it is a cost headwind for GER40 and the industrial half of EU50 against a gas price that has fallen 17% in a month; and it is pointedly not a franc story, because the franc did not move at all on it. Most instructive of all, gold fell 0.58% and silver 1.49% on the same night, which says the market is pricing a flow disruption rather than a systemic shock - and that a hiking Fed with the ten-year at 4.98% still outranks a war for the metals.",
  "us30": {
   "date": "2026-12-18",
-  "stage": "ny",
-  "updatedAt": "2026-12-18T13:53:41Z",
+  "stage": "ny-midday",
+  "updatedAt": "2026-12-18T17:05:07Z",
   "bias": "BULLISH",
-  "conviction": "low",
-  "headline": "Micron\u2019s warning is bruising the memory names, not the Dow, and with an empty calendar dips still look like buying.",
+  "conviction": "medium",
+  "headline": "A second day of the chip relief rally has the Dow climbing again, with a Dow member leading it and nothing bearish left on the calendar.",
   "sessions": {
    "london": {
     "lean": "RANGE",
@@ -590,33 +590,38 @@ window.FX_DATA = {
    "ny": {
     "lean": "BULLISH",
     "conviction": "low",
-    "note": "Dips are likely to be bought again: Micron\u2019s warning has hit the memory names all morning without dragging the Dow with them, and the calendar is empty."
+    "note": "Dips are likely to be bought again: Micron\u2019s warning has hit the memory names all morning without dragging the Dow with them, and the calendar is empty.",
+    "check": {
+     "at": "2026-12-18T17:05:07Z",
+     "status": "as-expected",
+     "note": "The Dow has climbed steadily since the open and sits near the day's highs, in line with the call; the expiry close is the last flow risk."
+    }
    }
   },
   "drivers": [
    {
-    "k": "Rotation",
-    "v": "Memory names are down hard on Micron\u2019s warning while the Dow has held its ground",
+    "k": "Nvidia",
+    "v": "A Dow member leading a second day of the chip and AI relief rally",
     "s": 1
    },
    {
-    "k": "Nvidia",
-    "v": "A Dow member, giving back a little of yesterday\u2019s near 12% jump",
-    "s": -1
-   },
-   {
-    "k": "Yields",
-    "v": "The ten-year is pressing 5%, a leg that has failed to bite two days running",
-    "s": 0
+    "k": "Momentum",
+    "v": "Buyers have lifted it almost every hour since the cash open, with no real pause",
+    "s": 1
    },
    {
     "k": "Calendar",
-    "v": "No US red folders or Fed speakers; only revised Michigan sentiment at 17:00",
-    "s": 0
+    "v": "Nothing bearish left today: no US red folders and no confirmed Fed speakers",
+    "s": 1
    },
    {
     "k": "Expiry",
-    "v": "The last quarterly expiry of the year, with index funds rebalancing at the close",
+    "v": "The last quarterly expiry of the year; index funds rebalance into the close",
+    "s": 0
+   },
+   {
+    "k": "Yields",
+    "v": "The ten-year near 5% has now failed to bite for a third day",
     "s": 0
    }
   ],
@@ -624,6 +629,7 @@ window.FX_DATA = {
    "L1",
    "L3",
    "L4",
+   "L9",
    "L11",
    "L12",
    "L13"
