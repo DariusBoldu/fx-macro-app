@@ -6,51 +6,57 @@
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "The tightening squeeze has not broken, it has split. The Federal Reserve and now the Bank of Japan are both raising, yet the dollar index is 105.884 after a second softer session and the yen sits near its weakest since July even with 1.50% delivered, because a 275 basis point gap still pays more than a 25 basis point move. The genuinely new variable is supply: at least eight tankers were attacked in 24 hours around the Strait of Hormuz, Iran's Revolutionary Guards declared a new phase of management of the waterway, WTI settled about 4% higher at 81.24 and Brent is back near 89.34 - and that, not the dollar, is the cleanest driver on the board today.",
     "nextEvent": {
-      "event": "BoJ press conference with Ueda",
-      "ccy": "JPY",
-      "when": "2026-12-18T06:30:00Z",
-      "figures": [],
-      "why": "The rise to 1.50% was about 97% priced and the yen is still near a four-month low, so the only thing left to trade is whether Ueda names a path above it. The Bank now calls underlying inflation generally consistent with 2%.",
-      "priced": "About 97% priced going in; a 275 basis point gap to the Fed still pays the dollar",
+      "event": "US November core PCE",
+      "ccy": "USD",
+      "when": "2026-12-23T13:30:00Z",
+      "figures": [
+        {
+          "label": "Core PCE y/y",
+          "forecast": "3.4%",
+          "previous": "3.3%"
+        }
+      ],
+      "why": "The Fed's preferred inflation gauge, at 15:30 on Wednesday 23 December, and the only US data before the January meeting that can move what is priced for 27 January. Core PCE was 0.3% m/m in October.",
+      "priced": "January 27 Fed hike about 84% on CME FedWatch; TradingEconomics projects 3.4% y/y",
       "scenarios": [
         {
-          "if": "Ueda names a path above 1.50%",
-          "then": "The yen finally gets paid for a hike; USD/JPY, EUR/JPY and GBP/JPY all break lower"
+          "if": "Core PCE above 3.4% y/y",
+          "then": "January is close to fully priced and the dollar extends against the yen and the kiwi"
         },
         {
-          "if": "Boilerplate data-dependence",
-          "then": "The carry trade is rebuilt into thin holiday liquidity and the yen hands back this morning's gain"
+          "if": "In line near 3.3-3.4%",
+          "then": "Thin holiday books keep the carry trade in charge; the yen stays the funding currency"
         },
         {
-          "if": "He leans on the exchange rate",
-          "then": "Intervention risk is priced back in and the Ministry of Finance becomes the trade again"
+          "if": "A downside surprise below 3.2%",
+          "then": "The one thing that can unwind the dollar's rate case; gold and the XXX/JPY shorts get paid"
         }
       ]
     },
-    "nextBigEvent": "Ueda's press conference at 08:30 is the week's last red folder: with 1.50% delivered and paid for, only a named path above it moves the yen.",
+    "nextBigEvent": "US November core PCE at 15:30 on Wednesday 23 December is the next red folder and the last US inflation print before the 27 January Fed.",
     "update": {
-      "at": "2026-12-18T07:28:00Z",
-      "title": "US30 London update",
-      "text": "London: Sideways (low) - the overnight dip has already been bought back and nothing is pushing the Dow this morning; New York still leans up with no US data left."
+      "at": "2026-12-18T07:38:51Z",
+      "title": "🇯🇵 JPY analysis updated",
+      "text": "Ueda delivered 1.50% then named no pace, no date and no neutral rate. The yen gave back the whole hike inside the hour, so JPY falls from plus one to zero and the JPY crosses ease."
     }
   },
   "dailyRead": [
-    "Two things happened overnight and only one of them was the central bank everyone was watching. The Bank of Japan raised to 1.50% at 04:53 on a seven-two vote, the highest policy rate since April 1995, and upgraded its language to say underlying inflation is now at a level generally consistent with the 2% target - the condition its own guidance attaches to raising further. The yen is the best major this morning, with USD/JPY 160.824 and down 0.41%, EUR/JPY 172.694 and down 0.31% and GBP/JPY 205.952 and down 0.30%. And yet the yen is still close to its weakest level since July, because the hike was about 97% priced and because 1.50% against a US upper bound of 4.25% still leaves a 275 basis point gap that pays carry every night. That is the single most useful thing to hold on to today: a delivered hike that was fully paid for does not move a currency, and the trade is now entirely in what Ueda says at 08:30.",
+    "Two things happened overnight and only one of them was the central bank everyone was watching. The Bank of Japan raised to 1.50% at 04:53 on a seven-two vote, the highest policy rate since April 1995, and upgraded its language to say underlying inflation is now at a level generally consistent with the 2% target - the condition its own guidance attaches to raising further. The yen is the best major this morning, with USD/JPY 160.824 and down 0.41%, EUR/JPY 172.694 and down 0.31% and GBP/JPY 205.952 and down 0.30%. And yet the yen is still close to its weakest level since July, because the hike was about 97% priced and because 1.50% against a US upper bound of 4.25% still leaves a 275 basis point gap that pays carry every night. That is the single most useful thing to hold on to today, and the press conference has now confirmed it. Ueda delivered no pace, no date and no revised neutral-rate estimate - the Bank hopes to decide at each meeting without having any preset idea in mind on the pace, and will only consider revised neutral-rate estimates once it has more data - said inflation is roughly on track with the October outlook, and the yen handed the entire hike back inside the hour: USD/JPY is 161.255 against the 160.824 it traded at the decision, and the whole yen complex has followed it. So JPY comes down from plus one to zero and from STRENGTHENING to MIXED, which is a statement about what the yen can be paid rather than about where policy is going. The one durable thing he gave was a sentence on the exchange rate: as firms become more active in raising prices and wages, currency moves have a bigger impact on inflation than before, and they are important factors that affect Japan's economy, prices and monetary policy. That writes the yen into the Bank's own reaction function and makes the Ministry of Finance, not the Bank, the live risk to yen shorts from here - which is why the yen-cross longs are low-to-medium conviction rather than a clean trend trade.",
     "The thing that did change is oil, and it changed for a hard reason rather than a sentiment one. At least eight tankers were attacked in 24 hours around the Strait of Hormuz - near Fujairah, off Basra and inside the strait itself, six of the eight carrying crude - and Iran's Revolutionary Guards Navy declared a new phase of management of the waterway, a claim Reuters could not verify and which US Central Command has already contradicted on a separate mine claim. WTI settled about 4% higher, its biggest day since the war with Iran began, and sits at 81.24 with Brent at 89.34; both are a touch softer this morning, down 0.37%, which is consolidation rather than reversal. This is the first time in weeks that the energy premium has been built on confirmed physical events outside as well as inside the strait, and it is why the Canadian dollar is the quiet improver and why WTI is the cleanest long on this board.",
-    "What has not confirmed is the dollar. Nothing in the fundamental case weakened yesterday - the European Central Bank raised to 2.75% but Lagarde refused to name a 2027 path, the Bank of England declined a hike that was about 80% priced, and the January Federal Reserve meeting is now about 84% priced on CME FedWatch against roughly 80% a day earlier - and the dollar index still fell, from 106.488 yesterday morning to 105.884, its second softer session, lower against all eight majors. A maximum score is supposed to mean nothing is working against it, and the price now is, so USD comes down from plus three to plus two: the policy case is intact, the follow-through is not. Elsewhere the metals disagree with the war: gold fell 0.58% to 3,671.92 and silver 1.49% to 42.6865 on a day eight tankers were hit, which is the Fed axis and a ten-year at 4.98% beating the haven bid. Copper at 5.3803 has held its bounce for a second session but is down 0.63% and nowhere near reclaiming its range, so the Australian dollar gets a one-notch upgrade for the external leg and no more. The cleanest trades remain long WTI, short GBP against the euro and the dollar, and short silver; USD/JPY is a wait until Ueda has spoken."
+    "What has not confirmed is the dollar. Nothing in the fundamental case weakened yesterday - the European Central Bank raised to 2.75% but Lagarde refused to name a 2027 path, the Bank of England declined a hike that was about 80% priced, and the January Federal Reserve meeting is now about 84% priced on CME FedWatch against roughly 80% a day earlier - and the dollar index still fell, from 106.488 yesterday morning to 105.884, its second softer session, lower against all eight majors. A maximum score is supposed to mean nothing is working against it, and the price now is, so USD comes down from plus three to plus two: the policy case is intact, the follow-through is not. Elsewhere the metals disagree with the war: gold fell 0.58% to 3,671.92 and silver 1.49% to 42.6865 on a day eight tankers were hit, which is the Fed axis and a ten-year at 4.98% beating the haven bid. Copper at 5.3803 has held its bounce for a second session but is down 0.63% and nowhere near reclaiming its range, so the Australian dollar gets a one-notch upgrade for the external leg and no more. The cleanest trades remain long WTI, short GBP against the euro and the dollar, and short silver; USD/JPY is now a low-to-medium long rather than a wait, with the Ministry of Finance as the reason it is not more."
   ],
   "today": [
     {
       "ccy": "JPY",
       "moved": true,
-      "headline": "The Bank of Japan raised to 1.50% seven-two at 04:53 and the yen is the best major, with USD/JPY down 0.41% to 160.824, yet it is still near its weakest since July.",
-      "read": "A hike priced at about 97% buys a quarter of a percent, which tells you the carry gap rather than the policy direction is in charge. Everything now rests on whether Ueda at 08:30 names a path above 1.50%; boilerplate data-dependence hands the carry trade back its holiday."
+      "headline": "Ueda delivered 1.50% and then named no pace at all, and the yen handed the whole hike back: USD/JPY is 161.255 after trading 160.824 at the decision.",
+      "read": "The Bank is still raising and still says it will keep raising, but with no date, no revised neutral rate and a 275 basis point gap to the Fed, a hike the market had already paid for buys nothing. The one thing to carry forward is that Ueda put currency moves inside the policy reaction function, which makes the Ministry of Finance, not the Bank, the live risk to yen shorts from here."
     },
     {
       "ccy": "USD",
       "moved": true,
-      "headline": "The dollar index fell a second session to 105.884 from 106.488 yesterday morning and lost ground to all eight majors, even as January Fed pricing firmed to about 84%.",
-      "read": "The fundamental case got better and the price got worse, which is why the score comes off the maximum rather than the verdict changing. Nothing on the US calendar today can fix it: only revised Michigan sentiment at 17:00 stands between here and the Christmas week."
+      "headline": "The dollar index turned back up through the press conference to 106.028 from 105.884, after two sessions of losing ground to all eight majors.",
+      "read": "The Bank of Japan narrowed the carry gap by 25 basis points and the dollar rose anyway, which tests the first of the two mechanisms behind this week's slide and finds it wanting. Revised Michigan sentiment at 17:00 is all that stands between here and the Christmas week, and US core PCE on Wednesday 23 December is the next real test."
     },
     {
       "ccy": "AUD",
@@ -97,13 +103,13 @@
     },
     {
       "icon": "🇯🇵",
-      "t": "The Bank of Japan delivered 1.50% seven-two and the yen is still near a four-month low",
-      "s": "The highest policy rate since April 1995, with underlying inflation upgraded to generally consistent with 2%. USD/JPY 160.824 and down 0.41% makes the yen the best major, but the hike was about 97% priced and the gap to the Fed is still 275 basis points."
+      "t": "Ueda named no pace at all and the yen gave back the whole hike inside the hour",
+      "s": "The Bank raised to 1.50% seven-two and says it will keep raising, but decisions come meeting by meeting with no preset idea on the pace and no revised neutral rate. USD/JPY is 161.255 against the 160.824 it traded at the decision, with a 275 basis point gap to the Fed still paying."
     },
     {
       "icon": "💵",
-      "t": "The dollar fell for a second session even though its rate case got firmer, not weaker",
-      "s": "The index is 105.884 from 106.488 yesterday morning and lower against all eight majors, while January Fed pricing rose to about 84% from roughly 80%. That gap between case and price is why USD comes off the maximum score."
+      "t": "The dollar turned back up as the yen faded, and the carry gap is the reason",
+      "s": "The index is 106.028 from 105.884 before the press conference, so the second-lower-session worry has stopped running. The Bank of Japan cut the gap to the Fed by 25 basis points and the dollar rose anyway: that mechanism has been tested and has failed."
     },
     {
       "icon": "🥇",
@@ -122,8 +128,8 @@
     },
     {
       "icon": "📅",
-      "t": "After Ueda at 08:30 the calendar empties into the Christmas week",
-      "s": "UK retail sales at 09:00, the EU summit from 13:15, Canadian retail sales at 15:30 and revised Michigan sentiment at 17:00 are all that is left. Thin liquidity makes every headline from the strait move more than it should."
+      "t": "With Ueda done the calendar is empty until US core PCE next Wednesday",
+      "s": "Ahead today: the EU summit from 13:15, Canadian retail sales at 15:30 and revised Michigan sentiment at 17:00, then nothing until core PCE at 15:30 on Wednesday 23 December. Thin holiday books make every headline from the strait move more than it should."
     }
   ],
   "ratePaths": {
@@ -144,8 +150,8 @@
     },
     "JPY": {
       "next": "hike",
-      "when": "January 22 at the earliest",
-      "note": "Delivered to 1.50% on 18 December, seven-two, effective 21 December. The next meeting is 21-22 January and carries an Outlook Report, the natural place for a further step now that the Bank calls underlying inflation generally consistent with 2%. Takata’s hawkish dissent has been absorbed into policy while Asada and Sato still want to wait, so the majority for the next one is not yet visible. Ueda at 08:30 is the first clue."
+      "when": "January 22 at the earliest, with no pace named",
+      "note": "Delivered to 1.50% on 18 December, seven-two, effective 21 December, and then no path at all: Ueda said the Bank hopes to decide at each meeting without having any preset idea in mind on the pace, would not date the next step, and will only consider revised neutral-rate estimates once there is more data. Inflation is roughly on track with the October outlook. The 21-22 January Outlook Report remains the natural place for the next step, but Takata's hawkish dissent is spent while Asada and Sato want to wait, so the majority is not visible. The board's Summary of Opinions on 28 December is the next clue."
     },
     "AUD": {
       "next": "hold",
@@ -173,9 +179,9 @@
       "ccy": "USD",
       "score": 2,
       "verdict": "STRENGTHENING",
-      "tag": "Cut from plus three to plus two: none of yesterday’s named invalidations landed and January pricing actually firmed to about 84%, but the index has now fallen for a second session and lost ground to all eight majors",
+      "tag": "Cut from plus three to plus two: none of yesterday’s named invalidations landed and January pricing actually firmed to about 84%, but the index has now fallen for a second session and lost ground to all eight majors, though the index has turned back up through the BoJ press conference",
       "drivers": "Fed funds 4.25% upper bound after the unanimous 9 December rise, core CPI 2.9% and headline 3.7%, unemployment 4.0%, the ten-year 4.98% and the index 105.884 from 106.488 yesterday morning.",
-      "forward": "🦅 Tightening, and the policy case is firmer than it was 24 hours ago - which is exactly why the score has to come down rather than stay at the maximum. Everything that was supposed to break the dollar failed to: the European Central Bank raised to 2.75% but Lagarde refused to name a 2027 path, the Bank of England declined a hike that was about 80% priced, and no credit event emerged from the AI de-rating. On top of that, CME FedWatch now has 27 January at about 84% against roughly 80% a day earlier, the December dots put the 2027 fed funds median at 4.6% from 4.1% with longer-run neutral at 3.4%, and 2026 GDP growth was revised up to 2.9% from 2.3%. And the dollar fell anyway, twice in a row, against everything. A plus three is a claim that nothing is working against a currency; a second down session against all eight majors on a day its own rate case improved is something working against it, and the honest response is to say so rather than to re-argue the fundamentals. Two mechanisms are candidates and they are worth watching separately: the Bank of Japan going to 1.50% narrows the one gap that had been widening all year, and the curve - two-year to ten-year was the flattest since December 2024 on Tuesday - keeps pricing a policy mistake rather than growth. Invalidated downward by the index losing a third straight session or by January pricing slipping back under 70%; upward by the dollar reclaiming yesterday morning’s ground on the same rate case."
+      "forward": "🦅 Tightening, and the policy case is firmer than it was 24 hours ago - which is exactly why the score has to come down rather than stay at the maximum. Everything that was supposed to break the dollar failed to: the European Central Bank raised to 2.75% but Lagarde refused to name a 2027 path, the Bank of England declined a hike that was about 80% priced, and no credit event emerged from the AI de-rating. On top of that, CME FedWatch now has 27 January at about 84% against roughly 80% a day earlier, the December dots put the 2027 fed funds median at 4.6% from 4.1% with longer-run neutral at 3.4%, and 2026 GDP growth was revised up to 2.9% from 2.3%. And the dollar fell anyway, twice in a row, against everything. A plus three is a claim that nothing is working against a currency; a second down session against all eight majors on a day its own rate case improved is something working against it, and the honest response is to say so rather than to re-argue the fundamentals. One of the two candidate mechanisms has now been tested and failed. The Bank of Japan went to 1.50%, narrowing the one gap that had been widening all year, Ueda then refused to name a pace, and the index turned back up to 106.028 from 105.884 while USD/JPY took the whole hike back. That leaves the curve - two-year to ten-year was the flattest since December 2024 on Tuesday - as the only live argument against the dollar, and it is pricing a policy mistake rather than growth. The score stays at plus two rather than going back to plus three because the index is still below the 106.488 of yesterday morning, and one hour of yen fade is not a reclaim. Invalidated downward by the index losing a third straight session or by January pricing slipping back under 70%; upward by the dollar reclaiming yesterday morning’s ground on the same rate case."
     },
     {
       "ccy": "EUR",
@@ -187,11 +193,11 @@
     },
     {
       "ccy": "JPY",
-      "score": 1,
-      "verdict": "STRENGTHENING",
-      "tag": "Holds plus one through the hike: 1.50% was delivered seven-two with inflation language upgraded, and the yen is the best major this morning while still sitting near its weakest since July",
-      "drivers": "Policy rate 1.50% from 21 December after a seven-two rise, the highest since April 1995; November inflation 2.5% from 2.3% with core 2.6% from 2.2% and producer prices 7.7%, against growth of minus 0.2% on the quarter and wage growth 3.6% from 4.4%.",
-      "forward": "🦅 Tightening, and the Bank has now cleared the condition it attached to doing more - but the score does not move, because the market had paid for all of it. The single tradeable change is one clause: underlying CPI inflation has gone from has been approaching 2 percent in September to has been at a level that is generally consistent with the price stability target of 2 percent. The guidance sentence around it is word for word the September text, so what moved is not the promise but the test it depends on, and the test is now met. Three things hold the score at plus one rather than plus two. The vote is the first: seven-two, with Asada and Sato dissenting for a hold to examine the lagged effects of past rises, while Takata, who dissented in October for exactly this 1.5%, has been satisfied - the board hawk is spent and the majority for the next rise is not yet visible. The second is Japan itself: growth is minus 0.2% on the quarter and wage growth has slowed to 3.6% from 4.4%, the series the whole wage-price case rests on. The third is the market’s own answer: the hike was about 97% priced, the yen gained a quarter of a percent on it, and at a 275 basis point gap to the Fed it is still near its weakest level since July. Invalidated upward by Ueda at 08:30 naming a path above 1.50%, or by the January 21-22 Outlook Report round being pre-signalled; downward by a presser that waves off 2027, which at these levels hands the carry trade back its holiday."
+      "score": 0,
+      "verdict": "MIXED",
+      "tag": "Cut from plus one to zero: Ueda delivered 1.50% and then refused to name a pace, a date or a revised neutral rate, and the yen gave the whole hike back inside the hour",
+      "drivers": "Policy rate 1.50% from 21 December after a seven-two rise, the highest since April 1995; November inflation 2.5% with core 2.6% and producer prices 7.7%, against growth of minus 0.2% on the quarter and wage growth 3.6% from 4.4%; USD/JPY 161.255 against 160.824 at the decision, with the ten-year JGB at 2.7%.",
+      "forward": "⚖️ Balanced, and the downgrade is about what the yen can be paid rather than about where policy is going. The Bank is still raising and the statement still says it will continue to, but the one sentence the market needed never came: Ueda said the Bank hopes to make an appropriate decision at each meeting without having any preset idea in mind on the pace, declined to put a date on the next step, and on the neutral rate would say only that once there is more data the Bank will consider whether it can produce revised estimates - so the ceiling stays undefined. This morning's named downward invalidation was a press conference that hands the carry trade back its holiday, and that is exactly what happened: USD/JPY is 161.255 against the 160.824 it traded at the decision, the whole quarter-percent gain reversed within the hour, with a 275 basis point gap to the Fed still paying every night. Three things hold this at zero rather than taking it negative. He said inflation is roughly on track against the October outlook and moving largely in line with those projections, so nothing softened. Transmission is finally starting to bite on the Bank's own account: formal data still show financial conditions quite loose, but leading indicators such as surveys suggest the impact is beginning to show, with firms shifting to short-term and floating-rate borrowing and smaller firms reporting rising costs. And the genuinely new, non-obvious piece is the exchange rate - as firms become more active in raising prices and wages, currency moves have a bigger impact on inflation than before, they could affect underlying inflation through inflation expectations, and they are important factors that affect Japan's economy, prices and monetary policy. The Bank has written the yen into its own reaction function, which is why yen shorts here carry a worse tail than the score gap suggests, and why the Ministry of Finance is now the other half of the trade. Invalidated upward by intervention or by the 21-22 January Outlook Report naming a path; downward by the yen running further with the Bank still silent."
     },
     {
       "ccy": "CAD",
@@ -207,7 +213,7 @@
       "verdict": "WEAKENING",
       "tag": "Raised from minus two to minus one: copper has now held above its bounce for a second session, which was the named upside condition, while nothing domestic has improved",
       "drivers": "Cash rate held unanimously at 4.85%, inflation indicator 4.9% and rising with trimmed core 3.8%, November employment up 17.9 thousand but full-time down 41.8 thousand and participation at 66.5%, copper 5.3803 and down 0.63%.",
-      "forward": "🔻 Easing bias, one notch less negative, and the upgrade is external and conditional. Yesterday’s invalidation was copper holding its bounce into the tariff decision, and it has: the metal is 5.3803 after a second session above 5.38, where a week ago it was near 5.22, and AUD/USD at 0.64691 is the best major against the dollar at plus 0.29%. What stops this being plus zero is that the bounce is not a range reclaim. Exchange stocks stand at a record 1,006,114 tonnes across COMEX and the LME with more than 800,000 of that in COMEX warehouses from pre-tariff stockpiling, the metal is still well below its late-September record on fading AI data-centre demand, and the recommended phased 15% duty on refined copper due 1 January remains undecided with under two weeks to run - and Micron’s capital-spending warning overnight is the first crack in the data-centre demand story since the bounce began. Domestically nothing moved: employment rose 17.9 thousand against a 21.5 thousand forecast but full-time fell 41.8 thousand for a second month and the jobless rate only reached 4.8% because participation dropped to 66.5%, against a cash rate held unanimously at 4.85% with the monthly indicator at 4.9% and Bullock saying the job is not done. Invalidated upward by the copper duty being confirmed at 15%; downward by the December inflation indicator holding near 5% with the Bank still on hold, or by copper losing 5.30."
+      "forward": "🔻 Easing bias, one notch less negative, and the upgrade is external and conditional. Yesterday’s invalidation was copper holding its bounce into the tariff decision, and it has: the metal is 5.3803 after a second session above 5.38, where a week ago it was near 5.22, and AUD/USD at 0.64691 is the best major against the dollar at plus 0.29%. What stops this being plus zero is that the bounce is not a range reclaim. Exchange stocks stand at a record 1,006,114 tonnes across COMEX and the LME with more than 800,000 of that in COMEX warehouses from pre-tariff stockpiling, the metal is still well below its late-September record on fading AI data-centre demand, and the recommended phased 15% duty on refined copper due 1 January remains undecided with under two weeks to run - and Micron’s capital-spending warning overnight is the first crack in the data-centre demand story since the bounce began. Domestically nothing moved: employment rose 17.9 thousand against a 21.5 thousand forecast but full-time fell 41.8 thousand for a second month and the jobless rate only reached 4.8% because participation dropped to 66.5%, against a cash rate held unanimously at 4.85% with the monthly indicator at 4.9% and Bullock saying the job is not done. The press conference adds an external leg that was not there this morning: with the Bank of Japan at 1.50% and Ueda naming no pace, the 335 basis point advantage over the yen is paying again, which is why AUD/JPY comes off a short rather than extending one. Invalidated upward by the copper duty being confirmed at 15%; downward by the December inflation indicator holding near 5% with the Bank still on hold, or by copper losing 5.30."
     },
     {
       "ccy": "NZD",
@@ -215,7 +221,7 @@
       "verdict": "WEAKENING",
       "tag": "Stays at minus one and finally gained with the board, which only underlines that the kiwi is a passenger: the 3.5% peak track is still the least credible on the board",
       "drivers": "OCR 3.00% after the 9 December rise, third-quarter GDP 0.3% against a 0.5% forecast with annual growth revised to 1.7% from a published 2.6%, unemployment 5.7%, wage growth 2.0% and core inflation 3.2%.",
-      "forward": "🔻 The Bank gave two reasons for December’s rise and the week has treated them unevenly. The first was guarding against higher energy costs driving persistent inflation, and that one has come back hard: oil up about 4% on a confirmed multi-vessel supply event restores the fuel pass-through, and it is the only part of the December case that is now stronger than it was. The second was a medium-term outlook the Bank explicitly made further rises conditional on, and that has been rewritten - annual growth is 1.7% where 2.6% was published for the June quarter, and that quarter is now 0.0% rather than 0.2%, so the output gap the Bank was closing is wider than its own track assumed. Underneath it, wage growth at 2.0% is the weakest on this board and unemployment at 5.7% is still rising. The Bank lifted its peak projection to about 3.5% from about 3.28% and said further increases are likely to be needed while warning the OCR will not rise at every meeting; Westpac reads that as a first-quarter move and the market has been refusing to believe it. Plus 0.26% on a day the dollar fell against all eight majors is participation, not strength. February 10 is not a base case; late-January CPI decides. Invalidated upward by that CPI confirming re-acceleration or by crude extending again; further down by the December labour data."
+      "forward": "🔻 The Bank gave two reasons for December’s rise and the week has treated them unevenly. The first was guarding against higher energy costs driving persistent inflation, and that one has come back hard: oil up about 4% on a confirmed multi-vessel supply event restores the fuel pass-through, and it is the only part of the December case that is now stronger than it was. The second was a medium-term outlook the Bank explicitly made further rises conditional on, and that has been rewritten - annual growth is 1.7% where 2.6% was published for the June quarter, and that quarter is now 0.0% rather than 0.2%, so the output gap the Bank was closing is wider than its own track assumed. Underneath it, wage growth at 2.0% is the weakest on this board and unemployment at 5.7% is still rising. The Bank lifted its peak projection to about 3.5% from about 3.28% and said further increases are likely to be needed while warning the OCR will not rise at every meeting; Westpac reads that as a first-quarter move and the market has been refusing to believe it. Plus 0.26% on a day the dollar fell against all eight majors is participation, not strength. February 10 is not a base case; late-January CPI decides. Ueda naming no pace leaves the kiwi with only a 150 basis point advantage over the yen, the thinnest carry cushion on the board, which is why NZD/JPY is the one yen cross still worth being short. Invalidated upward by that CPI confirming re-acceleration or by crude extending again; further down by the December labour data."
     },
     {
       "ccy": "CHF",
@@ -223,7 +229,7 @@
       "verdict": "WEAKENING",
       "tag": "Stays at minus one, and the night answered the haven question directly: eight tankers were attacked and the franc did not move",
       "drivers": "Policy rate held at 0.00% for a sixth meeting on 10 December with the 2027 and 2028 conditional inflation forecasts raised to 0.9%, inflation 1.4% and core 0.6%, unemployment 3.1%, wage growth 0.4%.",
-      "forward": "🔻 Easing by standstill, and now the only one of its kind. A zero policy rate against a US upper bound of 4.25% is too wide a gap to carry a haven trade through, and the 10 December statement repeated that the Bank will intervene in the foreign exchange market as necessary - a standing threat to sell francs into any rally. The hawkish element in that decision was real but small: conditional inflation forecasts for 2027 and 2028 were raised to 0.9% on early signs of price pressure spreading beyond energy, with Schlegel leaving the door open if price stability required it. There is no route off zero before 18 March and, with headline inflation easing to 1.4% and core at 0.6%, nothing pushing at that door. The cleanest evidence is this morning: at least eight tankers were attacked in 24 hours around the Strait of Hormuz, the Revolutionary Guards declared a new phase in the waterway, and USD/CHF at 0.86556 and EUR/CHF at 0.92948 are both within a whisker of unchanged. A currency that will not bid on that is being used for funding, not insurance - and with the Bank of Japan now at 1.50% the franc is the G10’s only zero-rate currency, which is the clearest statement yet of what it is for. Invalidated upward by a credit event rather than a war headline, or by Swiss inflation re-accelerating through the forecast band."
+      "forward": "🔻 Easing by standstill, and now the only one of its kind. A zero policy rate against a US upper bound of 4.25% is too wide a gap to carry a haven trade through, and the 10 December statement repeated that the Bank will intervene in the foreign exchange market as necessary - a standing threat to sell francs into any rally. The hawkish element in that decision was real but small: conditional inflation forecasts for 2027 and 2028 were raised to 0.9% on early signs of price pressure spreading beyond energy, with Schlegel leaving the door open if price stability required it. There is no route off zero before 18 March and, with headline inflation easing to 1.4% and core at 0.6%, nothing pushing at that door. The cleanest evidence is this morning: at least eight tankers were attacked in 24 hours around the Strait of Hormuz, the Revolutionary Guards declared a new phase in the waterway, and USD/CHF at 0.86556 and EUR/CHF at 0.92948 are both within a whisker of unchanged. A currency that will not bid on that is being used for funding, not insurance - and with the Bank of Japan now at 1.50% the franc is the G10’s only zero-rate currency, which is the clearest statement yet of what it is for. Ueda's press conference sharpened the point: the Bank of Japan raised to 1.50% and the yen still handed the entire hike back within the hour, so the market is now choosing between two funding currencies on carry alone - and the franc pays nothing while the yen pays 1.50%. Invalidated upward by a credit event rather than a war headline, or by Swiss inflation re-accelerating through the forecast band."
     },
     {
       "ccy": "GBP",
@@ -251,10 +257,10 @@
     },
     {
       "sym": "USD/JPY",
-      "bias": "RANGE",
+      "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "A deliberate wait: 160.824 and down 0.41% after a 1.50% hike that was about 97% priced leaves the 275 basis point carry gap in charge, but Ueda speaks at 08:30 and a named path above 1.50% is the one thing that breaks it lower.",
-      "risk": "Trading the direction before the press conference; boilerplate data-dependence rebuilds the carry trade into thin holiday liquidity."
+      "why": "The press conference resolved it upward: 161.255 is back above the 160.824 the pair traded at the decision, because 1.50% with no named pace still leaves 275 basis points of carry to the Fed every night.",
+      "risk": "The Bank has written currency moves into its own reaction function and Tokyo has been flagged as watching the high 160s, so this is a long into the Ministry of Finance with thin holiday liquidity behind it."
     },
     {
       "sym": "USD/CAD",
@@ -286,10 +292,10 @@
     },
     {
       "sym": "EUR/JPY",
-      "bias": "RANGE",
-      "conv": "MEDIUM",
-      "why": "Two plus-one currencies and both central banks still tightening: 172.694 and down 0.31% is the yen’s hike showing, but the ECB raised to 2.75% a day earlier and Lagarde would not end the cycle.",
-      "risk": "Ueda naming a path above 1.50% breaks this lower and is the single biggest event of the day."
+      "bias": "LONG",
+      "conv": "LOW-MED",
+      "why": "172.929 and rising again after Ueda named no pace: the ECB is at a 2.75% deposit rate with Lagarde calling policy only borderline restrictive, against a Bank of Japan that will not date its next step.",
+      "risk": "A long near the top of a four-month range into Christmas liquidity; Japanese intervention would hit this cross as hard as USD/JPY."
     },
     {
       "sym": "EUR/AUD",
@@ -328,10 +334,10 @@
     },
     {
       "sym": "GBP/JPY",
-      "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "The weakest currency against one that just raised to 1.50%: 205.952 and down 0.30%, with the Bank of England holding at 4.00% when a rise was about 80% priced and the BoJ clearing its own guidance condition.",
-      "risk": "A boilerplate Ueda press conference at 08:30 rebuilds carry; thin holiday liquidity exaggerates any squeeze in this cross."
+      "bias": "RANGE",
+      "conv": "LOW",
+      "why": "Cut from short to range because the leg broke: the short rested on the Bank of Japan clearing its guidance condition and then acting on it, and Ueda explicitly refused a pace, so 206.388 is back above where it traded at the decision.",
+      "risk": "Sterling is still the weakest score on the board, so a yen bid would reassert this short quickly - but a 250 basis point carry advantage pays to wait rather than to be short."
     },
     {
       "sym": "GBP/AUD",
@@ -363,10 +369,10 @@
     },
     {
       "sym": "AUD/JPY",
-      "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "104.077 and down 0.07% is the risk-carry cross on a day the Bank of Japan raised to 1.50% and cleared the condition for more, while the RBA sits unanimously on hold with full-time jobs falling.",
-      "risk": "Copper extending and a soft Ueda press conference would flip this fast; it is the board’s most sentiment-sensitive cross."
+      "bias": "RANGE",
+      "conv": "LOW",
+      "why": "Dropped from short to range: the hike happened and the yen gave all of it back, and at 4.85% against 1.50% the carry pays the other way while 104.315 sits above where it traded at the decision.",
+      "risk": "Copper losing its bounce or a genuine risk-off session would restore the short; this is still the board's most sentiment-sensitive cross."
     },
     {
       "sym": "AUD/NZD",
@@ -392,9 +398,9 @@
     {
       "sym": "NZD/JPY",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "86.218 and down 0.16% shorts the board’s weakest growth story against the only central bank that moved this morning, with New Zealand wage growth at 2.0% against Japanese core inflation at 2.6%.",
-      "risk": "A dovish Ueda at 08:30 rebuilds the carry trade; late-January New Zealand CPI is the other side."
+      "conv": "LOW-MED",
+      "why": "The one JPY cross where the short survives the press conference: 150 basis points is the thinnest carry cushion on the board, against New Zealand wage growth of 2.0% and a 3.5% peak track nobody believes.",
+      "risk": "86.316 is holding up with the rest of the yen crosses, so the kiwi's own story has to do all the work; late-January New Zealand CPI is the other side."
     },
     {
       "sym": "NZD/CAD",
@@ -412,10 +418,10 @@
     },
     {
       "sym": "CAD/JPY",
-      "bias": "SHORT",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "111.58 and down 0.24% is the hardest call on the board: a 125 basis point carry advantage and a live oil bid against a central bank that just raised and said it will keep raising.",
-      "risk": "Oil extending while Ueda stays vague would reverse it quickly; this is the cross to leave alone until 08:30 has passed."
+      "why": "Half the named reversal condition landed: Ueda stayed vague, but oil did not extend, with WTI near 81.27 and flat this morning, so 111.746 is a 125 basis point carry advantage without a fresh energy push behind it.",
+      "risk": "Another leg up in crude turns this into a long; Canadian retail sales at 15:30 are forecast at minus 1.4% and cut the other way."
     },
     {
       "sym": "CAD/CHF",
@@ -427,23 +433,23 @@
     {
       "sym": "CHF/JPY",
       "bias": "SHORT",
-      "conv": "MEDIUM",
-      "why": "185.815 and down 0.25% is now the G10’s only zero-rate currency against one that raised to 1.50% and upgraded its inflation language, and the franc proved overnight that it will not take a haven bid.",
-      "risk": "A soft Ueda press conference at 08:30; SNB intervention talk would add a floor under the franc."
+      "conv": "LOW-MED",
+      "why": "186.153 shorts the G10's only zero-rate currency against one now paying 1.50%, the one part of the yen case the press conference did not touch - but the franc will not bid even on eight tankers.",
+      "risk": "Both legs are funding currencies now, so this drifts with risk appetite rather than with policy; SNB intervention talk puts a floor under the franc."
     },
     {
       "sym": "DXY",
       "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "The rate case is intact and January is about 84% priced, but 105.884 from 106.488 yesterday morning is a second lower session against all eight majors, so this is a long on fundamentals the price is not confirming.",
-      "risk": "A third straight lower session makes it a trend; the euro is 57.6% of this index and the ECB has just raised."
+      "why": "106.028 from 105.884 before the press conference, so the second-lower-session worry has stopped running: the Bank of Japan cut the gap to the Fed by 25 basis points and the dollar went up anyway.",
+      "risk": "The euro is 57.6% of this index and the ECB has just raised with room above it; a third lower session would still make a trend of this week's slide."
     },
     {
       "sym": "JPYBASKET",
-      "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "The basket rises when the yen strengthens, and with JPY classified STRENGTHENING after a seven-two rise to 1.50% and upgraded inflation language this is the right ticket - held back because the hike was about 97% priced.",
-      "risk": "Ueda at 08:30 offering only boilerplate data-dependence; the 275 basis point gap to the Fed caps how far a hike alone can carry the yen."
+      "bias": "RANGE",
+      "conv": "LOW",
+      "why": "The basket rises when the yen strengthens, and JPY is now MIXED rather than STRENGTHENING: the Bank delivered 1.50% and Ueda named no pace, so the contract calls this a range.",
+      "risk": "Intervention from the Ministry of Finance is the one thing that would spike this basket; the 275 basis point gap to the Fed caps it otherwise."
     },
     {
       "sym": "GER40",
@@ -1041,7 +1047,7 @@
       "event": "BoJ press conference with Ueda",
       "impact": "high",
       "when": "2026-12-18T06:30:00Z",
-      "note": "The day’s whole yen trade at 08:30. The rise was paid for in advance, so only a named path above 1.50% moves the currency; boilerplate data-dependence rebuilds the carry trade."
+      "note": "Held at 08:30. Ueda delivered no path: decisions meeting by meeting without any preset idea in mind on the pace, no revised neutral-rate estimate until there is more data, inflation only roughly on track with October - but currency moves now said to have a bigger impact on inflation than before. The yen gave back the entire hike within the hour."
     },
     {
       "date": "Fri 18 Dec",
@@ -1157,5 +1163,5 @@
       "L12"
     ]
   },
-  "updatedAt": "2026-12-18T07:25:03.028Z"
+  "updatedAt": "2026-12-18T07:38:55.437Z"
 }
