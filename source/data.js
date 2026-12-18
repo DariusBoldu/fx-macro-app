@@ -27,7 +27,12 @@ window.FX_DATA = {
     }
    ]
   },
-  "nextBigEvent": "Ueda's press conference at 08:30 is the week's last red folder: with 1.50% delivered and paid for, only a named path above it moves the yen."
+  "nextBigEvent": "Ueda's press conference at 08:30 is the week's last red folder: with 1.50% delivered and paid for, only a named path above it moves the yen.",
+  "update": {
+   "at": "2026-12-18T07:28:00Z",
+   "title": "US30 London update",
+   "text": "London: Sideways (low) - the overnight dip has already been bought back and nothing is pushing the Dow this morning; New York still leans up with no US data left."
+  }
  },
  "dailyRead": [
   "Two things happened overnight and only one of them was the central bank everyone was watching. The Bank of Japan raised to 1.50% at 04:53 on a seven-two vote, the highest policy rate since April 1995, and upgraded its language to say underlying inflation is now at a level generally consistent with the 2% target - the condition its own guidance attaches to raising further. The yen is the best major this morning, with USD/JPY 160.824 and down 0.41%, EUR/JPY 172.694 and down 0.31% and GBP/JPY 205.952 and down 0.30%. And yet the yen is still close to its weakest level since July, because the hike was about 97% priced and because 1.50% against a US upper bound of 4.25% still leaves a 275 basis point gap that pays carry every night. That is the single most useful thing to hold on to today: a delivered hike that was fully paid for does not move a currency, and the trade is now entirely in what Ueda says at 08:30.",
@@ -560,47 +565,47 @@ window.FX_DATA = {
  "geopolitics": "The oil story stopped being a premium and became a supply event. At least eight tankers were attacked in 24 hours around the Strait of Hormuz, six of them carrying crude, with incidents reported near Fujairah in the UAE, off Iraq's Basra port and inside the strait itself; Iran's Revolutionary Guards Navy said four tankers were on fire and declared a new phase of management of the waterway, a claim Reuters could not verify and which US Central Command has already contradicted on a separate claim that five tankers caught fire on naval mines on Sunday. WTI settled about 4% higher, its biggest day since the war with Iran began, and sits at 81.24 with Brent at 89.34, both easing 0.37% this morning. What makes this different from the last six weeks is geography: the attacks now reach loading points outside the strait as well as inside it, which is exactly the bypass that kept crude cheap through a nominally closed waterway, and Washington is holding an oil blockade intended to push Tehran towards a deal. The honest caveat is that analysts say Middle East oil movements look intact despite the violence and the IEA still projects a 2.5 million barrel surplus for 2027, so this is a risk premium on flows that are still moving - the direction from here hinges on whether the attacks continue at this pace, spread further, or reach the very large crude carriers. The FX read is narrow and consistent: it is a Canadian dollar story first, which is why CAD holds at zero with the risk to the upside and USD/CAD long is only low-to-medium conviction; it is a Norwegian-style tailwind the New Zealand dollar partly borrows through the fuel pass-through the RBNZ named in December; it is a cost headwind for GER40 and the industrial half of EU50 against a gas price that has fallen 17% in a month; and it is pointedly not a franc story, because the franc did not move at all on it. Most instructive of all, gold fell 0.58% and silver 1.49% on the same night, which says the market is pricing a flow disruption rather than a systemic shock - and that a hiking Fed with the ten-year at 4.98% still outranks a war for the metals.",
  "us30": {
   "date": "2026-12-18",
-  "stage": "london",
-  "updatedAt": "2026-12-18T06:20:00Z",
+  "stage": "london-update",
+  "updatedAt": "2026-12-18T07:28:00Z",
   "bias": "BULLISH",
   "conviction": "low",
-  "headline": "Micron's spending warning knocked the chip complex overnight, but that is outside the Dow and money leaving chips has been landing in it.",
+  "headline": "The Dow is holding yesterday’s big rally while the chip names give some back, and with no US data left there is nothing fresh to break it.",
   "sessions": {
    "london": {
     "lean": "RANGE",
     "conviction": "low",
-    "note": "Quiet two-way trade is likely: the overnight chip wobble is an American story that lands in the afternoon, and nothing is pushing the Dow itself this morning."
+    "note": "Quiet two-way trade is likely: the overnight dip has already been bought back, Micron’s results are an American story for the afternoon, and nothing is pushing the Dow now."
    },
    "ny": {
     "lean": "BULLISH",
     "conviction": "low",
-    "note": "Dips are likely to be bought again as money rotating out of chips keeps landing in the Dow, with no US data left to break it and yields a touch easier."
+    "note": "Dips are likely to be bought again: nothing bearish is left on the calendar and money leaving memory stocks keeps landing here, though expiry volume can swamp it."
    }
   },
   "drivers": [
    {
     "k": "Rotation",
-    "v": "Chip futures fell overnight while Dow futures barely moved, as they did twice this week",
+    "v": "Memory names fell again overnight while the Dow bought its own dip straight back",
     "s": 1
    },
    {
-    "k": "AI capex",
-    "v": "Micron beat but warned on spending, and it is not a Dow member",
+    "k": "Nvidia",
+    "v": "A Dow member, it gave back about 2.4% after hours having risen 12% in the session",
     "s": -1
    },
    {
     "k": "Yields",
-    "v": "The ten-year eased slightly overnight, so rates are not the pressure today",
-    "s": 1
+    "v": "The ten-year is holding just under 5% and barely moved overnight",
+    "s": 0
    },
    {
-    "k": "Oil / Iran",
-    "v": "Brent near ninety dollars after the tanker attacks lifts costs and keeps headlines live",
-    "s": -1
+    "k": "Calendar",
+    "v": "No US red folders or Fed speakers; only revised Michigan sentiment at 17:00",
+    "s": 0
    },
    {
-    "k": "Data",
-    "v": "No US red folders left; only revised Michigan sentiment at 17:00",
+    "k": "Expiry",
+    "v": "December futures and options expire today, so volume is heavy and moves get pinned",
     "s": 0
    }
   ],
@@ -609,7 +614,7 @@ window.FX_DATA = {
    "L3",
    "L4",
    "L11",
-   "L13"
+   "L12"
   ]
  },
  "macro": {
