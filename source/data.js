@@ -22,7 +22,7 @@ window.FX_DATA = {
       ]
     },
     nextBigEvent: 'US November core PCE at 15:30 on Wednesday 23 December, with Canada\'s GDP in the same minute, is the last real test before the books close for Christmas.',
-    update: { at: '2026-12-21T07:24:28Z', title: 'US30 London update', text: 'London: sideways (low) - the overnight dip has already been bought back and nothing is pushing the Dow itself. New York still points up on an empty calendar.' }
+    update: { at: '2026-12-21T12:08:00Z', title: 'US30 midday update', text: 'London is going the other way to the sideways call - the Dow has climbed all morning. New York: Up (medium), dips bought again on an empty US calendar.' }
   },
 
   dailyRead: [
@@ -365,33 +365,37 @@ window.FX_DATA = {
 
   us30: {
     date: '2026-12-21',
-    stage: 'london-update',
-    updatedAt: '2026-12-21T07:24:28Z',
+    stage: 'midday',
+    updatedAt: '2026-12-21T12:08:00Z',
     bias: 'BULLISH',
     conviction: 'medium',
-    headline: 'With no US data and no Fed speaker today, nothing is scheduled to stop the rally - but Wednesday\'s inflation print caps how far it runs.',
+    headline: 'With no US data and no Fed speaker, the holiday bid is running: Asia and Europe closed or trade higher and the Dow is climbing with them.',
     sessions: {
       london: {
         lean: 'RANGE',
         conviction: 'low',
-        note: 'Quiet two-way trade is likely. The overnight dip has already been bought back, nothing is pushing the Dow itself, and holiday-week books are thin with no US release at all.'
+        note: 'Quiet two-way trade is likely. The overnight dip has already been bought back, nothing is pushing the Dow itself, and holiday-week books are thin with no US release at all.',
+        check: {
+          at: '2026-12-21T12:08:00Z',
+          status: 'against',
+          note: 'The Dow has ground higher all morning and sits at the session high, against the sideways call; that drift favours buying into New York.'
+        }
       },
       ny: {
         lean: 'BULLISH',
         conviction: 'medium',
-        note: 'Dips are likely to be bought for a fourth day. The calendar is completely empty, the ten-year has stopped climbing, and the Dow lagged last week\'s tech-led rally.'
+        note: 'Dips are likely to be bought for a fourth day. London climbed steadily, Tokyo and Hong Kong closed well up, German shares are higher, and the US calendar is empty.'
       }
     },
     drivers: [
       { k: 'Calendar', v: 'No US data and no Fed speaker today; the inflation print waits until Wednesday', s: 1 },
-      { k: 'Momentum', v: 'Three straight gains, and the Dow lagged a big tech-led week, so it has room to catch up', s: 1 },
-      { k: 'Yields', v: 'The ten-year is steady just under 5% after days of rising, with a January hike priced', s: 0 },
-      { k: 'Oil / Iran', v: 'More ships hit over the weekend lifted crude, but it is already drifting back today', s: 0 },
-      { k: 'Pre-PCE', v: 'Wednesday\'s inflation print caps how hard anyone pushes risk in thin holiday books', s: -1 }
+      { k: 'Global tone', v: 'Tokyo closed up over 1.5%, Hong Kong up almost 1%, German shares up near 1% today', s: 1 },
+      { k: 'Momentum', v: 'London bought every dip and each hour has closed above the one before it', s: 1 },
+      { k: 'Dow member', v: 'Nvidia was up about 2.6% before the open as the House votes on chip exports', s: 1 },
+      { k: 'Yields', v: 'The ten-year is creeping back towards 5%, but it has failed to bite for three days', s: -1 }
     ],
-    applied: ['L1', 'L3', 'L4', 'L6', 'L11', 'L12', 'L14']
+    applied: ['L1', 'L2', 'L3', 'L11', 'L12', 'L13', 'L14']
   },
-
   macro: {
     USD: {
       inflation: { value: '3.7%', trend: 'stable', note: 'November y/y on TE, unchanged; core 2.9% from 2.6%, published 10 December', hist: [3.5, 3.5, 3.4, 3.4, 3.7, 3.7] },
