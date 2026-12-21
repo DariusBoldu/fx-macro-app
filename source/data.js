@@ -22,7 +22,7 @@ window.FX_DATA = {
       ]
     },
     nextBigEvent: 'US November core PCE at 15:30 on Wednesday 23 December, with Canada\'s GDP in the same minute, is the last real test before the books close for Christmas.',
-    update: { at: '2026-12-21T14:05:00Z', title: 'US30 NY update', text: 'New York: Up (medium) - Microsoft and Nvidia are both up strongly before the open, and no US data or Fed speaker is scheduled to break the drift.' }
+    update: { at: '2026-12-21T17:06:00Z', title: 'US30 NY midday check', text: 'New York: the Dow jumped to a new high after the open and handed it all back, so it sits where it started; the House chip-export vote and a ten-year above 5% are the afternoon risks.' }
   },
 
   dailyRead: [
@@ -365,11 +365,11 @@ window.FX_DATA = {
 
   us30: {
     date: '2026-12-21',
-    stage: 'ny',
-    updatedAt: '2026-12-21T14:05:00Z',
+    stage: 'ny-midday',
+    updatedAt: '2026-12-21T17:06:00Z',
     bias: 'BULLISH',
-    conviction: 'medium',
-    headline: 'Microsoft and Nvidia are both up before the open, so the holiday bid finally has reasons inside the Dow itself and no data to break it.',
+    conviction: 'low',
+    headline: 'Microsoft and Nvidia carried the open, but the push has been handed back with the ten-year through 5% and a House chip vote still ahead.',
     sessions: {
       london: {
         lean: 'RANGE',
@@ -384,18 +384,24 @@ window.FX_DATA = {
       ny: {
         lean: 'BULLISH',
         conviction: 'medium',
-        note: 'Microsoft and Nvidia, both index members, are up strongly before the open, and no US release or Fed speaker is scheduled to break the drift. Dips are likely to be bought again.'
+        note: 'Microsoft and Nvidia, both index members, are up strongly before the open, and no US release or Fed speaker is scheduled to break the drift. Dips are likely to be bought again.',
+        check: {
+          at: '2026-12-21T17:06:00Z',
+          status: 'flat',
+          note: 'The Dow jumped to a new day high after the open, then gave it all back; the House chip-export vote this afternoon is the live risk.'
+        }
       }
     },
     drivers: [
-      { k: 'Dow members', v: 'Microsoft and Nvidia are both up strongly before the open, and both sit in the index', s: 1 },
-      { k: 'Calendar', v: 'No US release and no Fed speaker today; the next data is Tuesday afternoon', s: 1 },
-      { k: 'Havens', v: 'Gold is down about 0.8%, so money is leaving the safe side of the market', s: 1 },
-      { k: 'Momentum', v: 'A fourth straight up day, and London held every hourly close above its open', s: 1 },
-      { k: 'Yields', v: 'The ten-year has pushed just through 5%, but it has failed to bite for three days', s: -1 }
+      { k: 'Dow members', v: 'Microsoft and Nvidia led the open, but Nvidia is exposed if the export bills pass', s: 0 },
+      { k: 'Policy risk', v: 'The House votes this afternoon on bills tightening AI chip exports to China', s: -1 },
+      { k: 'Yields', v: 'The ten-year is back above 5% and the thirty-year at 5.40%, a cap on any rally', s: -1 },
+      { k: 'Oil / Iran', v: 'Crude is extending last week\'s gain as Iran strikes and Houthis hit a Saudi port', s: -1 },
+      { k: 'Momentum', v: 'Still a fourth up day, and thin holiday books have let every dip find buyers', s: 1 }
     ],
-    applied: ['L1', 'L2', 'L3', 'L5', 'L11', 'L12']
+    applied: ['L1', 'L2', 'L3', 'L5', 'L11', 'L12', 'L13']
   },
+
   macro: {
     USD: {
       inflation: { value: '3.7%', trend: 'stable', note: 'November y/y on TE, unchanged; core 2.9% from 2.6%, published 10 December', hist: [3.5, 3.5, 3.4, 3.4, 3.7, 3.7] },
