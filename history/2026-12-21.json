@@ -40,9 +40,9 @@
     },
     "nextBigEvent": "US November core PCE at 15:30 on Wednesday 23 December, with Canada's GDP in the same minute, is the last real test before the books close for Christmas.",
     "update": {
-      "at": "2026-12-21T12:08:00Z",
-      "title": "US30 midday update",
-      "text": "London is going the other way to the sideways call - the Dow has climbed all morning. New York: Up (medium), dips bought again on an empty US calendar."
+      "at": "2026-12-21T14:05:00Z",
+      "title": "US30 NY update",
+      "text": "New York: Up (medium) - Microsoft and Nvidia are both up strongly before the open, and no US data or Fed speaker is scheduled to break the drift."
     }
   },
   "dailyRead": [
@@ -1133,11 +1133,11 @@
   "geopolitics": "The escalation kept escalating and the price stopped listening, and that is the single most important thing to carry into the week. Over the weekend the United Kingdom Maritime Trade Operations agency - a monitor rather than a combatant - reported late on Sunday that a bulk carrier and a tanker had been struck by unidentified projectiles in separate incidents inside the Strait of Hormuz. Iran's Revolutionary Guards navy claimed that two further tankers exploded and caught fire on Sunday evening after hitting naval mines while transiting what it called unauthorised routes, following two more claimed on Saturday during ship-to-ship crude transfers; an AFP analysis has shipping sources and experts questioning that account and saying the damage pattern looks more like projectile or drone strikes. The Saudi-led coalition confirmed that a Houthi drone struck the Khazeen gas facility in the Red Sea city of Jeddah, with the port itself reported still operational, which leaves the standing Houthi instruction to evacuate shipping from Jeddah, Yanbu and Jizan in place after last week's coalition strike on Ras Isa. US officials put the number of vessels redirected by the blockade on Iranian shipping at 163, and some operators have moved ship-to-ship transfers out of the Gulf of Oman to waters off western India. Against that entire list, TradingEconomics has WTI at 80.98, up 0.36% on the day, Brent at 90.26, up 0.26%, gold at 3,658.69, up 0.11%, and no equity gap anywhere. The conclusion has to be drawn from the price rather than from the headline count: ten months into this war the marginal attack on a ship, and even a drone on a plant beside a Saudi port, is in the price. Yesterday's board argued the opposite and it was wrong by one session - the asymmetry it described did not pay, and the honest correction is to cut the long WTI conviction and restore the gold short rather than to repeat the argument louder. What is still genuinely unpriced is damage rather than announcement: Yanbu is the Red Sea terminus of the East-West pipeline and has been Saudi Arabia's principal crude export outlet since February, carrying under three million barrels a day, and its loadings fell to 1.43 million barrels a day when Houthi pressure last peaked in August. A confirmed hit on a loading berth there or at Jizan is a different instrument from a hit on a gas plant nearby, and the IEA's 2027 surplus call rests on Gulf shipments running near 23 million barrels a day. The FX read is therefore narrower than it was. It is still first a Canadian dollar trade, but on relative policy and relative data rather than on the crude premium - the currency gained against five of the other seven this morning without any help from oil, and November GDP at 15:30 Wednesday now moves it more than the strait does. It is second an inflation tail that just got smaller rather than larger: EU gas fell 4.22% to 68.67 euros per megawatt hour, which eases the producer-price pressure at 13.1% that the ECB hawks argue from and strengthens the dovish minority whose stated premise was cheaper energy, while the fuel pass-through that was half the Reserve Bank of New Zealand's reason to raise now looks unlikely to arrive. And it is third a haven trade that has finally shown a pulse: the franc gained against six of the seven other majors this morning, its first such session in two weeks, and it did so on the weekend the attacks were verified by an agency rather than claimed by a participant - not enough to change the Swiss score against a zero policy rate, but enough to take a notch of conviction out of every cross that is short the franc.",
   "us30": {
     "date": "2026-12-21",
-    "stage": "midday",
-    "updatedAt": "2026-12-21T12:08:00Z",
+    "stage": "ny",
+    "updatedAt": "2026-12-21T14:05:00Z",
     "bias": "BULLISH",
     "conviction": "medium",
-    "headline": "With no US data and no Fed speaker, the holiday bid is running: Asia and Europe closed or trade higher and the Dow is climbing with them.",
+    "headline": "Microsoft and Nvidia are both up before the open, so the holiday bid finally has reasons inside the Dow itself and no data to break it.",
     "sessions": {
       "london": {
         "lean": "RANGE",
@@ -1152,33 +1152,33 @@
       "ny": {
         "lean": "BULLISH",
         "conviction": "medium",
-        "note": "Dips are likely to be bought for a fourth day. London climbed steadily, Tokyo and Hong Kong closed well up, German shares are higher, and the US calendar is empty."
+        "note": "Microsoft and Nvidia, both index members, are up strongly before the open, and no US release or Fed speaker is scheduled to break the drift. Dips are likely to be bought again."
       }
     },
     "drivers": [
       {
-        "k": "Calendar",
-        "v": "No US data and no Fed speaker today; the inflation print waits until Wednesday",
+        "k": "Dow members",
+        "v": "Microsoft and Nvidia are both up strongly before the open, and both sit in the index",
         "s": 1
       },
       {
-        "k": "Global tone",
-        "v": "Tokyo closed up over 1.5%, Hong Kong up almost 1%, German shares up near 1% today",
+        "k": "Calendar",
+        "v": "No US release and no Fed speaker today; the next data is Tuesday afternoon",
+        "s": 1
+      },
+      {
+        "k": "Havens",
+        "v": "Gold is down about 0.8%, so money is leaving the safe side of the market",
         "s": 1
       },
       {
         "k": "Momentum",
-        "v": "London bought every dip and each hour has closed above the one before it",
-        "s": 1
-      },
-      {
-        "k": "Dow member",
-        "v": "Nvidia was up about 2.6% before the open as the House votes on chip exports",
+        "v": "A fourth straight up day, and London held every hourly close above its open",
         "s": 1
       },
       {
         "k": "Yields",
-        "v": "The ten-year is creeping back towards 5%, but it has failed to bite for three days",
+        "v": "The ten-year has pushed just through 5%, but it has failed to bite for three days",
         "s": -1
       }
     ],
@@ -1186,11 +1186,10 @@
       "L1",
       "L2",
       "L3",
+      "L5",
       "L11",
-      "L12",
-      "L13",
-      "L14"
+      "L12"
     ]
   },
-  "updatedAt": "2026-12-21T12:04:33.842Z"
+  "updatedAt": "2026-12-21T13:53:40.630Z"
 }

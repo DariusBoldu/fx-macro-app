@@ -22,7 +22,7 @@ window.FX_DATA = {
       ]
     },
     nextBigEvent: 'US November core PCE at 15:30 on Wednesday 23 December, with Canada\'s GDP in the same minute, is the last real test before the books close for Christmas.',
-    update: { at: '2026-12-21T12:08:00Z', title: 'US30 midday update', text: 'London is going the other way to the sideways call - the Dow has climbed all morning. New York: Up (medium), dips bought again on an empty US calendar.' }
+    update: { at: '2026-12-21T14:05:00Z', title: 'US30 NY update', text: 'New York: Up (medium) - Microsoft and Nvidia are both up strongly before the open, and no US data or Fed speaker is scheduled to break the drift.' }
   },
 
   dailyRead: [
@@ -365,11 +365,11 @@ window.FX_DATA = {
 
   us30: {
     date: '2026-12-21',
-    stage: 'midday',
-    updatedAt: '2026-12-21T12:08:00Z',
+    stage: 'ny',
+    updatedAt: '2026-12-21T14:05:00Z',
     bias: 'BULLISH',
     conviction: 'medium',
-    headline: 'With no US data and no Fed speaker, the holiday bid is running: Asia and Europe closed or trade higher and the Dow is climbing with them.',
+    headline: 'Microsoft and Nvidia are both up before the open, so the holiday bid finally has reasons inside the Dow itself and no data to break it.',
     sessions: {
       london: {
         lean: 'RANGE',
@@ -384,17 +384,17 @@ window.FX_DATA = {
       ny: {
         lean: 'BULLISH',
         conviction: 'medium',
-        note: 'Dips are likely to be bought for a fourth day. London climbed steadily, Tokyo and Hong Kong closed well up, German shares are higher, and the US calendar is empty.'
+        note: 'Microsoft and Nvidia, both index members, are up strongly before the open, and no US release or Fed speaker is scheduled to break the drift. Dips are likely to be bought again.'
       }
     },
     drivers: [
-      { k: 'Calendar', v: 'No US data and no Fed speaker today; the inflation print waits until Wednesday', s: 1 },
-      { k: 'Global tone', v: 'Tokyo closed up over 1.5%, Hong Kong up almost 1%, German shares up near 1% today', s: 1 },
-      { k: 'Momentum', v: 'London bought every dip and each hour has closed above the one before it', s: 1 },
-      { k: 'Dow member', v: 'Nvidia was up about 2.6% before the open as the House votes on chip exports', s: 1 },
-      { k: 'Yields', v: 'The ten-year is creeping back towards 5%, but it has failed to bite for three days', s: -1 }
+      { k: 'Dow members', v: 'Microsoft and Nvidia are both up strongly before the open, and both sit in the index', s: 1 },
+      { k: 'Calendar', v: 'No US release and no Fed speaker today; the next data is Tuesday afternoon', s: 1 },
+      { k: 'Havens', v: 'Gold is down about 0.8%, so money is leaving the safe side of the market', s: 1 },
+      { k: 'Momentum', v: 'A fourth straight up day, and London held every hourly close above its open', s: 1 },
+      { k: 'Yields', v: 'The ten-year has pushed just through 5%, but it has failed to bite for three days', s: -1 }
     ],
-    applied: ['L1', 'L2', 'L3', 'L11', 'L12', 'L13', 'L14']
+    applied: ['L1', 'L2', 'L3', 'L5', 'L11', 'L12']
   },
   macro: {
     USD: {
