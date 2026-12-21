@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-18T21:30:00Z",
+ "updatedAt": "2026-12-21T21:30:00Z",
  "lessons": [
   {
    "id": "L1",
    "status": "active",
    "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
-   "why": "New York moved more than a sideways call allows on 15 of 19 days, and sideways New York calls were right only 1 time in 3. 14, 15, 17 and 18 Dec back it again: New York moved 72%, 98%, 99% and 63% of the day's average range.",
+   "why": "New York moved more than a sideways call allows on 15 of 19 days, and sideways New York calls were right only 1 time in 3. 14-18 Dec back it again. 21 Dec is the holiday-week exception L6 now covers: up was the right direction and still scored flat.",
    "cases": [
     "2026-12-03 NY",
     "2026-12-08 NY",
@@ -53,7 +53,7 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 10 of 19 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). But the rule itself has now failed twice on one-way drifts in narrow ranges: 16 Dec a quarter of a range down, 18 Dec a sixth of one up. See L14.",
+   "why": "London stayed sideways on 10 of 19 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). 21 Dec again: Asia's gains were already in the price and the morning climb round-tripped. The rule has also failed twice on one-way drifts - see L14.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
@@ -63,7 +63,8 @@
     "2026-12-15 London",
     "2026-12-16 London",
     "2026-12-17 London",
-    "2026-12-18 London"
+    "2026-12-18 London",
+    "2026-12-21 London"
    ],
    "since": "2026-12-13"
   },
@@ -81,12 +82,13 @@
   },
   {
    "id": "L6",
-   "status": "watch",
-   "rule": "On holiday and half-day sessions, call sideways.",
-   "why": "27 Nov (Black Friday): both up calls ended flat; there was not enough trading to move the Dow.",
+   "status": "active",
+   "rule": "Holidays, half-days and the thin week between Christmas and New Year: expect a small net move. Cap conviction at low, and sideways is a real call even in New York.",
+   "why": "27 Nov (Black Friday): both up calls ended flat, there was not enough trading to move the Dow. 21 Dec: the first session of Christmas week rose all day on megacap gains and New York still netted under a tenth of a range.",
    "cases": [
     "2026-11-27 London",
-    "2026-11-27 NY"
+    "2026-11-27 NY",
+    "2026-12-21 NY"
    ],
    "since": "2026-12-13"
   },
@@ -112,9 +114,9 @@
   },
   {
    "id": "L10",
-   "status": "active",
+   "status": "retired",
    "rule": "When the banks are the sector under pressure, don't call the Dow up: Goldman Sachs and JPMorgan are among its heaviest members, so a bank selloff caps any rally.",
-   "why": "14 Dec: JPMorgan fell 2.9%, Goldman Sachs 1.8% and the Dow closed near its lows. 15 Dec: an up call argued banks would bite later and the Dow faded from the open. 16 Dec marks the limit: banks stayed pressured and the Dow still rose - it blocks an up call, it does not make a down one.",
+   "why": "Merged into L11 on 21 Dec: the bank-selloff cap is the same rule seen from the other side.",
    "cases": [
     "2026-12-14 NY",
     "2026-12-15 London",
@@ -125,9 +127,11 @@
   {
    "id": "L11",
    "status": "active",
-   "rule": "A New York down call needs a fresh bearish catalyst of its own. A faded premarket bounce, rotation out of the index and pressured banks are reasons not to call the Dow up, not reasons to call it down.",
-   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. On 17 and 18 Dec the rule held the up call through a bad Philadelphia Fed, Micron's warning and a ten-year near 5%, and both ran.",
+   "rule": "A New York down call needs a fresh bearish catalyst of its own. Pressured banks (Goldman Sachs and JPMorgan are heavy members), rotation out of the index and a faded premarket bounce cap a rally, they do not make a sell.",
+   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. 17 and 18 Dec it held the up call through a bad Philadelphia Fed, Micron's warning and a ten-year near 5%. Merged with L10.",
    "cases": [
+    "2026-12-14 NY",
+    "2026-12-15 London",
     "2026-12-16 NY",
     "2026-12-17 NY",
     "2026-12-18 NY"
@@ -138,7 +142,7 @@
    "id": "L12",
    "status": "watch",
    "rule": "Let conviction follow the catalyst. When a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium - don't cut back to low on a lagging-index or rising-yield hedge.",
-   "why": "17 Dec: the midday update had New York at medium on the chip rebound, the 15:56 update cut it to low, and the Dow rose almost a full range. 18 Dec came close without being a case: the call sat at low and ran 63%, but no heavy member was up big.",
+   "why": "17 Dec: the update had New York at medium on the chip rebound, the 15:56 cut it to low, and the Dow rose almost a full range. 21 Dec is the limit: medium on two big members up with an empty calendar still scored flat on narrow breadth.",
    "cases": [
     "2026-12-17 NY"
    ],
@@ -146,9 +150,9 @@
   },
   {
    "id": "L13",
-   "status": "watch",
+   "status": "retired",
    "rule": "Judge a sideways call's midday check by how far the Dow sits from the session open, not by the direction of the last few hours. An excursion that can round-trip is not yet 'against'.",
-   "why": "17 Dec: the 14:00 check called the morning climb against the London sideways call; the move round-tripped and the session closed within a whisker of its open, scored right. 18 Dec adds the limit: a drift that never round-trips takes the session out of the band.",
+   "why": "Merged into L14 on 21 Dec: one rule now covers how to read a London drift and how to judge its midday check.",
    "cases": [
     "2026-12-17 London"
    ],
@@ -157,13 +161,25 @@
   {
    "id": "L14",
    "status": "active",
-   "rule": "In London, a drift where each hour keeps closing on the same side of the open is a direction, not a range, even when the whole range is narrow: read the midday check by that drift and carry it into the New York lean.",
-   "why": "16 Dec: a slow grind lower took a quarter of a day's range and the sideways call missed. 18 Dec the mirror: the Dow closed every hour above the open, finished a sixth of a range up and missed again. Both ranges were narrow; both sessions had a direction.",
+   "rule": "London: score a sideways call by the close against the session open, not by the last few hours. A drift is a direction only while it keeps extending; an excursion that can round-trip is not yet against.",
+   "why": "16 and 18 Dec: drifts that never gave themselves back took a quarter and a sixth of a range and the sideways calls missed. 17 and 21 Dec the mirror: the morning climb round-tripped before the close and the call scored right. Merged with L13.",
    "cases": [
     "2026-12-16 London",
-    "2026-12-18 London"
+    "2026-12-17 London",
+    "2026-12-18 London",
+    "2026-12-21 London"
    ],
    "since": "2026-12-18"
+  },
+  {
+   "id": "L15",
+   "status": "watch",
+   "rule": "Two heavyweights up is not a Dow rally. When the ten-year is at a high and the defensive dividend members are falling, a megacap-led push nets a small move: keep conviction low.",
+   "why": "21 Dec: Alphabet rose about 4% and Microsoft 2.7%, yet only 12 of the 30 members closed higher with the ten-year back above 5%, and the New York up call netted under a tenth of a range and scored flat.",
+   "cases": [
+    "2026-12-21 NY"
+   ],
+   "since": "2026-12-21"
   }
  ]
 }

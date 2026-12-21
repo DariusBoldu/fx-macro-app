@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-21",
+ "kind": "daily",
+ "writtenAt": "2026-12-21T21:35:00Z",
+ "summary": "London's sideways call held as the morning climb round-tripped, and New York went the right way but netted too little to score.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "low",
+  "what": "The Dow rose through most of the day on Alphabet and Microsoft, made a new high soon after the cash open, handed it back, then rebuilt into the close for a fourth straight gain."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 14,
+   "what": "It ground higher hour after hour to the day's high by mid-afternoon, about a fifth of a range above the open, then handed it all back in the last hour and closed just over a tenth up.",
+   "why": "Right, and for the stated reason: L4 by the book - Asia's and Europe's gains were already in the price and nothing was pushing the Dow itself at 09:20, so the morning had no engine of its own. The 14:08 check called the climb against, the same flaw as 17 Dec: the excursion was real but it round-tripped, and open to close is what gets scored. The call itself was never changed, which is why it survived.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "medium",
+   "result": "flat",
+   "movePct": 9,
+   "what": "The open was pushed straight to a new day high, the whole gain was gone within two hours, and a slow afternoon recovery left the session less than a tenth of a range up.",
+   "why": "The direction was right and the size was not: only 12 of the 30 members closed higher, so the Microsoft and Nvidia case for the open was true but far too narrow. The ten-year back above 5%, its highest since 4 December, pressured the heavy dividend members - Walmart, Coca-Cola and Home Depot all fell - and that is what ate the push. The 19:06 check read it as flat correctly, but by then the call was frozen.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Alphabet rose about 4% on the Gemini Helium launch and an Army cloud deal, and Microsoft added 2.7%; the two of them carried the index.",
+  "The ten-year yield pushed back above 5%, its highest since 4 December, and the defensive dividend members fell with it.",
+  "Breadth was the real story: only 12 of the 30 members closed higher, which is why a day that never fell netted so little.",
+  "Holiday books were thin, with no US data and no Fed speaker anywhere on the calendar.",
+  "The House was due to vote on the AI chip-export bills; no outcome was reported by the close."
+ ],
+ "learned": "A price-weighted index needs breadth, not two big names: Alphabet and Microsoft led all day and the Dow still barely moved, because the ten-year above 5% was pulling every defensive member down. Direction right, size wrong.",
+ "tomorrow": "In Christmas week cap New York at low conviction, and check breadth before sizing an up call: with the yield at a high and the dividend members falling, two heavyweights are not enough.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L4",
+  "L6",
+  "L12",
+  "L14",
+  "L15"
+ ]
+}
