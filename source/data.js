@@ -21,7 +21,8 @@ window.FX_DATA = {
         { if: 'Core m/m at 0.1% or less', then: 'The one print that unwinds the dollar\'s rate case; gold and the euro crosses get paid' }
       ]
     },
-    nextBigEvent: 'US November core PCE at 15:30 on Wednesday 23 December, with Canada\'s GDP in the same minute, is the last real test before the books close for Christmas.'
+    nextBigEvent: 'US November core PCE at 15:30 on Wednesday 23 December, with Canada\'s GDP in the same minute, is the last real test before the books close for Christmas.',
+    update: { at: '2026-12-21T07:24:28Z', title: 'US30 London update', text: 'London: sideways (low) - the overnight dip has already been bought back and nothing is pushing the Dow itself. New York still points up on an empty calendar.' }
   },
 
   dailyRead: [
@@ -364,31 +365,31 @@ window.FX_DATA = {
 
   us30: {
     date: '2026-12-21',
-    stage: 'london',
-    updatedAt: '2026-12-21T06:22:27Z',
+    stage: 'london-update',
+    updatedAt: '2026-12-21T07:24:28Z',
     bias: 'BULLISH',
     conviction: 'medium',
-    headline: 'Nothing is scheduled to stop the three-day rally: no US data today and no Fed speaker anywhere this week before Wednesday\'s inflation print.',
+    headline: 'With no US data and no Fed speaker today, nothing is scheduled to stop the rally - but Wednesday\'s inflation print caps how far it runs.',
     sessions: {
       london: {
         lean: 'RANGE',
         conviction: 'low',
-        note: 'Quiet two-way trade is likely. Asia\'s overnight gains are already in the price, there is no US release at all today, and nothing is pushing the Dow itself this morning.'
+        note: 'Quiet two-way trade is likely. The overnight dip has already been bought back, nothing is pushing the Dow itself, and holiday-week books are thin with no US release at all.'
       },
       ny: {
         lean: 'BULLISH',
         conviction: 'medium',
-        note: 'Dips are likely to be bought for a fourth day: the calendar is completely empty, the ten-year has stopped rising, and no Dow member has fresh bad news to sell.'
+        note: 'Dips are likely to be bought for a fourth day. The calendar is completely empty, the ten-year has stopped climbing, and the Dow lagged last week\'s tech-led rally.'
       }
     },
     drivers: [
-      { k: 'Calendar', v: 'No US data today and no Fed speaker all week; the inflation print waits for Wednesday', s: 1 },
-      { k: 'Momentum', v: 'Three straight gains into the weekend, led by breadth rather than by the chip names', s: 1 },
-      { k: 'Yields', v: 'The ten-year has stopped rising and sits just under 5%, a level it has ignored for days', s: 0 },
-      { k: 'Oil / Iran', v: 'More ships hit in the strait over the weekend and crude barely moved; the tail is quiet', s: 0 },
-      { k: 'Pre-inflation', v: 'Wednesday\'s inflation print caps how hard anyone will push risk before it', s: -1 }
+      { k: 'Calendar', v: 'No US data and no Fed speaker today; the inflation print waits until Wednesday', s: 1 },
+      { k: 'Momentum', v: 'Three straight gains, and the Dow lagged a big tech-led week, so it has room to catch up', s: 1 },
+      { k: 'Yields', v: 'The ten-year is steady just under 5% after days of rising, with a January hike priced', s: 0 },
+      { k: 'Oil / Iran', v: 'More ships hit over the weekend lifted crude, but it is already drifting back today', s: 0 },
+      { k: 'Pre-PCE', v: 'Wednesday\'s inflation print caps how hard anyone pushes risk in thin holiday books', s: -1 }
     ],
-    applied: ['L1', 'L3', 'L4', 'L11', 'L12', 'L14']
+    applied: ['L1', 'L3', 'L4', 'L6', 'L11', 'L12', 'L14']
   },
 
   macro: {
