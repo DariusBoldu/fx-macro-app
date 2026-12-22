@@ -1,33 +1,33 @@
 {
- "updatedAt": "2026-12-21T21:22:00.508Z",
+ "updatedAt": "2026-12-22T21:21:06.122Z",
  "stats": {
   "all": {
-   "right": 17,
+   "right": 19,
    "wrong": 20,
    "flat": 7,
-   "calls": 44,
-   "rate": 46
+   "calls": 46,
+   "rate": 49
   },
   "london": {
-   "right": 8,
-   "wrong": 10,
-   "flat": 4,
-   "calls": 22,
-   "rate": 44
-  },
-  "ny": {
    "right": 9,
    "wrong": 10,
-   "flat": 3,
-   "calls": 22,
+   "flat": 4,
+   "calls": 23,
    "rate": 47
   },
+  "ny": {
+   "right": 10,
+   "wrong": 10,
+   "flat": 3,
+   "calls": 23,
+   "rate": 50
+  },
   "last20": {
-   "right": 8,
-   "wrong": 12,
+   "right": 10,
+   "wrong": 10,
    "flat": 0,
    "calls": 20,
-   "rate": 40
+   "rate": 50
   },
   "byCall": {
    "BULLISH": {
@@ -45,20 +45,20 @@
     "rate": 50
    },
    "RANGE": {
-    "right": 6,
+    "right": 8,
     "wrong": 7,
     "flat": 0,
-    "calls": 13,
-    "rate": 46
+    "calls": 15,
+    "rate": 53
    }
   },
   "byConviction": {
    "low": {
-    "right": 8,
+    "right": 10,
     "wrong": 11,
     "flat": 2,
-    "calls": 21,
-    "rate": 42
+    "calls": 23,
+    "rate": 48
    },
    "medium": {
     "right": 9,
@@ -85,24 +85,14 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 5,
+   "right": 7,
    "wrong": 6,
    "flat": 1,
-   "calls": 12,
-   "rate": 45
+   "calls": 14,
+   "rate": 54
   },
   "recent": [
    {
-    "date": "2026-12-08",
-    "s": "london",
-    "result": "flat"
-   },
-   {
-    "date": "2026-12-08",
-    "s": "ny",
-    "result": "wrong"
-   },
-   {
     "date": "2026-12-09",
     "s": "london",
     "result": "right"
@@ -191,6 +181,16 @@
     "date": "2026-12-21",
     "s": "ny",
     "result": "flat"
+   },
+   {
+    "date": "2026-12-22",
+    "s": "london",
+    "result": "right"
+   },
+   {
+    "date": "2026-12-22",
+    "s": "ny",
+    "result": "right"
    }
   ]
  },
@@ -199,7 +199,7 @@
    "id": "L1",
    "status": "active",
    "rule": "New York: pick a direction. Only call New York sideways on a holiday or half-day session.",
-   "why": "New York moved more than a sideways call allows on 15 of 19 days, and sideways New York calls were right only 1 time in 3. 14-18 Dec back it again. 21 Dec is the holiday-week exception L6 now covers: up was the right direction and still scored flat.",
+   "why": "New York moved more than a sideways call allows on 15 of 19 days, and sideways New York calls were right only 1 time in 3. 14-18 Dec back it again. The holiday exception L6 carves out is now proven: 22 Dec's sideways New York call scored right in Christmas week.",
    "cases": [
     "2026-12-03 NY",
     "2026-12-08 NY",
@@ -228,7 +228,7 @@
    "id": "L3",
    "status": "active",
    "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 17 Dec: Nvidia, a Dow member, rose 12% and justified the month's best call. 18 Dec the mirror: Micron, not in the index, fell 6% and the Dow rose 1.2%.",
+   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 17 Dec: Nvidia, a Dow member, rose 12% and justified the month's best call. 22 Dec the clearest: chip names outside the index fell up to 9% and the Dow lost only 0.04%.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
@@ -239,7 +239,9 @@
     "2026-12-15 London",
     "2026-12-16 NY",
     "2026-12-17 NY",
-    "2026-12-18 NY"
+    "2026-12-18 NY",
+    "2026-12-22 London",
+    "2026-12-22 NY"
    ],
    "since": "2026-12-13"
   },
@@ -247,7 +249,7 @@
    "id": "L4",
    "status": "active",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 10 of 19 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). 21 Dec again: Asia's gains were already in the price and the morning climb round-tripped. The rule has also failed twice on one-way drifts - see L14.",
+   "why": "London stayed sideways on 10 of 19 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). 21 and 22 Dec again: Asia's move was already in the price and the morning climb round-tripped. The rule has also failed twice on one-way drifts - see L14.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
@@ -258,7 +260,8 @@
     "2026-12-16 London",
     "2026-12-17 London",
     "2026-12-18 London",
-    "2026-12-21 London"
+    "2026-12-21 London",
+    "2026-12-22 London"
    ],
    "since": "2026-12-13"
   },
@@ -278,11 +281,13 @@
    "id": "L6",
    "status": "active",
    "rule": "Holidays, half-days and the thin week between Christmas and New Year: expect a small net move. Cap conviction at low, and sideways is a real call even in New York.",
-   "why": "27 Nov (Black Friday): both up calls ended flat, there was not enough trading to move the Dow. 21 Dec: the first session of Christmas week rose all day on megacap gains and New York still netted under a tenth of a range.",
+   "why": "27 Nov (Black Friday): both up calls ended flat, there was not enough trading to move the Dow. 21 Dec: an all-day rise netted under a tenth of a range. 22 Dec: a bad confidence print and a 300-point drop still left both sideways calls right, the Dow down 0.04%.",
    "cases": [
     "2026-11-27 London",
     "2026-11-27 NY",
-    "2026-12-21 NY"
+    "2026-12-21 NY",
+    "2026-12-22 London",
+    "2026-12-22 NY"
    ],
    "since": "2026-12-13"
   },
@@ -322,13 +327,14 @@
    "id": "L11",
    "status": "active",
    "rule": "A New York down call needs a fresh bearish catalyst of its own. Pressured banks (Goldman Sachs and JPMorgan are heavy members), rotation out of the index and a faded premarket bounce cap a rally, they do not make a sell.",
-   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. 17 and 18 Dec it held the up call through a bad Philadelphia Fed, Micron's warning and a ten-year near 5%. Merged with L10.",
+   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. 17 and 18 Dec it held the up call through bad data. 22 Dec: even a 10-point confidence miss netted only a tenth of a range, the selling being in chips.",
    "cases": [
     "2026-12-14 NY",
     "2026-12-15 London",
     "2026-12-16 NY",
     "2026-12-17 NY",
-    "2026-12-18 NY"
+    "2026-12-18 NY",
+    "2026-12-22 NY"
    ],
    "since": "2026-12-16"
   },
@@ -355,13 +361,15 @@
   {
    "id": "L14",
    "status": "active",
-   "rule": "London: score a sideways call by the close against the session open, not by the last few hours. A drift is a direction only while it keeps extending; an excursion that can round-trip is not yet against.",
-   "why": "16 and 18 Dec: drifts that never gave themselves back took a quarter and a sixth of a range and the sideways calls missed. 17 and 21 Dec the mirror: the morning climb round-tripped before the close and the call scored right. Merged with L13.",
+   "rule": "Score a sideways call by the close against the session open, not by the last few hours - New York as well as London. A drift is a direction only while it keeps extending; an excursion that can round-trip is not against.",
+   "why": "16 and 18 Dec: drifts that never gave themselves back took a quarter and a sixth of a range and the sideways calls missed. 22 Dec showed both sides: London's check read a round trip right, while the 19:02 New York check called 'against' at the low of a drop that reversed.",
    "cases": [
     "2026-12-16 London",
     "2026-12-17 London",
     "2026-12-18 London",
-    "2026-12-21 London"
+    "2026-12-21 London",
+    "2026-12-22 London",
+    "2026-12-22 NY"
    ],
    "since": "2026-12-18"
   },
@@ -369,7 +377,7 @@
    "id": "L15",
    "status": "watch",
    "rule": "Two heavyweights up is not a Dow rally. When the ten-year is at a high and the defensive dividend members are falling, a megacap-led push nets a small move: keep conviction low.",
-   "why": "21 Dec: Alphabet rose about 4% and Microsoft 2.7%, yet only 12 of the 30 members closed higher with the ten-year back above 5%, and the New York up call netted under a tenth of a range and scored flat.",
+   "why": "21 Dec: Alphabet rose about 4% and Microsoft 2.7%, yet only 12 of the 30 members closed higher with the ten-year above 5%, and the New York up call netted under a tenth of a range and scored flat. 22 Dec the mirror: Nvidia fell over 4% and the index barely moved.",
    "cases": [
     "2026-12-21 NY"
    ],
@@ -414,6 +422,55 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-22",
+   "kind": "daily",
+   "writtenAt": "2026-12-22T21:40:00Z",
+   "summary": "Both calls were right: a wide London morning round-tripped, and New York held flat as the chip selling bypassed the Dow's members.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "low",
+    "what": "It ran both ways through a wide morning, fell for three hours after a weak confidence print, then turned on a strong bond auction and closed 0.04% lower - flat, against the Nasdaq's 1.08% loss."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -4,
+     "what": "It popped in the first hour, then sold off through the morning to about a third of a day's range below that high, and climbed back to finish the session a shade under the open.",
+     "why": "Right, and for the stated reason. L4 and L3 did the work together: Tokyo fell 0.7% on the chip bill, but the Dow holds few chipmakers, so nothing overnight was still moving the index at 09:20 and Europe's higher open was correctly ignored. The 14:12 check read the two-way morning as as-expected - L14 applied properly at last, after the 17 and 21 Dec checks called round-tripping excursions 'against'.",
+     "error": null
+    },
+    "ny": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -10,
+     "what": "The open was the session high; it fell for three hours after the confidence miss to about a third of a range down, then the bond auction turned it and it closed back near the middle.",
+     "why": "Right, and the rotation leg was exactly the reason given: Nvidia fell over 4% after Congress passed the export bill and S&P cut its credit rating, AMD 7% and Marvell 9%, yet the Dow lost only 0.04% against the Nasdaq's 1.08% - L3 and L6 both paid. The flaw was the 19:02 check, which called the session 'against' at the low of a move that round-tripped, and flipped the day bias to down on a day that finished flat.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "Congress passed the chip export bill 331-0 and sent it to Trump; Nvidia fell over 4%, with S&P also cutting its rating to AA minus.",
+    "Consumer confidence at 17:00 fell 10.2 points to 92.2 against about 102 forecast, the largest monthly drop since April 2020.",
+    "Its expectations component fell to 73.8, under the 80 line tied to recession risk - the three-hour afternoon selloff began in that hour.",
+    "The 20:00 twenty-year bond auction drew 2.80 times cover at the lowest yield since September, and the recovery started in that hour.",
+    "The chip selling sat outside the index - AMD 7%, Intel 5%, Marvell 9% - while the ten-year held near 5.01% and Brent rose 3% on Hormuz."
+   ],
+   "learned": "A frozen sideways call survived a 300-point excursion because the day's selling was in chipmakers the Dow barely holds. The checks misled, not the calls: 'against' was called at the low of a round trip, and the day bias flipped down on a flat day.",
+   "tomorrow": "Judge the New York check the way L14 judges London's - by where the Dow sits against the session open, not by the last three hours - and do not flip the day bias at the extreme of an excursion.",
+   "lessons": [
+    "L1",
+    "L3",
+    "L4",
+    "L6",
+    "L11",
+    "L14",
+    "L15"
+   ]
+  },
   {
    "date": "2026-12-21",
    "kind": "daily",
@@ -1378,9 +1435,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-21:2026-12-21T21:35:00Z",
-  "at": "2026-12-21T21:35:00Z",
-  "title": "📝 US30 day review · Mon 21 Dec",
-  "body": "London ✓ right · New York – flat. A price-weighted index needs breadth, not two big names: Alphabet and Microsoft led all day and the Dow still barely moved, because the ten-year above 5% was pulling every defensive memb"
+  "id": "day:2026-12-22:2026-12-22T21:40:00Z",
+  "at": "2026-12-22T21:40:00Z",
+  "title": "📝 US30 day review · Tue 22 Dec",
+  "body": "London ✓ right · New York ✓ right. A frozen sideways call survived a 300-point excursion because the day's selling was in chipmakers the Dow barely holds. The checks misled, not the calls: 'against' was called at the low"
  }
 }

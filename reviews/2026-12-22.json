@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-22",
+ "kind": "daily",
+ "writtenAt": "2026-12-22T21:40:00Z",
+ "summary": "Both calls were right: a wide London morning round-tripped, and New York held flat as the chip selling bypassed the Dow's members.",
+ "day": {
+  "call": "BEARISH",
+  "conviction": "low",
+  "what": "It ran both ways through a wide morning, fell for three hours after a weak confidence print, then turned on a strong bond auction and closed 0.04% lower - flat, against the Nasdaq's 1.08% loss."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -4,
+   "what": "It popped in the first hour, then sold off through the morning to about a third of a day's range below that high, and climbed back to finish the session a shade under the open.",
+   "why": "Right, and for the stated reason. L4 and L3 did the work together: Tokyo fell 0.7% on the chip bill, but the Dow holds few chipmakers, so nothing overnight was still moving the index at 09:20 and Europe's higher open was correctly ignored. The 14:12 check read the two-way morning as as-expected - L14 applied properly at last, after the 17 and 21 Dec checks called round-tripping excursions 'against'.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -10,
+   "what": "The open was the session high; it fell for three hours after the confidence miss to about a third of a range down, then the bond auction turned it and it closed back near the middle.",
+   "why": "Right, and the rotation leg was exactly the reason given: Nvidia fell over 4% after Congress passed the export bill and S&P cut its credit rating, AMD 7% and Marvell 9%, yet the Dow lost only 0.04% against the Nasdaq's 1.08% - L3 and L6 both paid. The flaw was the 19:02 check, which called the session 'against' at the low of a move that round-tripped, and flipped the day bias to down on a day that finished flat.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Congress passed the chip export bill 331-0 and sent it to Trump; Nvidia fell over 4%, with S&P also cutting its rating to AA minus.",
+  "Consumer confidence at 17:00 fell 10.2 points to 92.2 against about 102 forecast, the largest monthly drop since April 2020.",
+  "Its expectations component fell to 73.8, under the 80 line tied to recession risk - the three-hour afternoon selloff began in that hour.",
+  "The 20:00 twenty-year bond auction drew 2.80 times cover at the lowest yield since September, and the recovery started in that hour.",
+  "The chip selling sat outside the index - AMD 7%, Intel 5%, Marvell 9% - while the ten-year held near 5.01% and Brent rose 3% on Hormuz."
+ ],
+ "learned": "A frozen sideways call survived a 300-point excursion because the day's selling was in chipmakers the Dow barely holds. The checks misled, not the calls: 'against' was called at the low of a round trip, and the day bias flipped down on a flat day.",
+ "tomorrow": "Judge the New York check the way L14 judges London's - by where the Dow sits against the session open, not by the last three hours - and do not flip the day bias at the extreme of an excursion.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L4",
+  "L6",
+  "L11",
+  "L14",
+  "L15"
+ ]
+}
