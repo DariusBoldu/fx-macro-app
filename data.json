@@ -38,7 +38,12 @@
         }
       ]
     },
-    "nextBigEvent": "US November core PCE at 15:30 Wednesday, with Canadian GDP in the same minute, is the last inflation print before the 27 January Fed meeting."
+    "nextBigEvent": "US November core PCE at 15:30 Wednesday, with Canadian GDP in the same minute, is the last inflation print before the 27 January Fed meeting.",
+    "update": {
+      "at": "2026-12-22T07:31:00Z",
+      "title": "US30 London update",
+      "text": "London: Sideways (low) - Asia's chip selling never reached the Dow and the early pop has been given back. New York: a small net move, with Christmas books and nothing red on the card."
+    }
   },
   "dailyRead": "Start with the number that is doing the pricing: the US ten-year is 5.01% on TradingEconomics this morning, up from 4.985% yesterday and the highest since 2008, and it is beating everything else on this board. Hormuz is still being attacked - reports put strikes on vessels in the strait up about 35% over thirty days, war-risk insurance at around ten million dollars a voyage, and a Houthi strike on the Jazan port that killed a worker - and gold fell 1.1% on Monday to 3,606.69 this morning while silver fell 2% to 41.813. A haven complex that will not bid on confirmed attacks is telling you that real rates are the only trade in the room, and that is the single most useful fact for the next four-hour swings: it argues for short metals, for a dollar that is supported rather than stretched, and for treating every geopolitical headline as already discounted. The second story is American but barely a currency story. The House voted 331-0 on Monday to send the AI chip export package - the AI Overwatch Act, the MATCH Act and the Chip Security Act together - to the President, who has not said whether he will sign it; the bill would create restricted and covered chip tiers and would press the Netherlands and Japan to match US controls or face unilateral restrictions on their own equipment makers. Asia took that badly, with SK Hynix off about 4.5%, Samsung about 3.3%, Tokyo Electron about 3% and the Kospi down 1.7% to 2%, and the clearest FX read is the absence of one: the dollar index is 106.2327, up 0.11%, the yen is unchanged at 161.550, and the selling never left the chip aisle. On the currencies themselves, the day belongs to the Canadian dollar, which is higher against all seven others - EUR/CAD down 0.20%, AUD/CAD down 0.19%, NZD/CAD down 0.18%, GBP/CAD down 0.15% - with Brent at 90.2528 and November GDP due at 15:30 Wednesday in the same minute as core PCE. The franc is second, up on five of the seven, which is now two sessions in a row for a currency with a zero policy rate and no meeting until 18 March; that is thin-book carry unwinding rather than a haven bid, because if it were a haven bid gold would not be at a two-week low. Against them, sterling, the euro and both Antipodeans are the sellers' side: EUR/USD 1.06865 down 0.12% and still under the 1.07 it lost on Friday, GBP/USD 1.27633 down 0.10% with nothing on the UK calendar after the backward-looking 09:00 releases, AUD/USD 0.64838 down 0.11% and NZD/USD 0.53655 down 0.12%. The yen deserves its own line: four days after the Bank of Japan took the policy rate to 1.50%, the highest since April 1995, USD/JPY is literally unchanged at 161.550, which is the cleanest available proof that a 275 basis point gap to a Fed heading higher outweighs a hike - but the Ministry of Finance has pledged decisive action, currency diplomat Mimura has warned that excessive moves will be corrected, July's operation was worth more than ninety-six billion dollars after a 163.87 peak, and speculative yen shorts sit only around the 38th percentile, so there is less fuel and more official risk in yen shorts than the differential alone suggests. Ueda speaks at 03:05 Thursday and Tokyo core CPI lands at 01:30 Friday, forecast 3.2% after 2.9%. The calendar is the last thing to weigh and it is nearly empty: there is no red folder anywhere today, US consumer confidence at 17:00 (forecast 101.6 after 103.3) with the Richmond Fed index is the only American data, no Fed official speaks before the 27 January meeting, and then everything arrives at once at 15:30 Wednesday - core PCE at plus 0.2% forecast, final third-quarter GDP at 4.3% and Canadian GDP at plus 0.2% - before the G10 calendar shuts for Christmas. Crowded trends with no catalyst and no official voice, in holiday books, are how squeezes start; the cleanest expressions remain the ones with a score gap of two or more behind them rather than the stretched ones.",
   "today": [
@@ -1122,48 +1127,48 @@
   "geopolitics": "The transmission chain is still intact and still not paying. Attacks on vessels inside the Strait of Hormuz are reported up roughly 35% over the last thirty days, war-risk insurance is running near ten million dollars a voyage, two vessels were struck by projectiles in the strait with fires on board, and a Houthi strike on the Jazan port on Saudi Arabia's Red Sea coast killed a worker after earlier attacks on two refineries, two power stations and a gas plant. The price response this morning was WTI slipping under 81.50 to 81.3494 and Brent at 90.2528. That is the fact to trade around rather than explain away: ten months into this, the marginal shipping attack is priced, and the market is instead weighing the other side - Saudi exports at 6.27 million barrels a day in October, the highest since February, with Goldman Sachs and the IEA both warning of an early-2027 glut. The clearest confirmation comes from the haven complex, which refused to respond at all: gold fell 1.1% on Monday to 3,606.69, a two-week low, and silver 2% to 41.813, because the US ten-year reached 5.01%, its highest since 2008. When real rates are at generational highs they beat a war premium, and that ordering is the single most useful thing on this board for the next four-hour swings. The FX read follows directly. The Canadian dollar is the day's strongest and rose against all seven other majors, but it is being paid on a Brent price that is holding rather than extending, which is why the score stays at plus one and why November GDP at 15:30 Wednesday now matters more than the next headline from the strait. The franc has gained for two straight sessions and that is not a haven bid - if it were, gold would not be at a two-week low - it is carry being unwound in thin holiday books ahead of a central bank that has said it will intervene as necessary and will not move off zero before 18 March. For equities the war premium is a sector story rather than an index story: European defence names stay bid while the strait is being shot at, and German gas at 67.8438 euros per megawatt hour, a four-month low on mild weather and record LNG arrivals, is pulling the other way on input costs. The asymmetry that remains is binary and unpriced: an actual interruption to flows rather than another strike on a ship would reprice crude, the Canadian dollar, gold and the franc together in minutes, and nothing in today's prices is paying anybody to wait for it.",
   "us30": {
     "date": "2026-12-22",
-    "stage": "london",
-    "updatedAt": "2026-12-22T06:45:00Z",
+    "stage": "london-update",
+    "updatedAt": "2026-12-22T07:31:00Z",
     "bias": "RANGE",
     "conviction": "low",
-    "headline": "The chip bill is hitting Asian semiconductors, not the Dow's heavyweights, and Christmas week has no US data to trade.",
+    "headline": "Asia sold chips and Europe opens higher, but neither is moving the Dow itself, and Christmas week has no US data to trade.",
     "sessions": {
       "london": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "Quiet two-way trade is likely. Asia's chip selling has not touched the Dow itself overnight, Europe has no American catalyst to trade, and holiday books are thin."
+        "note": "Quiet two-way trade is likely. Asia's chip selling never reached the Dow overnight, the early pop has already been given back, and Europe's higher open is not a Dow signal."
       },
       "ny": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "A small net move looks likeliest with no real US release, no Dow earnings and no Fed speaker. New York is rarely sideways, but holiday-week books earn the exception."
+        "note": "A small net move still looks likeliest: holiday books, no Fed speaker and no Dow earnings. New York rarely goes sideways, but Christmas week earns the exception."
       }
     },
     "drivers": [
       {
         "k": "Chip bill",
-        "v": "Export curbs went to Trump; Nvidia is exposed but its price weight here is small",
+        "v": "Passed the House unanimously; Tokyo fell 0.7% on it but Dow chip weight is small",
         "s": -1
       },
       {
         "k": "Yields",
-        "v": "The ten-year is above 5%, the highest since 2008, and it caps the dividend members",
+        "v": "The ten-year holds just above 5%, which keeps the dividend members under pressure",
         "s": -1
-      },
-      {
-        "k": "Breadth",
-        "v": "Only 12 of the 30 members rose yesterday, so the rally has no width behind it",
-        "s": -1
-      },
-      {
-        "k": "Data",
-        "v": "Nothing today but consumer confidence, and no Fed speaker before Christmas",
-        "s": 0
       },
       {
         "k": "Momentum",
-        "v": "Four straight gains, and thin books have let every dip find buyers so far",
+        "v": "Four straight gains and thin books, where every dip has found buyers so far",
         "s": 1
+      },
+      {
+        "k": "Data",
+        "v": "Nothing red today; consumer confidence at 17:00 is forecast softer than November",
+        "s": 0
+      },
+      {
+        "k": "Europe",
+        "v": "Stoxx futures point about 0.3% higher, but Europe is a poor guide to the Dow",
+        "s": 0
       }
     ],
     "applied": [
@@ -1176,5 +1181,5 @@
       "L15"
     ]
   },
-  "updatedAt": "2026-12-22T06:23:09.946Z"
+  "updatedAt": "2026-12-22T07:23:49.773Z"
 }
