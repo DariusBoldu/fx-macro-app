@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-23",
+ "kind": "daily",
+ "writtenAt": "2026-12-23T21:25:00Z",
+ "summary": "London's sideways call held in a quiet morning, but New York missed: the Dow dipped after the open, then climbed all afternoon to close at its high.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "low",
+  "what": "It drifted quietly through London, popped and gave it back on the inflation print, dipped after the New York open, then rose steadily all afternoon to close 0.65% higher at the day's high."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 3,
+   "what": "It traded both sides of the open through the morning and ground up to the day's highs by midday, then came back to finish the session a shade above where it started.",
+   "why": "Right, and for the stated reason. L4 and L3 did the work again: the overnight Iran and chip-curb relief was already in the price and was not moving the Dow itself at 09:20, while Europe's firm open - a rally that ran all day - was correctly ignored. The 14:09 check read the grind to the morning high as as-expected rather than against, exactly how L14 says an excursion that can round-trip should be read.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 20,
+   "what": "A quick dip in the first hour put the open near the session low, and from 18:00 the Dow climbed almost without pause, closing at the day's high about a fifth of a range up.",
+   "why": "Wrong, and the 16:03 update's own reasoning was the problem: it read core PCE as on forecast and the pop as sold, and dropped the chip leg the 08:00 call had. The monthly core was in line but the annual rate came in above forecast, the highest since 2023 - and stocks rose anyway, because the real story was Nvidia, a Dow member, rebounding about 4% as chips steadied. L6's holiday exception met a trending session.",
+   "error": "sideways-on-move-day"
+  }
+ },
+ "drivers": [
+  "Chip stocks steadied after Tuesday's drop; Nvidia, a Dow member, rebounded about 4% and led the index higher all afternoon.",
+  "Core PCE at 15:30 rose 0.2% on the month as forecast, but the annual core rate came in above forecast, the highest since 2023.",
+  "Stocks rose anyway: January hike odds held near 83% and the ten-year sat just above 5%, barely changed, so yields were no brake.",
+  "Oil eased again as the Iran escalation premium deflated, lifting the airlines and helping the broad tone.",
+  "Thin pre-holiday books cut the range but not the direction: the last two hours were the strongest and the close was the high."
+ ],
+ "learned": "Thin holiday books shrink the range, not the trend. A sideways New York call needs the absence of a trend, not just an empty calendar - and when the index's own heavyweight is rebounding from the previous day's selloff, the trend is already there.",
+ "tomorrow": "Before calling New York sideways in Christmas week, check whether a Dow member is leading a move in progress. If the index is retracing the previous day's sector selloff, take the low-conviction direction instead.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L6",
+  "L14",
+  "L15",
+  "L16"
+ ]
+}
