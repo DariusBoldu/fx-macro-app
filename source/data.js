@@ -45,9 +45,9 @@ window.FX_DATA = {
     },
     "nextBigEvent": "US November core PCE at 15:30 today, with Canadian GDP in the same minute, is the last inflation print of the year before the 27 January Fed meeting.",
     "update": {
-      "at": "2026-12-23T12:09:00Z",
-      "title": "US30 midday update",
-      "text": "London is going as called, two-sided but now grinding at its highs; New York stays sideways and low until core PCE prints at 15:30, an hour before the open."
+      "at": "2026-12-23T13:38:57Z",
+      "title": "🇨🇦 CAD analysis updated",
+      "text": "October GDP plus 0.2% m/m, exactly as forecast after minus 0.3%, but on an oil sands rebound with services down 0.2% and November flagged at minus 0.1%."
     }
   },
   "dailyRead": "The board has not changed its mind about anything; the news changed around it and the board shrugged. Two reversals arrived overnight, both from the President: he said there are no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, which pulled WTI back under $84 to 83.76 and took the edge off Brent's near-4% jump to roughly $93-94; and he is openly casting doubt on the sweeping AI chip export package Congress passed 331-0 and sent to his desk, which is the reason European equities opened firm, the DE40 up 0.85% to 26,159 and the EU50 up 0.64% to 6,220, while Asia split between a lower Nikkei and a higher wider Asia-Pacific index. Neither reversal reached the currency market, because the currency market is trading one thing: the US ten-year at 5.025%, up from 5.01%, with the dollar index at 106.315 and up 0.18% near a 21-month peak and the dollar higher against all seven other majors. The cleanest evidence of that remains the haven complex, which keeps refusing to behave - gold at 3,599.42 and silver at 41.18 have now fallen for four straight sessions and sit near 15-month lows, gold on track for its steepest annual drop since 2013 at about minus 17% and silver its worst since 1981 at about minus 41%, while four tankers were reported on fire in the Strait of Hormuz and two LNG carriers were attacked, pushing EU gas 2.08% higher to 71.55 euros. Real rates are simply louder than a war premium. Beneath the dollar, the order is set by growth, not policy: the New Zealand dollar is the weakest currency on the day, down 0.41% to 0.53659 and lower against all seven others with annual growth now 1.7% after the revisions took 2.6% down to 2.3% and wage growth at just 2.0%, the lowest of the eight; sterling sits near a 19-month low at 1.27646 after the Office for National Statistics cut third-quarter growth to 0.6% from 0.7% on a 1.3% fall in construction, with pay growth down to 3.3% and the December composite PMI at 50.5 from 53.4; and the Australian dollar is caught in the worst combination on the board, an inflation indicator at a series-high 4.9% against a composite PMI of 42.4. Two currencies are quietly better than the tape suggests. The yen gained on all six of its crosses while staying pinned at 161.698 against the dollar, and that is the first evidence for the rise to 1.50% doing anything at all four sessions on; its core CPI at 2.6% from 2.2% and a 53.0 composite PMI are the best data pair on this board, Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%, so the yen's score moves up from minus one to zero on the data rather than on the price. The Canadian dollar keeps plus one, but its reason has quietly swapped: yesterday it was the day's strongest on oil, and today the oil leg weakened and it lost ground to the dollar, the yen and the franc while still beating the euro, sterling and the Antipodeans - what is holding it up now is a labour market at 6.4% unemployment from 6.7% with 23.9 thousand jobs added, not crude. The franc stays at minus one and this is the third session running where it has gained without a policy reason: zero rate, core inflation 0.6%, no SNB meeting until 18 March and a Bank that says it will intervene as necessary. The cleanest trades are therefore still the widest score gaps rather than today's headlines - short sterling against the dollar and the Canadian dollar, short the New Zealand dollar against the dollar and the Canadian dollar, and long the euro against sterling after the growth revision - and short gold and silver while the ten-year holds above 5%. Everything is conditional on 15:30: core PCE at 0.2% m/m after 0.3% is the last inflation print of the year, Canadian GDP at plus 0.2% after minus 0.3% lands in the same minute, and with no Fed voice before 27 January a crowded dollar trend in holiday books has more to fear from a soft print than to gain from a firm one.",
@@ -122,7 +122,7 @@ window.FX_DATA = {
     "CAD": {
       "next": "hold",
       "when": "Wednesday January 27 at 16:45",
-      "note": "With the Monetary Policy Report. Macklem said December's rise put the policy rate in the middle of the neutral zone and the Council said further hikes are unlikely in its base case; core inflation at 1.8% is below target, headline has fallen to 2.4% from 3.1% and the composite PMI is 47.7 in contraction. The one firm leg is the labour market, with unemployment down to 6.4% from 6.7% and 23.9 thousand jobs added. November GDP at 15:30 today, forecast plus 0.2% after minus 0.3%, and the Summary of Deliberations at 20:30 are the only two things that can move this before the meeting."
+      "note": "With the Monetary Policy Report. Macklem said December's rise put the policy rate in the middle of the neutral zone and the Council said further hikes are unlikely in its base case, and today's data does nothing to challenge that: October GDP rose 0.2% m/m as forecast, but only because mining and oil and gas rebounded 3.2% while services fell 0.2%, and Statistics Canada's advance estimate for November is minus 0.1%. Core inflation is 1.8% below target, headline has fallen to 2.4% from 3.1% and the composite PMI is 47.7 in contraction; the labour market, with unemployment down to 6.4% and 23.9 thousand jobs added, is the only argument against a hold. The Summary of Deliberations at 20:30 is the last read before the meeting."
     },
     "CHF": {
       "next": "hold",
@@ -131,6 +131,12 @@ window.FX_DATA = {
     }
   },
   "today": [
+    {
+      "ccy": "CAD",
+      "moved": true,
+      "headline": "October GDP rose 0.2% m/m, exactly as forecast after minus 0.3%, but on a 3.2% oil sands rebound while services fell 0.2% - and November is already flagged at minus 0.1%.",
+      "read": "The print clears a risk without improving the picture: the growth came from mining, quarrying and oil and gas resuming after refinery turnarounds, with wholesale trade down 1.9% and retail down 1.3%. The currency barely moved - still weaker against the dollar, the yen and the franc, firmer against the euro, sterling and the New Zealand dollar - and keeps plus one on the labour market alone. The Summary of Deliberations at 20:30 is the last item before the 27 January meeting."
+    },
     {
       "ccy": "NZD",
       "moved": true,
@@ -168,12 +174,6 @@ window.FX_DATA = {
       "read": "The euro is beating only sterling and the New Zealand dollar, which is roughly what a zero score earns. Inflation at 3.7% from 4.0% and core at 2.4% from 2.6% give the doves their argument, rising unemployment at 6.6% supports them, and staff lifting the 2027 forecast to 3.1% from 2.5% is the hawks' reply - about 70% is priced for March rather than February. With no euro-area release before Christmas the pair trades the dollar side only, which means core PCE at 15:30 decides it."
     },
     {
-      "ccy": "CAD",
-      "moved": true,
-      "headline": "Held plus one but swapped its reason: it lost to the dollar, the yen and the franc as crude fell back under $84, while still beating the euro, sterling and both Antipodeans.",
-      "read": "Yesterday it was the strongest currency on the board on oil; today the oil leg weakened and what is holding it up is the labour market - unemployment at 6.4% from 6.7% with 23.9 thousand jobs added, the one firm leg in a picture where core inflation is 1.8% below target and the composite PMI is 47.7. November GDP at 15:30 is forecast at plus 0.2% after minus 0.3%, in the same minute as US core PCE, and the Summary of Deliberations follows at 20:30."
-    },
-    {
       "ccy": "CHF",
       "moved": false,
       "headline": "A third straight session of quiet gains, higher against five of the seven - NZD/CHF down 0.35%, GBP/CHF 0.20% and AUD/CHF 0.17% - with no Swiss news behind it.",
@@ -193,9 +193,9 @@ window.FX_DATA = {
       "ccy": "CAD",
       "score": 1,
       "verdict": "MIXED",
-      "tag": "Stays at plus one but the reason underneath it changed today: it lost to the dollar, the yen and the franc as crude fell back under $84 to 83.76, and is now held up by the labour market rather than by oil",
-      "drivers": "Policy rate 2.75% after the 9 December rise, headline inflation 2.4% from 3.1% with core 1.8% below target, unemployment 6.4% from 6.7% with 23.9 thousand jobs added, third-quarter GDP 0.5% q/q and 1.6% annual, composite PMI 47.7 in contraction, and USD/CAD 1.43626.",
-      "forward": "⚖️ Balanced, and the verdict moves from strengthening to mixed because the leg that earned the score yesterday has weakened. Yesterday the Canadian dollar was the strongest currency on the board with Brent at 90.25 and rising; today Trump said there are no immediate plans for further strikes on Iran, WTI fell 0.68% to 83.76, and the currency gave ground to the dollar, the yen and the franc while still beating the euro, sterling and both Antipodeans. What is left holding it is domestic and narrow: unemployment down to 6.4% from 6.7% with 23.9 thousand jobs added is genuinely the one firm leg in this picture, against core inflation at 1.8% below target, headline at 2.4% and a composite PMI of 47.7 that has been in contraction all quarter. Policy is explicitly parked - Macklem said December's rise put the rate in the middle of the neutral zone and the Council said further hikes are unlikely in its base case - so there is no tightening story to buy. Two things can move it before 27 January and both land today: November GDP at 15:30, forecast plus 0.2% after minus 0.3%, in the same minute as US core PCE so USD/CAD takes both shocks at once, and the Summary of Deliberations at 20:30, which matters for how united that 'unlikely' was. The asymmetry is still the wrong way round for a currency this well bid on crosses - a miss on GDP costs more than a beat pays, particularly with the oil support now weaker than it was 24 hours ago. Invalidated downward by GDP at zero or negative with crude holding under $84; upward by a GDP beat plus a fresh escalation that puts Brent back above $95."
+      "tag": "Stays at plus one and the October GDP print changed nothing: plus 0.2% m/m exactly as forecast after minus 0.3%, but the gain was an oil sands rebound, services fell 0.2%, and Statistics Canada already flags November at minus 0.1%",
+      "drivers": "October GDP plus 0.2% m/m as forecast after minus 0.3%, with mining and oil and gas up 3.2% and services down 0.2%, November advance-estimated at minus 0.1%; policy rate 2.75%, headline inflation 2.4% with core 1.8% below target, unemployment 6.4% with 23.9 thousand jobs added, composite PMI 47.7, and USD/CAD 1.43728.",
+      "forward": "⚖️ Balanced, and the one scheduled test before 27 January is now behind it with nothing resolved. October GDP printed plus 0.2% m/m exactly as forecast after minus 0.3%, so the headline removes a tail risk, but the detail is weaker than the number: goods output rose 1.2% almost entirely because mining, quarrying and oil and gas extraction jumped 3.2% as oil sands production resumed after refinery turnarounds - its best month since December 2020 - with manufacturing adding 1.3%, while services fell 0.2% as wholesale trade dropped 1.9% and retail 1.3%. That is a one-off supply rebound sitting on top of a soft consumer, and Statistics Canada's own advance estimate already puts November at minus 0.1% as mining and utilities give it back. So the currency keeps plus one on the labour market alone - unemployment 6.4% from 6.7% with 23.9 thousand jobs added - against core inflation at 1.8% below target, headline at 2.4%, a composite PMI of 47.7 in contraction, and an oil leg that has gone with crude back under $84. Policy stays parked: Macklem called December's rise mid-neutral and the Council said further hikes are unlikely in its base case, and a one-off October with a negative November does nothing to change that. The Summary of Deliberations at 20:30 is the last item of the year and only matters for how united that word was. Invalidated downward by a dovish Summary of Deliberations or crude breaking lower, which would leave only the jobs leg standing; upward by a fresh Hormuz escalation that puts Brent back above $95."
     },
     {
       "ccy": "JPY",
@@ -272,8 +272,8 @@ window.FX_DATA = {
       "sym": "USD/CAD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Plus two against plus one is too narrow to trade with conviction, and 1.43626 rose only 0.10% even as crude fell back under $84 and took the Canadian dollar's best leg with it.",
-      "risk": "Both legs print in the same minute at 15:30 - US core PCE and Canadian November GDP, forecast plus 0.2% after minus 0.3% - so the pair takes two shocks at once; the Summary of Deliberations at 20:30 is a second, smaller one."
+      "why": "Both legs printed in the same minute and both were in line - US core PCE at 0.2% m/m and Canadian October GDP at plus 0.2% - so the pair sits where it was at 1.43728, up 0.17%, with plus two against plus one too narrow to trade.",
+      "risk": "The Canadian detail was the weaker half, a 3.2% oil sands rebound with services down 0.2% and November advance-estimated at minus 0.1%, which tilts the risk higher; against that, a crowded dollar trend in holiday books. The Summary of Deliberations at 20:30 is the last scheduled item."
     },
     {
       "sym": "AUD/USD",
@@ -328,8 +328,8 @@ window.FX_DATA = {
       "sym": "EUR/CAD",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "Zero against plus one and 1.53320 fell 0.12%, but the conviction comes down from medium because the Canadian dollar's oil leg weakened today - crude fell back under $84 - leaving the short resting on a labour market at 6.4% unemployment.",
-      "risk": "Canadian GDP at 15:30, forecast plus 0.2% after minus 0.3%, is the direct risk and a miss hurts a currency already well bid on crosses; EU gas rising 2.08% on the LNG tanker attacks is a second, smaller drag on the euro side."
+      "why": "Zero against plus one and 1.53434 fell 0.05% through the Canadian print, which matched forecast at plus 0.2% after minus 0.3% - the short survives, but it now rests on a labour market at 6.4% unemployment rather than on growth or oil.",
+      "risk": "October's gain was a one-off oil sands rebound and Statistics Canada already flags November at minus 0.1%, so the Canadian leg is thin; EU gas up 2.08% on the LNG tanker attacks is the drag on the euro side keeping it alive."
     },
     {
       "sym": "EUR/CHF",
@@ -363,8 +363,8 @@ window.FX_DATA = {
       "sym": "GBP/CAD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Minus two against plus one and 1.83285 fell 0.13%: the UK growth revision against a Canadian labour market at 6.4% unemployment with 23.9 thousand jobs added is still one of the two cleanest gaps on the board.",
-      "risk": "The Canadian oil leg weakened today with crude back under $84, so the short rests more on sterling than before; Canadian GDP at 15:30 is the one scheduled risk, and a miss would take the better half of the thesis away."
+      "why": "Minus two against plus one and 1.83287 fell 0.13%: Canadian GDP matching forecast at plus 0.2% after minus 0.3% keeps the better side intact against a UK quarter revised down to 0.6%, still one of the cleanest gaps on the board.",
+      "risk": "The Canadian growth is one-off - oil sands resuming, with November advance-estimated at minus 0.1% - so this leans mostly on sterling; a dovish Summary of Deliberations at 20:30 would take the rest of it away."
     },
     {
       "sym": "GBP/CHF",
@@ -391,8 +391,8 @@ window.FX_DATA = {
       "sym": "AUD/CAD",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "Minus one against plus one and 0.93196 fell 0.11%, but the Canadian side weakened today as crude fell back under $84, so this now leans on Australia's 42.4 composite PMI rather than on oil.",
-      "risk": "Both are commodity currencies, so a fresh Hormuz escalation or a copper rally can flip the relative read quickly; Canadian GDP at 15:30 is the scheduled risk to the short leg."
+      "why": "Minus one against plus one, and the pair went nowhere on the Canadian print at 0.93312, up 0.02%: an in-line plus 0.2% keeps a thin Canadian edge against Australia's 42.4 composite PMI and a series-high 4.9% inflation indicator.",
+      "risk": "Both sides are commodity currencies with weak growth, and the Canadian October gain was an oil sands one-off with November flagged at minus 0.1%, so the gap can close without anything happening in Australia."
     },
     {
       "sym": "AUD/CHF",
@@ -412,8 +412,8 @@ window.FX_DATA = {
       "sym": "NZD/CAD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Minus one against plus one and it worked cleanly: 0.77063 fell 0.32% as the New Zealand dollar was the weakest of the eight and the Canadian labour market stayed the firmest leg in its own picture.",
-      "risk": "The Canadian oil support weakened today with crude under $84, and Canadian GDP at 15:30 is a direct two-way risk - a miss would narrow this gap faster than anything on the New Zealand side."
+      "why": "Minus one against plus one and it keeps working: 0.77208 fell 0.12% with Canadian GDP in line at plus 0.2%, against New Zealand annual growth of 1.7% and wage growth of 2.0%, the weakest pair of numbers on the board.",
+      "risk": "The Canadian side is narrower than it looks - October's gain was mining and oil sands resuming and November is advance-estimated at minus 0.1% - so this is really a short New Zealand dollar trade; holiday liquidity is the other risk."
     },
     {
       "sym": "NZD/CHF",
@@ -424,17 +424,17 @@ window.FX_DATA = {
     },
     {
       "sym": "CAD/JPY",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Plus one against zero but conviction comes down from medium on both legs at once: 112.589 fell 0.09% as crude slipped back under $84 and the yen firmed on every cross after its upgrade.",
-      "risk": "Two scheduled risks inside 48 hours cut against it - Canadian GDP at 15:30 and Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%; a fresh Hormuz escalation is the one thing that would restore the oil leg."
+      "why": "Comes off long because the growth leg has now gone the way of the oil leg: October GDP matched forecast at plus 0.2% but only because oil sands output resumed, services fell 0.2% and November is advance-estimated at minus 0.1%, while the yen was upgraded to zero and 112.478 fell 0.19%.",
+      "risk": "A fresh Hormuz escalation that puts crude back above $95 would restore the Canadian side quickly; on the other side Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%."
     },
     {
       "sym": "CAD/CHF",
       "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "Plus one against minus one, the widest gap among the franc crosses, yet 0.60320 only fell 0.02% - the policy case is a 2.75% rate against zero, with the Canadian labour market the firmer of the two domestic pictures.",
-      "risk": "Both currencies rose against the board's losers today, which is why the pair went nowhere; Canadian GDP at 15:30 is the scheduled risk, and the franc's year-end bid is the unscheduled one."
+      "why": "Plus one against minus one is still the widest gap among the franc crosses and the policy case is unchanged at 2.75% against zero, though 0.60252 fell 0.13% and the Canadian print - in line at plus 0.2% but built on an oil sands rebound - added nothing to it.",
+      "risk": "The franc has risen three sessions running without a domestic reason and the Canadian growth leg now has November advance-estimated at minus 0.1%, so the carry argument is doing all the work; the Summary of Deliberations at 20:30 is the scheduled risk."
     },
     {
       "sym": "CHF/JPY",
@@ -510,10 +510,19 @@ window.FX_DATA = {
     },
     {
       "date": "Wed 23 Dec",
-      "event": "Canada November GDP (Statistics Canada)",
+      "event": "Canada October GDP (Statistics Canada)",
       "impact": "high",
       "when": "2026-12-23T13:30:00Z",
-      "note": "At 15:30, forecast plus 0.2% after minus 0.3%. It lands in the same minute as US core PCE, so USD/CAD takes both at once. With the currency already well bid on crosses and the oil leg weaker than yesterday, a miss costs more than a beat pays."
+      "note": "At 15:30. Real GDP by industry rose 0.2% m/m in October, exactly as forecast after minus 0.3%, but the composition is poor: goods output rose 1.2% almost entirely because mining, quarrying and oil and gas extraction jumped 3.2% as oil sands production resumed after refinery turnarounds, its best month since December 2020, while services fell 0.2% with wholesale trade down 1.9% and retail down 1.3%. Statistics Canada's advance estimate puts November at minus 0.1%.",
+      "result": [
+        {
+          "title": "GDP m/m",
+          "actual": "0.2%",
+          "forecast": "0.2%",
+          "previous": "-0.3%",
+          "cmp": "in line"
+        }
+      ]
     },
     {
       "date": "Thu 24 Dec",
@@ -1071,7 +1080,7 @@ window.FX_DATA = {
       "growth": {
         "value": "1.6%",
         "trend": "rising",
-        "note": "Q3 annual, from 1.4%; 0.5% q/q. Composite PMI 47.7 in contraction; November GDP m/m at 15:30 today, forecast plus 0.2% after minus 0.3%",
+        "note": "Q3 annual, from 1.4%; 0.5% q/q. October GDP rose 0.2% m/m exactly as forecast after minus 0.3%, but on a 3.2% oil sands rebound with services down 0.2%; Statistics Canada's advance estimate for November is minus 0.1%. Composite PMI 47.7 in contraction",
         "hist": [
           1.4,
           0.9,
