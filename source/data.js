@@ -43,7 +43,12 @@ window.FX_DATA = {
         }
       ]
     },
-    "nextBigEvent": "US November core PCE at 15:30 today, with Canadian GDP in the same minute, is the last inflation print of the year before the 27 January Fed meeting."
+    "nextBigEvent": "US November core PCE at 15:30 today, with Canadian GDP in the same minute, is the last inflation print of the year before the 27 January Fed meeting.",
+    "update": {
+      "at": "2026-12-23T07:23:35Z",
+      "title": "US30 London update",
+      "text": "London: Sideways (low) - nothing from overnight is still moving the Dow, Asia's drop was in chipmakers it barely holds, and core PCE at 15:30 decides the afternoon."
+    }
   },
   "dailyRead": "The board has not changed its mind about anything; the news changed around it and the board shrugged. Two reversals arrived overnight, both from the President: he said there are no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, which pulled WTI back under $84 to 83.76 and took the edge off Brent's near-4% jump to roughly $93-94; and he is openly casting doubt on the sweeping AI chip export package Congress passed 331-0 and sent to his desk, which is the reason European equities opened firm, the DE40 up 0.85% to 26,159 and the EU50 up 0.64% to 6,220, while Asia split between a lower Nikkei and a higher wider Asia-Pacific index. Neither reversal reached the currency market, because the currency market is trading one thing: the US ten-year at 5.025%, up from 5.01%, with the dollar index at 106.315 and up 0.18% near a 21-month peak and the dollar higher against all seven other majors. The cleanest evidence of that remains the haven complex, which keeps refusing to behave - gold at 3,599.42 and silver at 41.18 have now fallen for four straight sessions and sit near 15-month lows, gold on track for its steepest annual drop since 2013 at about minus 17% and silver its worst since 1981 at about minus 41%, while four tankers were reported on fire in the Strait of Hormuz and two LNG carriers were attacked, pushing EU gas 2.08% higher to 71.55 euros. Real rates are simply louder than a war premium. Beneath the dollar, the order is set by growth, not policy: the New Zealand dollar is the weakest currency on the day, down 0.41% to 0.53659 and lower against all seven others with annual growth now 1.7% after the revisions took 2.6% down to 2.3% and wage growth at just 2.0%, the lowest of the eight; sterling sits near a 19-month low at 1.27646 after the Office for National Statistics cut third-quarter growth to 0.6% from 0.7% on a 1.3% fall in construction, with pay growth down to 3.3% and the December composite PMI at 50.5 from 53.4; and the Australian dollar is caught in the worst combination on the board, an inflation indicator at a series-high 4.9% against a composite PMI of 42.4. Two currencies are quietly better than the tape suggests. The yen gained on all six of its crosses while staying pinned at 161.698 against the dollar, and that is the first evidence for the rise to 1.50% doing anything at all four sessions on; its core CPI at 2.6% from 2.2% and a 53.0 composite PMI are the best data pair on this board, Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%, so the yen's score moves up from minus one to zero on the data rather than on the price. The Canadian dollar keeps plus one, but its reason has quietly swapped: yesterday it was the day's strongest on oil, and today the oil leg weakened and it lost ground to the dollar, the yen and the franc while still beating the euro, sterling and the Antipodeans - what is holding it up now is a labour market at 6.4% unemployment from 6.7% with 23.9 thousand jobs added, not crude. The franc stays at minus one and this is the third session running where it has gained without a policy reason: zero rate, core inflation 0.6%, no SNB meeting until 18 March and a Bank that says it will intervene as necessary. The cleanest trades are therefore still the widest score gaps rather than today's headlines - short sterling against the dollar and the Canadian dollar, short the New Zealand dollar against the dollar and the Canadian dollar, and long the euro against sterling after the growth revision - and short gold and silver while the ten-year holds above 5%. Everything is conditional on 15:30: core PCE at 0.2% m/m after 0.3% is the last inflation print of the year, Canadian GDP at plus 0.2% after minus 0.3% lands in the same minute, and with no Fed voice before 27 January a crowded dollar trend in holiday books has more to fear from a soft print than to gain from a firm one.",
   "snapshot": [
@@ -587,47 +592,47 @@ window.FX_DATA = {
   "geopolitics": "The transmission ran backwards today, and it is worth being precise about why. Brent jumped almost 4% on Tuesday to around $93-94 as attacks on Middle East energy infrastructure and shipping escalated: Iran claimed four tankers caught fire in the Strait of Hormuz, two LNG carriers were attacked, and further vessel attacks were reported near UAE and Iraqi waters. Then the President met Israel's new Prime Minister Gadi Eisenkot in Florida and said there were no immediate plans to launch further strikes against Iran, and WTI gave back part of the move to 83.76, down 0.68% and back under $84. Nothing physical changed - the ships are still being hit - so what deflated was the expectation of escalation, not the risk itself, and the two are not the same thing. The rest of the complex splits along that line. EU natural gas rose 2.08% to 71.55 euros per megawatt hour, because an attack on an LNG carrier is a supply fact rather than a policy expectation, and it lands on a Europe whose storage is at a record-low 55.2% for the time of year with Germany near 44%; only above-average December temperatures and record US LNG arrivals are capping it. Gold at 3,599.42 and silver at 41.18 fell for a fourth straight session to near 15-month lows and will not bid on any of it, which is the single most informative fact on this board: a ten-year at 5.025% and a dollar near a 21-month peak are beating a live shooting war in the world's most important oil chokepoint. The FX read follows from that ordering. The Canadian dollar is the currency with the most direct oil leg and it lost ground to the dollar, the yen and the franc today as crude came off - it is being held up now by a labour market at 6.4% unemployment, not by Brent, which is a weaker foundation than yesterday's. The franc is the test case for the haven channel and it failed it: it kept rising as the premium deflated, which means year-end positioning, not safety flow, and it is why the franc stays at minus one. For equities the same relief is a tailwind, with the DE40 up 0.85% and the EU50 up 0.64%, though German gas rising cuts against the DAX's heaviest industrial and chemical weights. The asymmetry to carry into a four-day holiday break is clear enough: the premium has been priced out twice in a week on words, while the attacks have continued throughout, so a genuine escalation over Christmas would reprice crude, the Canadian dollar and the gold complex into the thinnest liquidity of the year.",
   "us30": {
     "date": "2026-12-23",
-    "stage": "london",
-    "updatedAt": "2026-12-23T06:25:00Z",
+    "stage": "london-update",
+    "updatedAt": "2026-12-23T07:23:35Z",
     "bias": "RANGE",
     "conviction": "low",
-    "headline": "Trump eased both the Iran and chip-curb fears overnight, but a ten-year above 5% and the year's last inflation print keep the day two-sided.",
+    "headline": "Thin Christmas-week books and a calm overnight session leave the Dow two-sided until the year's last inflation print at 15:30.",
     "sessions": {
       "london": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "Quiet two-way trade is the base case. The overnight relief lifted Europe but never reached the Dow, which is flat and slightly lower, and Europe's direction is not a Dow signal."
+        "note": "Nothing from overnight is still pushing the Dow itself: Asia fell on chipmakers the index barely holds, and Europe's firm open is not a Dow signal. Expect two-way trade."
       },
       "ny": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "Thin pre-Christmas books argue for a small net move even in New York. Core PCE at 15:30 is the one thing that breaks it, and guessing its direction beforehand is what loses money."
+        "note": "Core PCE at 15:30 sets the afternoon, so the New York update commits once it prints. Until then thin holiday books argue for a small net move either way."
       }
     },
     "drivers": [
       {
-        "k": "Oil / Iran",
-        "v": "Trump says no immediate plans to strike Iran again, and crude has come back off its highs",
-        "s": 1
-      },
-      {
-        "k": "Chips",
-        "v": "He is now casting doubt on the very export curbs that hit the market on Tuesday",
-        "s": 1
-      },
-      {
-        "k": "Yields",
-        "v": "The ten-year is above 5% near a two-week high, which caps any rally in the index",
-        "s": -1
-      },
-      {
         "k": "Data",
-        "v": "Core PCE at 15:30 is the last inflation print of the year and decides the afternoon",
+        "v": "Core PCE at 15:30 is the year's last inflation print and decides the afternoon",
         "s": 0
       },
       {
+        "k": "Fed",
+        "v": "Futures price about an 85% chance of a January hike, so a hot core would bite",
+        "s": -1
+      },
+      {
+        "k": "Yields",
+        "v": "The ten-year is holding near 5%, barely changed overnight and still a cap",
+        "s": -1
+      },
+      {
+        "k": "Oil / Iran",
+        "v": "Crude slipped back under $84 after Trump ruled out immediate strikes on Iran",
+        "s": 1
+      },
+      {
         "k": "Holiday",
-        "v": "Last full session before Christmas; thin books and no Fed speaker left this year",
+        "v": "Last full session before the Christmas Eve half-day; no Fed speakers left this year",
         "s": 0
       }
     ],
@@ -637,7 +642,7 @@ window.FX_DATA = {
       "L4",
       "L6",
       "L8",
-      "L11"
+      "L14"
     ]
   },
   "macro": {
