@@ -6,48 +6,32 @@ window.FX_DATA = {
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Yesterday's two stories both went into reverse overnight, and the President was the reason for each. Crude slipped under $84 after Trump said there were no immediate plans to launch further strikes against Iran, following talks with Israeli Prime Minister Gadi Eisenkot in Florida, giving back part of Brent's near-4% jump to around $93-94; and he is now casting doubt on the sweeping AI chip export curbs Congress sent him 331-0, which is why Europe opened firm with the DE40 up 0.85% at 26,159 and the EU50 up 0.64% at 6,220 while Asia split, the Nikkei down and the wider Asia-Pacific index up. Currencies, once again, did not care. The dollar index is 106.315, up 0.18% and near a 21-month peak, the ten-year is 5.025% against 5.01% yesterday, and the dollar rose against all seven other majors - that single real-rate story is still the only one this board is pricing, with gold at 3,599.42 and silver at 41.18 both falling for a fourth straight session and sitting near 15-month lows. Underneath it the New Zealand dollar is the day's weakest, down 0.41% to 0.53659 and lower against all seven others, sterling is near a 19-month low after third-quarter growth was revised down to 0.6%, and the yen is the quiet firm one, up on all six crosses while pinned at 161.698 against the dollar. Core PCE at 15:30, with Canadian GDP in the same minute, is the last inflation print of the year.",
     "nextEvent": {
-      "event": "US November core PCE",
-      "ccy": "USD",
-      "when": "2026-12-23T13:30:00Z",
-      "figures": [
-        {
-          "label": "Core PCE m/m",
-          "forecast": "0.2%",
-          "previous": "0.3%"
-        },
-        {
-          "label": "Final GDP q/q",
-          "forecast": "4.3%",
-          "previous": "4.3%"
-        },
-        {
-          "label": "Personal spending m/m",
-          "forecast": "0.3%",
-          "previous": "0.3%"
-        }
-      ],
-      "why": "The Fed's own preferred gauge and the last US inflation print of 2026. Core CPI has already turned up to 2.9% from 2.6%, so a firm core PCE leaves nothing standing against a January rise, and no Fed voice speaks before the meeting.",
-      "priced": "A January Fed hike is priced near 83% and a further March rise near 60%",
+      "event": "BoJ Governor Ueda speaks",
+      "ccy": "JPY",
+      "when": "2026-12-24T01:05:00Z",
+      "figures": [],
+      "why": "His first scheduled remarks since the seven-two rise to 1.50% on 18 December, where Toichiro Asada dissented for a hold. He named no pace at the press conference, and USD/JPY is pinned near 161.80 with the Ministry of Finance watching.",
+      "priced": "A Reuters poll now sees 1.75% by the end of March 2027",
       "scenarios": [
         {
-          "if": "Core PCE 0.1% m/m or less",
-          "then": "January pricing slips, the dollar gives ground, and gold and silver bounce hardest off 15-month lows"
+          "if": "He hints at a pace or at January",
+          "then": "The yen firms on all six crosses, USD/JPY finally breaks its range lower and JPYBASKET rises"
         },
         {
-          "if": "Core PCE 0.2% as forecast",
-          "then": "January stays near fully priced, the dollar holds its 21-month highs and the ten-year keeps 5%"
+          "if": "He repeats data-dependence",
+          "then": "USD/JPY holds the range it has kept for five sessions and the carry crosses stay bid into year-end"
         },
         {
-          "if": "Core PCE 0.3% or more",
-          "then": "The dollar extends on sterling and the Antipodeans; gold, silver and the Dow all take it badly"
+          "if": "He sounds in no hurry at all",
+          "then": "The yen slips, but intervention risk from the Ministry of Finance caps how far USD/JPY can run"
         }
       ]
     },
-    "nextBigEvent": "US November core PCE at 15:30 today, with Canadian GDP in the same minute, is the last inflation print of the year before the 27 January Fed meeting.",
+    "nextBigEvent": "Bank of Japan Governor Ueda speaks Thursday at 03:05, his first scheduled remarks since the seven-two rise to 1.50%.",
     "update": {
-      "at": "2026-12-23T13:38:57Z",
-      "title": "🇨🇦 CAD analysis updated",
-      "text": "October GDP plus 0.2% m/m, exactly as forecast after minus 0.3%, but on an oil sands rebound with services down 0.2% and November flagged at minus 0.1%."
+      "at": "2026-12-23T13:45:00Z",
+      "title": "🇺🇸 USD analysis updated",
+      "text": "Core PCE 0.2% m/m as forecast and final GDP 4.3%, but the annual core rate rose to 3.4% from 3.3%. The squeeze risk is gone and January stays priced."
     }
   },
   "dailyRead": "The board has not changed its mind about anything; the news changed around it and the board shrugged. Two reversals arrived overnight, both from the President: he said there are no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, which pulled WTI back under $84 to 83.76 and took the edge off Brent's near-4% jump to roughly $93-94; and he is openly casting doubt on the sweeping AI chip export package Congress passed 331-0 and sent to his desk, which is the reason European equities opened firm, the DE40 up 0.85% to 26,159 and the EU50 up 0.64% to 6,220, while Asia split between a lower Nikkei and a higher wider Asia-Pacific index. Neither reversal reached the currency market, because the currency market is trading one thing: the US ten-year at 5.025%, up from 5.01%, with the dollar index at 106.315 and up 0.18% near a 21-month peak and the dollar higher against all seven other majors. The cleanest evidence of that remains the haven complex, which keeps refusing to behave - gold at 3,599.42 and silver at 41.18 have now fallen for four straight sessions and sit near 15-month lows, gold on track for its steepest annual drop since 2013 at about minus 17% and silver its worst since 1981 at about minus 41%, while four tankers were reported on fire in the Strait of Hormuz and two LNG carriers were attacked, pushing EU gas 2.08% higher to 71.55 euros. Real rates are simply louder than a war premium. Beneath the dollar, the order is set by growth, not policy: the New Zealand dollar is the weakest currency on the day, down 0.41% to 0.53659 and lower against all seven others with annual growth now 1.7% after the revisions took 2.6% down to 2.3% and wage growth at just 2.0%, the lowest of the eight; sterling sits near a 19-month low at 1.27646 after the Office for National Statistics cut third-quarter growth to 0.6% from 0.7% on a 1.3% fall in construction, with pay growth down to 3.3% and the December composite PMI at 50.5 from 53.4; and the Australian dollar is caught in the worst combination on the board, an inflation indicator at a series-high 4.9% against a composite PMI of 42.4. Two currencies are quietly better than the tape suggests. The yen gained on all six of its crosses while staying pinned at 161.698 against the dollar, and that is the first evidence for the rise to 1.50% doing anything at all four sessions on; its core CPI at 2.6% from 2.2% and a 53.0 composite PMI are the best data pair on this board, Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%, so the yen's score moves up from minus one to zero on the data rather than on the price. The Canadian dollar keeps plus one, but its reason has quietly swapped: yesterday it was the day's strongest on oil, and today the oil leg weakened and it lost ground to the dollar, the yen and the franc while still beating the euro, sterling and the Antipodeans - what is holding it up now is a labour market at 6.4% unemployment from 6.7% with 23.9 thousand jobs added, not crude. The franc stays at minus one and this is the third session running where it has gained without a policy reason: zero rate, core inflation 0.6%, no SNB meeting until 18 March and a Bank that says it will intervene as necessary. The cleanest trades are therefore still the widest score gaps rather than today's headlines - short sterling against the dollar and the Canadian dollar, short the New Zealand dollar against the dollar and the Canadian dollar, and long the euro against sterling after the growth revision - and short gold and silver while the ten-year holds above 5%. Everything is conditional on 15:30: core PCE at 0.2% m/m after 0.3% is the last inflation print of the year, Canadian GDP at plus 0.2% after minus 0.3% lands in the same minute, and with no Fed voice before 27 January a crowded dollar trend in holiday books has more to fear from a soft print than to gain from a firm one.",
@@ -64,8 +48,8 @@ window.FX_DATA = {
     },
     {
       "icon": "📈",
-      "t": "The ten-year is 5.025% and the dollar is near a 21-month peak, higher against all seven other majors",
-      "s": "The index is 106.315, up 0.18%. A January Fed rise is priced near 83% and a further March rise near 60%, and there is no Fed speaker before 27 January. Core PCE at 15:30 is the only thing between here and that meeting."
+      "t": "Core PCE came in as forecast but the annual core rate rose to 3.4%, and the dollar held its 21-month high",
+      "s": "The index is 106.352, up 0.22% and higher against all seven other majors, with the ten-year at 5.025%. The last inflation print of the year removed the squeeze risk rather than adding to it."
     },
     {
       "icon": "🥇",
@@ -92,7 +76,7 @@ window.FX_DATA = {
     "USD": {
       "next": "hike",
       "when": "Wednesday January 27 at 21:00",
-      "note": "A January rise is priced near 83% and a further March rise near 60%, with no projection round in January to soften it. Cleveland's Hammack has said she expects the Committee to raise rates a few more times in 2027 to reach target in a timely manner; Chicago's Goolsbee will not commit to hikes and ties the path to whether inflation is back on course for 2%. The December dots put the 2027 median at 4.6% from 4.1% and longer-run neutral at 3.4%. Core PCE at 15:30 today is the last US inflation print of the year and the only one before the meeting, and the Fed calendar has no official appearance left before it."
+      "note": "January is priced near 83% and a further March rise near 60%, with no projection round in January to soften it. Today's core PCE came in at 0.2% m/m as forecast while the annual core rate rose to 3.4% from 3.3%, so the last inflation print of the year leaves that path exactly where it was. Cleveland's Hammack has said she expects the Committee to raise rates a few more times in 2027 to reach target in a timely manner; Chicago's Goolsbee will not commit to hikes and ties the path to whether inflation is back on course for 2%. The December dots put the 2027 median at 4.6% from 4.1% and longer-run neutral at 3.4%. There is now no US inflation print and no scheduled Fed appearance between here and the meeting."
     },
     "EUR": {
       "next": "hold",
@@ -132,6 +116,12 @@ window.FX_DATA = {
   },
   "today": [
     {
+      "ccy": "USD",
+      "moved": true,
+      "headline": "Core PCE was 0.2% m/m as forecast and final Q3 growth was confirmed at 4.3%, but the annual core rate rose to 3.4% from 3.3%, and the index is 106.352, up 0.22%.",
+      "read": "The one number that could have squeezed this trend came in on forecast, and the Fed's own gauge going the wrong way on the year is the detail underneath it: January stays priced near 83% and March near 60%. From here there is no US inflation print and no Fed voice before 27 January, so the dollar's remaining risk is positioning in thin holiday books rather than data - new home sales at 17:00 and EIA crude at 17:30 are all that is left today."
+    },
+    {
       "ccy": "CAD",
       "moved": true,
       "headline": "October GDP rose 0.2% m/m, exactly as forecast after minus 0.3%, but on a 3.2% oil sands rebound while services fell 0.2% - and November is already flagged at minus 0.1%.",
@@ -142,12 +132,6 @@ window.FX_DATA = {
       "moved": true,
       "headline": "The day's weakest currency, lower against all seven others: NZD/USD down 0.41% to 0.53659, NZD/JPY 0.43%, NZD/CHF 0.35% and NZD/CAD 0.32% to 0.77063.",
       "read": "There is no New Zealand data this week, so this is the growth leg being repriced rather than news: annual growth is 1.7% where 2.6% was first published for the June quarter, wage growth is 2.0% - the lowest of the eight - and unemployment has risen to 5.7%. The Bank still says further rises are likely to be needed and has a peak track near 3.5%, but with crude back under $84 the fuel pass-through it named as half its reason is weakening too. Late-January CPI is the next real test."
-    },
-    {
-      "ccy": "USD",
-      "moved": true,
-      "headline": "Higher against all seven other majors with the index at 106.315, up 0.18% and near a 21-month peak, and the ten-year at 5.025% from 5.01%.",
-      "read": "A January rise is near 83% priced and March near 60%, and nothing on the calendar can argue with it until core PCE at 15:30 - the last inflation print of the year and the only one before 27 January, with no Fed speaker between. The asymmetry is the thing to watch: a crowded dollar trend with no official voice and holiday books has more to lose from a 0.1% core print than to gain from 0.3%."
     },
     {
       "ccy": "GBP",
@@ -185,9 +169,9 @@ window.FX_DATA = {
       "ccy": "USD",
       "score": 2,
       "verdict": "STRENGTHENING",
-      "tag": "Holds plus two and today it finally won on every front: higher against all seven other majors, the index at 106.315 and up 0.18% near a 21-month peak, with the ten-year at 5.025% from 5.01%",
-      "drivers": "Fed funds 4.25% upper bound after the unanimous 9 December rise, core CPI 2.9% from 2.6% with headline 3.7%, unemployment 4.0% and November payrolls minus 6 thousand, the ten-year 5.025%, December flash composite PMI 51.3 from 53.7, job openings 7,739 thousand from 7,525 thousand, and the index 106.315.",
-      "forward": "🦅 Tightening, and for a fourth day the proof is in what refuses to happen elsewhere. Gold at 3,599.42 and silver at 41.18 have fallen four sessions running to near 15-month lows while four tankers burned in the Strait of Hormuz and two LNG carriers were attacked - a war premium losing to a real rate is as clean a reading of the regime as this year has given. The policy case is unchanged and unopposed: January is priced near 83% and March near 60%, with no Summary of Economic Projections in January to soften it. Cleveland's Hammack said she expects the Committee will need to raise rates a few more times in 2027 to reach target in a timely manner. Chicago's Goolsbee, the counterweight, said he does not think the Committee should be committing itself to hikes and that how steep the path is will be determined by whether inflation is back on course for 2% - he names the AI data-centre buildout as a demand-side source of inflation, which is a hawkish premise reaching a dovish conclusion. The December dots put the 2027 median at 4.6% from 4.1% and longer-run neutral at 3.4%. It stays at plus two rather than plus three for the same reason as the last three days, and nothing today touched it: November payrolls at minus 6 thousand and a December flash composite PMI of 51.3 from 53.7, with services 51.7, describe an economy that does not want more tightening, and yesterday's consumer confidence drop of 10.2 points to 92.2 - the largest monthly fall since April 2020, with the expectations component at 73.8, under the 80 line tied to recession risk - is a second vote for that. The structural risk is now the whole risk: the Fed has no official appearance left before 27 January, core PCE at 15:30 is the last inflation print of the year, and after it the calendar shuts. A crowded trend with no catalyst and no official voice, in holiday books, is how squeezes start. Invalidated downward by core PCE at 0.1% m/m or less, or by January pricing slipping under 70%; upward by the ten-year holding above 5% into the new year with the growth data stabilising."
+      "tag": "Holds plus two, and the last inflation print of the year settled it rather than threatened it: core PCE was 0.2% m/m as forecast, the annual core rate rose to 3.4% from 3.3%, and the index is 106.352, up 0.22% near a 21-month peak",
+      "drivers": "Fed funds 4.25% upper bound after the unanimous 9 December rise, core PCE 0.2% m/m with the annual core rate 3.4% from 3.3%, final Q3 growth 4.3%, core CPI 2.9% with headline 3.7%, unemployment 4.0% and November payrolls minus 6 thousand, the ten-year 5.025%, December flash composite PMI 51.3 from 53.7, and the index 106.352.",
+      "forward": "🦅 Tightening, and the last inflation print of the year settled the case rather than threatening it. Core PCE was 0.2% m/m exactly as forecast after 0.3% and final third-quarter growth was confirmed at 4.3%, but the detail that matters is the annual core rate rising to 3.4% from 3.3% on TradingEconomics, its highest since 2023 - the Fed's own preferred gauge is still moving the wrong way. The policy case is unchanged and now unopposed: January is priced near 83% and March near 60%, with no Summary of Economic Projections in January to soften it. Cleveland's Hammack said she expects the Committee will need to raise rates a few more times in 2027 to reach target in a timely manner. Chicago's Goolsbee, the counterweight, said he does not think the Committee should be committing itself to hikes and that how steep the path is will be determined by whether inflation is back on course for 2% - he names the AI data-centre buildout as a demand-side source of inflation, which is a hawkish premise reaching a dovish conclusion. The December dots put the 2027 median at 4.6% from 4.1% and longer-run neutral at 3.4%. It stays at plus two rather than plus three because the growth side still argues the other way: November payrolls at minus 6 thousand, a December flash composite PMI of 51.3 from 53.7 with services 51.7, and yesterday's consumer confidence drop of 10.2 points to 92.2 - the largest monthly fall since April 2020, with the expectations component at 73.8, under the 80 line tied to recession risk. What this print changed is the shape of the risk, not the direction: the soft core PCE that was the one dated threat to a crowded dollar did not arrive, and from here there is no US inflation print and no official Fed appearance before 27 January. A crowded trend with no catalyst and no official voice, in holiday books, is still how squeezes start - but it would now have to start on positioning alone. Invalidated downward by January pricing slipping under 70%, or by the ten-year losing 5% into the new year; upward by the ten-year holding above 5% with the growth data stabilising."
     },
     {
       "ccy": "CAD",
@@ -251,22 +235,22 @@ window.FX_DATA = {
       "sym": "EUR/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Zero against plus two, and the euro could not hold a bid on the very morning its own rate rise took effect: the deposit facility is 2.75% from today and 1.06830 still fell 0.15%, staying under the 1.07 it lost on Friday with the ten-year at 5.025%.",
-      "risk": "Core PCE at 15:30 is the whole risk in one number - a 0.1% m/m print on a trend this crowded, with no Fed voice before 27 January, is the squeeze setup; staff lifting 2027 inflation to 3.1% from 2.5% is a real hawkish leg if March pricing pushes past 85%."
+      "why": "Zero against plus two, and the last US inflation print of the year gave the euro nothing: core PCE was 0.2% m/m as forecast with the annual core rate up to 3.4% from 3.3%, and 1.06767 is 0.21% lower on the very day its own rate rise to 2.75% took effect.",
+      "risk": "The soft-print squeeze that was the whole risk into 15:30 did not happen, so what is left is a crowded position with no US data before 27 January; staff lifting 2027 inflation to 3.1% from 2.5% is a real hawkish euro leg if March pricing pushes past 85%."
     },
     {
       "sym": "GBP/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "The widest score gap on the board at minus two against plus two, and the fundamentals widened it again: third-quarter growth was revised down to 0.6% from 0.7% on a 1.3% construction fall, and 1.27646 is 0.21% lower and near a 19-month low.",
-      "risk": "Nineteen-month lows with no UK data until 4 February means the position is crowded and has nothing left to feed on; a soft core PCE would squeeze it hardest, and February pay settlements are the one thing that could turn the five-four hold into a hike."
+      "why": "The widest score gap on the board at minus two against plus two, and the US print did nothing to narrow it: core PCE landed on forecast with the annual core rate rising to 3.4%, and 1.27567 is 0.27% lower, near a 19-month low.",
+      "risk": "Nineteen-month lows with no UK data until 4 February leaves a crowded position with nothing to feed on, and the one event that could have squeezed it has now passed; February pay settlements are the only thing that could turn the five-four hold into a hike."
     },
     {
       "sym": "USD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Unchanged at 161.698 for a fifth session, up 0.01%, with both central banks tightening into each other: the Fed is near 83% priced for January, the Bank of Japan is at a 31-year high of 1.50%, and the yen gained on all six of its other crosses today while this pair did nothing.",
-      "risk": "Two-sided event risk inside 48 hours - Ueda at 03:05 Thursday and Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9% - against the Ministry of Finance, which is still the more immediate mover and has 161.70 in view; a firm core PCE breaks it upward instead."
+      "why": "161.819, up 0.05% and still inside the range it has held for five sessions even after core PCE printed on forecast with the annual core rate at 3.4%: both central banks are tightening into each other, the Fed near 83% priced for January and the Bank of Japan at a 31-year high of 1.50%.",
+      "risk": "Two-sided event risk inside 48 hours - Ueda at 03:05 Thursday and Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9% - against the Ministry of Finance, which is still the more immediate mover now that 161.70 has been left behind."
     },
     {
       "sym": "USD/CAD",
@@ -279,22 +263,22 @@ window.FX_DATA = {
       "sym": "AUD/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Minus one against plus two with the weakest growth signal of the eight behind it: a December composite PMI of 42.4 from 46.3 against a dollar index near a 21-month peak, and 0.64899 fell 0.19%.",
-      "risk": "A series-high 4.9% inflation indicator keeps a tightening tail alive that nothing can date, so this is a short on growth not policy; a soft core PCE plus any China or copper upside would unwind it quickly in thin books."
+      "why": "Minus one against plus two with the weakest growth signal of the eight behind it - a December composite PMI of 42.4 from 46.3 - and 0.64905 is 0.18% lower while the dollar held its 21-month high through an on-forecast core PCE.",
+      "risk": "A series-high 4.9% inflation indicator keeps a tightening tail alive that nothing can date, so this is a short on growth not policy; with the US print spent the next move is positioning, and copper holding 5.38 argues against pressing it."
     },
     {
       "sym": "NZD/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Minus one against plus two and the clearest relative move on the board: 0.53659 fell 0.41%, the weakest of the eight for a second day, with annual growth at 1.7% after revisions and wage growth at 2.0%, the lowest of the eight.",
-      "risk": "The Bank still says further rises are likely with a peak track near 3.5%, so a hawkish surprise is possible even without data; crude back under $84 weakens the fuel pass-through that was half the Bank's reason, which argues the other way."
+      "why": "Minus one against plus two and the weakest currency of the eight for a second day: 0.53721 is 0.32% lower, with annual growth at 1.7% after revisions and wage growth at 2.0%, the lowest of the eight, against a dollar that held its peak through core PCE.",
+      "risk": "The Bank still says further rises are likely with a peak track near 3.5%, so a hawkish surprise is possible even without data; crude under $82 weakens the fuel pass-through that was half the Bank's reason, which argues the other way."
     },
     {
       "sym": "USD/CHF",
       "bias": "LONG",
       "conv": "LOW-MED",
-      "why": "Plus two against minus one on policy - 4.25% against zero, with no Swiss meeting until 18 March - but 0.86578 rose only 0.03% as the franc gained a third straight session, which is why conviction stays capped.",
-      "risk": "Three sessions of franc strength without a policy reason is positioning that can run further into year-end; the SNB repeating it will intervene as necessary is the backstop, and core PCE at 15:30 is the trigger either way."
+      "why": "Plus two against minus one on policy - 4.25% against zero, with no Swiss meeting until 18 March - and 0.86620 rose 0.08% after core PCE landed on forecast, but a third straight session of franc gains is why conviction stays capped.",
+      "risk": "Three sessions of franc strength with no policy reason behind it is positioning that can run further into year-end, and the US data risk that might have broken it is now spent; the SNB repeating it will intervene as necessary is the backstop."
     },
     {
       "sym": "EUR/JPY",
@@ -447,8 +431,8 @@ window.FX_DATA = {
       "sym": "DXY",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "At 106.315, up 0.18% and near a 21-month peak, with the dollar higher against all seven other majors and the ten-year at 5.025%; the index's heaviest legs all point the same way - the euro at zero, the yen at zero, sterling at minus two and the Canadian dollar the only plus one.",
-      "risk": "This is the most crowded trade on the board into the last inflation print of the year, with no Fed voice before 27 January: a 0.1% core PCE in holiday books is exactly how a 21-month high unwinds."
+      "why": "At 106.352, up 0.22% and holding near a 21-month peak through the last US inflation print of the year: core PCE 0.2% m/m as forecast, the annual core rate up to 3.4% from 3.3%, final Q3 growth confirmed at 4.3% and the ten-year still at 5.025%.",
+      "risk": "The one number that could have unwound this trade came in on forecast, so what is left is the most crowded position on the board with no US data and no Fed voice before 27 January - thin holiday books are now the only thing that can turn it."
     },
     {
       "sym": "JPYBASKET",
@@ -475,29 +459,29 @@ window.FX_DATA = {
       "sym": "XAU/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "A fourth straight falling session at 3,599.42, near a 15-month low, with the ten-year at 5.025%, the dollar near a 21-month peak and January priced at 83% - and it would not bid even as four tankers burned in Hormuz, which is the cleanest read of this regime available.",
-      "risk": "Down about 17% this year and on track for the steepest annual fall since 2013, so the position is crowded and stretched; core PCE at 0.1% m/m would produce the sharpest bounce of anything on this board."
+      "why": "3,606.57, a touch firmer but going nowhere after the print, still near a 15-month low following four straight falling sessions: core PCE on forecast with the annual core rate at 3.4% leaves the ten-year at 5.025% and January near 83% priced.",
+      "risk": "Down about 17% this year and on track for the steepest annual fall since 2013, so the short is crowded and stretched, and the soft print that would have bounced it hardest did not arrive; renewed Hormuz escalation is the one upside trigger left this year."
     },
     {
       "sym": "XAG/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Down 0.96% to 41.18, also a fourth straight fall and near a 15-month low, on the same real-rates axis as gold, with the industrial leg adding its own drag - photovoltaic output may slow as manufacturers stop expanding capacity.",
-      "risk": "On track for a 41% annual drop, the steepest since 1981, which is the definition of a crowded short; silver's industrial leg can decouple it from gold upward if the chip-curb doubt turns into a genuine reversal."
+      "why": "41.199, effectively flat after the US print and still near a 15-month low after four straight falls, on the same real-rates axis as gold, with photovoltaic demand slowing as manufacturers stop expanding capacity.",
+      "risk": "On track for a 41% annual drop, the steepest since 1981, which is the definition of a crowded short; the industrial leg can decouple it upward if Trump's doubt over his own chip curbs turns into a genuine reversal."
     },
     {
       "sym": "XCU/USD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Down 0.26% to 5.37 and off its recent highs, with the two legs now cancelling: Chile ordered a 10-day suspension at Anglo American's Los Bronces mine after an environmental incident, against weak Chinese buying as high prices discourage downstream purchases.",
-      "risk": "The AI-demand doubt that followed the chip export legislation is the swing factor, and Trump now casting doubt on his own curbs could take it away; a weak Australian dollar at minus one argues against the long leg."
+      "why": "5.3805 and steady through core PCE, with the two legs still cancelling: Chile's 10-day suspension at Anglo American's Los Bronces mine after an environmental incident, against weak Chinese buying as high prices discourage downstream purchases.",
+      "risk": "The AI-demand doubt that followed the chip export legislation is the swing factor and Trump casting doubt on his own curbs could take it away; a weak Australian dollar at minus one argues against the long leg."
     },
     {
       "sym": "USOIL",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Down 0.68% to 83.76 and back under $84 after Trump said there are no immediate plans for further strikes on Iran, following talks with Israeli Prime Minister Gadi Eisenkot in Florida - the risk premium is deflating while the physical risk is not.",
-      "risk": "Four tankers were reported on fire in the Strait of Hormuz with further attacks near UAE and Iraqi waters, so an escalation reprices it instantly; against that, the API reported a 2.5 million barrel US build, Persian Gulf loadings are rising and a 2027 surplus is expected."
+      "why": "Down about 2.9% to 81.93 and under $82 after Trump said the war in the Middle East is not escalating and there are no immediate plans to resume strikes on Iran - the risk premium is deflating faster than the physical risk is.",
+      "risk": "Four tankers were reported on fire in the Strait of Hormuz with further attacks near UAE and Iraqi waters, so an escalation reprices it instantly; against that the API reported a 2.5 million barrel build and EIA inventories land at 17:30."
     }
   ],
   "catalysts": [
@@ -506,7 +490,23 @@ window.FX_DATA = {
       "event": "US November core PCE and final Q3 GDP",
       "impact": "high",
       "when": "2026-12-23T13:30:00Z",
-      "note": "At 15:30. Core PCE m/m forecast 0.2% after 0.3%, with the annual rate seen near 3.3%; final third-quarter GDP 4.3%, the GDP price index 1.9%, personal income 0.3% after 0.7%, personal spending 0.3% and core durable goods orders 0.4%. The last US inflation print of the year and the only one before 27 January, with no Fed speaker in between."
+      "note": "At 15:30. Core PCE m/m forecast 0.2% after 0.3%, with the annual rate seen near 3.3%; final third-quarter GDP 4.3%, the GDP price index 1.9%, personal income 0.3% after 0.7%, personal spending 0.3% and core durable goods orders 0.4%. The last US inflation print of the year and the only one before 27 January, with no Fed speaker in between. Out at 15:30: core PCE 0.2% m/m exactly as forecast and final third-quarter growth confirmed at 4.3%, but the annual core rate rose to 3.4% from 3.3% on TradingEconomics.",
+      "result": [
+        {
+          "title": "Core PCE Price Index m/m",
+          "actual": "0.2%",
+          "forecast": "0.2%",
+          "previous": "0.3%",
+          "cmp": "in line"
+        },
+        {
+          "title": "Final GDP q/q",
+          "actual": "4.3%",
+          "forecast": "4.3%",
+          "previous": "4.3%",
+          "cmp": "in line"
+        }
+      ]
     },
     {
       "date": "Wed 23 Dec",
@@ -664,7 +664,7 @@ window.FX_DATA = {
       "inflation": {
         "value": "3.7%",
         "trend": "stable",
-        "note": "November y/y on TE, unchanged; core 2.9% from 2.6%. Core PCE y/y 3.3% from 3.1%, with November at 15:30 today",
+        "note": "November headline y/y on TE, unchanged; core CPI 2.9% from 2.6%. Core PCE out today at 0.2% m/m as forecast after 0.3%, with the annual core rate up to 3.4% from 3.3%, the highest since 2023",
         "hist": [
           3.5,
           3.5,
@@ -677,7 +677,7 @@ window.FX_DATA = {
       "growth": {
         "value": "4.3%",
         "trend": "rising",
-        "note": "Q3 q/q annualised, final estimate at 15:30 today; annual 2.3%. December flash composite PMI 51.3 from 53.7",
+        "note": "Q3 q/q annualised, final estimate confirmed today at 4.3% as forecast; annual 2.3%. December flash composite PMI 51.3 from 53.7",
         "hist": [
           2.7,
           2.1,
@@ -716,7 +716,7 @@ window.FX_DATA = {
       "rates": {
         "value": "4.25%",
         "trend": "rising",
-        "note": "Upper bound of the 4.00-4.25% range on TE; January priced near 83% and March near 60%, the ten-year 5.025%",
+        "note": "Upper bound of the 4.00-4.25% range on TE; January priced near 83% and March near 60%, the ten-year 5.025% after core PCE",
         "hist": [
           3.75,
           3.75,
