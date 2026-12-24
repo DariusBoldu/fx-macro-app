@@ -2,9 +2,9 @@ window.FX_DATA = {
   "meta": {
     "reportDate": "2026-12-24",
     "update": {
-      "at": "2026-12-24T07:25:00Z",
-      "title": "US30 London update",
-      "text": "London: Sideways (low) - the overnight climb stalled an hour before the open, Germany is shut and there is no US data at all today, so expect a narrow half-day."
+      "at": "2026-12-24T12:07:12Z",
+      "title": "US30 midday update",
+      "text": "New York: Up (low) - Washington extended the China trade truce overnight and chips are bid, with no US data left today; London went sideways as called."
     },
     "reportLabel": "The Iran premium came out of oil a second time as Washington called Hormuz flows robust, and that relief, not the dollar, is what the board is trading into Christmas.",
     "horizon": "4H swing",
@@ -558,53 +558,58 @@ window.FX_DATA = {
   "geopolitics": "The premium has now been priced out twice in one week on words rather than on facts, and the second time was the more complete. Brent jumped almost 4% on Tuesday to around $93-94 as attacks on Middle East shipping escalated; then Trump said there were no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, and Brent settled 3.5% lower at about $90.65 with WTI 3.6% lower at $81.29. Overnight a United States assessment that shipments through the Strait of Hormuz remain robust took the rest out, leaving WTI at 80.540, down a further 0.92%, Brent at 89.455 and EU natural gas down to 66.58 euros per megawatt hour from 71.55 - a four-month low and the exact reverse of Tuesday's 2.08% jump on the LNG tanker attacks. Nothing physical has improved. The waterway has been restricted for 297 days; the Revolutionary Guard claimed four tankers hit sea mines and caught fire in the strait, three more were struck by drones near Iraq's Port of Basra, and shipping industry sources cited by AFP dispute the mine account and say the damage better matches projectile or drone strikes. So what has deflated is the expectation of escalation, not the risk - and the market has now made that trade twice while the attacks continued throughout. The metals are the most informative part of the complex and they changed sides today. Gold at 3,650.03 and silver at 42.409 broke a four-session losing run and rose 0.71% and 0.73%, which is the opposite of what a haven should do on a de-escalation morning - so this is a softer dollar and a stretched short base, not safety flow, and it is why gold's conviction comes down rather than its direction while silver leaves the short basket altogether on its industrial leg. The FX read follows the oil. The Canadian dollar has the most direct oil leg and that leg is now gone: with crude roughly 5% below Tuesday's peak for a second consecutive session, the currency is left standing on its labour market alone, which is why the score falls from plus one to zero and USD/CAD turns long. The New Zealand dollar loses a second-order version of the same thing - half the Reserve Bank's case for a 3.5% peak track was a fuel pass-through into the December quarter, and that pass-through shrinks with every dollar crude gives back, which is why today's 0.23% short-covering rally changes nothing. The franc is the test case for the haven channel and it failed it for a fourth session running, rising more than any other currency against the dollar on the morning the premium deflated: positioning, not safety. For equities the relief is a straight tailwind - the Dow closed at a record up 0.65%, the DE40 up 1.41% and the EU50 up 1.14%, and cheaper gas lifts the energy-intensive European weights rather than hurting them this time. The asymmetry to carry into four days of closed markets is unambiguous: the premium has been sold twice on statements, the attacks have not stopped, and a genuine escalation over Christmas would reprice crude, the Canadian dollar and the gold complex into the thinnest liquidity of the year with nobody there to manage it.",
   "us30": {
     "date": "2026-12-24",
-    "stage": "london-update",
-    "updatedAt": "2026-12-24T07:25:00Z",
-    "bias": "RANGE",
+    "stage": "midday",
+    "updatedAt": "2026-12-24T12:07:12Z",
+    "bias": "BULLISH",
     "conviction": "low",
-    "headline": "No data, no earnings and an early close: yesterday's gain is holding but the overnight climb has stalled, so the day looks sideways.",
+    "headline": "An overnight extension of the US-China trade truce gives the half-day a mild upward tilt, though holiday liquidity caps it.",
     "sessions": {
       "london": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "The overnight drift up stopped extending about an hour before the open, Germany is shut for the holiday and nothing is scheduled; expect a narrow, quiet session."
+        "note": "The overnight drift up stopped extending about an hour before the open, Germany is shut for the holiday and nothing is scheduled; expect a narrow, quiet session.",
+        "check": {
+          "at": "2026-12-24T12:07:12Z",
+          "status": "as-expected",
+          "note": "Trading in a narrow band either side of the open all morning, as called, with no trend building into the New York half-session."
+        }
       },
       "ny": {
-        "lean": "RANGE",
+        "lean": "BULLISH",
         "conviction": "low",
-        "note": "The early close at 20:00 leaves barely three hours with no data and no earnings; buyers still have the upper hand, so a break is likelier up than down, but a big move is not."
+        "note": "Washington extended the China trade truce overnight, chips are bid and Asia closed higher with nothing bearish left; a fresh catalyst beats the holiday sideways default."
       }
     },
     "drivers": [
       {
+        "k": "Trade truce",
+        "v": "Washington extended the China trade truce by six months overnight; chips led Asia up",
+        "s": 1
+      },
+      {
         "k": "Momentum",
-        "v": "Yesterday's climb carried a little further overnight, but it stopped extending an hour ago",
+        "v": "Yesterday closed at the high on a chip rebound and nothing has reversed it",
         "s": 1
       },
       {
         "k": "Calendar",
-        "v": "Nothing on the US calendar all day: claims were pulled forward to Wednesday for the holiday",
+        "v": "Nothing at all on the US calendar: claims were pulled forward to Wednesday",
         "s": 0
       },
       {
         "k": "Half-day",
-        "v": "Cash trading ends at 20:00 and volume runs about a third of normal, so moves stay small",
+        "v": "Cash trading ends at 20:00 on a third of normal volume, so moves stay small",
         "s": 0
       },
       {
         "k": "Yields",
-        "v": "The ten-year is sitting just above 5%, barely changed, so rates neither help nor hurt",
-        "s": 0
-      },
-      {
-        "k": "Europe",
-        "v": "Germany is closed for the holiday and London shuts early, so Europe gives no lead either way",
+        "v": "The ten-year sits just above 5% and barely moved, so rates are no brake today",
         "s": 0
       }
     ],
     "applied": [
       "L1",
-      "L4",
+      "L3",
       "L6",
       "L14",
       "L16"
