@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-24",
+ "kind": "daily",
+ "writtenAt": "2026-12-24T21:30:00Z",
+ "summary": "Both calls landed: a narrow London held the sideways call, and New York was flipped up at midday on the China truce and rose all afternoon.",
+ "day": {
+  "call": "BULLISH",
+  "conviction": "low",
+  "what": "It drifted sideways through a quiet London, dipped into the New York open, then climbed steadily to close 0.9% higher near the top of the day, up 433 points."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 4,
+   "what": "It held a band of well under a tenth of a range all morning, slipped below the open in the last hour, then closed a shade above where it started.",
+   "why": "Right, and for the stated reason. L4 by the book: the overnight drift on the truce headline had stopped extending about an hour before the open, Germany was shut and nothing was scheduled, so the morning had no engine of its own. The 14:07 check read the narrow band as as-expected, which is how L14 wants a sideways call judged - by the close against the session open, not by the last few hours.",
+   "error": null
+  },
+  "ny": {
+   "call": "BULLISH",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 24,
+   "what": "A dip just before the cash open marked the session low, then it rose almost without pause for three hours to the day's high and held most of that into the early close.",
+   "why": "Right, and the 14:07 midday flip from sideways to up is what won it. L16, written the night before off exactly this mistake, says a sideways call needs the absence of a trend and not merely an empty calendar - and the China truce was a live catalyst. The truce had been out overnight, which L4 treats as stale, yet the buying began only at the cash open: in the thin week New York acts on a headline Europe has ignored.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "The US and China extended the trade truce to 10 July rather than let it lapse on 10 January, capping tariffs and keeping minerals flowing.",
+  "China's commerce ministry confirmed the extension, which took away the doubt that hung over the headline through the European morning.",
+  "There was no US data and no Fed speaker, so nothing stood between the open and the close; the next big print is payrolls on 8 January.",
+  "The ten-year sat near 5.03% into the close, essentially unchanged, and crude fell again, so neither rates nor oil capped the move.",
+  "The advance was broad rather than one name: Nvidia, yesterday's leader, closed up less than 1% and did not carry the index this time."
+ ],
+ "learned": "Two sessions running, thin holiday books shrank the range and not the trend. The half-day exception that allows a sideways New York call is the weakest rule on the board: a live catalyst beats an empty calendar even in three hours.",
+ "tomorrow": "Keep taking the low-conviction direction in the thin week whenever a catalyst is live, and do not write off an overnight headline Europe ignored: New York often acts on it at the cash open.",
+ "lessons": [
+  "L1",
+  "L3",
+  "L4",
+  "L6",
+  "L14",
+  "L16"
+ ]
+}
