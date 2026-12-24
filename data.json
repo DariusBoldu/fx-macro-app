@@ -6,36 +6,53 @@
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Yesterday's two stories both went into reverse overnight, and the President was the reason for each. Crude slipped under $84 after Trump said there were no immediate plans to launch further strikes against Iran, following talks with Israeli Prime Minister Gadi Eisenkot in Florida, giving back part of Brent's near-4% jump to around $93-94; and he is now casting doubt on the sweeping AI chip export curbs Congress sent him 331-0, which is why Europe opened firm with the DE40 up 0.85% at 26,159 and the EU50 up 0.64% at 6,220 while Asia split, the Nikkei down and the wider Asia-Pacific index up. Currencies, once again, did not care. The dollar index is 106.315, up 0.18% and near a 21-month peak, the ten-year is 5.025% against 5.01% yesterday, and the dollar rose against all seven other majors - that single real-rate story is still the only one this board is pricing, with gold at 3,599.42 and silver at 41.18 both falling for a fourth straight session and sitting near 15-month lows. Underneath it the New Zealand dollar is the day's weakest, down 0.41% to 0.53659 and lower against all seven others, sterling is near a 19-month low after third-quarter growth was revised down to 0.6%, and the yen is the quiet firm one, up on all six crosses while pinned at 161.698 against the dollar. Core PCE at 15:30, with Canadian GDP in the same minute, is the last inflation print of the year.",
     "nextEvent": {
-      "event": "BoJ Governor Ueda speaks",
+      "event": "Tokyo December core CPI",
       "ccy": "JPY",
-      "when": "2026-12-24T01:05:00Z",
-      "figures": [],
-      "why": "His first scheduled remarks since the seven-two rise to 1.50% on 18 December, where Toichiro Asada dissented for a hold. He named no pace at the press conference, and USD/JPY is pinned near 161.80 with the Ministry of Finance watching.",
-      "priced": "A Reuters poll now sees 1.75% by the end of March 2027",
+      "when": "2026-12-24T23:30:00Z",
+      "figures": [
+        {
+          "label": "Core CPI y/y",
+          "forecast": "3.2%",
+          "previous": "2.9%"
+        },
+        {
+          "label": "Unemployment rate",
+          "forecast": "2.4%",
+          "previous": "2.4%"
+        }
+      ],
+      "why": "Tokyo's print leads the national one by three weeks and is now the only Japanese data before the 22 January meeting, after Ueda's speech this morning named no timing and no pace.",
+      "priced": "A Reuters poll sees 1.75% by the end of March 2027",
       "scenarios": [
         {
-          "if": "He hints at a pace or at January",
-          "then": "The yen firms on all six crosses, USD/JPY finally breaks its range lower and JPYBASKET rises"
+          "if": "3.2% or higher",
+          "then": "The yen firms on all six crosses, USD/JPY tests the bottom of its range and JPYBASKET rises"
         },
         {
-          "if": "He repeats data-dependence",
-          "then": "USD/JPY holds the range it has kept for five sessions and the carry crosses stay bid into year-end"
+          "if": "Close to 2.9%",
+          "then": "The January case weakens, the yen slips on the crosses and the carry trades stay bid into year-end"
         },
         {
-          "if": "He sounds in no hurry at all",
-          "then": "The yen slips, but intervention risk from the Ministry of Finance caps how far USD/JPY can run"
+          "if": "Above 3.4%",
+          "then": "January moves from possible to likely, and the Ministry of Finance gets help it has not had for weeks"
         }
       ]
     },
-    "nextBigEvent": "Bank of Japan Governor Ueda speaks Thursday at 03:05, his first scheduled remarks since the seven-two rise to 1.50%.",
+    "nextBigEvent": "Tokyo December core CPI Friday at 01:30, forecast 3.2% after 2.9% - the last Japanese data before the 22 January meeting.",
     "update": {
-      "at": "2026-12-23T17:03:00Z",
-      "title": "US30 NY midday check",
-      "text": "New York is going as called: the early gains were sold, the dip was bought straight back and the Dow sits near its open with no catalyst left before tomorrow's half-day."
+      "at": "2026-12-24T04:05:00Z",
+      "title": "🇯🇵 JPY analysis updated",
+      "text": "Ueda's Keidanren speech was about AI, not the next hike: the stance is unchanged, no timing was given, and the yen has given back part of yesterday's cross gains."
     }
   },
   "dailyRead": "The board has not changed its mind about anything; the news changed around it and the board shrugged. Two reversals arrived overnight, both from the President: he said there are no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, which pulled WTI back under $84 to 83.76 and took the edge off Brent's near-4% jump to roughly $93-94; and he is openly casting doubt on the sweeping AI chip export package Congress passed 331-0 and sent to his desk, which is the reason European equities opened firm, the DE40 up 0.85% to 26,159 and the EU50 up 0.64% to 6,220, while Asia split between a lower Nikkei and a higher wider Asia-Pacific index. Neither reversal reached the currency market, because the currency market is trading one thing: the US ten-year at 5.025%, up from 5.01%, with the dollar index at 106.315 and up 0.18% near a 21-month peak and the dollar higher against all seven other majors. The cleanest evidence of that remains the haven complex, which keeps refusing to behave - gold at 3,599.42 and silver at 41.18 have now fallen for four straight sessions and sit near 15-month lows, gold on track for its steepest annual drop since 2013 at about minus 17% and silver its worst since 1981 at about minus 41%, while four tankers were reported on fire in the Strait of Hormuz and two LNG carriers were attacked, pushing EU gas 2.08% higher to 71.55 euros. Real rates are simply louder than a war premium. Beneath the dollar, the order is set by growth, not policy: the New Zealand dollar is the weakest currency on the day, down 0.41% to 0.53659 and lower against all seven others with annual growth now 1.7% after the revisions took 2.6% down to 2.3% and wage growth at just 2.0%, the lowest of the eight; sterling sits near a 19-month low at 1.27646 after the Office for National Statistics cut third-quarter growth to 0.6% from 0.7% on a 1.3% fall in construction, with pay growth down to 3.3% and the December composite PMI at 50.5 from 53.4; and the Australian dollar is caught in the worst combination on the board, an inflation indicator at a series-high 4.9% against a composite PMI of 42.4. Two currencies are quietly better than the tape suggests. The yen gained on all six of its crosses while staying pinned at 161.698 against the dollar, and that is the first evidence for the rise to 1.50% doing anything at all four sessions on; its core CPI at 2.6% from 2.2% and a 53.0 composite PMI are the best data pair on this board, Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%, so the yen's score moves up from minus one to zero on the data rather than on the price. The Canadian dollar keeps plus one, but its reason has quietly swapped: yesterday it was the day's strongest on oil, and today the oil leg weakened and it lost ground to the dollar, the yen and the franc while still beating the euro, sterling and the Antipodeans - what is holding it up now is a labour market at 6.4% unemployment from 6.7% with 23.9 thousand jobs added, not crude. The franc stays at minus one and this is the third session running where it has gained without a policy reason: zero rate, core inflation 0.6%, no SNB meeting until 18 March and a Bank that says it will intervene as necessary. The cleanest trades are therefore still the widest score gaps rather than today's headlines - short sterling against the dollar and the Canadian dollar, short the New Zealand dollar against the dollar and the Canadian dollar, and long the euro against sterling after the growth revision - and short gold and silver while the ten-year holds above 5%. Everything is conditional on 15:30: core PCE at 0.2% m/m after 0.3% is the last inflation print of the year, Canadian GDP at plus 0.2% after minus 0.3% lands in the same minute, and with no Fed voice before 27 January a crowded dollar trend in holiday books has more to fear from a soft print than to gain from a firm one.",
   "today": [
+    {
+      "ccy": "JPY",
+      "moved": true,
+      "headline": "Ueda's Keidanren speech was titled 'AI and Japan's Economy' and gave nothing on timing: the stance is unchanged, and the yen has given back part of yesterday's cross gains.",
+      "read": "The tightening tail is intact but still undated, and it now has a long-run counterweight in Ueda's own words: if AI lifts productivity it raises supply capacity and the potential growth rate and pushes inflation down, and the natural rate of interest and underlying inflation are to be reassessed for it. That is a dovish frame from a governor whose board voted seven-two to tighten six days ago, and it is why a speech with no timing in it reads as slightly yen-negative rather than neutral. Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, is now the only dated yen catalyst before 22 January."
+    },
     {
       "ccy": "USD",
       "moved": true,
@@ -59,12 +76,6 @@
       "moved": true,
       "headline": "Near a 19-month low at 1.27646, down 0.21%, after third-quarter growth was revised down to 0.6% from 0.7% and lower against five of the seven.",
       "read": "The revision came on a 1.3% fall in construction with household incomes stalling, and annual growth is 1.8%. Set against pay growth of 3.3% from 3.7%, a claimant count up 16.5 thousand and a December composite PMI of 50.5 from 53.4, the four votes for 4.25% on 17 December look increasingly like the minority view rather than the direction of travel. There is no UK data left this year, so the pound has nothing to defend itself with before 4 February."
-    },
-    {
-      "ccy": "JPY",
-      "moved": true,
-      "headline": "Firmer against all six of its crosses - NZD/JPY down 0.43%, GBP/JPY 0.27%, EUR/JPY 0.19% - while USD/JPY sat still at 161.698, up 0.01%.",
-      "read": "This is the first thing the rise to 1.50% has produced in five sessions, and it is why the score moves up from minus one to zero. The data behind it is the best pair on the board: core CPI 2.6% from 2.2% and a 53.0 composite PMI, the strongest in the G10. Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%, so the upside risk this week is real - but the Ministry of Finance, not the Bank, is still what moves USD/JPY."
     },
     {
       "ccy": "AUD",
@@ -118,8 +129,8 @@
     },
     {
       "icon": "🇯🇵",
-      "t": "The yen was firmer against all six of its crosses while staying pinned against the dollar",
-      "s": "USD/JPY is 161.698, up 0.01% and unchanged for a fifth session since the rise to 1.50%, but NZD/JPY fell 0.43%, GBP/JPY 0.27% and EUR/JPY 0.19%. That is the first sign the 18 December decision is worth something, and it is why the yen's score moves up to zero. Ueda speaks at 03:05 Thursday."
+      "t": "Ueda's Keidanren speech was about AI, not the next hike, and the yen gave back part of yesterday's gains",
+      "s": "The text landed at about 05:45 under the title 'AI and Japan's Economy'. The policy stance is word for word the one from 18 December - the Bank will raise the rate in response to economic activity, prices and financial conditions - with no timing, no pace, and AI added as a factor in judging both. USD/JPY is 161.768 against 161.698 in yesterday's report and the yen is a shade softer on all seven others. Tokyo core CPI at 01:30 Friday is the next test."
     }
   ],
   "ratePaths": {
@@ -141,7 +152,7 @@
     "JPY": {
       "next": "hike",
       "when": "January 22 at the earliest, with no pace named",
-      "note": "The rise to 1.50% from the seven-two vote on 18 December took effect on 21 December and is the highest rate since April 1995; Toichiro Asada dissented, wanting to examine the cumulative effects of past rises a little more. Ueda named no timing, said the Bank has not declared that rate rises are over, and left the currency to the Ministry of Finance. A Reuters poll of economists sees 1.75% by the end of March 2027 and 2% before 2028. Two tests this week: Ueda speaks at 03:05 Thursday, and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%. The Ministry of Finance remains the more immediate mover of the yen."
+      "note": "Unchanged after this morning's speech, which was about AI rather than policy: Ueda repeated that the Bank will raise the policy interest rate in response to developments in economic activity and prices as well as financial conditions, named no timing and no pace, and added AI to the list of factors behind the timing and pace of adjustment. The rise to 1.50% from the seven-two vote on 18 December took effect on 21 December and is the highest rate since April 1995; the Bank's own statement records two dissenters, Asada Toichiro and Sato Ayano, both wanting to examine the cumulative effects of past rises for longer. A Reuters poll of economists sees 1.75% by the end of March 2027 and 2% before 2028. Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, is the last Japanese data of the year, and the Ministry of Finance remains the more immediate mover of the yen."
     },
     "AUD": {
       "next": "hold",
@@ -185,9 +196,9 @@
       "ccy": "JPY",
       "score": 0,
       "verdict": "MIXED",
-      "tag": "Up from minus one to zero on the first real evidence in five sessions: the yen was firmer against all six of its crosses, though USD/JPY is still pinned at 161.698, up 0.01%",
-      "drivers": "Policy rate 1.50% after the seven-two rise on 18 December, effective 21 December and the highest since April 1995; headline CPI 2.5% from 2.3% with core 2.6% from 2.2%, December composite PMI 53.0 from 51.7 - the strongest in the G10 - unemployment 2.4%, wage growth 3.6% from 4.4%, and USD/JPY 161.698.",
-      "forward": "⚖️ Balanced with a tightening tail, and the upgrade is earned on data and cross price rather than on the dollar pair. For four sessions the argument against the yen was simply that the rise to 1.50% had produced nothing; today it produced something, with NZD/JPY down 0.43%, GBP/JPY 0.27%, EUR/JPY 0.19%, CHF/JPY 0.08% and AUD/JPY 0.18%, while USD/JPY sat at 161.698. The score moves to zero and no further, because the one pair that matters most to this board has not moved and the Ministry of Finance, not the Bank, is what would move it. The underlying case keeps improving: core CPI at 2.6% from 2.2% and a composite PMI of 53.0 from 51.7, with manufacturing 54.8 and services 52.7, are the best growth-and-inflation pair on this board, and the policy rate is at a 31-year high. Against that, wage growth has slipped to 3.6% from 4.4% and that is the series the entire wage-price case rests on, and third-quarter GDP was minus 0.2% on the quarter. The vote was seven-two, with Toichiro Asada dissenting for a hold to examine the cumulative effects of past rises a little more; Ueda named no pace, said the Bank has not declared that rate rises are over, and a Reuters poll of economists now sees 1.75% by the end of March 2027. Two live tests this week, both yen-positive if they land firm: Ueda speaks at 03:05 Thursday, and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%. Invalidated downward by a soft Tokyo CPI and Ueda repeating that nothing is decided; upward by a 3.2% or higher Tokyo print with USD/JPY finally breaking under 160."
+      "tag": "Holds zero: Ueda's speech gave the yen no new policy signal, and USD/JPY is 161.768 against 161.698 in yesterday's report with the yen a shade softer on all seven others",
+      "drivers": "Policy rate 1.50% after the seven-two rise on 18 December, with Asada Toichiro and Sato Ayano dissenting for a hold; headline CPI 2.5% from 2.3% with core 2.6% from 2.2%, December composite PMI 53.0 from 51.7 - the strongest in the G10 - unemployment 2.4%, wage growth 3.6% from 4.4%, and USD/JPY 161.768.",
+      "forward": "⚖️ Balanced with a tightening tail, and this morning's speech left both halves of that exactly where they were while quietly adding a dovish long-run clause. The subject was AI, not policy: Ueda's only policy paragraph repeated the 18 December stance word for word - the Bank will raise the policy interest rate and adjust the degree of monetary accommodation in response to developments in economic activity and prices as well as financial conditions - with no timing, no pace and no comment on the currency. What is new is smaller than the market wanted and points two ways. Near term he named AI as an inflation source, saying semiconductor and copper prices combined with the depreciation of the yen have surged business-to-business prices and already lifted durable consumer goods, and warned that if capital investment and exports keep rising this 'could exert upward pressure on overall inflation in Japan through a tightening of supply-demand conditions'. Medium term he said the opposite: if AI adoption lifts productivity it 'could increase the overall supply capacity of the economy, raise the potential growth rate, and exert downward pressure on inflation', and the Bank now has to reassess the natural rate of interest and underlying inflation themselves for it. A governor who tells business leaders the neutral rate may need re-estimating in an AI economy, six days after a seven-two vote to tighten, is not building the case for a January move. The score stays at zero rather than falling back because nothing in the hard data changed - a 31-year-high policy rate, core CPI at 2.6% from 2.2%, a composite PMI of 53.0 against wage growth that has slipped to 3.6% from 4.4% - but the one-day cross firmness that earned the upgrade yesterday has been given back, with USD/JPY at 161.768 and the yen a shade lower against all seven others. Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, is the only dated test left this year. Invalidated downward by a Tokyo print at or near 2.9% with USD/JPY holding above 162; upward by 3.2% or more pulling 22 January into live pricing."
     },
     {
       "ccy": "EUR",
@@ -249,8 +260,8 @@
       "sym": "USD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "161.819, up 0.05% and still inside the range it has held for five sessions even after core PCE printed on forecast with the annual core rate at 3.4%: both central banks are tightening into each other, the Fed near 83% priced for January and the Bank of Japan at a 31-year high of 1.50%.",
-      "risk": "Two-sided event risk inside 48 hours - Ueda at 03:05 Thursday and Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9% - against the Ministry of Finance, which is still the more immediate mover now that 161.70 has been left behind."
+      "why": "161.768 and still inside the range it has held for six sessions: Ueda's speech this morning was about AI and named no timing, so neither leg of the carry has a new argument - the Fed near 83% priced for January, the Bank of Japan at a 31-year high of 1.50% with no date.",
+      "risk": "Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, is the one dated test left, and the Ministry of Finance is still the more immediate mover in thin holiday books."
     },
     {
       "sym": "USD/CAD",
@@ -284,8 +295,8 @@
       "sym": "EUR/JPY",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Zero against zero after the yen's upgrade, and 172.679 fell 0.19% - the ECB's rise took effect today while the Bank of Japan sits at a 31-year high, so both sides are tightening and neither has the edge.",
-      "risk": "Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, and Ueda at 03:05 Thursday are both yen-positive if firm; about 70% priced for an ECB rise in March is the offset."
+      "why": "Zero against zero and 172.863 against 172.679 yesterday: Ueda named no timing this morning while the ECB's rise to 2.75% took effect yesterday, so both sides are tightening and neither has the edge.",
+      "risk": "Tokyo core CPI at 01:30 Friday is the yen-positive risk; roughly 70% priced for an ECB rise in March is the offset, and German markets are shut today."
     },
     {
       "sym": "EUR/AUD",
@@ -326,8 +337,8 @@
       "sym": "GBP/JPY",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Minus two against zero after both sides moved the right way: UK growth was revised down to 0.6% and the yen firmed on every cross, taking 206.254 down 0.27% - the largest fall of the yen crosses after the New Zealand dollar.",
-      "risk": "A high-beta cross in holiday books can reverse on nothing; Ueda at 03:05 Thursday saying nothing new would take the yen leg away, and 3.6% UK inflation still stops the Bank of England easing."
+      "why": "Minus two against zero, and the case now rests entirely on the sterling leg: third-quarter growth revised down to 0.6% with pay growth at 3.3%, against a yen that got no new signal from Ueda and a cross back up at 206.625 from 206.254.",
+      "risk": "The yen half of the trade is unsupported until Tokyo core CPI at 01:30 Friday, and a high-beta cross in holiday books can reverse on nothing."
     },
     {
       "sym": "GBP/AUD",
@@ -361,8 +372,8 @@
       "sym": "AUD/JPY",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "Minus one against zero after the yen's upgrade, and 104.951 fell 0.18%: Australia's composite PMI at 42.4 against Japan's 53.0 is the widest growth gap between any two currencies on this board.",
-      "risk": "Classic risk-on cross - Trump easing both the Iran and the chip-curb fears is exactly the backdrop that lifts it, and a series-high 4.9% Australian inflation indicator keeps the tightening tail alive."
+      "why": "Minus one against zero on Australia's composite PMI of 42.4 against Japan's 53.0, but the yen leg gave nothing overnight - Ueda named no timing and the cross has bounced to 105.384 from 104.951.",
+      "risk": "Classic risk-on cross in thin year-end books; a series-high 4.9% Australian inflation indicator keeps the tightening tail alive, and Tokyo core CPI at 01:30 Friday is the only yen-side catalyst."
     },
     {
       "sym": "AUD/NZD",
@@ -389,8 +400,8 @@
       "sym": "NZD/JPY",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "Minus one against zero and the biggest yen-cross move of the day: 86.746 fell 0.43%, with New Zealand annual growth at 1.7% after revisions and wage growth at 2.0% against Japan's 53.0 composite PMI and a 31-year-high policy rate.",
-      "risk": "A high-beta risk cross on a morning when Trump eased two fears at once can snap back hard; Ueda at 03:05 Thursday is the yen-side risk if he says nothing new."
+      "why": "Minus one against zero on New Zealand annual growth of 1.7% and wage growth of 2.0%, though it has bounced to 87.133 from 86.746 as the yen handed back yesterday's gains and Ueda offered no timing.",
+      "risk": "The biggest bounce of the yen crosses overnight shows how fast this reverses when books are thin; Tokyo core CPI at 01:30 Friday is the yen-side catalyst."
     },
     {
       "sym": "NZD/CAD",
@@ -410,8 +421,8 @@
       "sym": "CAD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Comes off long because the growth leg has now gone the way of the oil leg: October GDP matched forecast at plus 0.2% but only because oil sands output resumed, services fell 0.2% and November is advance-estimated at minus 0.1%, while the yen was upgraded to zero and 112.478 fell 0.19%.",
-      "risk": "A fresh Hormuz escalation that puts crude back above $95 would restore the Canadian side quickly; on the other side Ueda speaks at 03:05 Thursday and Tokyo core CPI at 01:30 Friday is forecast at 3.2% after 2.9%."
+      "why": "Stays a range: the Canadian growth and oil legs have both gone, and the yen leg got nothing from Ueda this morning either, with 112.682 against 112.478 yesterday.",
+      "risk": "A fresh Hormuz escalation that puts crude back above $95 would restore the Canadian side quickly; Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, pulls the other way."
     },
     {
       "sym": "CAD/CHF",
@@ -424,8 +435,8 @@
       "sym": "CHF/JPY",
       "bias": "SHORT",
       "conv": "LOW",
-      "why": "Minus one against zero after the yen's upgrade, and 186.633 fell 0.08% - a zero-rate currency against one at a 31-year high of 1.50%, with Japan's core CPI at 2.6% against Switzerland's 0.6%.",
-      "risk": "The franc has risen three sessions running on positioning and the yen has moved only on crosses, so the pair can stall; Ueda at 03:05 Thursday is the decisive event either way."
+      "why": "Minus one against zero - a zero-rate currency against one at a 31-year high of 1.50%, with core CPI 2.6% against 0.6% - but Ueda gave the yen no new signal and the cross rose to 187.218 from 186.633.",
+      "risk": "The franc has now risen four sessions on positioning and the yen has no dated catalyst before Tokyo core CPI at 01:30 Friday, so the pair can keep stalling."
     },
     {
       "sym": "DXY",
@@ -438,8 +449,8 @@
       "sym": "JPYBASKET",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "The basket rises when the yen strengthens, and today it would have: the yen gained on all six crosses while USD/JPY sat still. With the score now zero rather than minus one, the opposite ticket to the XXX/JPY pairs is a range rather than a short.",
-      "risk": "Ueda at 03:05 Thursday and Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, are both basket-positive if firm; the Ministry of Finance, not the Bank, is still what sets the dollar leg of this basket."
+      "why": "Stays a range: the basket rises when the yen strengthens, and the yen softened against all seven overnight because Ueda's speech was about AI and named no timing - there is nothing in it for the basket either way.",
+      "risk": "Tokyo core CPI at 01:30 Friday, forecast 3.2% after 2.9%, is basket-positive if firm; the Ministry of Finance, not the Bank, still sets the dollar leg."
     },
     {
       "sym": "GER40",
@@ -473,8 +484,8 @@
       "sym": "XCU/USD",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "5.3805 and steady through core PCE, with the two legs still cancelling: Chile's 10-day suspension at Anglo American's Los Bronces mine after an environmental incident, against weak Chinese buying as high prices discourage downstream purchases.",
-      "risk": "The AI-demand doubt that followed the chip export legislation is the swing factor and Trump casting doubt on his own curbs could take it away; a weak Australian dollar at minus one argues against the long leg."
+      "why": "Two legs still cancelling, with the demand leg now endorsed from an unusual place: Ueda named copper among the international prices that have risen substantially on AI-related demand, against weak Chinese downstream buying as high prices put buyers off.",
+      "risk": "He also warned that AI investment is growing faster than previous booms and that adjustment pressures could follow if earnings do not keep up - that, with Trump's doubt over his own chip curbs, is the swing factor; a weak Australian dollar at minus one argues against the long leg."
     },
     {
       "sym": "USOIL",
@@ -1069,7 +1080,7 @@
       "event": "Bank of Japan Governor Ueda speaks",
       "impact": "high",
       "when": "2026-12-24T01:05:00Z",
-      "note": "At 03:05 Thursday, his first scheduled remarks since the seven-two rise to 1.50% on 18 December, where Toichiro Asada dissented for a hold. Ueda named no pace at the press conference and said the Bank has not declared that rate rises are over; a Reuters poll now sees 1.75% by the end of March 2027."
+      "note": "The text landed at about 05:45 and the subject was AI rather than the next rise: 'AI and Japan's Economy', at the Keidanren Meeting of Councillors in Tokyo. Ueda repeated that the Bank will raise the policy interest rate and adjust the degree of monetary accommodation in response to developments in economic activity and prices as well as financial conditions, named no timing and no pace, and added that developments surrounding AI are now 'one of the important factors to monitor in considering the timing and pace of adjustment'. Medium term he said that if AI lifts productivity it could raise supply capacity and the potential growth rate and 'exert downward pressure on inflation', and that the natural rate of interest and underlying inflation have to be reassessed for it. No vote, no projections and no comment on the exchange rate beyond naming yen depreciation, alongside semiconductor and copper prices, among the causes of the surge in business-to-business prices."
     },
     {
       "date": "Wed 23 Dec",
@@ -1204,5 +1215,5 @@
       "L15"
     ]
   },
-  "updatedAt": "2026-12-23T17:03:54.385Z"
+  "updatedAt": "2026-12-24T03:55:13.390Z"
 }
