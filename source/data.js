@@ -2,9 +2,9 @@ window.FX_DATA = {
   "meta": {
     "reportDate": "2026-12-24",
     "update": {
-      "at": "2026-12-24T13:53:49Z",
-      "title": "US30 NY update",
-      "text": "New York: Up (low) - the China truce extension still has futures higher with no US data left and yields flat; the half-day close caps the size."
+      "at": "2026-12-24T17:06:00Z",
+      "title": "US30 NY midday check",
+      "text": "New York is going as called - the Dow has risen steadily since the open on the China truce extension; with no data or speakers left, the gain should hold into the 20:00 early close."
     },
     "reportLabel": "The Iran premium came out of oil a second time as Washington called Hormuz flows robust, and that relief, not the dollar, is what the board is trading into Christmas.",
     "horizon": "4H swing",
@@ -558,8 +558,8 @@ window.FX_DATA = {
   "geopolitics": "The premium has now been priced out twice in one week on words rather than on facts, and the second time was the more complete. Brent jumped almost 4% on Tuesday to around $93-94 as attacks on Middle East shipping escalated; then Trump said there were no immediate plans for further strikes on Iran after meeting Israel's new Prime Minister Gadi Eisenkot in Florida, and Brent settled 3.5% lower at about $90.65 with WTI 3.6% lower at $81.29. Overnight a United States assessment that shipments through the Strait of Hormuz remain robust took the rest out, leaving WTI at 80.540, down a further 0.92%, Brent at 89.455 and EU natural gas down to 66.58 euros per megawatt hour from 71.55 - a four-month low and the exact reverse of Tuesday's 2.08% jump on the LNG tanker attacks. Nothing physical has improved. The waterway has been restricted for 297 days; the Revolutionary Guard claimed four tankers hit sea mines and caught fire in the strait, three more were struck by drones near Iraq's Port of Basra, and shipping industry sources cited by AFP dispute the mine account and say the damage better matches projectile or drone strikes. So what has deflated is the expectation of escalation, not the risk - and the market has now made that trade twice while the attacks continued throughout. The metals are the most informative part of the complex and they changed sides today. Gold at 3,650.03 and silver at 42.409 broke a four-session losing run and rose 0.71% and 0.73%, which is the opposite of what a haven should do on a de-escalation morning - so this is a softer dollar and a stretched short base, not safety flow, and it is why gold's conviction comes down rather than its direction while silver leaves the short basket altogether on its industrial leg. The FX read follows the oil. The Canadian dollar has the most direct oil leg and that leg is now gone: with crude roughly 5% below Tuesday's peak for a second consecutive session, the currency is left standing on its labour market alone, which is why the score falls from plus one to zero and USD/CAD turns long. The New Zealand dollar loses a second-order version of the same thing - half the Reserve Bank's case for a 3.5% peak track was a fuel pass-through into the December quarter, and that pass-through shrinks with every dollar crude gives back, which is why today's 0.23% short-covering rally changes nothing. The franc is the test case for the haven channel and it failed it for a fourth session running, rising more than any other currency against the dollar on the morning the premium deflated: positioning, not safety. For equities the relief is a straight tailwind - the Dow closed at a record up 0.65%, the DE40 up 1.41% and the EU50 up 1.14%, and cheaper gas lifts the energy-intensive European weights rather than hurting them this time. The asymmetry to carry into four days of closed markets is unambiguous: the premium has been sold twice on statements, the attacks have not stopped, and a genuine escalation over Christmas would reprice crude, the Canadian dollar and the gold complex into the thinnest liquidity of the year with nobody there to manage it.",
   "us30": {
     "date": "2026-12-24",
-    "stage": "ny",
-    "updatedAt": "2026-12-24T13:53:49Z",
+    "stage": "ny-midday",
+    "updatedAt": "2026-12-24T17:06:00Z",
     "bias": "BULLISH",
     "conviction": "low",
     "headline": "The extended US-China trade truce keeps a mild upward tilt into the Christmas Eve half-day, with holiday liquidity capping it.",
@@ -577,33 +577,38 @@ window.FX_DATA = {
       "ny": {
         "lean": "BULLISH",
         "conviction": "low",
-        "note": "Washington's China truce extension is still working, futures point higher, yields are flat and oil is softer with no US data left; the early close keeps any gain small."
+        "note": "Washington's China truce extension is still working, futures point higher, yields are flat and oil is softer with no US data left; the early close keeps any gain small.",
+        "check": {
+          "at": "2026-12-24T17:06:00Z",
+          "status": "as-expected",
+          "note": "The Dow has risen steadily since the open, as called; nothing is scheduled in the last hour, so the gain should hold into the early close."
+        }
       }
     },
     "drivers": [
       {
         "k": "Trade truce",
-        "v": "The six-month China truce extension is still the only live catalyst and futures point up",
+        "v": "The six-month China truce extension is still the only live catalyst and it is working",
         "s": 1
       },
       {
         "k": "Breadth",
-        "v": "Twenty-six of the thirty Dow members rose yesterday, so this is broad, not two big names",
+        "v": "Small caps and the Nasdaq are up alongside the Dow, so the advance is broad, not narrow",
         "s": 1
       },
       {
         "k": "Momentum",
-        "v": "The Dow has ground higher all morning above where it opened, and the drift keeps extending",
+        "v": "The Dow has held well above where it opened all session and keeps grinding higher",
         "s": 1
       },
       {
-        "k": "Yields / oil",
-        "v": "The ten-year is barely changed just above 5% and crude is about 1% lower, so no brake",
+        "k": "Yields",
+        "v": "The ten-year is unchanged just above 5% and the volatility gauge is lower, so no brake",
         "s": 0
       },
       {
         "k": "Half-day",
-        "v": "Cash trading ends at 20:00 on thin holiday volume, so any move stays small",
+        "v": "Cash trading ends at 20:00 on thin holiday volume, which caps how far the gain runs",
         "s": 0
       }
     ],
