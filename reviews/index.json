@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:20:26.178Z",
+ "updatedAt": "2026-12-26T09:42:56.808Z",
  "stats": {
   "all": {
    "right": 22,
@@ -23,11 +23,11 @@
    "rate": 50
   },
   "last20": {
-   "right": 11,
-   "wrong": 9,
+   "right": 7,
+   "wrong": 13,
    "flat": 0,
    "calls": 20,
-   "rate": 55
+   "rate": 35
   },
   "byCall": {
    "BULLISH": {
@@ -90,6 +90,29 @@
    "flat": 1,
    "calls": 18,
    "rate": 59
+  },
+  "normal": {
+   "before": {
+    "right": 12,
+    "wrong": 14,
+    "flat": 4,
+    "calls": 30,
+    "rate": 46
+   },
+   "with": {
+    "right": 4,
+    "wrong": 6,
+    "flat": 0,
+    "calls": 10,
+    "rate": 40
+   }
+  },
+  "holiday": {
+   "right": 6,
+   "wrong": 1,
+   "flat": 3,
+   "calls": 10,
+   "rate": 86
   },
   "recent": [
    {
@@ -155,42 +178,50 @@
    {
     "date": "2026-12-21",
     "s": "london",
-    "result": "right"
+    "result": "right",
+    "thin": true
    },
    {
     "date": "2026-12-21",
     "s": "ny",
-    "result": "flat"
+    "result": "flat",
+    "thin": true
    },
    {
     "date": "2026-12-22",
     "s": "london",
-    "result": "right"
+    "result": "right",
+    "thin": true
    },
    {
     "date": "2026-12-22",
     "s": "ny",
-    "result": "right"
+    "result": "right",
+    "thin": true
    },
    {
     "date": "2026-12-23",
     "s": "london",
-    "result": "right"
+    "result": "right",
+    "thin": true
    },
    {
     "date": "2026-12-23",
     "s": "ny",
-    "result": "wrong"
+    "result": "wrong",
+    "thin": true
    },
    {
     "date": "2026-12-24",
     "s": "london",
-    "result": "right"
+    "result": "right",
+    "thin": true
    },
    {
     "date": "2026-12-24",
     "s": "ny",
-    "result": "right"
+    "result": "right",
+    "thin": true
    }
   ]
  },
@@ -198,25 +229,24 @@
   {
    "id": "L1",
    "status": "active",
-   "rule": "New York: pick a direction. A sideways call needs the absence of a trend, not just an empty calendar or a half-day - with a catalyst live, take the low-conviction direction instead.",
-   "why": "New York moved more than a sideways call allows on 18 of 22 days, and sideways New York calls were right only 1 time in 5. The holiday exception failed twice running: 23 and 24 Dec both trended. L16 merged in here on 24 Dec - the date is never the reason, the absence of a trend is.",
+   "rule": "New York: pick a direction. Call it sideways only when nothing at all is driving the Dow; with a live catalyst take the low-confidence side.",
+   "why": "On normal days New York nearly always travels: a sideways call would have been right on only a quarter of them. Our own sideways New York calls missed on 3 and 8 Dec.",
    "cases": [
     "2026-12-03 NY",
-    "2026-12-08 NY",
-    "2026-12-14 NY",
-    "2026-12-15 NY",
-    "2026-12-17 NY",
-    "2026-12-18 NY",
-    "2026-12-23 NY",
-    "2026-12-24 NY"
+    "2026-12-08 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "supported",
+    "text": "Sideways New York was right on 25% of 242 normal days in 2026"
+   }
   },
   {
    "id": "L2",
-   "status": "active",
+   "status": "retired",
    "rule": "Don't carry a big London move into New York expecting a reversal unless London moved about a third of the day's range or more AND no fresh catalyst lands after it. A new US print in the afternoon means continuation.",
-   "why": "New York reversed a big London move on 4 of 6 days (24, 25 Nov, 3, 4 Dec) and continued it on fresh news (10, 15 Dec). 16 Dec is the clearest yet: London faded over a third of the range with retail sales already out, and New York reversed the whole fade while the rule sat in applied.",
+   "why": "Wrong. It came from 4 of 6 days in Nov-Dec. Over the whole year New York reversed a big London move less than half the time, so London's size says nothing useful about New York. Retired 26 Dec.",
    "cases": [
     "2026-11-24 NY",
     "2026-11-25 NY",
@@ -224,36 +254,38 @@
     "2026-12-15 NY",
     "2026-12-16 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "contradicted",
+    "text": "New York reversed a big London move on 44% of 91 decided normal days in 2026"
+   }
   },
   {
    "id": "L3",
    "status": "active",
-   "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big member stocks, and money moving between tech and value.",
-   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. 22 Dec: chips outside the index fell up to 9% and the Dow lost 0.04%. 24 Dec paid the other way: Germany was shut, the call ignored it and leaned on the index's own breadth, and the Dow rose 0.9%.",
+   "rule": "Don't call the Dow off a signal from outside the index - Europe's direction, or a rally in a stock the Dow does not hold. Judge it by US yields, its own big members, and money moving between tech and value.",
+   "why": "Calls leaning on Europe or a non-Dow rally were flat or wrong on 30 Nov, 4, 7, 8, 11 and 15 Dec. Europe adds nothing the Dow's own overnight move has not already shown.",
    "cases": [
     "2026-11-30 London",
     "2026-12-04 London",
     "2026-12-07 London",
     "2026-12-08 London",
     "2026-12-11 London",
-    "2026-12-14 NY",
-    "2026-12-15 London",
-    "2026-12-16 NY",
-    "2026-12-17 NY",
-    "2026-12-18 NY",
-    "2026-12-22 London",
-    "2026-12-22 NY",
-    "2026-12-23 NY",
-    "2026-12-24 NY"
+    "2026-12-15 London"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "supported",
+    "text": "When Germany and the Dow disagreed overnight, following Germany was right 48% of 25 times in 2026"
+   }
   },
   {
    "id": "L4",
-   "status": "active",
+   "status": "retired",
    "rule": "London: start from sideways. Call a direction only when an overnight story - a weekend shock included - is still moving the Dow itself at 09:20, not merely already in the price from the night before.",
-   "why": "London stayed sideways on 11 of 20 days, and direction calls failed on faded shocks (19 Nov, 7, 11, 14, 15 Dec). 21, 22 and 24 Dec again: the overnight story had stopped moving the Dow by 09:20 and the morning went nowhere. The rule has also failed twice on one-way drifts - see L14.",
+   "why": "Too strong. London looked quiet in Nov-Dec and in Christmas week, but over the year a sideways London call was right only 41% of the time. Replaced by L17 on 26 Dec.",
    "cases": [
     "2026-11-19 London",
     "2026-12-07 London",
@@ -268,11 +300,16 @@
     "2026-12-22 London",
     "2026-12-24 London"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "contradicted",
+    "text": "Sideways London was right on 41% of 242 normal days in 2026"
+   }
   },
   {
    "id": "L5",
-   "status": "active",
+   "status": "watch",
    "rule": "When the 14:00 check says London is going against the call, the New York call needs a new reason, not the same view.",
    "why": "30 Nov: the check said against, New York stayed up and drifted lower. 14 Dec: the 15:55 update flipped back to up on the same reasoning and New York fell all session. 15 Dec: the call kept the down lean on a fresh print and was the day's best call.",
    "cases": [
@@ -280,13 +317,18 @@
     "2026-12-14 NY",
     "2026-12-15 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "Three normal days so far; needs at least four"
+   }
   },
   {
    "id": "L6",
    "status": "active",
-   "rule": "Holidays, half-days and the thin week between Christmas and New Year: expect a small net move and cap conviction at low. The thin book shrinks the range, not the trend - direction still belongs to L1 and L4.",
-   "why": "27 Nov: both up calls ended flat, too little trading to move the Dow. 21 Dec: an all-day rise netted under a tenth of a range. But its old sideways clause then broke twice: 23 Dec closed a fifth of a range up and 24 Dec a quarter, both on half-empty books. Size only - L1 now owns the sideways call.",
+   "rule": "Holiday weeks (reviews/calendar.json): moves are smaller and trading is thin, so keep confidence low. Nothing that happens on these days teaches a rule for normal days.",
+   "why": "28 years of Dow sessions: the New York range is about a quarter smaller on 21-24 Dec and about 15% smaller on 26-31 Dec, on about a quarter less volume. From the first week of January volume is back.",
    "cases": [
     "2026-11-27 London",
     "2026-11-27 NY",
@@ -296,7 +338,12 @@
     "2026-12-23 NY",
     "2026-12-24 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "holiday",
+   "test": {
+    "result": "supported",
+    "text": "192 Christmas-week sessions since 1998 against 6,364 ordinary ones"
+   }
   },
   {
    "id": "L8",
@@ -306,7 +353,12 @@
    "cases": [
     "2026-12-09 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "One normal day so far; a hint only"
+   }
   },
   {
    "id": "L9",
@@ -316,7 +368,12 @@
    "cases": [
     "2026-11-23 NY"
    ],
-   "since": "2026-12-13"
+   "since": "2026-12-13",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "One normal day so far; a hint only"
+   }
   },
   {
    "id": "L10",
@@ -328,32 +385,46 @@
     "2026-12-15 London",
     "2026-12-16 NY"
    ],
-   "since": "2026-12-14"
+   "since": "2026-12-14",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "Merged into another lesson"
+   }
   },
   {
    "id": "L11",
    "status": "active",
    "rule": "A New York down call needs a fresh bearish catalyst of its own. Pressured banks (Goldman Sachs and JPMorgan are heavy members), rotation out of the index and a faded premarket bounce cap a rally, they do not make a sell.",
-   "why": "16 Dec: the NY update went medium on a drained bounce, rotation and banks with an empty calendar, and the Dow climbed all afternoon. 17 and 18 Dec it held the up call through bad data. 22 Dec: even a 10-point confidence miss netted only a tenth of a range, the selling being in chips.",
+   "why": "16 Dec: the New York call went down on a drained bounce, rotation and weak banks with an empty calendar, and the Dow climbed all afternoon. On 17 and 18 Dec the same rule held the up call through bad data and paid.",
    "cases": [
     "2026-12-14 NY",
     "2026-12-15 London",
     "2026-12-16 NY",
     "2026-12-17 NY",
-    "2026-12-18 NY",
-    "2026-12-22 NY"
+    "2026-12-18 NY"
    ],
-   "since": "2026-12-16"
+   "since": "2026-12-16",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "News-based, cannot be tested on prices; five normal days behind it"
+   }
   },
   {
    "id": "L12",
    "status": "watch",
    "rule": "Let conviction follow the catalyst. When a heavy Dow member is up big on fresh news and nothing bearish is left on the calendar, hold medium - don't cut back to low on a lagging-index or rising-yield hedge.",
-   "why": "17 Dec: the update had New York at medium on the chip rebound, the 15:56 cut it to low, and the Dow rose almost a full range. 21 Dec is the limit: medium on two big members up with an empty calendar still scored flat on narrow breadth.",
+   "why": "17 Dec: the New York call was cut from medium to low on a yield hedge and the Dow rose almost a full day's range.",
    "cases": [
     "2026-12-17 NY"
    ],
-   "since": "2026-12-17"
+   "since": "2026-12-17",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "One normal day so far; a hint only"
+   }
   },
   {
    "id": "L13",
@@ -363,13 +434,18 @@
    "cases": [
     "2026-12-17 London"
    ],
-   "since": "2026-12-17"
+   "since": "2026-12-17",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "Merged into another lesson"
+   }
   },
   {
    "id": "L14",
-   "status": "active",
+   "status": "retired",
    "rule": "Score a sideways call by the close against the session open, not by the last few hours - New York as well as London. A drift is a direction only while it keeps extending; an excursion that can round-trip is not against.",
-   "why": "16 and 18 Dec: drifts that never gave themselves back took a quarter and a sixth of a range and the sideways calls missed. 22 Dec showed both sides, and 23 Dec again: London's check read a round trip right, while New York's drift kept extending after the 19:03 check and lost.",
+   "why": "Learned mostly in Christmas week, when moves do round-trip. On normal days a clear London move by 14:00 usually holds, so waiting for it to come back is the wrong bet. Replaced by L19 on 26 Dec.",
    "cases": [
     "2026-12-16 London",
     "2026-12-17 London",
@@ -380,17 +456,27 @@
     "2026-12-23 London",
     "2026-12-24 London"
    ],
-   "since": "2026-12-18"
+   "since": "2026-12-18",
+   "scope": "normal",
+   "test": {
+    "result": "contradicted",
+    "text": "A clear London move at 14:00 was still there at the New York open on 77 of 104 normal days"
+   }
   },
   {
    "id": "L15",
    "status": "watch",
    "rule": "Two heavyweights up is not a Dow rally. When the ten-year is at a high and the defensive dividend members are falling, a megacap-led push nets a small move: keep conviction low.",
-   "why": "21 Dec: Alphabet rose 4% and Microsoft 2.7%, yet only 12 of 30 members closed higher with the ten-year above 5%, and the New York up call netted under a tenth of a range. 23 Dec is the counter-case: a 4% Nvidia rebound with chips steadying and airlines bid moved the index 0.65%.",
+   "why": "21 Dec: Alphabet rose 4% and Microsoft 2.7%, yet only 12 of 30 members closed higher and the up call netted almost nothing. One holiday day: it stays a holiday hint until a normal day shows it.",
    "cases": [
     "2026-12-21 NY"
    ],
-   "since": "2026-12-21"
+   "since": "2026-12-21",
+   "scope": "holiday",
+   "test": {
+    "result": "not testable",
+    "text": "One holiday day; not evidence for normal days"
+   }
   },
   {
    "id": "L16",
@@ -401,7 +487,63 @@
     "2026-12-23 NY",
     "2026-12-24 NY"
    ],
-   "since": "2026-12-23"
+   "since": "2026-12-23",
+   "scope": "normal",
+   "test": {
+    "result": "not testable",
+    "text": "Merged into another lesson"
+   }
+  },
+  {
+   "id": "L17",
+   "status": "active",
+   "scope": "normal",
+   "rule": "London: sideways is not a safe default. Call it only when the Dow was quiet overnight and nothing is due before the New York open; otherwise take the side of the live story at low confidence.",
+   "why": "London moved more than a sideways call allows on 6 of 10 normal days this year. Our sideways London calls missed on 24 Nov and 4, 10, 16 and 18 Dec.",
+   "cases": [
+    "2026-11-24 London",
+    "2026-12-04 London",
+    "2026-12-10 London",
+    "2026-12-16 London",
+    "2026-12-18 London"
+   ],
+   "since": "2026-12-26",
+   "test": {
+    "result": "supported",
+    "text": "Sideways London was right on 41% of 242 normal days in 2026"
+   }
+  },
+  {
+   "id": "L18",
+   "status": "watch",
+   "scope": "normal",
+   "rule": "A big overnight move in the Dow (a quarter of a day's range or more) more often continues in London than reverses: lean its way unless fresh news has changed the story.",
+   "why": "The most promising pattern in this year's data, but it was found by searching, so it has to prove itself on new days from 11 January before it becomes a rule.",
+   "cases": [
+    "2026-11-25 London"
+   ],
+   "since": "2026-12-26",
+   "test": {
+    "result": "supported",
+    "text": "London continued a big overnight move on 67% of 43 decided normal days in 2026"
+   }
+  },
+  {
+   "id": "L19",
+   "status": "active",
+   "scope": "normal",
+   "rule": "A clear London move at the 14:00 check usually holds to the New York open. Report it as a real direction; don't expect it to come back to the open.",
+   "why": "True on about three of four normal days this year. It tells you about the rest of London only: New York still needs its own reason.",
+   "cases": [
+    "2026-12-14 London",
+    "2026-12-15 London",
+    "2026-12-16 London"
+   ],
+   "since": "2026-12-26",
+   "test": {
+    "result": "supported",
+    "text": "Still there at the New York open on 77 of 104 normal days in 2026"
+   }
   }
  ],
  "lookback": {
@@ -417,7 +559,7 @@
    },
    {
     "title": "New York often reverses a big London move",
-    "text": "When London moved a lot, New York went the other way on 4 of 6 days. We carried London's move into New York 4 times and were right once - on 10 Dec, when firm inflation and an AI funding scare pushed the same way."
+    "text": "When London moved a lot, New York went the other way on 4 of 6 days. We carried London's move into New York 4 times and were right once - on 10 Dec, when firm inflation and an AI funding scare pushed the same way. Correction, 26 Dec: tested on the whole year this does not hold - New York reversed a big London move less than half the time. The rule is retired."
    },
    {
     "title": "Europe is a poor guide for the Dow",
@@ -425,7 +567,7 @@
    },
    {
     "title": "London is quiet more often than not",
-    "text": "London stayed within a sideways move on 9 of 16 days. When London did trend, an overnight story was still running at the open (23 Nov, 25 Nov, 3 Dec, 10 Dec). Calling a bounce in a falling week (19 Nov) or following a weekend shock that had already faded (7 Dec) failed."
+    "text": "London stayed within a sideways move on 9 of 16 days. When London did trend, an overnight story was still running at the open (23 Nov, 25 Nov, 3 Dec, 10 Dec). Calling a bounce in a falling week (19 Nov) or following a weekend shock that had already faded (7 Dec) failed. Correction, 26 Dec: over the whole year London stayed that quiet on only 41% of normal days, so sideways is no longer the default."
    },
    {
     "title": "What worked",
@@ -488,7 +630,8 @@
     "L6",
     "L14",
     "L16"
-   ]
+   ],
+   "thin": true
   },
   {
    "date": "2026-12-23",
@@ -536,7 +679,8 @@
     "L14",
     "L15",
     "L16"
-   ]
+   ],
+   "thin": true
   },
   {
    "date": "2026-12-22",
@@ -585,7 +729,8 @@
     "L11",
     "L14",
     "L15"
-   ]
+   ],
+   "thin": true
   },
   {
    "date": "2026-12-21",
@@ -634,7 +779,8 @@
     "L12",
     "L14",
     "L15"
-   ]
+   ],
+   "thin": true
   },
   {
    "date": "2026-12-18",
@@ -1338,7 +1484,8 @@
    "tomorrow": "On holiday and half-day sessions, call sideways.",
    "lessons": [
     "L6"
-   ]
+   ],
+   "thin": true
   },
   {
    "date": "2026-11-25",
@@ -1548,6 +1695,28 @@
    "lessons": [
     "L4"
    ]
+  }
+ ],
+ "thin": [
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "why": "Half session after Thanksgiving"
+  },
+  {
+   "from": "2026-12-21",
+   "to": "2027-01-08",
+   "why": "Christmas and New Year; normal trading counts again from Monday 11 January 2027"
+  },
+  {
+   "from": "2027-11-26",
+   "to": "2027-11-26",
+   "why": "Half session after Thanksgiving"
+  },
+  {
+   "from": "2027-12-20",
+   "to": "2028-01-07",
+   "why": "Christmas and New Year"
   }
  ],
  "push": {

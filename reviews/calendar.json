@@ -1,0 +1,25 @@
+{
+ "note": "Thin holiday periods (Darius, 2026-12-26). Calls on these days are scored and reviewed but kept apart: they never create, promote or change a lesson for normal days.",
+ "thin": [
+  {
+   "from": "2026-11-27",
+   "to": "2026-11-27",
+   "why": "Half session after Thanksgiving"
+  },
+  {
+   "from": "2026-12-21",
+   "to": "2027-01-08",
+   "why": "Christmas and New Year; normal trading counts again from Monday 11 January 2027"
+  },
+  {
+   "from": "2027-11-26",
+   "to": "2027-11-26",
+   "why": "Half session after Thanksgiving"
+  },
+  {
+   "from": "2027-12-20",
+   "to": "2028-01-07",
+   "why": "Christmas and New Year"
+  }
+ ]
+}

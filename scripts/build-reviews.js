@@ -30,6 +30,9 @@ const LEVEL = /\b[3-6]\d,\d{3}\b|\b[3-6]\d{4}\b/;
 const ISO = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(:\d{2}(\.\d+)?)?Z$/;
 const DAY = { BULLISH: 'Up', BEARISH: 'Down', RANGE: 'Sideways' };
 
+const CAL = path.join(DIR, 'calendar.json');
+const thin = fs.existsSync(CAL) ? JSON.parse(fs.readFileSync(CAL, 'utf8')).thin : [];
+const isThin = (d) => thin.some((t) => d >= t.from && d <= t.to);   // thin holiday trading
 const warn = (m) => console.warn('WARNING: ' + m);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const len = (v) => String(v == null ? '' : v).length;
@@ -77,6 +80,17 @@ function validateLessons(L) {
     checkText(`${l.id}.rule`, l.rule, 220, p);
     checkText(`${l.id}.why`, l.why, 300, p);
     if (!Array.isArray(l.cases) || !l.cases.length) p.push(`${l.id}.cases must list the sessions behind it`);
+    // evidence rules (2026-12-26): holiday days teach nothing about normal days, and an
+    // active rule was either tested on history or has at least 4 normal days behind it
+    if (!['normal', 'holiday'].includes(l.scope)) p.push(`${l.id}.scope must be normal|holiday`);
+    const t = l.test || {};
+    if (!['supported', 'contradicted', 'not proven', 'not testable'].includes(t.result) || len(t.text) < 5 || len(t.text) > 140) p.push(`${l.id}.test must be { result: supported|contradicted|not proven|not testable, text (<= 140 chars) }`);
+    if (l.status === 'active') {
+      const thinCases = (l.cases || []).filter((c) => isThin(String(c).slice(0, 10)));
+      if (l.scope === 'normal' && thinCases.length) p.push(`${l.id} is a normal-day lesson but counts holiday days: remove ${thinCases.join(', ')}`);
+      if (['contradicted', 'not proven'].includes(t.result)) p.push(`${l.id} is active but its test says ${t.result}: retire it or move it to watch`);
+      if (t.result === 'not testable' && (l.cases || []).length < 4) p.push(`${l.id} cannot be tested on history and has under 4 normal days behind it: keep it on watch`);
+    }
   }
   const active = (L.lessons || []).filter((l) => l.status === 'active').length;
   const watch = (L.lessons || []).filter((l) => l.status === 'watch').length;
@@ -117,21 +131,23 @@ function main() {
     for (const c of calls) (o[c[key] || 'none'] = o[c[key] || 'none'] || []).push(c);
     return Object.fromEntries(Object.entries(o).map(([k, v]) => [k, tally(v)]));
   };
-  const decided = calls.filter((c) => c.result !== 'flat');
   const errors = {};
   for (const c of calls) if (c.error) errors[c.error] = (errors[c.error] || 0) + 1;
   const cut = lookback ? lookback.to : null;      // calls after the look-back are made with the lessons
+  const normal = calls.filter((c) => !isThin(c.date)), holiday = calls.filter((c) => isThin(c.date));
   const stats = {
     all: tally(calls),
     london: tally(calls.filter((c) => c.s === 'london')),
     ny: tally(calls.filter((c) => c.s === 'ny')),
-    last20: tally(decided.slice(-20)),
+    last20: tally(normal.filter((c) => c.result !== 'flat').slice(-20)),      // the headline: normal days only
     byCall: by('call'),
     byConviction: by('conviction'),
     errors,
     beforeLessons: cut ? tally(calls.filter((c) => c.date <= cut)) : null,
     withLessons: cut ? tally(calls.filter((c) => c.date > cut)) : null,
-    recent: calls.slice(-20).map((c) => ({ date: c.date, s: c.s, result: c.result })),
+    normal: { before: cut ? tally(normal.filter((c) => c.date <= cut)) : null, with: cut ? tally(normal.filter((c) => c.date > cut)) : null },
+    holiday: tally(holiday),
+    recent: calls.slice(-20).map((c) => ({ date: c.date, s: c.s, result: c.result, thin: isThin(c.date) || undefined })),
   };
 
   // the notification for whatever was written last (the workflow sends it once)
@@ -159,7 +175,8 @@ function main() {
     stats,
     lessons: lessons.lessons || [],
     lookback,
-    days: days.slice().reverse(),
+    days: days.slice().reverse().map((r) => (isThin(r.date) ? { ...r, thin: true } : r)),
+    thin,
     push,
   };
   fs.writeFileSync(OUT, JSON.stringify(out, null, 1) + '\n');
@@ -167,7 +184,9 @@ function main() {
   console.log(`Wrote ${path.relative(process.cwd(), OUT)}`);
   console.log(`  days        : ${days.length} (${days.length ? days[0].date + ' to ' + days[days.length - 1].date : '-'})`);
   console.log(`  calls       : ${a.calls} - ${a.right} right, ${a.wrong} wrong, ${a.flat} flat (${a.rate}%)`);
-  console.log(`  last 20     : ${stats.last20.rate}%   with lessons: ${stats.withLessons && stats.withLessons.calls ? stats.withLessons.rate + '% of ' + stats.withLessons.calls : 'no calls yet'}`);
+  const nw = stats.normal.with;
+  console.log(`  normal days : last 20 ${stats.last20.rate}%   with lessons: ${nw && nw.calls ? nw.rate + '% of ' + (nw.right + nw.wrong) + ' decided' : 'no calls yet'}`);
+  console.log(`  holiday days: ${stats.holiday.rate}% of ${stats.holiday.right + stats.holiday.wrong} decided (kept apart)`);
   console.log(`  push        : ${push ? push.title : 'none'}`);
 }
 

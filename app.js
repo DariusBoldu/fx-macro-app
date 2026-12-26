@@ -915,6 +915,9 @@
     };
     var s = S[cur], st = state(cur);
     var dir = s ? (U3_DIR[s.lean] || U3_DIR.RANGE)[0] : 'flat';
+    // thin holiday trading (reviews/calendar.json, v45)
+    var th = REV && (REV.thin || []).filter(function (x) { return today >= x.from && today <= x.to; })[0];
+    if (th) html += '<div class="u3stale">🎄 Holiday market' + (th.to > today ? ' until ' + esc(dayName(th.to)) : '') + ': thin trading and smaller moves. These calls are kept apart and don\'t shape the lessons for normal days.</div>';
     // 1) Right now
     html += '<div class="u3hero2 ' + dir + '">' +
       '<div class="u3top"><span class="u3k">US30 · right now</span><span class="nechip">' + esc(U3_STAGE[U.stage] || 'Morning call') +
@@ -985,13 +988,14 @@
   function reviewCardHtml() {
     if (!REV || !REV.days || !REV.days.length) return '';
     var r = REV.days[0], a = (REV.stats && REV.stats.last20) || {}, n = (a.right || 0) + (a.wrong || 0);
-    return '<div class="panel rvcard"><h2>📝 Daily reviews' + (a.rate != null ? ' <span class="sidenote">' + a.rate + '% right · last ' + n + ' calls</span>' : '') + '</h2>' +
+    return '<div class="panel rvcard"><h2>📝 Daily reviews' + (a.rate != null ? ' <span class="sidenote">' + a.rate + '% right · last ' + n + ' on normal days</span>' : '') + '</h2>' +
       '<div class="rvline"><b>' + esc(revDate(r.date)) + '</b><span>🇬🇧 ' + revMark(r.sessions.london.result) + '</span><span>🇺🇸 ' + revMark(r.sessions.ny.result) + '</span></div>' +
       (r.learned ? '<div class="rvlearn">' + esc(r.learned) + '</div>' : '') +
       '<button class="btn ghost rvopen">Read the reviews and lessons ›</button></div>';
   }
   function lessonHtml(l) {
-    return '<div class="rvles"><span class="rvid">' + esc(l.id) + '</span><div><div class="rvrule">' + esc(l.rule) + '</div><div class="rvwhy2">' + esc(l.why) + '</div></div></div>';
+    return '<div class="rvles"><span class="rvid">' + esc(l.id) + '</span><div><div class="rvrule">' + esc(l.rule) + '</div><div class="rvwhy2">' + esc(l.why) + '</div>' +
+      (l.test && l.test.text ? '<div class="rvtest ' + (l.test.result === 'supported' ? 'ok' : '') + '">' + (l.test.result === 'supported' ? '✓ Tested: ' : '') + esc(l.test.text) + '</div>' : '') + '</div></div>';
   }
   function revDayHtml(r, open) {
     var S = r.sessions || {};
@@ -1009,7 +1013,7 @@
       ((r.drivers || []).length ? '<div class="rvh">What moved the Dow</div><ul class="rvdrv">' + r.drivers.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') +
       (r.learned ? '<div class="rvh">What we learned</div><div class="rvtxt">' + esc(r.learned) + '</div>' : '') +
       (r.tomorrow ? '<div class="rvh">Next time</div><div class="rvtxt">' + esc(r.tomorrow) + '</div>' : '');
-    return '<details class="rvd"' + (open ? ' open' : '') + '><summary><span class="rvdate">' + esc(revDate(r.date)) + '</span>' +
+    return '<details class="rvd"' + (open ? ' open' : '') + '><summary><span class="rvdate">' + esc(revDate(r.date)) + (r.thin ? ' 🎄' : '') + '</span>' +
       '<span class="rvchips">🇬🇧 ' + revMark(S.london && S.london.result) + ' 🇺🇸 ' + revMark(S.ny && S.ny.result) + '</span></summary>' + body + '</details>';
   }
   function renderReviews() {
@@ -1024,20 +1028,24 @@
     var s = REV.stats || {}, a = s.last20 || {}, D = REV.days || [];
     var sp = function (k, lab) { var t = s[k] || {}; return '<div><b>' + lab + '</b> ' + (t.right || 0) + ' right · ' + (t.wrong || 0) + ' wrong · ' + (t.flat || 0) + ' flat</div>'; };
     html += '<div class="panel rvscore"><h2>How the calls are doing</h2>' +
-      '<div class="rvbig">' + (a.rate != null ? a.rate + '%' : '—') + '<span>right in the last ' + ((a.right || 0) + (a.wrong || 0)) + ' decided calls</span></div>' +
-      '<div class="rvsplit">' + sp('london', '🇬🇧 London') + sp('ny', '🇺🇸 New York') + '</div>' +
-      (s.withLessons && s.withLessons.calls
-        ? '<div class="rvtrend">With the lessons (from 14 Dec): <b>' + (s.withLessons.rate != null ? s.withLessons.rate + '%' : '—') + '</b> of ' + ((s.withLessons.right || 0) + (s.withLessons.wrong || 0)) + ' decided · before: ' + (s.beforeLessons ? s.beforeLessons.rate + '%' : '—') + '</div>'
-        : '<div class="rvtrend">The lessons apply from Monday 14 Dec; this line will then compare before and after.</div>') +
+      '<div class="rvbig">' + (a.rate != null ? a.rate + '%' : '—') + '<span>right in the last ' + ((a.right || 0) + (a.wrong || 0)) + ' decided calls on normal days</span></div>' +
+      '<div class="rvsplit"><div class="rvh" style="margin-top:0">All days so far</div>' + sp('london', '🇬🇧 London') + sp('ny', '🇺🇸 New York') + '</div>' +
+      (function () {
+        var N = s.normal || {}, w = N.with || {}, b = N.before || {}, h = s.holiday || {};
+        var dec = function (t) { return (t.right || 0) + (t.wrong || 0); };
+        var row = function (t) { return dec(t) ? '<b>' + t.rate + '%</b> of ' + dec(t) + ' decided' : 'no calls yet'; };
+        return '<div class="rvtrend">Normal days, before the lessons: ' + row(b) + '<br>Normal days, with the lessons: ' + row(w) +
+          (dec(h) ? '<br>🎄 Holiday days, kept apart: ' + row(h) : '') + '</div>';
+      })() +
       '<div class="u3hist rvdots">' + (s.recent || []).map(function (x) {
         var c = x.result === 'right' ? 'hit' : x.result === 'wrong' ? 'miss' : 'flat';
-        return '<i class="' + c + '" title="' + esc(x.date + ' ' + (x.s === 'london' ? 'London' : 'New York') + ': ' + x.result) + '">' + (x.s === 'london' ? 'L' : 'N') + '</i>';
+        return '<i class="' + c + (x.thin ? ' thin' : '') + '" title="' + esc(x.date + ' ' + (x.s === 'london' ? 'London' : 'New York') + ': ' + x.result) + '">' + (x.s === 'london' ? 'L' : 'N') + '</i>';
       }).join('') + '<span>← older · newer →</span></div>' +
       '<div class="legend">Right or wrong is decided automatically by the market, not by the analyst: a call is right when the session moved at least 10% of a normal day\'s range its way (sideways: stayed within 15%).</div></div>';
     var L = REV.lessons || [];
     var act = L.filter(function (l) { return l.status === 'active'; }), wat = L.filter(function (l) { return l.status === 'watch'; });
     if (act.length || wat.length) html += '<div class="panel"><h2>Lessons guiding every call</h2>' + act.map(lessonHtml).join('') +
-      (wat.length ? '<details class="rvwatch"><summary>Watching ' + wat.length + ' more · they become rules if they happen again</summary>' + wat.map(lessonHtml).join('') + '</details>' : '') + '</div>';
+      (wat.length ? '<details class="rvwatch"><summary>Watching ' + wat.length + ' more · hints that still have to prove themselves</summary>' + wat.map(lessonHtml).join('') + '</details>' : '') + '</div>';
     if (D.length) html += '<div class="panel"><h2>Latest review</h2>' + revDayHtml(D[0], true) + '</div>';
     var lb = REV.lookback;
     if (lb) html += '<details class="panel rvlb"><summary><h2>Look-back · ' + esc(revDate(lb.from)) + ' – ' + esc(revDate(lb.to)) + '</h2></summary>' +
@@ -2035,7 +2043,7 @@
   /* ============================ Version badge ============================ */
   // Bump this together with CACHE in sw.js on every release. Shown in the header
   // so you can confirm the running version; tap it to force-fetch the latest.
-  var APP_VERSION = 'v44';
+  var APP_VERSION = 'v45';
   function initVersion() {
     var el = $('appver'); if (!el) return;
     el.textContent = APP_VERSION + ' ⟳';
