@@ -1,0 +1,30 @@
+{
+ "note": "Darius trades US30 only on days with no USD red folder and no USD bank holiday on ForexFactory (2026-12-27). trade = the day passes. scripts/us30-history.mjs add DATE appends each reviewed day.",
+ "days": {
+  "2026-11-19": {"trade":true,"why":[]},
+  "2026-11-20": {"trade":true,"why":[]},
+  "2026-11-23": {"trade":true,"why":[]},
+  "2026-11-24": {"trade":true,"why":[]},
+  "2026-11-25": {"trade":false,"why":["Core PCE Price Index m/m","Prelim GDP q/q"]},
+  "2026-11-27": {"trade":true,"why":[]},
+  "2026-11-30": {"trade":true,"why":[]},
+  "2026-12-01": {"trade":true,"why":[]},
+  "2026-12-02": {"trade":true,"why":[]},
+  "2026-12-03": {"trade":true,"why":[]},
+  "2026-12-04": {"trade":false,"why":["Non-Farm Employment Change"]},
+  "2026-12-07": {"trade":true,"why":[]},
+  "2026-12-08": {"trade":true,"why":[]},
+  "2026-12-09": {"trade":false,"why":["Federal Funds Rate","FOMC Press Conference"]},
+  "2026-12-10": {"trade":false,"why":["CPI m/m"]},
+  "2026-12-11": {"trade":true,"why":[]},
+  "2026-12-14": {"trade":true,"why":[]},
+  "2026-12-15": {"trade":false,"why":["PPI m/m"]},
+  "2026-12-16": {"trade":false,"why":["Retail Sales m/m"]},
+  "2026-12-17": {"trade":true,"why":[]},
+  "2026-12-18": {"trade":true,"why":[]},
+  "2026-12-21": {"trade":true,"why":[]},
+  "2026-12-22": {"trade":true,"why":[]},
+  "2026-12-23": {"trade":false,"why":["Core PCE Price Index m/m","Final GDP q/q"]},
+  "2026-12-24": {"trade":true,"why":[]}
+ }
+}

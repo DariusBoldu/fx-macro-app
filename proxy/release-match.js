@@ -115,9 +115,46 @@ export function redFolderGroups(ffEvents) {
 }
 
 export async function fetchRedFolder(fetchImpl = fetch) {
+  return (await fetchWeek(fetchImpl)).groups;
+}
+/* One download, two readings: the red-folder groups for the alerts, and the USD
+ * days for the US30 tab's trading-day check. */
+export async function fetchWeek(fetchImpl = fetch) {
   const r = await fetchImpl(FF_URL, { headers: { 'User-Agent': 'Mozilla/5.0 (fx-macro release watcher)' } });
-  if (!r.ok) throw new Error('ForexFactory feed HTTP ' + r.status);
-  return redFolderGroups(await r.json());
+  if (!r.ok) {
+    const e = new Error('ForexFactory feed HTTP ' + r.status);
+    e.retryMs = Math.min(3600, Number(r.headers.get('retry-after')) || 0) * 1000;
+    throw e;
+  }
+  return readWeek(await r.json());
+}
+export const readWeek = (raw) => ({ groups: redFolderGroups(raw), usd: usdWeek(raw) });
+
+/* ======================= Darius's US30 days (2026-12-27) =======================
+ * He trades US30 only on days with no USD red folder and no USD bank holiday on
+ * ForexFactory. Red folders count on their Bucharest date, the way he sees the
+ * calendar; a bank holiday on its New York date. The feed covers one week,
+ * Sunday to Saturday; outside it nothing is claimed. */
+const dayIn = (tz) => new Intl.DateTimeFormat('en-CA', { timeZone: tz, year: 'numeric', month: '2-digit', day: '2-digit' });
+const BUC_DAY = dayIn('Europe/Bucharest'), NY_DAY = dayIn('America/New_York');
+const shiftDay = (d, n) => new Date(Date.parse(d + 'T12:00:00Z') + n * 86400000).toISOString().slice(0, 10);
+export function usdWeek(raw) {
+  const ev = (raw || []).filter((e) => e && e.date && !isNaN(Date.parse(e.date)));
+  if (!ev.length) return null;
+  const first = NY_DAY.format(new Date(Math.min(...ev.map((e) => Date.parse(e.date)))));
+  const from = shiftDay(first, -new Date(first + 'T12:00:00Z').getUTCDay());
+  const items = ev.filter((e) => e.country === 'USD' && (e.impact === 'High' || e.impact === 'Holiday')).map((e) => ({
+    date: (e.impact === 'High' ? BUC_DAY : NY_DAY).format(new Date(e.date)),
+    at: new Date(e.date).toISOString(), title: String(e.title || '').trim(), holiday: e.impact === 'Holiday' || undefined,
+  }));
+  return { from, to: shiftDay(from, 6), items };
+}
+/* One day against the two rules; null when the feed does not cover the date. */
+export function usdDay(week, date) {
+  if (!week || date < week.from || date > week.to) return null;
+  const why = week.items.filter((x) => x.date === date).sort((a, b) => a.at.localeCompare(b.at))
+    .map((x) => ({ title: x.holiday ? 'USD bank holiday' : x.title, at: x.holiday ? null : x.at }));
+  return { date, trade: !why.length, why };
 }
 
 /* ==================== Central-bank commentary (2026-09-20) ====================

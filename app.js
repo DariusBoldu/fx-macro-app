@@ -112,7 +112,7 @@
     for (var k = 0; k < tabs.length; k++) tabs[k].classList.toggle('active', tabs[k].dataset.v === v || (v === 'review' && tabs[k].dataset.v === 'us30'));
     window.scrollTo(0, 0);
     if (v === 'trades') { computeSize(); renderTrades(); }
-    if (IDX[v]) { loadIdxTrack(v); loadReviews(); if (DATA) renderIdx(v, DATA); }
+    if (IDX[v]) { loadIdxTrack(v); loadReviews(); loadRules(); if (DATA) renderIdx(v, DATA); }
     if (v === 'review') { loadReviews(); renderReviews(); }
   }
   document.querySelectorAll('.tabbtn').forEach(function (b) {
@@ -877,6 +877,49 @@
     if (!sc) return '';
     return '<span class="u3res ' + sc.r + '">' + (sc.r === 'hit' ? '✓ Right' : sc.r === 'miss' ? '✗ Wrong' : '– Flat') + '</span>';
   }
+  /* Darius's two rules (v46, 2026-12-27): trade US30 only on days with no USD red
+   * folder and no USD bank holiday on ForexFactory. The Worker checks the calendar
+   * every hour (GET /us30/rules). If it is missing or old, say so: never a green
+   * light that was not checked. */
+  var RULES = null, rulesAt = 0, rulesErr = false;
+  function loadRules() {
+    if (!CFG.workerUrl || Date.now() - rulesAt < 10 * 60000) return;
+    rulesAt = Date.now();
+    fetch(CFG.workerUrl.replace(/\/$/, '') + '/us30/rules', { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (j) { if (!j || !j.days) throw new Error('no rules'); RULES = j; rulesErr = false; })
+      .catch(function () { rulesErr = true; rulesAt = Date.now() - 9.2 * 60000; })      // try again within a minute
+      .then(function () { if (IDX[current] && DATA) renderIdx(current, DATA); });
+  }
+  function tradeDayHtml(today, now) {
+    var unchecked = '<div class="u3rule off"><b>Trading day not checked</b><span>ForexFactory could not be read. Check USD red folders and bank holidays yourself.</span></div>';
+    if (!RULES) return rulesAt && !rulesErr ? '<div class="u3rule off"><b>Checking ForexFactory…</b></div>' : unchecked;
+    var chk = Date.parse(RULES.checkedAt);
+    if (!RULES.days.length || isNaN(chk) || now - chk > 24 * 3600000) return unchecked;
+    var closed = function (d) { return !usTradingDay(d.date); };
+    var ok = function (d) { return d.trade && !closed(d); };
+    var why = function (d) {
+      return d.why.length ? d.why.map(function (w) { return w.title + (w.at ? ' ' + bucClock.format(Date.parse(w.at)) : ''); }).join(', ') : 'US market closed';
+    };
+    var nm = function (d) { return bucDay.format(Date.parse(d.date + 'T12:00:00Z')); };
+    var t = RULES.days.filter(function (d) { return d.date === today; })[0], head;
+    // a weekday the calendar does not cover is unchecked, never "weekend"
+    var wd = new Date(today + 'T12:00:00Z').getUTCDay();
+    if (!t && wd >= 1 && wd <= 5) return unchecked;
+    if (t) head = ok(t) ? '<b>✅ Trading day</b><span>No USD red folder and no USD bank holiday today.</span>' : '<b>⛔ No trade today</b><span>' + esc(why(t)) + '</span>';
+    else {
+      var nx = RULES.days.filter(function (d) { return d.date > today && ok(d); })[0];
+      head = '<b>Weekend</b><span>' + (nx ? 'Next trading day by your rules: ' + esc(nm(nx)) + '.' : 'Next week\'s calendar appears on Sunday.') + '</span>';
+    }
+    var off = RULES.days.filter(function (d) { return d.date >= today && !ok(d) && d !== t; });
+    var week = RULES.days[RULES.days.length - 1].date >= today;
+    return '<div class="u3rule ' + (t ? (ok(t) ? 'go' : 'no') : 'off') + '">' + head +
+      (week ? '<div class="u3week">' + RULES.days.map(function (d) {
+        return '<i class="' + (ok(d) ? 'go' : 'no') + (d.date === today ? ' now' : d.date < today ? ' past' : '') + '">' + esc(nm(d).slice(0, 3)) + ' ' + (ok(d) ? '✅' : '⛔') + '</i>';
+      }).join('') + '</div>' : '') +
+      (off.length ? '<div class="u3off">' + off.map(function (d) { return esc(nm(d) + ': ' + why(d)); }).join('<br>') + '</div>' : '') +
+      '<div class="u3src">ForexFactory, checked ' + (bucDay.format(chk) !== bucDay.format(now) ? esc(bucDay.format(chk)) + ' ' : '') + bucClock.format(chk) + '</div></div>';
+  }
   function renderIdx(k, D) {
     var ix = IDX[k], box = $(k);
     if (!ix || !box || !D) return;
@@ -915,6 +958,7 @@
     };
     var s = S[cur], st = state(cur);
     var dir = s ? (U3_DIR[s.lean] || U3_DIR.RANGE)[0] : 'flat';
+    html += tradeDayHtml(today, now);
     // thin holiday trading (reviews/calendar.json, v45)
     var th = REV && (REV.thin || []).filter(function (x) { return today >= x.from && today <= x.to; })[0];
     if (th) html += '<div class="u3stale">🎄 Holiday market' + (th.to > today ? ' until ' + esc(dayName(th.to)) : '') + ': thin trading and smaller moves. These calls are kept apart and don\'t shape the lessons for normal days.</div>';
@@ -957,8 +1001,8 @@
     var ro = box.querySelector('.rvopen');
     if (ro) ro.addEventListener('click', function () { showView('review'); });
   }
-  setInterval(function () { if (!document.hidden && DATA && IDX[current]) { loadIdxTrack(current); renderIdx(current, DATA); } }, 60000);   // countdowns
-  document.addEventListener('visibilitychange', function () { if (!document.hidden && IDX[current]) loadIdxTrack(current); });
+  setInterval(function () { if (!document.hidden && DATA && IDX[current]) { loadIdxTrack(current); loadRules(); renderIdx(current, DATA); } }, 60000);   // countdowns
+  document.addEventListener('visibilitychange', function () { if (!document.hidden && IDX[current]) { loadIdxTrack(current); loadRules(); } });
   /* ===== US30 daily reviews (v44, Darius 2026-12-13): after each New York close the
    * analyst reviews the day's calls against the market (reviews/<date>.json), and the
    * lessons it keeps (reviews/lessons.json) are read before every new call. The app
@@ -1008,12 +1052,13 @@
         (x.error && REV_ERR[x.error] ? '<div class="rverr">Mistake: ' + esc(REV_ERR[x.error]) + '</div>' : '') + '</div>';
     };
     var body = '<div class="rvsum">' + esc(r.summary || '') + '</div>' +
+      (r.usd && r.usd.trade === false ? '<div class="rvday">⛔ Not one of your trading days: ' + esc((r.usd.why || []).join(', ')) + '</div>' : '') +
       (r.day && r.day.what ? '<div class="rvday">' + esc(r.day.what) + '</div>' : '') +
       sess('london', '🇬🇧 London') + sess('ny', '🇺🇸 New York') +
       ((r.drivers || []).length ? '<div class="rvh">What moved the Dow</div><ul class="rvdrv">' + r.drivers.map(function (d) { return '<li>' + esc(d) + '</li>'; }).join('') + '</ul>' : '') +
       (r.learned ? '<div class="rvh">What we learned</div><div class="rvtxt">' + esc(r.learned) + '</div>' : '') +
       (r.tomorrow ? '<div class="rvh">Next time</div><div class="rvtxt">' + esc(r.tomorrow) + '</div>' : '');
-    return '<details class="rvd"' + (open ? ' open' : '') + '><summary><span class="rvdate">' + esc(revDate(r.date)) + (r.thin ? ' 🎄' : '') + '</span>' +
+    return '<details class="rvd"' + (open ? ' open' : '') + '><summary><span class="rvdate">' + esc(revDate(r.date)) + (r.thin ? ' 🎄' : '') + (r.usd && r.usd.trade === false ? ' ⛔' : '') + '</span>' +
       '<span class="rvchips">🇬🇧 ' + revMark(S.london && S.london.result) + ' 🇺🇸 ' + revMark(S.ny && S.ny.result) + '</span></summary>' + body + '</details>';
   }
   function renderReviews() {
@@ -1034,7 +1079,9 @@
         var N = s.normal || {}, w = N.with || {}, b = N.before || {}, h = s.holiday || {};
         var dec = function (t) { return (t.right || 0) + (t.wrong || 0); };
         var row = function (t) { return dec(t) ? '<b>' + t.rate + '%</b> of ' + dec(t) + ' decided' : 'no calls yet'; };
-        return '<div class="rvtrend">Normal days, before the lessons: ' + row(b) + '<br>Normal days, with the lessons: ' + row(w) +
+        var m = s.mine || {};
+        return (m.all ? '<div class="rvtrend">✅ Your trading days: ' + row(m.all) + '<br>⛔ USD red-folder days: ' + row(m.other || {}) + '</div>' : '') +
+          '<div class="rvtrend">Normal days, before the lessons: ' + row(b) + '<br>Normal days, with the lessons: ' + row(w) +
           (dec(h) ? '<br>🎄 Holiday days, kept apart: ' + row(h) : '') + '</div>';
       })() +
       '<div class="u3hist rvdots">' + (s.recent || []).map(function (x) {
@@ -2043,7 +2090,7 @@
   /* ============================ Version badge ============================ */
   // Bump this together with CACHE in sw.js on every release. Shown in the header
   // so you can confirm the running version; tap it to force-fetch the latest.
-  var APP_VERSION = 'v45';
+  var APP_VERSION = 'v46';
   function initVersion() {
     var el = $('appver'); if (!el) return;
     el.textContent = APP_VERSION + ' ⟳';

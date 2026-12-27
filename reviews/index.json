@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:42:56.808Z",
+ "updatedAt": "2026-12-27T16:20:52.445Z",
  "stats": {
   "all": {
    "right": 22,
@@ -113,6 +113,29 @@
    "flat": 3,
    "calls": 10,
    "rate": 86
+  },
+  "mine": {
+   "all": {
+    "right": 12,
+    "wrong": 12,
+    "flat": 4,
+    "calls": 28,
+    "rate": 50
+   },
+   "with": {
+    "right": 3,
+    "wrong": 3,
+    "flat": 0,
+    "calls": 6,
+    "rate": 50
+   },
+   "other": {
+    "right": 4,
+    "wrong": 8,
+    "flat": 0,
+    "calls": 12,
+    "rate": 33
+   }
   },
   "recent": [
    {
@@ -631,7 +654,11 @@
     "L14",
     "L16"
    ],
-   "thin": true
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-23",
@@ -680,7 +707,14 @@
     "L15",
     "L16"
    ],
-   "thin": true
+   "thin": true,
+   "usd": {
+    "trade": false,
+    "why": [
+     "Core PCE Price Index m/m",
+     "Final GDP q/q"
+    ]
+   }
   },
   {
    "date": "2026-12-22",
@@ -730,7 +764,11 @@
     "L14",
     "L15"
    ],
-   "thin": true
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-21",
@@ -780,7 +818,11 @@
     "L14",
     "L15"
    ],
-   "thin": true
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-18",
@@ -829,7 +871,11 @@
     "L12",
     "L13",
     "L14"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-17",
@@ -877,7 +923,11 @@
     "L11",
     "L12",
     "L13"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-16",
@@ -925,7 +975,13 @@
     "L9",
     "L10",
     "L11"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "Retail Sales m/m"
+    ]
+   }
   },
   {
    "date": "2026-12-15",
@@ -973,7 +1029,13 @@
     "L4",
     "L5",
     "L10"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "PPI m/m"
+    ]
+   }
   },
   {
    "date": "2026-12-14",
@@ -1022,7 +1084,11 @@
     "L5",
     "L9",
     "L10"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-11",
@@ -1065,7 +1131,11 @@
    "lessons": [
     "L3",
     "L4"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-10",
@@ -1108,7 +1178,13 @@
    "lessons": [
     "L2",
     "L4"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "CPI m/m"
+    ]
+   }
   },
   {
    "date": "2026-12-09",
@@ -1149,7 +1225,14 @@
    "tomorrow": "On big-event days, keep confidence low before the event.",
    "lessons": [
     "L8"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "Federal Funds Rate",
+     "FOMC Press Conference"
+    ]
+   }
   },
   {
    "date": "2026-12-08",
@@ -1191,7 +1274,11 @@
    "lessons": [
     "L1",
     "L3"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-07",
@@ -1234,7 +1321,11 @@
     "L3",
     "L4",
     "L7"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-04",
@@ -1277,7 +1368,13 @@
    "lessons": [
     "L2",
     "L3"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "Non-Farm Employment Change"
+    ]
+   }
   },
   {
    "date": "2026-12-03",
@@ -1321,7 +1418,11 @@
     "L1",
     "L2",
     "L4"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-02",
@@ -1362,7 +1463,11 @@
    "tomorrow": "Rotation out of tech is a Dow tailwind - weigh it ahead of Europe's direction.",
    "lessons": [
     "L3"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-12-01",
@@ -1401,7 +1506,11 @@
    ],
    "learned": "Sideways worked on a day with no clear driver - but New York is rarely this quiet.",
    "tomorrow": "Keep sideways for London when nothing is driving the Dow itself.",
-   "lessons": []
+   "lessons": [],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-30",
@@ -1443,7 +1552,11 @@
    "lessons": [
     "L3",
     "L5"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-27",
@@ -1485,7 +1598,11 @@
    "lessons": [
     "L6"
    ],
-   "thin": true
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-25",
@@ -1528,7 +1645,14 @@
    "lessons": [
     "L2",
     "L4"
-   ]
+   ],
+   "usd": {
+    "trade": false,
+    "why": [
+     "Core PCE Price Index m/m",
+     "Prelim GDP q/q"
+    ]
+   }
   },
   {
    "date": "2026-11-24",
@@ -1570,7 +1694,11 @@
    "tomorrow": "When London has moved a lot, look for New York's own reason before calling the same direction.",
    "lessons": [
     "L2"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-23",
@@ -1612,7 +1740,11 @@
    "tomorrow": "Don't flip a call at the last update only because the move looks stretched.",
    "lessons": [
     "L9"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-20",
@@ -1652,7 +1784,11 @@
    ],
    "learned": "On a strong news-driven trend day, going with the trend in New York was right; London stayed quiet before the news.",
    "tomorrow": "On trend days, keep following the trend in New York until the news changes.",
-   "lessons": []
+   "lessons": [],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   },
   {
    "date": "2026-11-19",
@@ -1694,7 +1830,11 @@
    "tomorrow": "Don't call a London bounce inside a strong down trend without a fresh reason.",
    "lessons": [
     "L4"
-   ]
+   ],
+   "usd": {
+    "trade": true,
+    "why": []
+   }
   }
  ],
  "thin": [

@@ -45,7 +45,7 @@
  * ==========================================================================*/
 import { sendWebPush } from './webpush.js';
 import {
-  fetchRedFolder, fetchCalendar, matchGroup, buildResultNotification, buildPreAlert,
+  fetchWeek, readWeek, usdDay, fetchCalendar, matchGroup, buildResultNotification, buildPreAlert,
   commentaryGroups, relatedDecision, buildCommentaryPayload, COMMENTARY_STALE_H,
   TV_URL, TV_HEADERS, bucharestTime,
 } from './release-match.js';
@@ -94,6 +94,7 @@ export default {
       if (url.pathname === '/routine/index-update' && request.method === 'POST') return await indexRerun(url, env);
       if (url.pathname === '/us30') return await getUs30(url, env);
       if (url.pathname === '/us30/day') return await getUs30Day(url, env);
+      if (url.pathname === '/us30/rules') return await getUs30Rules(env);
       if (url.pathname === '/nas100') return json({ error: 'NAS100 was removed on 2026-11-23; only US30 is tracked' }, 410);
       if (url.pathname === '/push/test' && request.method === 'POST') {
         if (url.searchParams.get('key') !== env.ADMIN_KEY) return json({ error: 'forbidden' }, 403);
@@ -164,16 +165,38 @@ async function cronTick(env, scheduledTime) {
 const FF_CACHE_KEY = 'ff:redfolder:v1';
 const FF_TTL_MS = 60 * 60000;
 async function redFolder(env) {
+  const w = await ffWeek(env);
+  return w ? w.groups : null;
+}
+async function ffWeek(env) {
   let cached = null;
   try { cached = JSON.parse((await env.FX_SUBS.get(FF_CACHE_KEY)) || 'null'); } catch (e) {}
-  if (cached && Date.now() - cached.fetchedAt < FF_TTL_MS) return cached.groups;
+  if (cached && cached.usd && Date.now() - cached.fetchedAt < FF_TTL_MS) return cached;
+  // Cloudflare's shared addresses are refused now and then (429). Try again after
+  // 4 minutes, or later if ForexFactory asks for it (Retry-After).
+  if (cached && cached.failedAt && Date.now() - cached.failedAt < Math.max(4 * 60000 - 5000, cached.retryMs || 0)) return cached;
   try {
-    const groups = await fetchRedFolder();
-    await env.FX_SUBS.put(FF_CACHE_KEY, JSON.stringify({ fetchedAt: Date.now(), groups }));
-    return groups;
+    const week = Object.assign({ fetchedAt: Date.now() }, await fetchWeek());
+    await env.FX_SUBS.put(FF_CACHE_KEY, JSON.stringify(week));
+    return week;
   } catch (e) {
-    return cached ? cached.groups : null;
+    const old = Object.assign({ fetchedAt: 0, groups: [] }, cached, { failedAt: Date.now(), retryMs: (e && e.retryMs) || 0, fails: ((cached && cached.fails) || 0) + 1, error: String((e && e.message) || e).slice(0, 120) });
+    const copy = await savedWeek();
+    if (copy && (!old.usd || copy.fetchedAt > old.fetchedAt)) Object.assign(old, copy);
+    try { await env.FX_SUBS.put(FF_CACHE_KEY, JSON.stringify(old)); } catch (e2) {}
+    return cached || copy ? old : null;
   }
+}
+
+/* The copy of the week that every published report saves (build-data-json.js
+ * saveCalendar), with the time it was really downloaded. */
+async function savedWeek() {
+  try {
+    const r = await fetch('https://raw.githubusercontent.com/DariusBoldu/fx-macro-app/main/source/ff-week.json?t=' + Date.now(), { cf: { cacheTtl: 0 } });
+    if (!r.ok) return null;
+    const c = await r.json(), at = Date.parse(c.fetchedAt);
+    return at && Array.isArray(c.events) && c.events.length ? Object.assign({ fetchedAt: at }, readWeek(c.events)) : null;
+  } catch (e) { return null; }
 }
 
 /* ============================ Pre-release alerts ============================ */
@@ -637,13 +660,25 @@ async function reviewFire(env, td, now) {
   await env.FX_SUBS.put('review:last', JSON.stringify(outcome), { expirationTtl: 14 * 86400 });
 }
 
+/* GET /us30/rules: this week against Darius's two rules - no USD red folder, no
+ * USD bank holiday on ForexFactory (release-match.js usdWeek). */
+async function getUs30Rules(env) {
+  const w = await ffWeek(env), u = w && w.usd, days = [];
+  if (u) for (let t = Date.parse(u.from + 'T12:00:00Z'); t <= Date.parse(u.to + 'T12:00:00Z'); t += 86400000) {
+    const wd = new Date(t).getUTCDay();
+    if (wd >= 1 && wd <= 5) days.push(usdDay(u, new Date(t).toISOString().slice(0, 10)));
+  }
+  return new Response(JSON.stringify({ source: 'ForexFactory', checkedAt: w && u ? new Date(w.fetchedAt).toISOString() : null, error: (w && w.error) || undefined, fails: (w && w.fails) || undefined, retryMs: (w && w.retryMs) || undefined, days }),
+    { headers: cors({ 'Content-Type': 'application/json', 'Cache-Control': 'max-age=120' }) });
+}
+
 /* GET /us30/day?date=YYYY-MM-DD: one day for the review - the Worker's record
  * (calls, session open/close, scores), the scores list entries, and BlackBull's
  * 15-minute candles turned into session ranges and an hourly path (Bucharest). */
 async function getUs30Day(url, env) {
   const d = url.searchParams.get('date') || tradeDate(Date.now());
   if (!/^\d{4}-\d{2}-\d{2}$/.test(d)) return json({ error: 'date must be YYYY-MM-DD' }, 400);
-  const t = sessionTimes(d), rec = await readRec(env, d);
+  const t = sessionTimes(d), rec = await readRec(env, d), ff = await ffWeek(env);
   let scores = [];
   try { scores = JSON.parse((await env.FX_SUBS.get(SCORES_KEY)) || '[]').filter((x) => x.date === d); } catch (e) {}
   let day = null, candleError = null;
@@ -656,6 +691,7 @@ async function getUs30Day(url, env) {
     date: d, tradingDay: isTradingDay(d), feed: US30.feed,
     sessions: { londonOpen: iso(t.lonOpen), nyOpen: iso(t.nyOpen), nyClose: iso(t.nyClose),
       bucharest: { london: bucClock(t.lonOpen), ny: bucClock(t.nyOpen), close: bucClock(t.nyClose) } },
+    usd: usdDay(ff && ff.usd, d),       // his trading day? null = not in this week's calendar
     record: rec, scores, ranges: day && day.ranges, hourly: day && day.hourly, candleError,
     note: 'record.lon / record.ny before 2026-11-24 are CME YM futures (about 100 points above BlackBull); ranges and hourly are BlackBull US30.',
   }), { headers: cors({ 'Content-Type': 'application/json', 'Cache-Control': 'max-age=120' }) });

@@ -89,5 +89,13 @@ if (cmd === 'facts') {
     at14 ? p(at14.c - R.london.o) : null, p(R.ny.c - R.ny.o), p(R.ny.h - R.ny.l)];
   const rows = H.rows.filter((r) => r[0] !== date).concat([row]).sort((x, y) => x[0].localeCompare(y[0]));
   fs.writeFileSync(FILE, `{\n "note": ${JSON.stringify(H.note)},\n "columns": ${JSON.stringify(H.columns)},\n "rows": [\n${rows.map((r) => '  ' + JSON.stringify(r)).join(',\n')}\n ]\n}\n`);
+  // does the day pass Darius's rules (no USD red folder, no USD bank holiday)?
+  const UF = path.join(DIR, 'usd-days.json'), U = JSON.parse(fs.readFileSync(UF, 'utf8'));
+  if (D.usd) U.days[date] = { trade: D.usd.trade, why: D.usd.why.map((w) => w.title) };
+  if (U.days[date]) {
+    const keys = Object.keys(U.days).sort();
+    fs.writeFileSync(UF, `{\n "note": ${JSON.stringify(U.note)},\n "days": {\n${keys.map((k) => `  "${k}": ${JSON.stringify(U.days[k])}`).join(',\n')}\n }\n}\n`);
+    console.log(`Darius's rules: ${U.days[date].trade ? 'trading day' : 'no trade - ' + U.days[date].why.join(', ')}`);
+  } else console.log("WARNING: ForexFactory did not cover this date - add it to reviews/usd-days.json by hand from the day's USD red folders");
   console.log(`${date} ${isThin(date) ? '(thin holiday day)' : ''} ${JSON.stringify(row)} - ${rows.length} days`);
 } else { console.error('usage: facts | test <london|ny> "<when>" "<call>" | add YYYY-MM-DD'); process.exit(2); }

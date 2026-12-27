@@ -33,6 +33,8 @@ const DAY = { BULLISH: 'Up', BEARISH: 'Down', RANGE: 'Sideways' };
 const CAL = path.join(DIR, 'calendar.json');
 const thin = fs.existsSync(CAL) ? JSON.parse(fs.readFileSync(CAL, 'utf8')).thin : [];
 const isThin = (d) => thin.some((t) => d >= t.from && d <= t.to);   // thin holiday trading
+const UD = path.join(DIR, 'usd-days.json');
+const usdDays = fs.existsSync(UD) ? JSON.parse(fs.readFileSync(UD, 'utf8')).days : {};   // days that pass Darius's rules
 const warn = (m) => console.warn('WARNING: ' + m);
 const readJson = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
 const len = (v) => String(v == null ? '' : v).length;
@@ -114,6 +116,8 @@ function main() {
     validateDay(r, f);
     return r;
   });
+  const unknown = days.filter((r) => !usdDays[r.date]).map((r) => r.date);
+  if (unknown.length) warn(`reviews/usd-days.json: missing ${unknown.join(', ')} - run node scripts/us30-history.mjs add DATE`);
   const lessons = fs.existsSync(path.join(DIR, 'lessons.json')) ? readJson(path.join(DIR, 'lessons.json')) : { lessons: [] };
   validateLessons(lessons);
   const lookback = fs.existsSync(path.join(DIR, 'lookback.json')) ? readJson(path.join(DIR, 'lookback.json')) : null;
@@ -147,6 +151,9 @@ function main() {
     withLessons: cut ? tally(calls.filter((c) => c.date > cut)) : null,
     normal: { before: cut ? tally(normal.filter((c) => c.date <= cut)) : null, with: cut ? tally(normal.filter((c) => c.date > cut)) : null },
     holiday: tally(holiday),
+    // Darius's days (no USD red folder, no USD bank holiday), normal days only
+    mine: { all: tally(normal.filter((c) => (usdDays[c.date] || {}).trade === true)), with: cut ? tally(normal.filter((c) => c.date > cut && (usdDays[c.date] || {}).trade === true)) : null,
+      other: tally(normal.filter((c) => (usdDays[c.date] || {}).trade === false)) },
     recent: calls.slice(-20).map((c) => ({ date: c.date, s: c.s, result: c.result, thin: isThin(c.date) || undefined })),
   };
 
@@ -175,7 +182,7 @@ function main() {
     stats,
     lessons: lessons.lessons || [],
     lookback,
-    days: days.slice().reverse().map((r) => (isThin(r.date) ? { ...r, thin: true } : r)),
+    days: days.slice().reverse().map((r) => ({ ...r, thin: isThin(r.date) || undefined, usd: usdDays[r.date] })),
     thin,
     push,
   };
@@ -186,6 +193,7 @@ function main() {
   console.log(`  calls       : ${a.calls} - ${a.right} right, ${a.wrong} wrong, ${a.flat} flat (${a.rate}%)`);
   const nw = stats.normal.with;
   console.log(`  normal days : last 20 ${stats.last20.rate}%   with lessons: ${nw && nw.calls ? nw.rate + '% of ' + (nw.right + nw.wrong) + ' decided' : 'no calls yet'}`);
+  console.log(`  his days    : ${stats.mine.all.rate}% of ${stats.mine.all.right + stats.mine.all.wrong} decided, USD red-folder days ${stats.mine.other.rate}% of ${stats.mine.other.right + stats.mine.other.wrong}`);
   console.log(`  holiday days: ${stats.holiday.rate}% of ${stats.holiday.right + stats.holiday.wrong} decided (kept apart)`);
   console.log(`  push        : ${push ? push.title : 'none'}`);
 }

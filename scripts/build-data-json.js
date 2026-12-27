@@ -305,4 +305,27 @@ function rebuildSummary(HIST) {
 
 module.exports = { buildPayload, DATA_JS, OUT };
 
-if (require.main === module) main();
+/* A copy of this week's ForexFactory calendar for the Worker (2026-12-27). The feed
+ * often refuses Cloudflare's shared addresses (HTTP 429) and then the Worker has
+ * no calendar for the red-folder alerts and the US30 trading-day check. Refreshed
+ * at most every 3 hours. Never fails the build: without an answer the last copy
+ * stays, with its own fetchedAt. */
+const FF_COPY = path.join(__dirname, '..', 'source', 'ff-week.json');
+async function saveCalendar() {
+  try {
+    let old = null;
+    try { old = JSON.parse(fs.readFileSync(FF_COPY, 'utf8')); } catch (e) {}
+    if (old && Date.now() - Date.parse(old.fetchedAt) < 3 * 3600000) return;
+    const r = await fetch('https://nfs.faireconomy.media/ff_calendar_thisweek.json',
+      { headers: { 'User-Agent': 'Mozilla/5.0 (fx-macro release watcher)' }, signal: AbortSignal.timeout(8000) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const events = await r.json();
+    if (!Array.isArray(events) || !events.length || !events.every((e) => e.date && e.impact && e.country)) throw new Error('unexpected format');
+    fs.writeFileSync(FF_COPY, JSON.stringify({ fetchedAt: new Date().toISOString(), events }, null, 1) + '\n', 'utf8');
+    console.log('Wrote source/ff-week.json (ForexFactory week, ' + events.length + ' events) - publish it with source/');
+  } catch (e) {
+    console.log('Note: ForexFactory calendar copy not refreshed (' + ((e && e.message) || e) + '); the last copy stays. Not an error.');
+  }
+}
+
+if (require.main === module) { main(); saveCalendar(); }
