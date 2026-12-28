@@ -6,9 +6,9 @@ window.FX_DATA = {
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Tech-led caution in holiday books, with the dollar taking the defensive flow while gold, silver and the franc fall. Confirmed ship attacks near Hormuz did not produce an oil gap, so rates and the US chip-export law are driving prices, not the Gulf.",
     "update": {
-      "at": "2026-12-28T13:51:43Z",
-      "title": "US30 NY update",
-      "text": "New York: Down (low) - the chip-export law is pulling Nvidia and Microsoft lower and the US goods deficit hit a record. Holiday trading is thin."
+      "at": "2026-12-28T17:01:58Z",
+      "title": "US30 NY midday check",
+      "text": "New York is going against the down call: the Dow has risen since the open as tech selling eased. Expect sideways, thin trade; the 5-year note sale is at 20:00."
     },
     "nextEvent": {
       "event": "December FOMC minutes",
@@ -628,11 +628,11 @@ window.FX_DATA = {
   "geopolitics": "Day 301 of a restricted Strait of Hormuz on this report's count, and the market has now had its chance to price the weekend. It chose not to. WTI is 81.13, up about 0.3% from Thursday, and Brent is flat near 90.82. What is confirmed is worth separating from what is claimed. The UK maritime agency reported vessels struck on December 25 and 27, including a bulk carrier and a tanker on Sunday, the tanker hit by a projectile about 18 nautical miles northeast of Khasab in Oman while entering the strait. The Joint Maritime Information Center counts 16 vessels struck since December 1 and keeps its threat level at severe. Iran's separate claims that tankers are hitting mines remain unverified. On the second front, Saudi civil defence confirmed that debris from an intercepted Houthi missile killed two women in Riyadh on Saturday and injured 24. The Houthis also claimed power facilities, but no damage to an oil facility is confirmed. Diplomacy is stuck rather than dead: a letter dated December 5 from Vice President Vance and Treasury Secretary Bessent reportedly proposed direct talks, Tehran has acknowledged it without a formal answer, and Foreign Minister Araghchi says there is no serious negotiating track. The US naval blockade of Iranian ports, in place since July 14, continues, and Trump says he has no immediate plan to resume strikes. EU gas is 64.44 euros, near a four-month low, though the EU's halt to Russian LNG imports on January 1 arrives with storage unusually low. For FX the lesson from Monday is specific: Gulf risk without a supply loss is being read as inflation and higher US rates, which helps the dollar and hurts gold, and it no longer lifts the franc. Confirmed damage at Yanbu or another Saudi export site would be different. It would help CAD first, then CHF, and would hurt EUR, JPY and the European indices as energy importers. A formal Iranian reply to the US letter is the main downside risk for crude.",
   "us30": {
     "date": "2026-12-28",
-    "stage": "ny",
-    "updatedAt": "2026-12-28T13:51:43Z",
-    "bias": "BEARISH",
+    "stage": "ny-midday",
+    "updatedAt": "2026-12-28T17:01:58Z",
+    "bias": "RANGE",
     "conviction": "low",
-    "headline": "The chip-export law and the US strike on Cuba still tilt the Dow slightly down, but holiday trading is thin and selling is mild.",
+    "headline": "View cut from down to sideways: the Dow has shrugged off the chip law and the Cuba strike as selling stays in tech. Trading is thin.",
     "sessions": {
       "london": {
         "lean": "RANGE",
@@ -647,34 +647,39 @@ window.FX_DATA = {
       "ny": {
         "lean": "BEARISH",
         "conviction": "low",
-        "note": "Nvidia and Microsoft are lower on the chip law, and the US goods deficit hit a record. Expect a modest drop, as holiday trading is thin and yields are not rising."
+        "note": "Nvidia and Microsoft are lower on the chip law, and the US goods deficit hit a record. Expect a modest drop, as holiday trading is thin and yields are not rising.",
+        "check": {
+          "at": "2026-12-28T17:01:58Z",
+          "status": "against",
+          "note": "The Dow has risen since the open, against the down call. Expect sideways, thin trade; the 5-year note sale at 20:00 is the last set event."
+        }
       }
     },
     "drivers": [
       {
         "k": "Chip law",
-        "v": "Nvidia is down almost 3% and Microsoft about 1% before the open on the China chip ban",
-        "s": -1
-      },
-      {
-        "k": "Cuba",
-        "v": "The US struck Havana; Trump plans no more strikes unless Cuba retaliates",
-        "s": -1
-      },
-      {
-        "k": "Data",
-        "v": "The November goods deficit hit a record 162.7 billion dollars, a drag on growth",
-        "s": -1
-      },
-      {
-        "k": "Yields",
-        "v": "The ten-year is steady near 5.02% before Wednesday's Fed minutes: high, not rising",
+        "v": "Nvidia and Microsoft have won back much of their early losses on the China chip ban",
         "s": 0
       },
       {
         "k": "Rotation",
-        "v": "The Dow is falling less than the Nasdaq, so the selling is mostly in tech",
+        "v": "Johnson & Johnson, Chevron and Coca-Cola are up, so the selling is mostly in tech",
         "s": 1
+      },
+      {
+        "k": "Cuba",
+        "v": "Trump plans no more strikes unless Cuba retaliates, but headline risk remains",
+        "s": -1
+      },
+      {
+        "k": "Oil",
+        "v": "Crude is below 80 dollars and falling for a third session despite the strike",
+        "s": 1
+      },
+      {
+        "k": "Yields",
+        "v": "The ten-year is steady near 5.03% before Wednesday's Fed minutes: high, not rising",
+        "s": 0
       }
     ],
     "applied": [
