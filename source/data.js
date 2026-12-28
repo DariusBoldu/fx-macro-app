@@ -5,6 +5,11 @@ window.FX_DATA = {
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
     "regime": "Tech-led caution in holiday books, with the dollar taking the defensive flow while gold, silver and the franc fall. Confirmed ship attacks near Hormuz did not produce an oil gap, so rates and the US chip-export law are driving prices, not the Gulf.",
+    "update": {
+      "at": "2026-12-28T07:21:42Z",
+      "title": "US30 London update",
+      "text": "London: Sideways (low) - UK markets are shut, no data is due before 15:30 and the Dow's overnight slip on the US chip law is small."
+    },
     "nextEvent": {
       "event": "December FOMC minutes",
       "ccy": "USD",
@@ -623,32 +628,32 @@ window.FX_DATA = {
   "geopolitics": "Day 301 of a restricted Strait of Hormuz on this report's count, and the market has now had its chance to price the weekend. It chose not to. WTI is 81.13, up about 0.3% from Thursday, and Brent is flat near 90.82. What is confirmed is worth separating from what is claimed. The UK maritime agency reported vessels struck on December 25 and 27, including a bulk carrier and a tanker on Sunday, the tanker hit by a projectile about 18 nautical miles northeast of Khasab in Oman while entering the strait. The Joint Maritime Information Center counts 16 vessels struck since December 1 and keeps its threat level at severe. Iran's separate claims that tankers are hitting mines remain unverified. On the second front, Saudi civil defence confirmed that debris from an intercepted Houthi missile killed two women in Riyadh on Saturday and injured 24. The Houthis also claimed power facilities, but no damage to an oil facility is confirmed. Diplomacy is stuck rather than dead: a letter dated December 5 from Vice President Vance and Treasury Secretary Bessent reportedly proposed direct talks, Tehran has acknowledged it without a formal answer, and Foreign Minister Araghchi says there is no serious negotiating track. The US naval blockade of Iranian ports, in place since July 14, continues, and Trump says he has no immediate plan to resume strikes. EU gas is 64.44 euros, near a four-month low, though the EU's halt to Russian LNG imports on January 1 arrives with storage unusually low. For FX the lesson from Monday is specific: Gulf risk without a supply loss is being read as inflation and higher US rates, which helps the dollar and hurts gold, and it no longer lifts the franc. Confirmed damage at Yanbu or another Saudi export site would be different. It would help CAD first, then CHF, and would hurt EUR, JPY and the European indices as energy importers. A formal Iranian reply to the US letter is the main downside risk for crude.",
   "us30": {
     "date": "2026-12-28",
-    "stage": "london",
-    "updatedAt": "2026-12-28T06:11:43Z",
+    "stage": "london-update",
+    "updatedAt": "2026-12-28T07:21:42Z",
     "bias": "BEARISH",
     "conviction": "low",
-    "headline": "The new US chip-export law weighs on technology and tilts the Dow slightly down, but holiday trading is thin and the drop so far is small.",
+    "headline": "The US chip-export law tilts the Dow slightly down, but trading is thin for the holidays and London may go nowhere before New York.",
     "sessions": {
       "london": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "London is on holiday and no data is due before 15:30. The Dow slipped overnight but has stopped falling, so expect a quiet, narrow morning."
+        "note": "UK markets are shut and no data is due before 15:30. The Dow slipped again around 09:00, but the drop is small and European futures are higher, so expect a narrow morning."
       },
       "ny": {
         "lean": "BEARISH",
         "conviction": "low",
-        "note": "First look: Nvidia fell overnight on the chip law and China may retaliate, so sellers have a fresh reason. The Dow holds less tech than the Nasdaq, which should limit the drop."
+        "note": "First look: chip shares fell across Asia on the export law and China may retaliate, so sellers have a reason. The Dow holds less tech than the Nasdaq, which should limit the drop."
       }
     },
     "drivers": [
       {
         "k": "Chip law",
-        "v": "Trump lets tighter AI-chip export rules take effect; Nvidia, a Dow member, fell overnight",
+        "v": "Tighter AI-chip export rules become law; chip shares fell in Tokyo and Hong Kong",
         "s": -1
       },
       {
         "k": "China",
-        "v": "Beijing has warned of countermeasures, which takes some shine off the tariff truce",
+        "v": "Beijing has warned of countermeasures but has not named any yet",
         "s": -1
       },
       {
@@ -658,12 +663,12 @@ window.FX_DATA = {
       },
       {
         "k": "Oil / Iran",
-        "v": "Crude barely moved on the weekend's ship attacks, so there is no new inflation scare",
+        "v": "Crude is little changed despite the weekend's ship attacks: no new inflation scare",
         "s": 0
       },
       {
         "k": "Rotation",
-        "v": "Futures show the Dow falling far less than the Nasdaq, a sign of money leaving tech only",
+        "v": "The Dow is falling less than the wider US market, so the selling is mostly in tech",
         "s": 1
       }
     ],
