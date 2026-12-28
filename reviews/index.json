@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-27T16:20:52.445Z",
+ "updatedAt": "2026-12-28T21:18:19.264Z",
  "stats": {
   "all": {
-   "right": 22,
-   "wrong": 21,
+   "right": 23,
+   "wrong": 22,
    "flat": 7,
-   "calls": 50,
+   "calls": 52,
    "rate": 51
   },
   "london": {
-   "right": 11,
+   "right": 12,
    "wrong": 10,
    "flat": 4,
-   "calls": 25,
-   "rate": 52
+   "calls": 26,
+   "rate": 55
   },
   "ny": {
    "right": 11,
-   "wrong": 11,
+   "wrong": 12,
    "flat": 3,
-   "calls": 25,
-   "rate": 50
+   "calls": 26,
+   "rate": 48
   },
   "last20": {
    "right": 7,
@@ -39,25 +39,25 @@
    },
    "BEARISH": {
     "right": 7,
-    "wrong": 7,
+    "wrong": 8,
     "flat": 2,
-    "calls": 16,
-    "rate": 50
+    "calls": 17,
+    "rate": 47
    },
    "RANGE": {
-    "right": 10,
+    "right": 11,
     "wrong": 8,
     "flat": 0,
-    "calls": 18,
-    "rate": 56
+    "calls": 19,
+    "rate": 58
    }
   },
   "byConviction": {
    "low": {
-    "right": 13,
-    "wrong": 12,
+    "right": 14,
+    "wrong": 13,
     "flat": 2,
-    "calls": 27,
+    "calls": 29,
     "rate": 52
    },
    "medium": {
@@ -75,7 +75,8 @@
    "followed-london": 4,
    "ignored-check": 2,
    "europe-signal": 2,
-   "event-risk": 1
+   "event-risk": 1,
+   "other": 1
   },
   "beforeLessons": {
    "right": 12,
@@ -85,11 +86,11 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 10,
-   "wrong": 7,
+   "right": 11,
+   "wrong": 8,
    "flat": 1,
-   "calls": 18,
-   "rate": 59
+   "calls": 20,
+   "rate": 58
   },
   "normal": {
    "before": {
@@ -108,11 +109,11 @@
    }
   },
   "holiday": {
-   "right": 6,
-   "wrong": 1,
+   "right": 7,
+   "wrong": 2,
    "flat": 3,
-   "calls": 10,
-   "rate": 86
+   "calls": 12,
+   "rate": 78
   },
   "mine": {
    "all": {
@@ -138,16 +139,6 @@
    }
   },
   "recent": [
-   {
-    "date": "2026-12-11",
-    "s": "london",
-    "result": "wrong"
-   },
-   {
-    "date": "2026-12-11",
-    "s": "ny",
-    "result": "flat"
-   },
    {
     "date": "2026-12-14",
     "s": "london",
@@ -244,6 +235,18 @@
     "date": "2026-12-24",
     "s": "ny",
     "result": "right",
+    "thin": true
+   },
+   {
+    "date": "2026-12-28",
+    "s": "london",
+    "result": "right",
+    "thin": true
+   },
+   {
+    "date": "2026-12-28",
+    "s": "ny",
+    "result": "wrong",
     "thin": true
    }
   ]
@@ -359,7 +362,9 @@
     "2026-12-22 London",
     "2026-12-22 NY",
     "2026-12-23 NY",
-    "2026-12-24 NY"
+    "2026-12-24 NY",
+    "2026-12-28 London",
+    "2026-12-28 NY"
    ],
    "since": "2026-12-13",
    "scope": "holiday",
@@ -607,6 +612,54 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-28",
+   "kind": "daily",
+   "writtenAt": "2026-12-28T21:18:07Z",
+   "summary": "London's sideways call held in a quiet morning. New York's down call missed narrowly: the bad news was in the price by the open and the Dow edged up.",
+   "day": {
+    "call": "RANGE",
+    "conviction": "low",
+    "what": "It slipped through the morning, set its low between 14:00 and 15:00, retested it just after 17:00, then recovered to close 0.1% below Thursday, down 57 points."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -3,
+     "what": "It edged lower through the morning, touched the day's low between 14:00 and 15:00, then recovered most of the slide to finish 26 points below where it started.",
+     "why": "Right, and for the stated reason: UK markets were shut, no data was due before 15:30, and the overnight slip on the chip law was small. The US strike on Cuba, reported during the session, was a genuine surprise, yet the Dow barely reacted. The 14:01 check read the drift correctly as as-expected.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": 13,
+     "what": "It held near the day's lows until just after 17:00, climbed to 19:00, then moved sideways near its highs and finished 105 points above the open.",
+     "why": "Wrong, but only just past the line. The story held: stocks closed lower on the chip law and Cuba. The timing broke: the Dow had already fallen before 16:30, and nothing new pushed it lower. The NY update kept the 08:00 lean and added the record goods deficit, though its own notes said selling was mild, mostly in tech, and yields were not rising. The 19:01 check rightly said against and cut the day to sideways.",
+     "error": "other"
+    }
+   },
+   "drivers": [
+    "Trump said he would let the AI-chip export law take effect unsigned; tech fell, and the Nasdaq lost 0.4% against the Dow's 0.1%.",
+    "The US struck military sites in Cuba, but Trump ruled out more action unless Cuba retaliates, which limited the fear.",
+    "By 19:00 Nvidia and Microsoft had won back much of their early losses, while Johnson & Johnson, Chevron and Coca-Cola were up.",
+    "Weak data did not stop the rise: a record 162.7 billion goods deficit at 15:30 and a Dallas Fed index of -1.9 against 4.5 forecast.",
+    "The 20:00 five-year note sale drew soft demand, but the ten-year ended near 5.04%, up only 0.01, and US crude fell about 0.9%."
+   ],
+   "learned": "The day's bad news was real, but the Dow had taken its loss before New York opened. The down call described the day so far, not the session ahead. A small holiday move, so no rule changes.",
+   "tomorrow": "Still a thin holiday day: keep confidence low. Before calling New York down, ask what new selling reason is left after 16:30, and whether it hits the Dow's own members or only tech.",
+   "lessons": [
+    "L6"
+   ],
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
+  },
   {
    "date": "2026-12-24",
    "kind": "daily",
@@ -1860,9 +1913,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-24:2026-12-24T21:30:00Z",
-  "at": "2026-12-24T21:30:00Z",
-  "title": "📝 US30 day review · Thu 24 Dec",
-  "body": "London ✓ right · New York ✓ right. Two sessions running, thin holiday books shrank the range and not the trend. The half-day exception that allows a sideways New York call is the weakest rule on the board: a live catalys"
+  "id": "day:2026-12-28:2026-12-28T21:18:07Z",
+  "at": "2026-12-28T21:18:07Z",
+  "title": "📝 US30 day review · Mon 28 Dec",
+  "body": "London ✓ right · New York ✗ wrong. The day's bad news was real, but the Dow had taken its loss before New York opened. The down call described the day so far, not the session ahead. A small holiday move, so no rule chang"
  }
 }

@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-28",
+ "kind": "daily",
+ "writtenAt": "2026-12-28T21:18:07Z",
+ "summary": "London's sideways call held in a quiet morning. New York's down call missed narrowly: the bad news was in the price by the open and the Dow edged up.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "low",
+  "what": "It slipped through the morning, set its low between 14:00 and 15:00, retested it just after 17:00, then recovered to close 0.1% below Thursday, down 57 points."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": -3,
+   "what": "It edged lower through the morning, touched the day's low between 14:00 and 15:00, then recovered most of the slide to finish 26 points below where it started.",
+   "why": "Right, and for the stated reason: UK markets were shut, no data was due before 15:30, and the overnight slip on the chip law was small. The US strike on Cuba, reported during the session, was a genuine surprise, yet the Dow barely reacted. The 14:01 check read the drift correctly as as-expected.",
+   "error": null
+  },
+  "ny": {
+   "call": "BEARISH",
+   "conviction": "low",
+   "result": "wrong",
+   "movePct": 13,
+   "what": "It held near the day's lows until just after 17:00, climbed to 19:00, then moved sideways near its highs and finished 105 points above the open.",
+   "why": "Wrong, but only just past the line. The story held: stocks closed lower on the chip law and Cuba. The timing broke: the Dow had already fallen before 16:30, and nothing new pushed it lower. The NY update kept the 08:00 lean and added the record goods deficit, though its own notes said selling was mild, mostly in tech, and yields were not rising. The 19:01 check rightly said against and cut the day to sideways.",
+   "error": "other"
+  }
+ },
+ "drivers": [
+  "Trump said he would let the AI-chip export law take effect unsigned; tech fell, and the Nasdaq lost 0.4% against the Dow's 0.1%.",
+  "The US struck military sites in Cuba, but Trump ruled out more action unless Cuba retaliates, which limited the fear.",
+  "By 19:00 Nvidia and Microsoft had won back much of their early losses, while Johnson & Johnson, Chevron and Coca-Cola were up.",
+  "Weak data did not stop the rise: a record 162.7 billion goods deficit at 15:30 and a Dallas Fed index of -1.9 against 4.5 forecast.",
+  "The 20:00 five-year note sale drew soft demand, but the ten-year ended near 5.04%, up only 0.01, and US crude fell about 0.9%."
+ ],
+ "learned": "The day's bad news was real, but the Dow had taken its loss before New York opened. The down call described the day so far, not the session ahead. A small holiday move, so no rule changes.",
+ "tomorrow": "Still a thin holiday day: keep confidence low. Before calling New York down, ask what new selling reason is left after 16:30, and whether it hits the Dow's own members or only tech.",
+ "lessons": [
+  "L6"
+ ]
+}
