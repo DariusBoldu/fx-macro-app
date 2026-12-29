@@ -29,9 +29,9 @@ window.FX_DATA = {
     },
     "nextBigEvent": "December FOMC minutes Wednesday 30 December at 21:00 - the test of a January rise priced near 85%, before US jobs on 8 January and CPI on 13 January.",
     "update": {
-      "at": "2026-12-29T07:21:45Z",
-      "title": "US30 London update",
-      "text": "London: Sideways (low) - a quiet night, no fresh news and thin holiday trading; higher US yields offset Asia's recovery."
+      "at": "2026-12-29T12:01:41Z",
+      "title": "US30 midday update",
+      "text": "London is quiet, as expected. New York first look: Down (low) - the 10-year yield is still rising and another US note sale is due at 20:00."
     }
   },
   "dailyRead": "Monday's shocks have been absorbed and what is left is the rate story. The US struck military sites in Havana early on Monday, President Trump said 'we're not finished' but tied further action to Cuban retaliation, and none had been reported by this morning. Asian shares recovered part of Monday's losses: the Nikkei is up about 1%, the Hang Seng about 1%, and South Korea about 1.1% as memory-chip makers rose, even though the US chip-export law is still due to take effect around January 1 and Beijing has promised countermeasures without naming them. The move that matters for currencies is in bonds. The US ten-year yield is up about 4 basis points to 5.07%, a three-week high, after below-average demand at the 2-year and 5-year note sales, and a 7-year sale follows today at 20:00. Pricing for a January 27 rise is still 83 to 85%, so this is supply and term premium more than a new Fed view, and it explains why DXY is holding 106.44 rather than accelerating. Yesterday's report asked whether the dollar's gain could stand without new rate support; it now has some, but from the long end only. USD/JPY is the pressure point: it reached 162.91 on Monday, its highest since July 30, and trades at 162.74. Finance Minister Katayama's and vice minister Mimura's warnings date from earlier in December and no new comment or action was found for today, so the pair stays at range, with July's high near 164 as the line. Japan's own ten-year is up to 2.78%, which narrows little of the gap. Crude fell on Monday and has rebounded about 1.2% to 80.88 for WTI and 91.20 for Brent, after two more tankers were struck near Oman and Tehran said it had answered the US proposal by refusing talks unless sanctions and the blockade are addressed. The Canadian dollar did not benefit: USD/CAD is 1.43636, which supports the long. Gold is up about 0.6% to 3,615 and silver 1.5% to 42.48, a partial recovery from Monday's fall rather than a change of trend with yields rising. AUD held up better than its data, at 0.6510 from 0.64945 yesterday, helped by the Asian rebound and copper at 5.43, so AUD/USD short conviction is cut one step. The cleanest expressions are GBP/USD and NZD/USD shorts, with USD/CAD longs behind them; EUR/GBP longs are cut a step because the cross slipped to 0.83483. London is back from holiday today, there is no first-tier data, and Wednesday's minutes at 21:00 are the first real test.",
@@ -622,47 +622,52 @@ window.FX_DATA = {
   "geopolitics": "Day 302 of a restricted Strait of Hormuz on this report's count, and there are now two US fronts, Iran and Cuba. In the Gulf, the UK maritime agency reported two tankers struck by projectiles near Oman on Monday, one of them about 9 nautical miles east of Kumzar with one crew member injured, after a tanker was hit northeast of Khasab on Sunday. The Joint Maritime Information Center counted 16 vessels struck since December 1 before Monday's attacks and rates the threat as severe. Iran's claim that two tankers hit naval mines is not independently verified; the US military says it destroyed an Iranian sea drone suspected of trying to lay mines. Diplomacy moved, but not forward: Foreign Ministry spokesman Baghaei said on Monday that Tehran had answered the US proposal through intermediaries and would not enter talks on Washington's terms, because sanctions and the naval blockade would be left until later. An unnamed Iranian official had told Reuters on Sunday that no answer had been given, so the accounts differ. President Trump says Iran is in its 'final period' and claims total control of the strait, while keeping to no immediate plan for new strikes. On the Saudi side, no damage to an oil export facility is confirmed. In the Caribbean, the US hit military sites in Havana on Monday; Cuba has cut diplomatic ties and has not retaliated so far. Crude's response is modest: WTI is 80.88 and Brent 91.20, both up about 1.2% after three falling sessions. The US emergency reserve is down to about 256 million barrels, the lowest since the early 1980s, which leaves less cushion if supply is really lost. EU gas is up almost 3% to about 68.9 euros on a colder forecast, with storage near 55% and Russian LNG barred from January 1. For FX the pattern from Monday holds: risk without a supply loss supports the dollar and US yields, does nothing for the franc, and today did not even help CAD. Confirmed damage to Saudi exports would change that, helping CAD first, then CHF, and hurting EUR, JPY and the European indices.",
   "us30": {
     "date": "2026-12-29",
-    "stage": "london-update",
-    "updatedAt": "2026-12-29T07:21:45Z",
-    "bias": "RANGE",
+    "stage": "midday",
+    "updatedAt": "2026-12-29T12:01:41Z",
+    "bias": "BEARISH",
     "conviction": "low",
-    "headline": "Thin holiday trading: rising US yields hold the Dow back, but Asia recovered and no big news is due, so expect a sideways day.",
+    "headline": "View moves from sideways to slightly down: the 10-year yield rose again this morning to about 5.1%. Trading is thin, so expect small moves.",
     "sessions": {
       "london": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "The Dow was quiet overnight and no fresh news is moving it. Higher US yields offset Asia's recovery, and trading is thin, so expect small moves both ways."
+        "note": "The Dow was quiet overnight and no fresh news is moving it. Higher US yields offset Asia's recovery, and trading is thin, so expect small moves both ways.",
+        "check": {
+          "at": "2026-12-29T12:01:41Z",
+          "status": "as-expected",
+          "note": "The Dow has slipped only slightly since the open, in line with the sideways call. Selling is mild even though yields keep rising."
+        }
       },
       "ny": {
-        "lean": "RANGE",
+        "lean": "BEARISH",
         "conviction": "low",
-        "note": "First look: higher yields weigh on the Dow, but it shrugged off bad news on Monday. House prices at 16:00 are minor; the 7-year note sale at 20:00 is the main test."
+        "note": "First look: yields keep climbing and Monday's two note sales were weak. Another weak sale at 20:00 would add pressure, but Monday's dip was bought, so stay cautious."
       }
     },
     "drivers": [
       {
         "k": "Yields",
-        "v": "The ten-year is at a three-week high near 5.07% after two weak note sales",
+        "v": "The 10-year is near 5.1%, its highest since mid-November, and still rising today",
         "s": -1
       },
       {
-        "k": "Asia",
-        "v": "Tokyo, Hong Kong and Seoul recovered part of Monday's chip-law losses",
-        "s": 1
+        "k": "Note sale",
+        "v": "7-year sale at 20:00, after weak demand at both of Monday's sales",
+        "s": -1
       },
       {
-        "k": "Geopolitics",
-        "v": "Cuba has not retaliated so far, but Trump says the US is not finished",
+        "k": "Tech",
+        "v": "The chip-export law still weighs on tech; US stock futures are slightly lower",
+        "s": -1
+      },
+      {
+        "k": "Europe",
+        "v": "German and euro-area shares are up about 0.3%, so there is no wider selloff",
         "s": 0
       },
       {
-        "k": "Oil / Iran",
-        "v": "Crude is up about 1.2% after two more tankers were struck near Oman",
-        "s": -1
-      },
-      {
         "k": "Fed",
-        "v": "Minutes come on Wednesday at 21:00, a reason to wait today",
+        "v": "Minutes come on Wednesday at 21:00, a reason for many to wait today",
         "s": 0
       }
     ],
