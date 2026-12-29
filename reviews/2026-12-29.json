@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-29",
+ "kind": "daily",
+ "writtenAt": "2026-12-29T21:17:55Z",
+ "summary": "Both sideways calls were right: London barely moved, and New York swung both ways but closed almost exactly where it opened.",
+ "day": {
+  "call": "RANGE",
+  "conviction": "low",
+  "what": "It dipped in the morning, recovered by the New York open, popped up, gave it back, dipped again after 20:00 and recovered to end almost unchanged, down less than 0.1%."
+ },
+ "sessions": {
+  "london": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 4,
+   "what": "It slipped for the first two hours, stayed low until about 14:00, then recovered to finish 30 points above where it started.",
+   "why": "Right, and for the stated reason. The 09:21 update said the Dow was quiet overnight, no fresh news was moving it and holiday trading was thin. The 10-year yield did climb to about 5.10% before 14:00, but the Dow only slipped a little and won it back as yields eased. The 14:01 check read the dip correctly as as-expected.",
+   "error": null
+  },
+  "ny": {
+   "call": "RANGE",
+   "conviction": "low",
+   "result": "right",
+   "movePct": 1,
+   "what": "It jumped before 17:00, lost it all within the next hour, set the day's low after 20:00, then recovered to finish 6 points above the open.",
+   "why": "Right, mostly for the stated reason. The 15:51 update dropped the midday down lean because yields were off their peak and the selling was in chip stocks; that down call would not have paid. The risk it named did arrive: the 20:00 note sale was very weak. The Dow dipped afterwards but recovered, as the 10-year yield stayed near 5.06%. Finishing this close to the open also took some luck.",
+   "error": null
+  }
+ },
+ "drivers": [
+  "Chip stocks fell on the export law: Micron lost about 4.5% and Nvidia 1.2%. The Nasdaq fell about 0.6%, the Dow less than 0.1%.",
+  "The 10-year yield peaked near 5.10% before 14:00, then held around 5.06-5.07%, still up on the day and its highest since early December.",
+  "The 20:00 seven-year note sale drew the weakest demand for that maturity since December 2021, yet the 10-year yield barely moved.",
+  "October home prices at 16:00 rose 2.4% on the year, as expected, and gave the Dow no direction.",
+  "US crude fell about 1.5%, a fourth daily drop, even with tanker attacks near Oman, so oil added no new pressure."
+ ],
+ "learned": "The midday update leaned down while yields were at their high for the day, and the 15:51 update took it back once they eased. Today that correction was right. One thin holiday day, so no rule changes.",
+ "tomorrow": "Still a thin holiday day: keep confidence low. The Fed minutes at 21:00 are the main event, so treat the hours before them as waiting time and don't guess their direction.",
+ "lessons": [
+  "L6"
+ ]
+}
