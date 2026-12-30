@@ -28,11 +28,7 @@ window.FX_DATA = {
       ]
     },
     "nextBigEvent": "December FOMC minutes today, Wednesday 30 December, at 21:00 - the test of a January rise priced at 83.8%, before US jobs on 8 January.",
-    "update": {
-      "at": "2026-12-30T12:01:53Z",
-      "title": "US30 midday update",
-      "text": "London is sideways as called. New York: Sideways (low) - thin trading and a wait for the Fed minutes at 21:00, which should set the direction."
-    }
+    "update": {"at": "2026-12-30T13:51:44Z", "title": "US30 NY update", "text": "New York: Sideways (low) - firmer tech and cheaper oil are offset by rising yields, and thin markets are waiting for the Fed minutes at 21:00."}
   },
   "dailyRead": "The dollar has done what yesterday's report was waiting for: it extended. DXY is 106.77 from 106.44, near a 22-month high and up almost 9% in 2026, its best year in more than a decade. EUR/USD is down to 1.0626 and cable to 1.2731, which finally confirms the sterling short that had stalled on Monday and Tuesday. The support comes from long yields. The US ten-year reached about 5.10% on Tuesday and is near 5.07% now, after a 44 billion dollar 7-year sale drew weak demand at 4.985%. Fed pricing itself has not moved: a January 27 rise is at 83.8%, against 65.5% a month ago, with about 56 basis points priced for 2027. That is why tonight's minutes at 21:00 matter, and why the risk is lopsided: hawkish minutes confirm what is priced, cautious ones would hit a crowded dollar in thin books. The clearest change is in energy. WTI has fallen for a fifth session to 78.15 after the American Petroleum Institute reported an 8.5 million barrel stock build, the largest since early August if official data confirm it today at 17:30. This came despite an Axios report that President Trump is weighing a return to major combat operations against Iran within weeks, and despite another projectile landing near a tanker south of Iraq's Al Faw. EU gas is near 63.2 euros, its lowest since August, on mild weather and strong LNG imports. The Canadian dollar is feeling the oil: USD/CAD broke up to 1.4419 from 1.43636, and that long moves to medium conviction. On Cuba, President Trump says patience 'is not unlimited' but also that Secretary Rubio is holding good talks; Cuba's UN envoy denies any negotiation, and no retaliation was found in today's reporting. The chip-export bill is becoming law without his signature, and Reuters reports that Beijing is considering new export restrictions in response. Asia is mixed: the Nikkei is up about 0.5% in its last session of the year while the Kospi fell about 1.3% early on, after Google disclosed the theft of AI model code. USD/JPY has eased to 162.54 from Monday's 162.91, with no intervention reported and no new official warning found. Gold touched 3,530.70 today, its lowest since November 25, and has bounced to about 3,567; it stays a short, but selling just above a 15-month low hours before the minutes is a poor entry. The cleanest expressions are GBP/USD shorts and USD/CAD longs, then EUR/USD and NZD/USD shorts, all best sized for the event tonight.",
   "snapshot": [
@@ -622,11 +618,11 @@ window.FX_DATA = {
   "geopolitics": "Day 303 of a restricted Strait of Hormuz on this report's count, with two US fronts, Iran and Cuba, and an oil market that is pricing neither as a supply loss. In the Gulf, the UK maritime agency reported a projectile exploding near a tanker about 42 nautical miles south of Iraq's Al Faw on Tuesday, after two tankers were struck near Oman on Monday. Iran's Revolutionary Guard navy says three tankers hit mines in the strait; that is not independently verified. Axios reported on Tuesday, citing US sources, that President Trump is considering a return to major combat operations against Iran in the coming weeks, and that Vice President Vance met Israel's national security adviser. No decision has been announced, and on 23 December the president said he had no immediate plan for strikes. On talks, Tehran says the US offer was insufficient because it left out sanctions and the naval blockade; Axios reports no reply to the written proposal, so the accounts still differ. In the Caribbean, President Trump says patience with Cuba 'is not unlimited' while describing talks led by Secretary Rubio as good; Cuba's UN envoy denies any negotiation, and the UN chief has condemned the strikes. Prices are moving the other way from the headlines: WTI is 78.15 after five falling sessions and Brent 86.28 on TradingEconomics, while Reuters quoted Brent futures at 88.57 this morning. Gulf shipments are still getting through, the American Petroleum Institute reported an 8.5 million barrel US stock build, and Rystad expects supply to exceed demand clearly in 2027. EU gas is near 63.2 euros, the lowest since August, on mild weather and strong LNG arrivals, even with storage near 55% and the Russian LNG halt starting on January 1. For FX, this means cheaper energy is hurting CAD, giving mild help to EUR, JPY and the European indices, and leaving the dollar to trade on yields. The franc has no haven bid. The risk is one-sided: because oil has fallen into a possible escalation, an actual US strike on Iran or a confirmed loss of Gulf exports would reverse these moves quickly, lifting USOIL, CAD and then CHF, and hurting EUR, JPY and the European indices.",
   "us30": {
     "date": "2026-12-30",
-    "stage": "midday",
-    "updatedAt": "2026-12-30T12:01:53Z",
+    "stage": "ny",
+    "updatedAt": "2026-12-30T13:51:44Z",
     "bias": "RANGE",
     "conviction": "low",
-    "headline": "Still a sideways day: the Dow is waiting for the Fed minutes at 21:00, with cheaper oil helping and high US yields holding it back.",
+    "headline": "Still a sideways day: tech is steadier and oil cheaper, but yields are edging up and holiday trading is thin before the 21:00 Fed minutes.",
     "sessions": {
       "london": {
         "lean": "RANGE",
@@ -641,7 +637,7 @@ window.FX_DATA = {
       "ny": {
         "lean": "RANGE",
         "conviction": "low",
-        "note": "Expect small moves both ways until the Fed minutes at 21:00. The real direction should come after them, and thin trading could make that move sharp."
+        "note": "Expect small swings both ways: firmer tech and cheaper oil are offset by rising yields. The Fed minutes at 21:00 are the main risk and could bring a sharp move in thin trading."
       }
     },
     "drivers": [
@@ -652,7 +648,7 @@ window.FX_DATA = {
       },
       {
         "k": "Yields",
-        "v": "The 10-year is steady near 5.08%, close to its highest in almost a month",
+        "v": "The 10-year has edged up to about 5.10%, close to its highest in almost a month",
         "s": -1
       },
       {
@@ -661,13 +657,13 @@ window.FX_DATA = {
         "s": 1
       },
       {
-        "k": "Data",
-        "v": "Only Chicago PMI at 16:45 and oil stocks at 17:30 come before the minutes; both are minor",
-        "s": 0
+        "k": "Tech",
+        "v": "Cisco and Nvidia are up before the open, but most of the tech bounce is outside the Dow",
+        "s": 1
       },
       {
         "k": "Momentum",
-        "v": "The Dow has stayed in a very small range since last night",
+        "v": "The Dow has stayed in a very small range since last night and shows no trend",
         "s": 0
       }
     ],
