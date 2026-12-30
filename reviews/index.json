@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-29T21:17:55.619Z",
+ "updatedAt": "2026-12-30T21:18:05.674Z",
  "stats": {
   "all": {
-   "right": 25,
-   "wrong": 22,
+   "right": 26,
+   "wrong": 23,
    "flat": 7,
-   "calls": 54,
+   "calls": 56,
    "rate": 53
   },
   "london": {
-   "right": 13,
+   "right": 14,
    "wrong": 10,
    "flat": 4,
-   "calls": 27,
-   "rate": 57
+   "calls": 28,
+   "rate": 58
   },
   "ny": {
    "right": 12,
-   "wrong": 12,
+   "wrong": 13,
    "flat": 3,
-   "calls": 27,
-   "rate": 50
+   "calls": 28,
+   "rate": 48
   },
   "last20": {
    "right": 7,
@@ -45,19 +45,19 @@
     "rate": 47
    },
    "RANGE": {
-    "right": 13,
-    "wrong": 8,
+    "right": 14,
+    "wrong": 9,
     "flat": 0,
-    "calls": 21,
-    "rate": 62
+    "calls": 23,
+    "rate": 61
    }
   },
   "byConviction": {
    "low": {
-    "right": 16,
-    "wrong": 13,
+    "right": 17,
+    "wrong": 14,
     "flat": 2,
-    "calls": 31,
+    "calls": 33,
     "rate": 55
    },
    "medium": {
@@ -71,7 +71,7 @@
   "errors": {
    "counter-trend": 3,
    "late-flip": 1,
-   "sideways-on-move-day": 8,
+   "sideways-on-move-day": 9,
    "followed-london": 4,
    "ignored-check": 2,
    "europe-signal": 2,
@@ -86,11 +86,11 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 13,
-   "wrong": 8,
+   "right": 14,
+   "wrong": 9,
    "flat": 1,
-   "calls": 22,
-   "rate": 62
+   "calls": 24,
+   "rate": 61
   },
   "normal": {
    "before": {
@@ -109,11 +109,11 @@
    }
   },
   "holiday": {
-   "right": 9,
-   "wrong": 2,
+   "right": 10,
+   "wrong": 3,
    "flat": 3,
-   "calls": 14,
-   "rate": 82
+   "calls": 16,
+   "rate": 77
   },
   "mine": {
    "all": {
@@ -139,16 +139,6 @@
    }
   },
   "recent": [
-   {
-    "date": "2026-12-15",
-    "s": "london",
-    "result": "wrong"
-   },
-   {
-    "date": "2026-12-15",
-    "s": "ny",
-    "result": "right"
-   },
    {
     "date": "2026-12-16",
     "s": "london",
@@ -249,6 +239,18 @@
     "date": "2026-12-29",
     "s": "ny",
     "result": "right",
+    "thin": true
+   },
+   {
+    "date": "2026-12-30",
+    "s": "london",
+    "result": "right",
+    "thin": true
+   },
+   {
+    "date": "2026-12-30",
+    "s": "ny",
+    "result": "wrong",
     "thin": true
    }
   ]
@@ -368,7 +370,9 @@
     "2026-12-28 London",
     "2026-12-28 NY",
     "2026-12-29 London",
-    "2026-12-29 NY"
+    "2026-12-29 NY",
+    "2026-12-30 London",
+    "2026-12-30 NY"
    ],
    "since": "2026-12-13",
    "scope": "holiday",
@@ -616,6 +620,56 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-30",
+   "kind": "daily",
+   "writtenAt": "2026-12-30T21:18:05Z",
+   "summary": "London's sideways call held in a quiet morning. New York's sideways call missed: tech selling pulled the Dow down hours before the Fed minutes.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "low",
+    "what": "It barely moved until the New York open, then fell almost without a pause until 21:00, held near the lows after the Fed minutes and ended about 1% lower."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -3,
+     "what": "It dipped twice before 13:00, rose to its high between 14:00 and 15:00, then gave that back and finished 23 points below where it started.",
+     "why": "Right, and for the stated reason. The 09:21 update said the Dow had barely moved overnight, no fresh US news was driving it, and cheaper oil and high yields roughly cancelled out. No major data came out during the session, and every swing faded. The 14:01 check correctly read the morning as as-expected.",
+     "error": null
+    },
+    "ny": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "wrong",
+     "movePct": -69,
+     "what": "It slipped from the open, fell hour after hour until 21:00, touched its low just after 22:00 and finished 503 points down.",
+     "why": "Wrong. The 08:00 call expected small moves until the Fed minutes at 21:00, and every update kept that view. Yet almost the whole fall came before the minutes; afterwards the Dow ended little changed. The 15:51 update counted firmer Nvidia as support, but tech turned down after the open and Chicago PMI missed at 16:45. The 19:01 check rightly said against, but its note that selling had slowed was too early.",
+     "error": "sideways-on-move-day"
+    }
+   },
+   "drivers": [
+    "Tech led the fall: Nvidia, up before the open, ended about 2.5% lower, and Apple and Alphabet were each down more than 1%.",
+    "Reports blamed tighter curbs on AI chip exports to China and worry that higher rates will hurt companies borrowing to build AI.",
+    "Chicago PMI at 16:45 came in at 53.9 against about 56 forecast and 57.4 in November, while the Dow was already slipping.",
+    "The Fed minutes at 21:00 showed almost all officials expect more rate rises, but the Dow had already fallen and moved little after.",
+    "Yields and oil do not explain the fall: the 10-year ended almost unchanged near 5.07%, and US crude fell about 2%."
+   ],
+   "learned": "Today the Dow did not wait for the scheduled event. It made its move in the hours before the minutes, and a premarket tech bounce did not last past the open. One thin holiday day, so no rule changes.",
+   "tomorrow": "Still a thin holiday day: keep confidence low. Don't assume a quiet morning or a late event means a quiet New York, and don't count a premarket bounce in tech as support until it holds after 16:30.",
+   "lessons": [
+    "L6"
+   ],
+   "thin": true,
+   "usd": {
+    "trade": false,
+    "why": [
+     "FOMC Meeting Minutes"
+    ]
+   }
+  },
   {
    "date": "2026-12-29",
    "kind": "daily",
@@ -1965,9 +2019,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-29:2026-12-29T21:17:55Z",
-  "at": "2026-12-29T21:17:55Z",
-  "title": "📝 US30 day review · Tue 29 Dec",
-  "body": "London ✓ right · New York ✓ right. The midday update leaned down while yields were at their high for the day, and the 15:51 update took it back once they eased. Today that correction was right. One thin holiday day, so n"
+  "id": "day:2026-12-30:2026-12-30T21:18:05Z",
+  "at": "2026-12-30T21:18:05Z",
+  "title": "📝 US30 day review · Wed 30 Dec",
+  "body": "London ✓ right · New York ✗ wrong. Today the Dow did not wait for the scheduled event. It made its move in the hours before the minutes, and a premarket tech bounce did not last past the open. One thin holiday day, so no"
  }
 }
