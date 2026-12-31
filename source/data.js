@@ -40,10 +40,10 @@ window.FX_DATA = {
     },
     "nextBigEvent": "US December jobs on Friday 8 January at 15:30, after minus 6 thousand in November - the main test before the 27 January Fed decision.",
     "update": {
-    "at": "2026-12-31T12:01:38Z",
-    "title": "US30 midday update",
-    "text": "London: slightly lower but still sideways, as expected. New York first look: Down (low) - oil's jump on Iran is now lifting the 10-year yield. Thin holiday trading."
-  }
+      "at": "2026-12-31T13:51:42Z",
+      "title": "US30 NY update",
+      "text": "New York: Down (low) - oil's jump on Iran is lifting yields and tech is weak again. Thin year-end trading, so moves can turn quickly."
+    }
   },
   "dailyRead": "The minutes settled yesterday's question in the dollar's favour. Almost all Fed participants judged that further increases would likely be appropriate, a couple saw some merit in a 50 basis point move in December, and several said they took little signal from November's fall in payrolls. DXY has moved above 107 for the first time in 22 months, at 107.03 from 106.77, and TradingEconomics puts a January 27 rise at 85% with around 60 basis points for 2027. EUR/USD is 1.0592 and cable 1.2697, its weakest area since March 2025. The rate evidence in Europe points the other way: Spanish flash inflation fell to 3.5% in December against a 3.7% forecast and 4.0% in November, although core held at 2.6%. That weakens the case for a February ECB rise, and EUR has slipped against AUD and CAD as well as the dollar. Two shocks arrived overnight. First, President Trump signed a 15% tariff on refined copper imports from January 1, rising to 30% in January 2028. US copper jumped about 15% to 6.25 dollars a pound, while London rose about 7 to 9%, so roughly half of the US move is a tariff premium and not world demand. More than one million tonnes already sit in exchange warehouses, which argues against chasing it. Second, oil has reversed. WTI is 79.32, up about 4%, after several outlets reported that the president met his security team at Mar-a-Lago and is seriously considering new strikes on Iran, with no final decision. The Houthis fired a missile at Riyadh, which the Saudi-led coalition says it intercepted, and claimed an attack on a pumping station near Yanbu that is not independently confirmed. This breaks the oil leg of yesterday's USD/CAD upgrade: official data did show a 5 million barrel build, but price has gone the other way, so that long returns to low-medium conviction and now rests on rates alone. For the same reason NZD/CAD goes back to a short after one day as a range. USD/CHF becomes a long again, because hawkish minutes took it through to 0.8700 and the KOF barometer missed at 103.9. The yen remains the exception: USD/JPY is 162.41, slightly lower despite the minutes, because traders fear intervention while Tokyo is closed. Gold fell below 3,540 after the minutes but recovered to 3,565 even with the dollar at a new high, so the short is weaker than it was. China's factory PMI was in line at 49.5 and services improved to 50.0, a small help for AUD, which held 0.6493. The cleanest expressions are still GBP/USD and NZD/USD shorts, then EUR/USD shorts. Position size matters more than direction today: markets are closed on Friday and then for the weekend, so any decision on Iran would show up as a gap when trading reopens on Monday.",
   "snapshot": [
@@ -619,11 +619,11 @@ window.FX_DATA = {
   "geopolitics": "Day 304 of a restricted Strait of Hormuz on this report's count, and the oil market has started to pay for the risk again. The New York Times, Axios, CNN and the Wall Street Journal report that President Trump met senior national security officials at Mar-a-Lago and is seriously considering new strikes on Iran. No final decision has been reported, and some aides question whether more strikes would change Tehran's behaviour. Iran still wants hostilities ended, the naval blockade lifted and sanctions relief before talks. At least nine ships have been attacked near the strait since 24 December, while US Central Command says its aircraft have helped protect more than 4,500 commercial transits. The newer front is Saudi Arabia: the Houthis fired a ballistic missile at the Riyadh region, which the coalition says it intercepted, and claimed attacks on energy sites in Najran and Jazan and on an Aramco pumping station near Yanbu. Those claims are not independently confirmed, but Yanbu matters because it is the main Saudi export route that avoids Hormuz. In the Caribbean, President Trump describes talks led by Secretary Rubio as extremely good, while Havana says there is no negotiation. Prices have turned: WTI is 79.32, up about 4%, and Brent 87.49, after both settled about 3% lower on Wednesday on an official 5 million barrel US stock build. EU gas is back to about 65 euros from 63.2, with a brief cold spell forecast and the Russian LNG halt starting on January 1. Trade policy adds a second layer: the US copper tariff and the AI-chip export law both take effect on January 1, and Beijing has promised countermeasures, with Reuters sources mentioning rare-earth limits. For FX, dearer oil helps CAD on the crosses, hurts EUR, JPY and NZD as importers, and has not yet brought money into the franc. The calendar is the main danger: with markets closed on Friday and over the weekend, a strike would appear as an opening gap, lifting USOIL, gold, CAD and probably CHF, and hurting the European indices. If no strike comes, the 2027 surplus forecasts should pull oil back down.",
   "us30": {
     "date": "2026-12-31",
-    "stage": "midday",
-    "updatedAt": "2026-12-31T12:01:38Z",
+    "stage": "ny",
+    "updatedAt": "2026-12-31T13:51:42Z",
     "bias": "BEARISH",
     "conviction": "low",
-    "headline": "Thin last session of the year: the oil jump on Iran is now lifting yields too, and tech stays weak. The Dow leans slightly down.",
+    "headline": "Thin last session of the year: oil's jump on Iran is lifting yields and tech is weak again. The Dow leans slightly down.",
     "sessions": {
       "london": {
         "lean": "RANGE",
@@ -638,23 +638,23 @@ window.FX_DATA = {
       "ny": {
         "lean": "BEARISH",
         "conviction": "low",
-        "note": "Oil's jump is now pushing yields up, on top of weak tech, so rallies are likely to fade. Trading is thin, and Iran news or year-end flows could turn it."
+        "note": "Oil's jump on Iran is lifting yields and tech is weak again, so rallies may fade. The Dow held steady in London and trading is thin, so a calming headline could turn it."
       }
     },
     "drivers": [
       {
         "k": "Oil / Iran",
-        "v": "US crude is up about 6% as Trump weighs new strikes on Iran; no decision yet",
+        "v": "US crude is up more than 5% as Trump weighs new strikes on Iran; no decision yet",
         "s": -1
       },
       {
         "k": "Yields",
-        "v": "The 10-year has risen to about 5.14% on inflation worries; it was flat this morning",
+        "v": "The 10-year is near 5.14%, up on the day on inflation worries",
         "s": -1
       },
       {
         "k": "Tech",
-        "v": "Tech led three losing days in a row; US stock futures point to a fourth",
+        "v": "Big tech and chip stocks were lower again before the open, after three losing days",
         "s": -1
       },
       {
@@ -664,7 +664,7 @@ window.FX_DATA = {
       },
       {
         "k": "Data",
-        "v": "Only weekly jobless claims at 15:30; no big release is due today",
+        "v": "Jobless claims rose to 188K, close to forecast; no big US release is left today",
         "s": 0
       }
     ],
