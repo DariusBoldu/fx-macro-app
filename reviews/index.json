@@ -1,26 +1,26 @@
 {
- "updatedAt": "2026-12-30T21:18:05.674Z",
+ "updatedAt": "2026-12-31T21:18:28.768Z",
  "stats": {
   "all": {
-   "right": 26,
+   "right": 28,
    "wrong": 23,
    "flat": 7,
-   "calls": 56,
-   "rate": 53
+   "calls": 58,
+   "rate": 55
   },
   "london": {
-   "right": 14,
+   "right": 15,
    "wrong": 10,
    "flat": 4,
-   "calls": 28,
-   "rate": 58
+   "calls": 29,
+   "rate": 60
   },
   "ny": {
-   "right": 12,
+   "right": 13,
    "wrong": 13,
    "flat": 3,
-   "calls": 28,
-   "rate": 48
+   "calls": 29,
+   "rate": 50
   },
   "last20": {
    "right": 7,
@@ -38,27 +38,27 @@
     "rate": 45
    },
    "BEARISH": {
-    "right": 7,
+    "right": 8,
     "wrong": 8,
     "flat": 2,
-    "calls": 17,
-    "rate": 47
+    "calls": 18,
+    "rate": 50
    },
    "RANGE": {
-    "right": 14,
+    "right": 15,
     "wrong": 9,
     "flat": 0,
-    "calls": 23,
-    "rate": 61
+    "calls": 24,
+    "rate": 63
    }
   },
   "byConviction": {
    "low": {
-    "right": 17,
+    "right": 19,
     "wrong": 14,
     "flat": 2,
-    "calls": 33,
-    "rate": 55
+    "calls": 35,
+    "rate": 58
    },
    "medium": {
     "right": 9,
@@ -86,11 +86,11 @@
    "rate": 46
   },
   "withLessons": {
-   "right": 14,
+   "right": 16,
    "wrong": 9,
    "flat": 1,
-   "calls": 24,
-   "rate": 61
+   "calls": 26,
+   "rate": 64
   },
   "normal": {
    "before": {
@@ -109,11 +109,11 @@
    }
   },
   "holiday": {
-   "right": 10,
+   "right": 12,
    "wrong": 3,
    "flat": 3,
-   "calls": 16,
-   "rate": 77
+   "calls": 18,
+   "rate": 80
   },
   "mine": {
    "all": {
@@ -139,16 +139,6 @@
    }
   },
   "recent": [
-   {
-    "date": "2026-12-16",
-    "s": "london",
-    "result": "wrong"
-   },
-   {
-    "date": "2026-12-16",
-    "s": "ny",
-    "result": "wrong"
-   },
    {
     "date": "2026-12-17",
     "s": "london",
@@ -251,6 +241,18 @@
     "date": "2026-12-30",
     "s": "ny",
     "result": "wrong",
+    "thin": true
+   },
+   {
+    "date": "2026-12-31",
+    "s": "london",
+    "result": "right",
+    "thin": true
+   },
+   {
+    "date": "2026-12-31",
+    "s": "ny",
+    "result": "right",
     "thin": true
    }
   ]
@@ -372,7 +374,9 @@
     "2026-12-29 London",
     "2026-12-29 NY",
     "2026-12-30 London",
-    "2026-12-30 NY"
+    "2026-12-30 NY",
+    "2026-12-31 London",
+    "2026-12-31 NY"
    ],
    "since": "2026-12-13",
    "scope": "holiday",
@@ -620,6 +624,54 @@
   ]
  },
  "days": [
+  {
+   "date": "2026-12-31",
+   "kind": "daily",
+   "writtenAt": "2026-12-31T21:18:28Z",
+   "summary": "Both calls were right: London stayed quiet, and New York fell as oil and yields climbed, though the Dow won back about half of its drop by the close.",
+   "day": {
+    "call": "BEARISH",
+    "conviction": "low",
+    "what": "It slipped overnight, went quiet through London, fell from the New York open until after 19:00, then recovered part of the loss to end about 0.9% lower."
+   },
+   "sessions": {
+    "london": {
+     "call": "RANGE",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -3,
+     "what": "It dipped in the first hour, then moved in a narrow band all session and finished 24 points below where it started.",
+     "why": "Right, and for the stated reason: Germany was closed, no US news was due before 15:30, and no decision on Iran came. The surprise was how calm the Dow stayed while the 10-year yield climbed from about 5.09% to 5.14% and oil held its jump. Jobless claims at 15:30 were close to forecast and changed little. The 14:01 check read the morning correctly as as-expected.",
+     "error": null
+    },
+    "ny": {
+     "call": "BEARISH",
+     "conviction": "low",
+     "result": "right",
+     "movePct": -38,
+     "what": "It fell soon after the open, kept sliding until after 19:00, when it was down almost 550 points, then recovered about half and finished 271 points lower.",
+     "why": "Right, and for the stated reasons. The down lean stood from 08:00, and the midday update added a fresh one: oil was now lifting yields. That kept building after the open, with the 10-year going from about 5.14% to 5.19% by 20:00, and tech among the weakest sectors. The 19:01 check rightly said as-expected, but its line that rallies may fade did not hold: the low came soon after and the Dow climbed into the close.",
+     "error": null
+    }
+   },
+   "drivers": [
+    "US crude rose almost 6% on reports that Trump is weighing new strikes on Iran; no decision has been announced.",
+    "The 10-year yield rose from about 5.06% to 5.20% as dearer oil revived inflation worries, a day after the Fed minutes pointed to more hikes.",
+    "Industrials and tech were the weakest sectors: Caterpillar lost about 1.6%, Nvidia 1.2% and Microsoft 1.1%.",
+    "Home Depot fell about 1.6% and Goldman Sachs 0.8%, while Chevron gained about 1% with oil.",
+    "Jobless claims at 15:30 were 188K, close to forecast, and gave the Dow no direction."
+   ],
+   "learned": "Today the reason behind the down call was still growing when New York opened: yields kept rising. On 28 December the bad news was already in the price and the same call missed. One thin holiday day, so no rule changes.",
+   "tomorrow": "US markets are closed on Friday. Monday 4 January is still a thin holiday day: keep confidence low, and check first for weekend news on Iran and whether oil and yields are still rising before the open.",
+   "lessons": [
+    "L6"
+   ],
+   "thin": true,
+   "usd": {
+    "trade": true,
+    "why": []
+   }
+  },
   {
    "date": "2026-12-30",
    "kind": "daily",
@@ -2019,9 +2071,9 @@
   }
  ],
  "push": {
-  "id": "day:2026-12-30:2026-12-30T21:18:05Z",
-  "at": "2026-12-30T21:18:05Z",
-  "title": "📝 US30 day review · Wed 30 Dec",
-  "body": "London ✓ right · New York ✗ wrong. Today the Dow did not wait for the scheduled event. It made its move in the hours before the minutes, and a premarket tech bounce did not last past the open. One thin holiday day, so no"
+  "id": "day:2026-12-31:2026-12-31T21:18:28Z",
+  "at": "2026-12-31T21:18:28Z",
+  "title": "📝 US30 day review · Thu 31 Dec",
+  "body": "London ✓ right · New York ✓ right. Today the reason behind the down call was still growing when New York opened: yields kept rising. On 28 December the bad news was already in the price and the same call missed. One thin"
  }
 }
