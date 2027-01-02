@@ -1,10 +1,10 @@
 window.FX_DATA = {
   "meta": {
-    "reportDate": "2027-01-01",
-    "reportLabel": "The dollar ended its best year since 2015 near 107.4 as oil jumped 6% and the US ten-year hit 5.21%; markets are shut today, and the weekend risk is Iran.",
+    "reportDate": "2027-01-02",
+    "reportLabel": "The US and Israel struck Iran overnight and Iran is firing back. Oil is up about 8% in weekend trading, so expect gaps when currencies reopen on Monday at 00:00.",
     "horizon": "4H swing",
     "coverage": "USD, EUR, GBP, JPY, AUD, NZD, CAD, CHF · 28 pairs (full G10 ex SEK/NOK) + DXY + JPYBASKET + GER40 + EU50 + XAU + XAG + XCU + USOIL",
-    "regime": "Dollar-led and rate-driven, with oil now pushing yields up: WTI settled at 80.87 and the US ten-year at 5.21%. Almost every market is closed today, so Iran headlines can only be priced at the Monday reopening.",
+    "regime": "War shock on top of a strong dollar. Currencies are shut until Monday 00:00, so nothing below has been priced yet: the levels are Thursday's, and the biases say where the board should lean once it reopens.",
     "nextEvent": {
       "event": "US December jobs report",
       "ccy": "USD",
@@ -12,7 +12,7 @@ window.FX_DATA = {
       "figures": [
         {
           "label": "Non-farm payrolls",
-          "forecast": "—",
+          "forecast": "70K",
           "previous": "-6K"
         },
         {
@@ -21,16 +21,16 @@ window.FX_DATA = {
           "previous": "4.0%"
         }
       ],
-      "why": "The largest test before the January 27 Fed decision, after November payrolls fell 6 thousand. One preview looks for about +70 thousand. A second negative number would hit a crowded dollar.",
-      "priced": "January rise about 85%; the ten-year ended 2026 at 5.21%",
+      "why": "The main test before the January 27 Fed decision. The Iran war sets the tone from Monday 00:00, but a second negative payrolls number would still hit a crowded dollar.",
+      "priced": "January Fed hike about 85%, a reading from before the strikes",
       "scenarios": [
         {
-          "if": "Second negative payrolls number",
-          "then": "January pricing falls, DXY slips back below 106.5, gold and EUR/USD rebound and USD/JPY drops"
+          "if": "Another negative number",
+          "then": "January pricing falls; USD/JPY and DXY drop and gold gains, even with oil high"
         },
         {
           "if": "Modest gain, jobless rate 4.0-4.1%",
-          "then": "January stays the base case; EUR/USD, GBP/USD and NZD/USD shorts keep working"
+          "then": "January stays the base case; EUR/USD, AUD/USD and NZD/USD shorts keep working"
         },
         {
           "if": "Strong gain, jobless rate 4.0% or less",
@@ -38,136 +38,136 @@ window.FX_DATA = {
         }
       ]
     },
-    "nextBigEvent": "US December jobs on Friday 8 January at 15:30, after minus 6 thousand in November - the main test before the 27 January Fed decision."
+    "nextBigEvent": "US December jobs on Friday 8 January at 15:30, after minus 6 thousand in November; before that, the war reopening on Monday at 00:00."
   },
-  "dailyRead": "This is a holiday report: every major market is closed today, so the levels below are the final ones of 2026 and the next prices come when currencies reopen around midnight between Sunday and Monday. The last session added to the dollar's case. DXY finished at 107.45 from 107.03 in yesterday's report, up about 9% for the year and its best since 2015, although some outlets quote a close near 107.10 because books were so thin. The driver changed during the day. Oil did the work: WTI settled at 80.87, up 5.9%, and Brent at 90.33, up 7.1%, on reports that President Trump is weighing new strikes on Iran, and dearer energy took the US ten-year to 5.21%, up 12 basis points and the first year-end above 5% since 2001. January Fed pricing is unchanged at about 85%, so this was an inflation and term-premium move, not a new view on January. Then the story moved after the oil settlement. At Mar-a-Lago on Thursday evening President Trump said there was 'nothing imminent', while adding that Iran is 'misbehaving' and that he would not say if he were going to act; he told Axios that he has not decided, and US officials quoted by i24NEWS expect a decision within days. Iran reportedly hosts the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan on Sunday. So the weekend gap can go either way: strikes would lift oil, gold and yields, while calm or diplomacy would take back part of a 6% jump that nobody has yet been able to sell. EUR was the weakest major, at 1.0544 from 1.0592, and it also lost ground to GBP, AUD, CAD, NZD and JPY. That breaks the price leg of the EUR/GBP long, which goes to a range at 0.8321. The pound needs the same honesty: cable fell to 1.2674, but sterling rose against every other major, so the minus two rests on weak UK data and not on crosses. GBP/CHF goes to a range, and GBP/JPY and GBP/CAD shorts lose conviction. NZD/USD is 0.5318, close to December's 0.5305 low. CAD gained nothing against the dollar from a 6% oil rise, with USD/CAD up to 1.4462, which shows that rates are in charge there. Gold is the other call that changed: it closed up 1.5% at 3,578 on a day when the dollar and yields both rose, so the short goes to a range. GER40 also goes to a range, because it stopped trading on Wednesday and has not priced Thursday's oil jump, the rise in yields or a 0.9% fall in US shares. Copper settled at 6.03 after trading at 6.25 early on Thursday; the 15% US tariff starts today, and the first excitement is already fading. The cleanest trades for Monday are still EUR/USD, GBP/USD and NZD/USD shorts, but wait for the opening gap to settle. The week then builds from German inflation and US ISM on Tuesday, to Australian and euro-area inflation on Wednesday, to US and Canadian jobs on Friday 8 January at 15:30.",
+  "dailyRead": "The weekend risk in yesterday's report has happened. Overnight the US and Israel launched a large joint attack on Iran, hours after President Trump had said that nothing was imminent. Explosions were reported in at least 11 cities, including Tehran and Mashhad, and Iran says the Fordow nuclear site was hit. The strikes also aimed at Supreme Leader Mojtaba Khamenei; President Trump put the chance that he was killed at '50-50, maybe 70-30', and nothing is confirmed. Iran answered with missiles at Israel and at US positions in the Gulf, and the Revolutionary Guards have banned tankers from docking at Gulf and Gulf of Oman oil terminals from 15:30 today, calling any terminal that defies them a legitimate target. No attack on a Gulf oil facility had been verified when this was written. Both leaders speak of a long campaign: President Trump said it would go on for a 'long time', and Israel's Prime Minister Eisenkot said that it could be prolonged. Almost none of this is in prices. The board's levels are Thursday's: DXY 107.45, EUR/USD 1.0544, USD/JPY 162.95, WTI 80.87, Brent 90.33, gold 3,578 and the US ten-year 5.21%. The only live guides are thin. Reuters reports WTI up nearly 8% on IG's weekend market, which would be about 87, and bitcoin fell below 47,000. Currencies reopen on Monday at 00:00, and oil, gold and US index futures at 01:00. What should happen next? The closest guide is the first strikes of this war, on 28 February 2026. At that reopening the dollar rose, AUD/USD dropped 1.1% and NZD/USD 0.8% in early trading, and the franc first gained and then lost ground over the following month. The July restart is a warning: the dollar jumped first, then closed that day lower against almost everything except the yen. So direction is clearer than durability. Three scores and biases follow from that. EUR goes to minus one from zero, because the euro area imports its energy, starts from gas storage below 55%, and was already the weakest currency on Thursday. I had tied that step to Wednesday's inflation flash; what changed is the war, not the data, and a flash well above 3.7% could reverse it. Gold moves to a low-conviction long and the European indices to shorts, which are the triggers yesterday's report named. The dollar stays at plus two and not three, because Fed pricing of about 85% for January dates from before the strikes, payrolls are four sessions after the reopening, and the long-dollar trade is crowded. CAD stays at zero: oil rose 6% on Thursday and USD/CAD still climbed, so CAD is the better side only against energy importers and risk currencies. The cleanest expressions are USOIL long, NZD/USD and AUD/USD short, EUR/USD short and EUR/CAD short. The main risk to all of them is a large gap: chasing the first price is the weak trade, and waiting for the first 4H candle to close costs little. What would change the picture is a verified hit on Saudi, Emirati or Kuwaiti oil facilities, which would extend every one of these moves, or a quick ceasefire, which would reverse them. President Trump speaks today at 16:00.",
   "snapshot": [
     {
-      "icon": "🗓️",
-      "t": "Markets are closed today; currencies reopen around midnight between Sunday and Monday",
-      "s": "All levels are the last of 2026. Stops do not protect against a gap, so position size over the weekend matters more than direction."
-    },
-    {
-      "icon": "💵",
-      "t": "The dollar index finished 2026 at 107.45, up about 9% and its best year since 2015",
-      "s": "EUR/USD ended at 1.0544 and cable at 1.2674. A January Fed rise is still priced at about 85%, so yields and oil did the work, not new Fed pricing."
+      "icon": "🚨",
+      "t": "The US and Israel launched major strikes on Iran overnight, and Iran is firing back",
+      "s": "Targets included Iran's leadership and, according to Iran, the Fordow nuclear site. Supreme Leader Khamenei's fate is not confirmed, and both leaders speak of a long campaign."
     },
     {
       "icon": "🛢️",
-      "t": "WTI settled up 5.9% at 80.87 and Brent up 7.1% at 90.33 on reports of possible US strikes on Iran",
-      "s": "After the settlement President Trump said there was nothing imminent, but that Iran is misbehaving. Oil could gap either way when it reopens."
+      "t": "WTI is up nearly 8% in weekend trading, after settling at 80.87 on Thursday",
+      "s": "That is IG's weekend price, reported by Reuters, and points to about 87. Oil futures reopen on Monday at 01:00; one analyst sees Brent near 95, and above 100 only if Iran's retaliation is severe."
     },
     {
-      "icon": "📈",
-      "t": "The US ten-year jumped to 5.21%, its first year-end above 5% since 2001",
-      "s": "It rose 12 basis points as dearer oil revived inflation worries. US shares fell for a fourth session, losing about 0.9%."
+      "icon": "⛔",
+      "t": "Iran's Guards ban tankers from docking at Gulf oil terminals from 15:30 today",
+      "s": "They call any terminal that defies the ban a legitimate target. Whether they can enforce it is unclear, and no hit on a Gulf oil facility had been verified this morning."
     },
     {
-      "icon": "🥇",
-      "t": "Gold rose 1.5% to 3,578 even though the dollar and yields both climbed",
-      "s": "That points to safe-haven buying before the weekend. The short goes to a range; gold still lost about 17% in 2026."
+      "icon": "💵",
+      "t": "The dollar starts from 107.45 and should gain at the Monday 00:00 reopening",
+      "s": "It rose after the first strikes in February 2026. In July, though, the first jump faded within the day, so a gap is not a signal on its own."
     },
     {
       "icon": "🇯🇵",
-      "t": "USD/JPY ended at 162.95, less than 1% below the 163.97 July high",
-      "s": "No intervention has been reported in this move. Japan is on holiday, and thin trading is when surprise action has the most effect."
+      "t": "USD/JPY reopens from 162.95, less than 1% below July's 163.97 high",
+      "s": "Dearer oil hurts Japan and pushes the pair up, into the zone where Tokyo may act. Japanese markets are only just returning from holiday."
     },
     {
-      "icon": "🟠",
-      "t": "US copper settled at 6.03, back from 6.25 early Thursday, as the 15% import tariff starts today",
-      "s": "The US chip export law and the EU halt to Russian LNG also take effect. Beijing repeats its threat of countermeasures but has announced none."
+      "icon": "🥇",
+      "t": "Gold moves from a range to a cautious long from 3,578",
+      "s": "Haven demand should lead at first. Higher oil also means higher yields, and that is what pulled gold down about 17% in 2026."
+    },
+    {
+      "icon": "🇪🇺",
+      "t": "The euro score drops to minus one, and GER40 and EU50 turn to shorts",
+      "s": "The region imports its energy and gas storage is below 55%. Both indices last traded on Wednesday, before Thursday's oil jump and before the war restarted."
     }
   ],
   "ratePaths": {
     "USD": {
       "next": "hike",
       "when": "Wednesday January 27 at 21:00",
-      "note": "January is priced at about 85%, unchanged from yesterday, and the December median projection has two more rises in 2027. The December minutes showed almost all participants expecting further increases. What moved on the last day of the year was the long end: the ten-year rose 12 basis points to 5.21% on dearer oil. Three tests remain: ISM manufacturing on Tuesday 5 January at 17:00, December jobs on Friday 8 January at 15:30 after minus 6 thousand, and December CPI on Wednesday 13 January at 15:30 after 3.7%."
+      "note": "January was priced at about 85% before the strikes, and no market has traded since. The December median projection has two more rises in 2027, and almost all participants expected further increases. Dearer oil adds to inflation but also hurts growth, so the reaction in yields on Monday matters: the ten-year starts from 5.21%. Tests before the decision: ISM manufacturing on Tuesday 5 January at 17:00, December jobs on Friday 8 January at 15:30 and December CPI on Wednesday 13 January at 15:30."
     },
     "EUR": {
       "next": "hold",
       "when": "Thursday February 4 at 15:15",
-      "note": "The deposit facility rate is 2.75%, effective 23 December, with the main refinancing rate at 2.90%. A pause in February is expected. Spanish flash inflation at 3.5% supports it, but Brent at 90.33 and EU gas near 66.75 euros work the other way just as Russian LNG imports stop. German inflation is due Tuesday 5 January at 15:00 and the euro-area flash on Wednesday 6 January at 12:00, where consensus is now 3.7%, unchanged, against TradingEconomics' 3.6%. The December meeting accounts follow on Thursday 14 January at 14:30."
+      "note": "The deposit facility rate is 2.75%, with the main refinancing rate at 2.90%. A hold in February is still the base case, but the war makes it less certain: the December projections already saw inflation at 3.1% in 2027 because of energy, and oil is set to open higher. German inflation is due Tuesday 5 January at 15:00 and the euro-area flash on Wednesday 6 January at 12:00, consensus 3.7% with core 2.4%. The December meeting accounts follow on Thursday 14 January at 14:30."
     },
     "GBP": {
       "next": "hike",
       "when": "Thursday February 4 at 14:00",
-      "note": "Held at 4.00% on 17 December by five votes to four, with four members wanting 4.25%, after the November rise from 3.75%. The Bank says a February move is possible, and traders expect at least two rises by September 2027. Jobs and pay are due Tuesday 19 January at 09:00 and December CPI Wednesday 20 January at 09:00. Pay growth at 3.3% and a composite PMI of 50.5 argue against a rise; services inflation at 3.7% and the new jump in energy argue for one."
+      "note": "Held at 4.00% on 17 December by five votes to four, with four members wanting 4.25%. The Bank noted then that energy prices had fallen since its previous meeting; the war is now undoing that, which strengthens the four. Pay growth at 3.3% and a composite PMI of 50.5 argue the other way. Jobs and pay are due Tuesday 19 January at 09:00 and December CPI Wednesday 20 January at 09:00."
     },
     "JPY": {
       "next": "hike",
       "when": "By March on market pricing; next decision Friday January 22",
-      "note": "The rate is 1.50% after the seven-two vote on 18 December, and the bias is to raise further without a stated pace. Little was priced for January at the last check on Monday, and a Reuters poll sees 1.75% by the end of March. The ten-year yield ended the year at 2.785%. National CPI lands Friday 22 January at 01:30, hours before the decision. Until then the Ministry of Finance matters more, with USD/JPY at 162.95 and dearer oil adding to import costs."
+      "note": "The rate is 1.50% after the seven-two vote on 18 December, with a bias to raise further but no stated pace. A Reuters poll sees 1.75% by the end of March, and little was priced for January. The war pulls both ways: dearer oil lifts import costs, but it also hurts growth and may make the Bank wait. National CPI lands Friday 22 January at 01:30, hours before the decision. Until then the Ministry of Finance matters more, with USD/JPY at 162.95."
     },
     "AUD": {
       "next": "hold",
       "when": "Tuesday February 9 at 05:30",
-      "note": "The cash rate is 4.85%, its highest since late 2008, after five rises in 2026 and a unanimous hold on 8 December. Markets see the cycle as finished and lean to a cut by mid-2027. The November monthly inflation figure on Wednesday 6 January at 02:30, forecast at 4.5% after a record 4.9%, is the test of that view, followed by December jobs on Thursday 21 January. A second reading near 4.9% would force a rethink; the composite PMI at 42.4 supports the market."
+      "note": "The cash rate is 4.85%, its highest since late 2008, after a unanimous hold on 8 December. Markets lean to a cut by mid-2027. The Bank had named Middle East oil disruption as an upside risk to inflation and a downside risk to growth, and that risk is back. The November monthly inflation figure on Wednesday 6 January at 02:30, forecast at 4.5% after a record 4.9%, is the next test, followed by December jobs on Thursday 21 January."
     },
     "NZD": {
       "next": "hike",
       "when": "Wednesday February 10 at 03:00",
-      "note": "The official cash rate is 3.00% after the 9 December rise, and the Bank has signalled that it may need to reach about 3.5% in 2027. Fourth-quarter CPI on Tuesday 26 January at 23:45 decides whether 10 February is live; TradingEconomics' early forecast is 4.3% after 3.7%. The data underneath is weaker: unemployment 5.7%, employment down 0.1%, wage growth 2.0% and annual growth 1.7%. No agreement on a new government has been found in the reports since mid-December."
+      "note": "The official cash rate is 3.00% after the 9 December rise, with a path to about 3.5% in 2027. That rise was explained by the risk that energy costs would feed inflation, so a new oil shock supports the path even though the economy is weak: unemployment 5.7%, employment down 0.1%, wage growth 2.0%. Fourth-quarter CPI on Tuesday 26 January at 23:45 decides whether 10 February is live."
     },
     "CAD": {
       "next": "hold",
       "when": "Wednesday January 27 at 16:45",
-      "note": "The policy rate is 2.75%, which Macklem places in the middle of the neutral zone. The base case sees little need for more, but the governor says the Bank must be ready to respond quickly on inflation. Core inflation is 1.8% and headline 2.4%, and the advance estimate for November GDP is minus 0.1%. WTI above 80 adds to headline inflation if it lasts. December jobs are due Friday 8 January at 15:30 and December CPI Monday 18 January at 15:30, both before the decision and the Monetary Policy Report."
+      "note": "The policy rate is 2.75%, the middle of the neutral zone according to Macklem. The base case sees little need for more, but the Bank says it must be ready to respond quickly on inflation, and oil above 85 would test that. Core inflation is 1.8% and headline 2.4%. December jobs are due Friday 8 January at 15:30 and December CPI Monday 18 January at 15:30, both before the decision and the Monetary Policy Report."
     },
     "CHF": {
       "next": "hold",
       "when": "Thursday March 18 at 10:30",
-      "note": "Held at 0.00% on 10 December for a sixth meeting, with the Bank repeating that it will intervene in the currency market as necessary. Its forecasts put inflation at 0.9% in both 2027 and 2028. December CPI is due Tuesday 5 January at 09:30, with consensus at 1.3% after 1.4%, and the KOF barometer fell to 103.9. EUR/CHF at 0.9220 is steady, so intervention is not an immediate question."
+      "note": "Held at 0.00% on 10 December for a sixth meeting, with the Bank repeating that it will intervene in the currency market as necessary. That matters again now: a haven rush into the franc is what the Bank would resist. December CPI is due Tuesday 5 January at 09:30, with consensus at 1.3% after 1.4%. EUR/CHF starts from 0.9219."
     }
   },
   "today": [
     {
+      "ccy": "EUR",
+      "moved": true,
+      "headline": "Score cut to minus one: a new energy shock hits an importer with low gas storage",
+      "read": "EUR/USD reopens from 1.0544 and should lean lower. Wednesday's flash at 12:00, seen at 3.7%, is the check: a much higher number could bring ECB rises back into view."
+    },
+    {
       "ccy": "USD",
       "moved": true,
-      "headline": "DXY ended 2026 at 107.45 as the ten-year jumped 12 basis points to 5.21%",
-      "read": "The trend is intact, but oil drove the last leg and January pricing did not move. A calm weekend in Iran could take some of it back; US jobs on January 8 at 15:30 decide the rest."
+      "headline": "The war restart favours the dollar, which closed 2026 at 107.45",
+      "read": "Expect strength at the Monday 00:00 reopening. July showed that the first jump can fade, so the better entry is after the first 4H close; US jobs on January 8 still decide the trend."
+    },
+    {
+      "ccy": "AUD",
+      "moved": true,
+      "headline": "AUD fell 1.1% at the reopening after the first Iran strikes in February 2026",
+      "read": "It is the most exposed to a fall in risk appetite, from 0.6476. Monthly inflation on Wednesday at 02:30, seen at 4.5%, is the one local event that could push back."
     },
     {
       "ccy": "NZD",
       "moved": true,
-      "headline": "NZD/USD fell to 0.5318 from 0.5345, just above December's 0.5305 low",
-      "read": "A clean break of 0.5305 after Monday reopens would be the lowest in nearly 18 years. Dearer oil hurts New Zealand as an importer, and there is no local data to help until January 26."
-    },
-    {
-      "ccy": "CHF",
-      "moved": true,
-      "headline": "USD/CHF rose to 0.8744 from 0.8700: no haven demand even with strikes on the table",
-      "read": "The franc is still a funding currency. Swiss CPI on January 5 at 09:30, seen at 1.3%, is next; only actual strikes look likely to change its behaviour."
-    },
-    {
-      "ccy": "EUR",
-      "moved": true,
-      "headline": "EUR/USD dropped to 1.0544 and the euro fell against five other majors as well",
-      "read": "Dearer oil and gas hurt growth here. German inflation on Tuesday at 15:00 and the euro-area flash on Wednesday at 12:00, seen at 3.7%, decide whether the score goes to minus one."
-    },
-    {
-      "ccy": "JPY",
-      "moved": true,
-      "headline": "USD/JPY climbed to 162.95, less than 1% below the 163.97 July high",
-      "read": "Higher US yields and oil are pushing against intervention risk. Japan is on holiday and trading is thin, so moves near 163.97 can be sudden in both directions."
+      "headline": "NZD/USD reopens from 0.5318, just above December's 0.5305 low",
+      "read": "An oil importer with weak jobs is badly placed for this shock. A break of 0.5305 on Monday would be the lowest in nearly 18 years."
     },
     {
       "ccy": "CAD",
       "moved": true,
-      "headline": "USD/CAD rose to 1.4462 even though WTI jumped 5.9%",
-      "read": "That is a clear sign that the rate gap outweighs oil for now. CAD still looks better against EUR and NZD than against the dollar; jobs on January 8 at 15:30 are the test."
+      "headline": "Oil is set to jump again, but Thursday showed that CAD does not always follow",
+      "read": "CAD should do better than EUR, NZD and AUD, not necessarily better than the dollar. A verified loss of Gulf supply would lift the score; jobs are on January 8 at 15:30."
+    },
+    {
+      "ccy": "CHF",
+      "moved": true,
+      "headline": "The haven test is here: the franc has to show demand from Monday 00:00",
+      "read": "After the February 2026 strikes it gained first, then weakened over the month. Swiss CPI on Tuesday at 09:30 is second to the war; the SNB can intervene against a fast rise."
+    },
+    {
+      "ccy": "JPY",
+      "moved": true,
+      "headline": "USD/JPY reopens from 162.95 with dearer oil pushing it towards July's 163.97 high",
+      "read": "The yen struggled to gain after the first strikes. Oil works against Japan, but a quick move to new highs is when Tokyo is most likely to act."
     },
     {
       "ccy": "GBP",
       "moved": false,
-      "headline": "Cable slipped to 1.2674, but sterling rose against every other major",
-      "read": "The weak-data case has not changed, but crosses are not confirming it. UK pay on January 19 and CPI on January 20 are the next real evidence."
-    },
-    {
-      "ccy": "AUD",
-      "moved": false,
-      "headline": "AUD/USD eased to 0.6476, again holding up better than NZD and EUR",
-      "read": "Monthly inflation on January 6 at 02:30, seen at 4.5% after 4.9%, sets the direction. Chinese measures in answer to the US chip law are the main downside risk."
+      "headline": "Sterling has no news of its own; cable reopens from 1.2674",
+      "read": "It usually falls when risk appetite falls, and UK data is weak, but dearer energy also helps the four votes for a rise. Pay on January 19 and CPI on January 20 come next."
     }
   ],
   "strength": [
@@ -175,57 +175,57 @@ window.FX_DATA = {
       "ccy": "USD",
       "score": 2,
       "verdict": "STRENGTHENING",
-      "tag": "Best year since 2015",
+      "tag": "Haven and yield support",
       "drivers": "Policy rate 4.00-4.25%, January rise priced at about 85%, core PCE 3.4% and core CPI 2.9%, Q3 GDP 4.3%, unemployment 4.0%, jobless claims 188 thousand, ten-year 5.21%, DXY 107.45; but November payrolls fell 6 thousand and the composite PMI eased to 51.3",
-      "forward": "🦅 Tightening into January 27. Yields made the last push, with the ten-year at 5.21%, while January pricing stayed at about 85%. That is why the score holds at plus two and not three: the newest gains lean on oil and could reverse if the Iran story cools. Invalidated by a second weak payrolls number on January 8 or a soft CPI on January 13 that brings January clearly below 70%."
+      "forward": "🦅 Tightening into January 27, now with haven demand. The dollar rose after the February 2026 strikes, and the US suffers less from an oil shock than Europe or Japan. The score stays at plus two because the 85% for January dates from before the strikes, the trade is crowded, and in July the first jump faded the same day. Invalidated by a quick ceasefire, a second weak payrolls number on January 8 or a soft CPI on January 13."
     },
     {
       "ccy": "CAD",
       "score": 0,
       "verdict": "MIXED",
-      "tag": "Oil is not enough",
+      "tag": "Oil help, still unproven",
       "drivers": "Policy rate 2.75% and called mid-neutral, headline inflation 2.4% with core 1.8%, annual growth 1.6%, unemployment 6.4% with 23.9 thousand jobs added, composite PMI 47.7; WTI is 80.87 but USD/CAD still rose to 1.4462",
-      "forward": "⚖️ Balanced. A 6% oil rise did not lift CAD against the dollar, and it only held its ground on the crosses, so the oil link is weak for now. A hold on January 27 is expected. Weak December jobs on January 8, or oil losing its war premium, would take it to minus one; a real loss of Gulf supply would lift it above zero."
-    },
-    {
-      "ccy": "JPY",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Closer to the intervention line",
-      "drivers": "Policy rate 1.50% after a seven-two vote, headline inflation 2.5% and core 2.6%, December Tokyo core CPI 3.1%, wage growth 3.6%, ten-year yield 2.785%, but November retail sales down 0.9% on the month and Q3 GDP down 0.2%; USD/JPY is 162.95",
-      "forward": "⚖️ Range, with the yield gap and dearer oil against it and Tokyo in its favour. The US ten-year at 5.21% raises the pressure, yet EUR/JPY still fell, so this is mostly a dollar move. Little is priced for January 22. An unchallenged move above July's 163.97 high would take the score to minus one; actual intervention, or a January rise being priced, would lift it."
+      "forward": "⚖️ Balanced with upside. Oil should open well above Thursday's 80.87, yet a 6% rise that day did not lift CAD against the dollar, so the score waits for proof. A verified loss of Gulf supply would take it above zero. A hold on January 27 is expected; weak jobs on January 8, or oil losing its war premium, would take it to minus one."
     },
     {
       "ccy": "CHF",
       "score": 0,
       "verdict": "MIXED",
-      "tag": "Funding currency, no haven bid",
-      "drivers": "Policy rate 0.00% after a sixth hold, headline inflation 1.4% and core 0.6%, annual growth 2.5%, unemployment 3.1%, KOF barometer 103.9; USD/CHF is 0.8744 and EUR/CHF 0.9220",
-      "forward": "🔻 Balanced on score but leaning softer. On a day when strikes on Iran were openly discussed, the franc lost ground to most majors and was flat to slightly lower even against EUR. December CPI on January 5 is expected at 1.3%; a softer number would take the score to minus one. Actual US strikes on Iran are the most likely way the haven side returns."
+      "tag": "Haven test on Monday",
+      "drivers": "Policy rate 0.00% after a sixth hold, headline inflation 1.4% and core 0.6%, annual growth 2.5%, unemployment 3.1%, KOF barometer 103.9; USD/CHF is 0.8743 and EUR/CHF 0.9219",
+      "forward": "⚖️ Balanced, with early haven support likely against EUR, GBP, AUD and NZD. I do not raise the score, because the franc found no demand on Thursday, lost ground in the month after the February 2026 strikes, and the SNB is ready to intervene. Firm gains that hold through Tuesday would take it to plus one; a soft CPI on January 5 and no haven demand would take it to minus one."
+    },
+    {
+      "ccy": "JPY",
+      "score": 0,
+      "verdict": "MIXED",
+      "tag": "Oil shock against intervention",
+      "drivers": "Policy rate 1.50% after a seven-two vote, headline inflation 2.5% and core 2.6%, December Tokyo core CPI 3.1%, wage growth 3.6%, ten-year yield 2.785%, but November retail sales down 0.9% on the month and Q3 GDP down 0.2%; USD/JPY is 162.95",
+      "forward": "⚖️ Range, with more pressure on both sides. Dearer oil worsens Japan's import bill and the yield gap is wide, while a jump towards 163.97 makes intervention more likely. Little is priced for January 22. An unchallenged move above 163.97 would take the score to minus one; actual intervention, or a January rise being priced, would lift it."
     },
     {
       "ccy": "EUR",
-      "score": 0,
-      "verdict": "MIXED",
-      "tag": "Weakest on the last day",
+      "score": -1,
+      "verdict": "WEAKENING",
+      "tag": "Energy importer in an oil war",
       "drivers": "Deposit facility rate 2.75%, headline inflation 3.7% and core 2.4%, Spanish December flash 3.5%, annual growth 1.3%, unemployment 6.6%, wage growth 3.4%, composite PMI 51.3; EUR/USD is 1.0544, Brent 90.33 and EU gas near 66.75 euros",
-      "forward": "🔻 Balanced on score but leaning lower into February 4, when a pause is expected. The euro now slips against most majors, and dearer energy hurts growth while making the inflation path less clear. Wednesday at 12:00 decides: consensus is 3.7%, and 3.5% or lower takes the score to minus one. Invalidated by a flash back near 4%, which would bring an early rise back into the discussion."
+      "forward": "🔻 Cut from zero to minus one. The reason is the war restart, not new data: the region imports its energy, gas storage is below 55%, and EUR was already the weakest currency on Thursday. A hold is expected on February 4. Invalidated by a fast ceasefire, or by a flash on Wednesday at 12:00 well above 3.7% that makes markets price another ECB rise."
     },
     {
       "ccy": "AUD",
       "score": -1,
-      "verdict": "MIXED",
-      "tag": "Steady, RBA seen as finished",
+      "verdict": "WEAKENING",
+      "tag": "Most exposed to risk-off",
       "drivers": "Cash rate 4.85%, monthly inflation at a record 4.9% with core 3.8%, unemployment 4.8%, employment up 17.9 thousand, but composite PMI 42.4 and annual growth 1.9%; China's PMIs are 49.5 and 50.0 and AUD/USD 0.6476",
-      "forward": "🔻 Soft, but still holding up better than NZD, EUR and CHF. Markets lean to an RBA cut by mid-2027, so the January 6 inflation figure, forecast at 4.5%, carries upside risk for AUD; a repeat of 4.9% would lift this score. The US chip law takes effect now, and the pause on wider Chinese rare-earth controls ends on January 10, so Beijing is the main downside risk."
+      "forward": "🔻 Soft. AUD held up better than NZD and EUR in December, but that was in calm markets; it fell most at the reopening after the February 2026 strikes. The January 6 inflation figure, forecast at 4.5%, is the counterweight, and a repeat of 4.9% would lift this score. Beijing's answer to the US chip law is a second risk, with its rare-earth pause ending on January 10."
     },
     {
       "ccy": "NZD",
       "score": -1,
       "verdict": "WEAKENING",
-      "tag": "Near an 18-year low",
+      "tag": "Importer near an 18-year low",
       "drivers": "Official cash rate 3.00% with a path to about 3.5%, headline inflation 3.7% and core 3.2%, annual growth 1.7%, unemployment 5.7%, employment down 0.1%, wage growth 2.0%; NZD/USD is 0.5318",
-      "forward": "🔻 Soft into late January. The labour market does not support the Bank's path, no new government has been confirmed, and oil above 80 hurts an importer. The 0.5305 December low is now only 13 pips away. The test is fourth-quarter CPI on January 26: 4.3% would back the Bank and invalidate minus one, while anything below 4% would confirm it."
+      "forward": "🔻 Soft into late January. Dearer oil and weaker risk appetite both hurt, the labour market is poor, and December's 0.5305 low is only 13 pips away. I keep minus one until the market confirms with a 4H close below it, which would justify minus two. Invalidated by fourth-quarter CPI near 4.3% on January 26, or a fast ceasefire."
     },
     {
       "ccy": "GBP",
@@ -233,7 +233,7 @@ window.FX_DATA = {
       "verdict": "WEAKENING",
       "tag": "Weak data, firmer crosses",
       "drivers": "Bank Rate 4.00% after a five-four hold, headline inflation 3.6% and core 2.8%, services inflation 3.7%, pay growth 3.3% from 3.7%, claimant count up 16.5 thousand, unemployment 4.7%, composite PMI 50.5 from 53.4",
-      "forward": "🔻 Still the weakest on data, because pay, jobs and activity are all slowing and the Bank has cut its expected inflation peak to around 4%. But the price is arguing back: sterling rose against every major except the dollar on the last day of the year, and EUR/GBP fell to 0.8321. Dearer energy also makes the four votes for 4.25% harder to dismiss. Firm pay on January 19 or services inflation on January 20 would take this to minus one."
+      "forward": "🔻 Still the weakest on data, because pay, jobs and activity are all slowing. The price disagrees: sterling rose against every major except the dollar on Thursday. The war cuts both ways, hurting risk appetite but making the four votes for 4.25% harder to dismiss. Firm pay on January 19 or services inflation on January 20 would take this to minus one."
     }
   ],
   "symbols": [
@@ -241,273 +241,288 @@ window.FX_DATA = {
       "sym": "EUR/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Ended the year at 1.0544 from 1.0592: US yields jumped to 5.21% while dearer oil and gas hurt the euro area.",
-      "risk": "A crowded short at the reopening; a euro-area flash near 4% on January 6 or weak US jobs on January 8."
+      "why": "Reopens from 1.0544 with an energy shock that hurts the euro area far more than the US; the score gap is now three points.",
+      "risk": "A large gap that fades, as the dollar's first jump did in July; a euro-area flash well above 3.7% on January 6."
     },
     {
       "sym": "GBP/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "The widest score gap on the board, still extending at 1.2674, though the dollar is doing the work.",
-      "risk": "Sterling is firm on the crosses, so a dollar pullback would show here first; weak US jobs on January 8."
+      "why": "The widest score gap on the board at 1.2674, and sterling normally falls when risk appetite does.",
+      "risk": "Sterling has been firm on the crosses, and a quick ceasefire or weak US jobs on January 8 would lift it."
     },
     {
       "sym": "USD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Up to 162.95 with US yields, but less than 1% below the 163.97 July high, where intervention risk is largest.",
-      "risk": "A clean hold above 163.97 would turn this long; Tokyo buying yen in holiday trading would drop it several big figures."
+      "why": "Oil and haven demand for dollars push up from 162.95, but July's 163.97 high is close and intervention risk is largest there.",
+      "risk": "A 4H hold above 163.97 would turn this long; yen buying by Tokyo would drop it several big figures."
     },
     {
       "sym": "USD/CAD",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "It rose to 1.4462 even as WTI jumped 5.9%, so the rate gap is outweighing oil.",
-      "risk": "US strikes on Iran could finally bring oil support for CAD; both countries report jobs on January 8 at 15:30."
+      "conv": "LOW",
+      "why": "The rate gap beat oil on Thursday, when it rose to 1.4462 with WTI up 5.9%, but conviction is cut because oil is set to jump again.",
+      "risk": "A verified loss of Gulf supply would help CAD; both countries report jobs on January 8 at 15:30."
     },
     {
       "sym": "AUD/USD",
       "bias": "SHORT",
-      "conv": "LOW-MED",
-      "why": "Weak Australian activity against rising US yields, now 0.6476, though AUD falls more slowly than its peers.",
-      "risk": "Australian inflation above the 4.5% forecast on January 6 would challenge the view that the RBA is finished."
+      "conv": "MEDIUM",
+      "why": "Conviction raised: it fell 1.1% in early trading after the February 2026 strikes, and it reopens from 0.6476 with weak local activity.",
+      "risk": "Australian inflation above the 4.5% forecast on January 6, or a quick ceasefire."
     },
     {
       "sym": "NZD/USD",
       "bias": "SHORT",
       "conv": "MEDIUM",
-      "why": "Down another 0.5% to 0.5318, with weak jobs, dearer oil and December's 0.5305 low just below.",
-      "risk": "A bounce from 0.5305, weak US jobs on January 8, or New Zealand CPI near 4.3% on January 26."
+      "why": "An oil importer with falling employment, at 0.5318 and only 13 pips above December's 0.5305 low.",
+      "risk": "A gap below 0.5305 that closes again would trap late sellers; weak US jobs on January 8."
     },
     {
       "sym": "USD/CHF",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "The breakout continued to 0.8744 from 0.8700, and even talk of strikes on Iran brought no demand for the franc.",
-      "risk": "Actual strikes over the weekend could revive haven demand; Swiss CPI on January 5 above 1.3%."
+      "conv": "LOW",
+      "why": "Conviction cut: the trend is up at 0.8743 and the franc weakened in the month after the February 2026 strikes, but it gained at first.",
+      "risk": "Strong haven buying of the franc on Monday would end the trade; Swiss CPI above 1.3% on January 5."
     },
     {
       "sym": "EUR/JPY",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Even scores at 171.81: the euro is soft, but the yield gap still works against yen buyers.",
-      "risk": "Intervention would break the range lower; a calm Tokyo and a firm euro-area flash would lift it."
+      "why": "Both are energy importers, so the shock gives no clean side at 171.82 even though EUR now scores lower.",
+      "risk": "Intervention or a deep fall in equities would break it lower; a hot euro-area flash on January 6 would lift it."
     },
     {
       "sym": "EUR/AUD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Slipped again to 1.6284, with Australian and euro-area inflation both due on Wednesday January 6.",
-      "risk": "A soft Australian and firm euro-area number would lift it; the reverse would confirm the slide."
+      "why": "Equal scores at 1.6284: dear energy hurts EUR and weaker risk appetite hurts AUD.",
+      "risk": "Australian and euro-area inflation are both due on January 6 and could break it either way."
     },
     {
       "sym": "EUR/NZD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "New Zealand's 5.7% unemployment is the weaker story, but the cross is flat at 1.9807 and not confirming yet.",
-      "risk": "A soft euro-area flash on January 6, or New Zealand CPI near 4.3% on January 26."
+      "why": "Changed from long: EUR drops to the same score as NZD, so the edge is gone at 1.9807.",
+      "risk": "A deep fall in risk appetite would lift it; New Zealand CPI near 4.3% on January 26 would push it lower."
     },
     {
       "sym": "EUR/GBP",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Changed from long: the cross fell to 0.8321 from 0.8342 as the euro weakened, so the price leg of the trade broke while UK data stays soft.",
-      "risk": "A firm euro-area flash on January 6 would revive the long; firm UK pay on January 19 would push it lower."
+      "why": "Weak UK data against a euro hit harder by energy leaves no clean side at 0.8320.",
+      "risk": "A hot euro-area flash on January 6 lifts it; firm UK pay on January 19 pushes it lower."
     },
     {
       "sym": "EUR/CAD",
       "bias": "SHORT",
-      "conv": "LOW",
-      "why": "Moving the right way at 1.5249 from 1.5268, with oil helping Canada and hurting the euro area.",
-      "risk": "Oil losing its war premium at the reopening, or weak Canadian jobs on January 8."
+      "conv": "LOW-MED",
+      "why": "Conviction raised: an energy importer against an exporter, already falling at 1.5249 before the strikes.",
+      "risk": "Oil losing its war premium on a ceasefire, or weak Canadian jobs on January 8."
     },
     {
       "sym": "EUR/CHF",
-      "bias": "RANGE",
+      "bias": "SHORT",
       "conv": "LOW",
-      "why": "Steady at 0.9220, as the two softest currencies of the day cancel each other out.",
-      "risk": "Strikes on Iran would push it lower; Swiss CPI below 1.3% on January 5 would lift it."
+      "why": "Changed from range: the strikes that yesterday's report named as the trigger have happened, with the cross at 0.9219.",
+      "risk": "The SNB may intervene against a fast fall, and the franc showed no haven demand on Thursday."
     },
     {
       "sym": "GBP/JPY",
       "bias": "SHORT",
       "conv": "LOW",
-      "why": "Conviction cut: the cross rose to 206.51 from 206.21, leaving weak UK data and intervention risk as the case.",
-      "risk": "The rate gap pays holders of the long side, and a calm Tokyo would extend the rise."
+      "why": "Weak UK data, lower risk appetite and intervention risk, from 206.52.",
+      "risk": "Oil also hurts the yen, and the rate gap pays holders of the long side."
     },
     {
       "sym": "GBP/AUD",
-      "bias": "SHORT",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "UK pay is slowing while Australian inflation is at a record 4.9%, but the cross edged up to 1.9572.",
-      "risk": "Chinese countermeasures, or Australian inflation at 4.5% or less on January 6."
+      "why": "Changed from short: AUD is the more exposed currency in a war shock, which offsets weak UK pay at 1.9572.",
+      "risk": "Australian inflation near 4.9% on January 6 would reopen the short."
     },
     {
       "sym": "GBP/NZD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Up again to 2.3807 as NZD falls faster than the pound, but both currencies have weak data.",
+      "why": "Two weak currencies at 2.3807, with NZD more exposed to the shock and GBP weaker on data.",
       "risk": "UK pay on January 19 and New Zealand CPI on January 26 should decide the direction."
     },
     {
       "sym": "GBP/CAD",
       "bias": "SHORT",
       "conv": "LOW",
-      "why": "Conviction cut after one day: the cross rose to 1.8328 even with oil up 6%, so the oil leg did not deliver.",
+      "why": "Oil should help CAD against an energy importer with slowing data, though Thursday's oil rise did not move the cross from 1.8328.",
       "risk": "Oil losing its war premium, or weak Canadian jobs on January 8."
     },
     {
       "sym": "GBP/CHF",
-      "bias": "RANGE",
+      "bias": "SHORT",
       "conv": "LOW",
-      "why": "Changed from short: the cross rose to 1.1080 from 1.1047 because the franc found no haven demand on a day made for it.",
-      "risk": "Strikes on Iran would reopen the short; Swiss CPI below 1.3% on January 5 would lift the cross further."
+      "why": "Changed back from range after one day: that call rested on no haven demand without a war, and the strikes have now happened; it starts from 1.1081.",
+      "risk": "The franc may fail the haven test again on Monday, and the SNB can lean against its rise."
     },
     {
       "sym": "AUD/JPY",
       "bias": "SHORT",
-      "conv": "LOW",
-      "why": "Weak Australian activity against a yen backed by intervention risk, though the cross is flat at 105.52.",
-      "risk": "The carry runs against a short, and Australian inflation could beat 4.5% on January 6."
+      "conv": "LOW-MED",
+      "why": "Conviction raised: the classic risk cross, at 105.52, with intervention risk also on the yen's side.",
+      "risk": "The yen struggled after the first strikes, and Australian inflation could beat 4.5% on January 6."
     },
     {
       "sym": "AUD/NZD",
       "bias": "LONG",
-      "conv": "LOW-MED",
-      "why": "Still climbing, to 1.2166 from 1.2147, in line with hotter inflation and falling unemployment in Australia.",
-      "risk": "Chinese countermeasures would hurt AUD more, and Australian inflation may slow on January 6."
+      "conv": "LOW",
+      "why": "Hotter inflation and falling unemployment in Australia still favour it at 1.2166, but the war hits both, so conviction is cut.",
+      "risk": "AUD fell more than NZD at the February 2026 reopening; inflation may slow on January 6."
     },
     {
       "sym": "AUD/CAD",
-      "bias": "RANGE",
+      "bias": "SHORT",
       "conv": "LOW",
-      "why": "No clean side at 0.9364: copper has cooled for AUD and oil is not lifting CAD.",
-      "risk": "A Gulf supply loss favours CAD; an Australian inflation beat on January 6 favours AUD."
+      "why": "Changed from range: a risk currency against an oil exporter, from 0.9365.",
+      "risk": "Oil failing to lift CAD again, or an Australian inflation beat on January 6."
     },
     {
       "sym": "AUD/CHF",
-      "bias": "RANGE",
+      "bias": "SHORT",
       "conv": "LOW",
-      "why": "Edged up to 0.5662 on franc weakness, but still without a score gap worth trading.",
-      "risk": "Chinese countermeasures or strikes on Iran would push it lower; an Australian inflation beat would lift it."
+      "why": "Changed from range: AUD lost clearly against the franc at the February 2026 reopening; it starts from 0.5662.",
+      "risk": "No haven demand for the franc on Monday, or an Australian inflation beat on January 6."
     },
     {
       "sym": "NZD/JPY",
       "bias": "SHORT",
       "conv": "LOW-MED",
-      "why": "The softest labour data of the group against a yen with intervention risk on its side; the cross eased to 86.66.",
-      "risk": "Without action from Tokyo the carry stays in control."
+      "why": "The softest labour data of the group against a yen with intervention risk on its side, from 86.66.",
+      "risk": "Dear oil hurts the yen as well, and without action from Tokyo the carry supports the cross."
     },
     {
       "sym": "NZD/CAD",
       "bias": "SHORT",
-      "conv": "LOW",
-      "why": "Down to 0.7691 from 0.7703: dearer oil hurts New Zealand and helps Canada.",
-      "risk": "Oil losing its war premium at the reopening, or weak Canadian jobs on January 8."
+      "conv": "LOW-MED",
+      "why": "Conviction raised: dearer oil hurts New Zealand and helps Canada, and the cross was already falling at 0.7691.",
+      "risk": "Oil losing its war premium on a ceasefire, or weak Canadian jobs on January 8."
     },
     {
       "sym": "NZD/CHF",
       "bias": "SHORT",
-      "conv": "LOW",
-      "why": "New Zealand employment is falling, but the cross is flat at 0.4650 because the franc is weak too.",
-      "risk": "More franc weakness after Swiss CPI on January 5, or New Zealand CPI near 4.3% on January 26."
+      "conv": "LOW-MED",
+      "why": "Conviction raised: falling employment and weaker risk appetite against a possible haven, from 0.4650.",
+      "risk": "The franc failing the haven test, or New Zealand CPI near 4.3% on January 26."
     },
     {
       "sym": "CAD/JPY",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "Even scores at 112.68: higher oil helps CAD and hurts Japan, but intervention risk caps the upside.",
-      "risk": "Tokyo buying yen breaks it lower; a Gulf supply loss breaks it higher."
+      "why": "Oil favours CAD over Japan, but lower risk appetite and intervention risk cap it at 112.68.",
+      "risk": "Yen buying by Tokyo breaks it lower; a verified Gulf supply loss breaks it higher."
     },
     {
       "sym": "CAD/CHF",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Up to 0.6046 with oil and a soft franc; a third day of gains would make the long side more serious.",
-      "risk": "Strikes on Iran would help both sides, so the direction would be unclear at first."
+      "why": "The strikes help both sides, oil for CAD and haven demand for the franc, so 0.6046 has no clear direction.",
+      "risk": "A verified Gulf supply loss favours CAD; a deep equity fall favours CHF."
     },
     {
       "sym": "CHF/JPY",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Even scores at 186.38, two low-yield currencies with official action as the main risk on each side.",
-      "risk": "Tokyo buying yen would push it sharply lower."
+      "why": "Even scores at 186.38; the franc is the better haven, but official action is a risk on both sides.",
+      "risk": "Yen buying by Tokyo would push it sharply lower."
     },
     {
       "sym": "DXY",
       "bias": "LONG",
       "conv": "MEDIUM",
-      "why": "Closed its best year since 2015 at 107.45, supported by a 5.21% ten-year and about 85% priced for a January rise.",
-      "risk": "The last push came from oil, so calm in Iran could reverse part of it; weak jobs on January 8 would hit a crowded position."
+      "why": "Reopens from 107.45 with haven demand added to a 5.21% ten-year and about 85% priced for January before the strikes.",
+      "risk": "The first jump faded within a day in July; weak jobs on January 8 would hit a crowded position."
     },
     {
       "sym": "JPYBASKET",
       "bias": "RANGE",
       "conv": "LOW-MED",
-      "why": "The yen is scored at zero: US yields and oil pull the basket lower, while intervention risk near 163.97 supports it.",
-      "risk": "No action from Tokyo would let the carry trade push it lower."
+      "why": "The yen is scored at zero: dear oil and US yields pull the basket lower, while intervention risk near 163.97 supports it.",
+      "risk": "No action from Tokyo above 163.97 would push it lower."
     },
     {
       "sym": "GER40",
-      "bias": "RANGE",
-      "conv": "LOW",
-      "why": "Changed from long: it last traded on Wednesday at 26,585 and has yet to price the 7% Brent jump, higher yields and a 0.9% fall in US shares.",
-      "risk": "A calm weekend would let the eight-day rally resume; strikes or Chinese measures would mean a gap lower on Monday."
+      "bias": "SHORT",
+      "conv": "LOW-MED",
+      "why": "Changed from range: near record levels at 26,585 on Wednesday, it has priced neither the oil jump nor the war, and German industry needs cheap energy.",
+      "risk": "A gap lower that is bought on hopes of a short campaign; a ceasefire would bring the rally back quickly."
     },
     {
       "sym": "EU50",
-      "bias": "LONG",
+      "bias": "SHORT",
       "conv": "LOW",
-      "why": "Conviction cut: bank shares gain from higher yields and energy shares from oil, and those two lead, but Monday opens under pressure from weaker US shares.",
-      "risk": "A larger jump in energy costs, a US technology selloff, or renewed worry over French and Italian debt as yields rise."
+      "why": "Changed from long: lower risk appetite should hit its banks, and that outweighs the energy shares that gain; last close 6,311.",
+      "risk": "Energy shares and higher yields cushion it more than GER40, so it may fall less or recover first."
     },
     {
       "sym": "XAU/USD",
-      "bias": "RANGE",
+      "bias": "LONG",
       "conv": "LOW",
-      "why": "Changed from short: it rose 1.5% to 3,578 on a day when the dollar and yields also rose, so haven buyers now offset the rate pressure.",
-      "risk": "Strikes on Iran would push it higher; calm plus strong US jobs on January 8 would reopen the short."
+      "why": "Changed from range: haven buyers were active before the strikes, lifting it 1.5% to 3,578 on Thursday, and now they have a stronger reason.",
+      "risk": "Dearer oil lifts yields and the dollar, which is what drove gold down about 17% in 2026; strong US jobs on January 8."
     },
     {
       "sym": "XAG/USD",
       "bias": "RANGE",
       "conv": "LOW",
-      "why": "Held its rebound at 42.21, helped by gold and by firmer industrial metals.",
-      "risk": "A break of the November low would turn this short; weak US jobs on January 8 would lift it."
+      "why": "Haven demand helps through gold, but weaker industrial demand works against it at 42.21.",
+      "risk": "A deep equity fall would pull it lower; weak US jobs on January 8 would lift it."
     },
     {
       "sym": "XCU/USD",
-      "bias": "LONG",
+      "bias": "RANGE",
       "conv": "LOW",
-      "why": "Conviction cut: it settled at 6.03 after 6.25 early on Thursday, so part of the tariff jump has already faded as the 15% rate takes effect.",
-      "risk": "Large exchange stocks and possible country deals could shrink the US premium quickly."
+      "why": "Changed from long: the 15% US tariff is now in force and largely priced at 6.03, while war and a stronger dollar hurt demand.",
+      "risk": "Supply problems outside the US would lift it; large exchange stocks could push it lower."
     },
     {
       "sym": "USOIL",
       "bias": "LONG",
-      "conv": "LOW",
-      "why": "Settled up 5.9% at 80.87 on possible strikes on Iran, with Saudi export routes also threatened; the decision is still open.",
-      "risk": "President Trump's 'nothing imminent' came after the close, so Monday could open lower; a forecast 2027 surplus also weighs."
+      "conv": "MEDIUM",
+      "why": "Conviction raised: the strikes, the tanker ban and missiles over the Gulf add to Thursday's 80.87, with IG's weekend price up nearly 8%.",
+      "risk": "Much may be in the opening gap; a ceasefire, no damage to oil facilities, or the forecast 2027 surplus would take it back."
     }
   ],
   "catalysts": [
     {
-      "date": "Thu 31 Dec",
-      "event": "Trump on Iran strikes: 'nothing imminent', no decision yet",
+      "date": "Sat 2 Jan",
+      "event": "US and Israel strike Iran; Iran retaliates",
       "impact": "med",
-      "note": "Said in the evening, after oil had settled. US officials quoted by i24NEWS expect a decision within days."
+      "note": "Overnight. Iran fired at Israel and at US positions in the Gulf. Nothing is priced yet: markets are closed until Monday 00:00."
     },
     {
-      "date": "Fri 1 Jan",
-      "event": "New Year's Day: markets closed; copper tariff, chip law, EU halt to Russian LNG",
+      "date": "Sat 2 Jan",
+      "event": "Iranian ban on tankers docking at Gulf oil terminals starts",
       "impact": "med",
-      "note": "All three measures take effect. Beijing repeats its threat of countermeasures; AUD and European exporters are the most exposed."
+      "when": "2027-01-02T13:30:00Z",
+      "note": "At 15:30. An attack on a terminal would be the trigger for a much larger oil move."
+    },
+    {
+      "date": "Sat 2 Jan",
+      "event": "President Trump speaks",
+      "impact": "med",
+      "when": "2027-01-02T14:00:00Z",
+      "note": "At 16:00. Listen for how long the campaign will last and for any threat to Iran's energy sector."
     },
     {
       "date": "Sun 3 Jan",
-      "event": "Iran reportedly hosts five regional foreign ministers",
+      "event": "Regional foreign ministers were due in Tehran",
       "impact": "med",
-      "note": "Qatar, Turkey, Saudi Arabia, Egypt and Pakistan. Progress would take the war premium out of oil; failure keeps strikes on the table. Currencies reopen around midnight."
+      "note": "Planned before the strikes with Qatar, Turkey, Saudi Arabia, Egypt and Pakistan. It is not confirmed that it goes ahead; if it does, it is the first route to a ceasefire."
+    },
+    {
+      "date": "Mon 4 Jan",
+      "event": "Currencies reopen, then oil, gold and US index futures",
+      "impact": "med",
+      "when": "2027-01-03T22:00:00Z",
+      "note": "Currencies at 00:00 and futures at 01:00. Expect wide spreads and gaps; stops do not protect against them."
     },
     {
       "date": "Tue 5 Jan",
@@ -528,7 +543,7 @@ window.FX_DATA = {
       "event": "US ISM manufacturing PMI (December)",
       "impact": "med",
       "when": "2027-01-05T15:00:00Z",
-      "note": "At 17:00, forecast at 55.1 after 55.4. Watch the prices index now that oil and copper are higher."
+      "note": "At 17:00, forecast near 55.0 after 55.4. Watch the prices index with oil and copper higher."
     },
     {
       "date": "Wed 6 Jan",
@@ -542,28 +557,28 @@ window.FX_DATA = {
       "event": "Euro-area flash CPI (December)",
       "impact": "med",
       "when": "2027-01-06T10:00:00Z",
-      "note": "At 12:00, consensus 3.7% after 3.7%. A reading of 3.5% or lower would take the EUR score to minus one."
+      "note": "At 12:00, consensus 3.7% after 3.7%, with core seen at 2.4%. A number well above 3.7% would challenge the cut in the EUR score."
     },
     {
       "date": "Thu 7 Jan",
       "event": "US ISM services PMI (December)",
       "impact": "med",
       "when": "2027-01-07T15:00:00Z",
-      "note": "At 17:00, forecast near 55.3 after 55.8. The last activity check before the jobs report."
+      "note": "At 17:00, forecast at 55.3 after 55.8. The last activity check before the jobs report."
     },
     {
       "date": "Fri 8 Jan",
       "event": "US non-farm payrolls (December)",
       "impact": "high",
       "when": "2027-01-08T13:30:00Z",
-      "note": "At 15:30. Payrolls fell by 6 thousand in November; unemployment is forecast at 4.1% after 4.0%. The most important number before the January 27 Fed decision."
+      "note": "At 15:30, forecast at about +70 thousand after minus 6 thousand; unemployment is seen at 4.1% after 4.0%. The most important number before the January 27 Fed decision."
     },
     {
       "date": "Fri 8 Jan",
       "event": "Canadian employment and unemployment rate (December)",
       "impact": "high",
       "when": "2027-01-08T13:30:00Z",
-      "note": "At 15:30, after a rise of 23.9 thousand and a 6.4% unemployment rate. Weak jobs would lower the CAD score and hurt the EUR/CAD, GBP/CAD and NZD/CAD shorts."
+      "note": "At 15:30, after a rise of 23.9 thousand and a 6.4% unemployment rate. Weak jobs would hurt the EUR/CAD, GBP/CAD, AUD/CAD and NZD/CAD shorts."
     },
     {
       "date": "Sun 10 Jan",
@@ -602,7 +617,7 @@ window.FX_DATA = {
       "event": "Federal Reserve decision",
       "impact": "high",
       "when": "2027-01-27T19:00:00Z",
-      "note": "At 21:00. A rise to 4.25-4.50% is priced at about 85%."
+      "note": "At 21:00. A rise to 4.25-4.50% was priced at about 85% before the strikes on Iran."
     },
     {
       "date": "Thu 4 Feb",
@@ -619,7 +634,7 @@ window.FX_DATA = {
       "note": "At 15:15, with the press conference at 15:45. The deposit rate is 2.75% and the market leans to March for any further rise."
     }
   ],
-  "geopolitics": "Day 305 of a restricted Strait of Hormuz on this report's count, and the risk over this long weekend runs both ways. Oil settled on Thursday with a large premium: WTI at 80.87, up 5.9%, and Brent at 90.33, up 7.1%, after The New York Times reported that President Trump is seriously considering a new round of major strikes on Iran. After the settlement he told reporters at Mar-a-Lago that there was 'nothing imminent', but that Iran is 'misbehaving', and that he would not say if the US were going to act. He told Axios that he has not made a decision, and US officials quoted by i24NEWS expect one within days. Central Command denied reports of strikes overnight. Iranian officials say any new attack would bring a broader response than before. On the diplomatic side, Iran reportedly hosts the foreign ministers of Qatar, Turkey, Saudi Arabia, Egypt and Pakistan on Sunday, and Qatar and Oman are working to calm the situation. The second front is Saudi Arabia: the Houthis claim attacks on energy sites in Najran and Jazan and on an Aramco pumping station east of Yanbu, and have told ships to leave seven Saudi Red Sea ports. The pumping station claim is not independently confirmed, but about four million barrels a day have been redirected to Yanbu to avoid Hormuz. Gas is the third channel: EU gas is near 66.75 euros, Russian LNG imports stop today, and storage is at a five-year low for the season. In trade policy, the 15% US copper tariff and the chip export law take effect today; Beijing repeats its promise of countermeasures without naming any, and its pause on wider rare-earth controls ends on January 10. For FX, the last session showed that dearer oil currently helps the dollar most, through higher US yields, and hurts EUR and NZD, while CAD gains only on some crosses and the franc attracts no haven money. If strikes happen before Monday, expect USOIL, gold and the dollar to open higher, CHF to recover at least in part, and European indices to open lower. If the weekend stays calm, oil has the most to give back, followed by US yields and USD/JPY.",
+  "geopolitics": "The war with Iran has restarted at full scale. Overnight the US and Israel carried out a large joint attack, less than a day after President Trump had said that nothing was imminent. Blasts were reported in at least 11 cities, the Iranian Red Crescent says that at least 27 of 31 provinces were hit, and Iran's nuclear agency says the Fordow site was attacked without a radiation risk. US Central Command says that it dropped a very large GBU-43 bomb on an island used by the Revolutionary Guards. Saeed Jalili, a senior hardliner, was killed according to Iranian media. President Trump told The New York Times that Supreme Leader Mojtaba Khamenei may have been killed, at '50-50, maybe 70-30'; that is not confirmed. Iran fired ballistic missiles at Israel and says that it hit US positions in Kuwait, Saudi Arabia, the UAE and Qatar. Saudi Arabia reports five missiles shot down near Al-Kharj, and falling debris killed one person in Dubai. The market question is oil supply. Before this, flows had largely recovered: Kpler counted 10.9 million barrels a day through Hormuz in the week to December 29, against 17.1 million before the war, with pipelines to Yanbu and Fujairah carrying more of the rest. That recovery is now at risk in three places. First, the Guards ban tankers from docking at Gulf and Gulf of Oman terminals from 15:30 today and threaten any terminal that defies them, although it is unclear whether they can enforce it. Second, the Houthis claimed attacks on Saudi energy sites this week and have told ships to leave seven Saudi Red Sea ports, including Yanbu. Third, President Trump has threatened Iran's own energy sector if Iran attacks regional energy sites. No hit on a Gulf oil facility had been verified this morning. WTI settled at 80.87 and Brent at 90.33 on Thursday; IG's weekend market had WTI up nearly 8%. One analyst expects Brent near 95 in the coming days and sees prices above 100 only if the retaliation is severe; April's peak was above 126. Gas matters as well: EU gas is at 66.75 euros, storage is below 55%, and the EU ban on Russian LNG began yesterday. In trade policy, China has still named no measures against the US chip law, and its pause on wider rare-earth controls ends on January 10. For FX: USD, oil and at first gold and CHF should gain; AUD, NZD and EUR should lose; CAD should do better than the importers; and USD/JPY moves closer to the level where Tokyo may act. A strike on a Saudi, Emirati or Kuwaiti terminal would extend all of this. A ceasefire or an early end to the campaign would reverse it, with oil falling first.",
   "us30": {
     "date": "2026-12-31",
     "stage": "ny-midday",
